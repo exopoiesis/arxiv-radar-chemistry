@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>tmo — 360d</h1>
-  <span class="paper-count">10 papers</span>
+  <span class="paper-count">9 papers</span>
   <nav class="window-nav"><a href="tmo-7d.html">7d</a> <a href="tmo-30d.html">30d</a> <a href="tmo-90d.html">90d</a> <strong>360d</strong> <a href="tmo-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -68,11 +68,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19778.html">Validation of Quantum Computing for Transition Metal Oxide-based Automotive Catalysis</a></div><div class="paper-tags"><a href="catalysis-360d.html">catalysis</a> · <a href="materials-science-360d.html">materials-science</a> · <a href="quantum-chemistry-360d.html">quantum-chemistry</a> · <a href="quantum-computing-360d.html">quantum-computing</a></div></td>
 <td>Yuntao Gu et al.</td>
 <td><a href="http://arxiv.org/abs/2512.19778">2512.19778</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.03785.html">Interfacial Control of Orbital Occupancy and Spin State in LaCoO$_3$</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="catalysis-360d.html">catalysis</a> · <a href="crystal-structure-360d.html">crystal-structure</a></div></td>
-<td>Ellen M. Kiens et al.</td>
-<td><a href="http://arxiv.org/abs/2512.03785">2512.03785</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>drug-discovery — 360d</h1>
-  <span class="paper-count">468 papers</span>
+  <span class="paper-count">463 papers</span>
   <nav class="window-nav"><a href="drug-discovery-7d.html">7d</a> <a href="drug-discovery-30d.html">30d</a> <a href="drug-discovery-90d.html">90d</a> <strong>360d</strong> <a href="drug-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2792,35 +2792,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05080.html">OMTRA: A Multi-Task Generative Model for Structure-Based Drug Design</a></div></td>
 <td>Ian Dunn et al.</td>
 <td><a href="http://arxiv.org/abs/2512.05080">2512.05080</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2403.02706.html">DeepBioisostere: Discovering Bioisosteres with Deep Learning for a Fine Control of Multiple Molecular Properties</a></div><div class="paper-tags"><a href="generative-model-360d.html">generative-model</a></div></td>
-<td>Hyeongwoo Kim et al.</td>
-<td><a href="http://arxiv.org/abs/2403.02706">2403.02706</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2501.19153.html">Test-Time Training Scaling Laws for Chemical Exploration in Drug Design</a></div><div class="paper-tags"><a href="chemical-llm-360d.html">chemical-llm</a> · <a href="chemical-space-360d.html">chemical-space</a> · <a href="molecular-generation-360d.html">molecular-generation</a> · <a href="reinforcement-learning-360d.html">reinforcement-learning</a></div></td>
-<td>Morgan Thomas et al.</td>
-<td><a href="http://arxiv.org/abs/2501.19153">2501.19153</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.00593.html">Look mom, no experimental data! Learning to score protein-ligand interactions from simulations</a></div><div class="paper-tags"><a href="chemical-space-360d.html">chemical-space</a> · <a href="free-energy-360d.html">free-energy</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="protein-ligand-360d.html">protein-ligand</a> · <a href="structure-prediction-360d.html">structure-prediction</a></div></td>
-<td>Michael Brocidiacono et al.</td>
-<td><a href="http://arxiv.org/abs/2506.00593">2506.00593</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.18603.html">Demystify Protein Generation with Hierarchical Conditional Diffusion Models</a></div><div class="paper-tags"><a href="diffusion-model-360d.html">diffusion-model</a> · <a href="protein-structure-360d.html">protein-structure</a></div></td>
-<td>Zinan Ling et al.</td>
-<td><a href="http://arxiv.org/abs/2507.18603">2507.18603</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.04252.html">Fine-Tuning ChemBERTa for Predicting Inhibitory Activity Against TDP1 Using Deep Learning</a></div></td>
-<td>Baichuan Zeng</td>
-<td><a href="http://arxiv.org/abs/2512.04252">2512.04252</a></td>
 </tr>
 </tbody></table>

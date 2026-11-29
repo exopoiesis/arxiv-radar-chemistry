@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>drug-discovery — 7d</h1>
-  <span class="paper-count">6 papers</span>
+  <span class="paper-count">5 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="drug-discovery-30d.html">30d</a> <a href="drug-discovery-90d.html">90d</a> <a href="drug-discovery-360d.html">360d</a> <a href="drug-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -44,11 +44,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.29681.html">Towards Global Counterfactual-Based Self-Explainable Graph Neural Networks</a></div><div class="paper-tags"><a href="gnn-7d.html">gnn</a></div></td>
 <td>Wendy Zheng et al.</td>
 <td><a href="http://arxiv.org/abs/2611.29681">2611.29681</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.28529.html">General-purpose language models are neurosymbolic reasoners able to annotate proteins from sequence</a></div><div class="paper-tags"><a href="protein-function-7d.html">protein-function</a> · <a href="protein-llm-7d.html">protein-llm</a></div></td>
-<td>Christopher J. Mungall et al.</td>
-<td><a href="http://arxiv.org/abs/2611.28529">2611.28529</a></td>
 </tr>
 </tbody></table>

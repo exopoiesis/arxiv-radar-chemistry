@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 7d</h1>
-  <span class="paper-count">24 papers</span>
+  <span class="paper-count">21 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="molecular-dynamics-30d.html">30d</a> <a href="molecular-dynamics-90d.html">90d</a> <a href="molecular-dynamics-360d.html">360d</a> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -140,23 +140,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.29574.html">MagPot: A magnetoelastic potential generator for molecular dynamics simulations</a></div><div class="paper-tags"><a href="materials-science-7d.html">materials-science</a> · <a href="mlip-7d.html">mlip</a></div></td>
 <td>P. Nieves et al.</td>
 <td><a href="http://arxiv.org/abs/2611.29574">2611.29574</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.28501.html">An equivariant classical density functional for ionic fluids at complex interfaces</a></div><div class="paper-tags"><a href="dft-7d.html">dft</a> · <a href="free-energy-7d.html">free-energy</a></div></td>
-<td>Bingqing Cheng</td>
-<td><a href="http://arxiv.org/abs/2611.28501">2611.28501</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.28599.html">FastCREST: GPU-Accelerated CREST Conformer Searches with Consistent Energies and Gradients</a></div><div class="paper-tags"><a href="metadynamics-7d.html">metadynamics</a></div></td>
-<td>Supantha Dey et al.</td>
-<td><a href="http://arxiv.org/abs/2611.28599">2611.28599</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.29053.html">Fractal dimension of velocity-driven mixing: Reanalysis of Cao et al. (Phys. Rev. A 45, 3841 (1992)) and the universality of the Marstrand co-dimension rule</a></div></td>
-<td>Rod W. Douglass et al.</td>
-<td><a href="http://arxiv.org/abs/2611.29053">2611.29053</a></td>
 </tr>
 </tbody></table>

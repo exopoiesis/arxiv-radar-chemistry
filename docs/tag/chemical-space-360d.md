@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>chemical-space — 360d</h1>
-  <span class="paper-count">115 papers</span>
+  <span class="paper-count">113 papers</span>
   <nav class="window-nav"><a href="chemical-space-7d.html">7d</a> <a href="chemical-space-30d.html">30d</a> <a href="chemical-space-90d.html">90d</a> <strong>360d</strong> <a href="chemical-space-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -692,17 +692,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.19667.html">Dara: Automated multiple-hypothesis phase identification and refinement from powder X-ray diffraction</a></div><div class="paper-tags"><a href="materials-discovery-360d.html">materials-discovery</a></div></td>
 <td>Yuxing Fei et al.</td>
 <td><a href="http://arxiv.org/abs/2510.19667">2510.19667</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2501.19153.html">Test-Time Training Scaling Laws for Chemical Exploration in Drug Design</a></div><div class="paper-tags"><a href="chemical-llm-360d.html">chemical-llm</a> · <a href="drug-discovery-360d.html">drug-discovery</a> · <a href="molecular-generation-360d.html">molecular-generation</a> · <a href="reinforcement-learning-360d.html">reinforcement-learning</a></div></td>
-<td>Morgan Thomas et al.</td>
-<td><a href="http://arxiv.org/abs/2501.19153">2501.19153</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.00593.html">Look mom, no experimental data! Learning to score protein-ligand interactions from simulations</a></div><div class="paper-tags"><a href="drug-discovery-360d.html">drug-discovery</a> · <a href="free-energy-360d.html">free-energy</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="protein-ligand-360d.html">protein-ligand</a> · <a href="structure-prediction-360d.html">structure-prediction</a></div></td>
-<td>Michael Brocidiacono et al.</td>
-<td><a href="http://arxiv.org/abs/2506.00593">2506.00593</a></td>
 </tr>
 </tbody></table>

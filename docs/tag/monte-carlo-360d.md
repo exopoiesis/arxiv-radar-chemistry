@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>monte-carlo — 360d</h1>
-  <span class="paper-count">316 papers</span>
+  <span class="paper-count">313 papers</span>
   <nav class="window-nav"><a href="monte-carlo-7d.html">7d</a> <a href="monte-carlo-30d.html">30d</a> <a href="monte-carlo-90d.html">90d</a> <strong>360d</strong> <a href="monte-carlo-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1892,23 +1892,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.04860.html">Stochastic Density Functional Theory Through the Lens of Multilevel Monte Carlo Method</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="electronic-structure-360d.html">electronic-structure</a></div></td>
 <td>Xue Quan et al.</td>
 <td><a href="http://arxiv.org/abs/2512.04860">2512.04860</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2504.12089.html">On the Convergence of Markov Chain Distribution within Quantum Walk Circuit Subspace</a></div><div class="paper-tags"><a href="protein-structure-360d.html">protein-structure</a> · <a href="quantum-computing-360d.html">quantum-computing</a></div></td>
-<td>Aingeru Ramos et al.</td>
-<td><a href="http://arxiv.org/abs/2504.12089">2504.12089</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.04739.html">Superexchanges and Charge Transfer in the La$_3$Ni$_2$O$_7$ Thin Films</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="ab-initio-360d.html">ab-initio</a></div></td>
-<td>Yuxun Zhong et al.</td>
-<td><a href="http://arxiv.org/abs/2511.04739">2511.04739</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.03825.html">Acceleration of Parallel Tempering for Markov Chain Monte Carlo methods</a></div><div class="paper-tags"><a href="protein-structure-360d.html">protein-structure</a> · <a href="replica-exchange-360d.html">replica-exchange</a></div></td>
-<td>Aingeru Ramos et al.</td>
-<td><a href="http://arxiv.org/abs/2512.03825">2512.03825</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>catalysis — 360d</h1>
-  <span class="paper-count">301 papers</span>
+  <span class="paper-count">298 papers</span>
   <nav class="window-nav"><a href="catalysis-7d.html">7d</a> <a href="catalysis-30d.html">30d</a> <a href="catalysis-90d.html">90d</a> <strong>360d</strong> <a href="catalysis-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1802,23 +1802,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.04794.html">Teaching a Transformer to Think Like a Chemist: Predicting Nanocluster Stability</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="thermodynamic-integration-360d.html">thermodynamic-integration</a></div></td>
 <td>João Marcos T. Palheta et al.</td>
 <td><a href="http://arxiv.org/abs/2512.04794">2512.04794</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.04711.html">Robust pore-resolved CFD through porous monoliths reconstructed by micro-computed tomography: From digitization to flow prediction</a></div></td>
-<td>Olivier Guévremont et al.</td>
-<td><a href="http://arxiv.org/abs/2408.04711">2408.04711</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.13350.html">Formation of abiogenic hydrocarbons in supercritical fluids under Earth&#x27;s upper mantle conditions</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Nore Stolte et al.</td>
-<td><a href="http://arxiv.org/abs/2506.13350">2506.13350</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.03785.html">Interfacial Control of Orbital Occupancy and Spin State in LaCoO$_3$</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="crystal-structure-360d.html">crystal-structure</a> · <a href="tmo-360d.html">tmo</a></div></td>
-<td>Ellen M. Kiens et al.</td>
-<td><a href="http://arxiv.org/abs/2512.03785">2512.03785</a></td>
 </tr>
 </tbody></table>

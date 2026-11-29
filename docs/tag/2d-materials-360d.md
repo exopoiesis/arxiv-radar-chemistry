@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>2d-materials — 360d</h1>
-  <span class="paper-count">514 papers</span>
+  <span class="paper-count">512 papers</span>
   <nav class="window-nav"><a href="2d-materials-7d.html">7d</a> <a href="2d-materials-30d.html">30d</a> <a href="2d-materials-90d.html">90d</a> <strong>360d</strong> <a href="2d-materials-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3086,17 +3086,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05166.html">Mechanical Stability of 2D Ti2COx MXenes Under Compression Using Reactive Molecular Dynamics</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="thermodynamic-integration-360d.html">thermodynamic-integration</a></div></td>
 <td>Hossein Darban</td>
 <td><a href="http://arxiv.org/abs/2512.05166">2512.05166</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.04739.html">Superexchanges and Charge Transfer in the La$_3$Ni$_2$O$_7$ Thin Films</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
-<td>Yuxun Zhong et al.</td>
-<td><a href="http://arxiv.org/abs/2511.04739">2511.04739</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.03785.html">Interfacial Control of Orbital Occupancy and Spin State in LaCoO$_3$</a></div><div class="paper-tags"><a href="catalysis-360d.html">catalysis</a> · <a href="crystal-structure-360d.html">crystal-structure</a> · <a href="tmo-360d.html">tmo</a></div></td>
-<td>Ellen M. Kiens et al.</td>
-<td><a href="http://arxiv.org/abs/2512.03785">2512.03785</a></td>
 </tr>
 </tbody></table>

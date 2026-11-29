@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>crystal-structure — 360d</h1>
-  <span class="paper-count">258 papers</span>
+  <span class="paper-count">255 papers</span>
   <nav class="window-nav"><a href="crystal-structure-7d.html">7d</a> <a href="crystal-structure-30d.html">30d</a> <a href="crystal-structure-90d.html">90d</a> <strong>360d</strong> <a href="crystal-structure-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1544,23 +1544,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05879.html">Relating the dynamics of photo de-mixing in mixed bromide-iodide perovskites to ionic and electronic transport</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
 <td>Ya-Ru Wang et al.</td>
 <td><a href="http://arxiv.org/abs/2512.05879">2512.05879</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.12178.html">All that structure matches does not glitter</a></div><div class="paper-tags"><a href="generative-model-360d.html">generative-model</a> · <a href="structure-prediction-360d.html">structure-prediction</a></div></td>
-<td>Maya M. Martirossyan et al.</td>
-<td><a href="http://arxiv.org/abs/2509.12178">2509.12178</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.03785.html">Interfacial Control of Orbital Occupancy and Spin State in LaCoO$_3$</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="catalysis-360d.html">catalysis</a> · <a href="tmo-360d.html">tmo</a></div></td>
-<td>Ellen M. Kiens et al.</td>
-<td><a href="http://arxiv.org/abs/2512.03785">2512.03785</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.03842.html">Super-hard and superconducting boron clathrates in the prediction of U-B compounds</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
-<td>Juefei Wu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.03842">2512.03842</a></td>
 </tr>
 </tbody></table>

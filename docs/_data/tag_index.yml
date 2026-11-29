@@ -8,7 +8,7 @@
   total: 3041
   group: methods
 - name: ab-initio
-  count: 101
+  count: 100
   total: 2997
   group: methods
 - name: mlip
@@ -56,7 +56,7 @@
   total: 703
   group: methods
 - name: catalysis
-  count: 24
+  count: 23
   total: 600
   group: domain
 - name: gnn
@@ -119,10 +119,6 @@
   count: 9
   total: 315
   group: bio
-- name: retrosynthesis
-  count: 9
-  total: 155
-  group: tasks
 - name: active-learning
   count: 8
   total: 246
@@ -131,6 +127,10 @@
   count: 8
   total: 437
   group: properties
+- name: retrosynthesis
+  count: 8
+  total: 155
+  group: tasks
 - name: bayesian-optimization
   count: 7
   total: 237

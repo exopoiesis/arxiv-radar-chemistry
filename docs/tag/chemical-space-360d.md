@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-11-25</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35133.html">Hit Expansion via Localized Exploration of Synthesizable Chemical Space</a></div><div class="paper-tags"><a href="bayesian-optimization-360d.html">bayesian-optimization</a> · <a href="drug-discovery-360d.html">drug-discovery</a> · <a href="generative-model-360d.html">generative-model</a> · <a href="molecular-generation-360d.html">molecular-generation</a> · <a href="protein-ligand-360d.html">protein-ligand</a></div></td>
+<td>Walter Virany et al.</td>
+<td><a href="http://arxiv.org/abs/2611.35133">2611.35133</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-18</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.24130.html">A Universal Diffusion Model for the Quantum Position Operator</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="diffusion-model-360d.html">diffusion-model</a> · <a href="gnn-360d.html">gnn</a></div></td>
 <td>Ransell D&#x27;Souza et al.</td>
@@ -686,11 +692,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11596.html">Transfer learning of GW-Bethe-Salpeter Equation excitation energies</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="gnn-360d.html">gnn</a></div></td>
 <td>Dario Baum et al.</td>
 <td><a href="http://arxiv.org/abs/2512.11596">2512.11596</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.19667.html">Dara: Automated multiple-hypothesis phase identification and refinement from powder X-ray diffraction</a></div><div class="paper-tags"><a href="materials-discovery-360d.html">materials-discovery</a></div></td>
-<td>Yuxing Fei et al.</td>
-<td><a href="http://arxiv.org/abs/2510.19667">2510.19667</a></td>
 </tr>
 </tbody></table>

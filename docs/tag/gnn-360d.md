@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>gnn — 360d</h1>
-  <span class="paper-count">354 papers</span>
+  <span class="paper-count">355 papers</span>
   <nav class="window-nav"><a href="gnn-7d.html">7d</a> <a href="gnn-30d.html">30d</a> <a href="gnn-90d.html">90d</a> <strong>360d</strong> <a href="gnn-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,24 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-11-27</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37252.html">Interface-Conditioned Message Passing for Polymer Property Prediction</a></div><div class="paper-tags"><a href="property-prediction-360d.html">property-prediction</a></div></td>
+<td>Varun Ajith et al.</td>
+<td><a href="http://arxiv.org/abs/2611.37252">2611.37252</a></td>
+</tr>
+<tr class="paper">
+<td>2026-11-27</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37684.html">Uncovering the Electronic and Structural Origins of Oxygen-Vacancy Formation Energies through Data-Driven Learning</a></div><div class="paper-tags"><a href="mlip-360d.html">mlip</a></div></td>
+<td>Zhenhao Zhou et al.</td>
+<td><a href="http://arxiv.org/abs/2611.37684">2611.37684</a></td>
+</tr>
+<tr class="paper">
+<td>2026-11-27</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37801.html">Generating Graphs for a Reason: Explanation-Conditioned Adapters for Discrete Flow Matching</a></div><div class="paper-tags"><a href="generative-model-360d.html">generative-model</a></div></td>
+<td>Jonas Teufel et al.</td>
+<td><a href="http://arxiv.org/abs/2611.37801">2611.37801</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-22</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.29349.html">Graph Neural Networks for Accurate Quasiparticle Energy Levels in Large Supercells of Transition Metal Dichalcogenides</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="band-gap-360d.html">band-gap</a> · <a href="bayesian-optimization-360d.html">bayesian-optimization</a> · <a href="dft-360d.html">dft</a> · <a href="electronic-structure-360d.html">electronic-structure</a> · <a href="materials-science-360d.html">materials-science</a></div></td>
@@ -2126,17 +2144,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.18926.html">Geometric Multi-color Message Passing Graph Neural Networks for Blood-brain Barrier Permeability Prediction</a></div><div class="paper-tags"><a href="drug-discovery-360d.html">drug-discovery</a> · <a href="property-prediction-360d.html">property-prediction</a></div></td>
 <td>Trung Nguyen et al.</td>
 <td><a href="http://arxiv.org/abs/2507.18926">2507.18926</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05287.html">DMAGT: Unveiling miRNA-Drug Associations by Integrating SMILES and RNA Sequence Structures through Graph Transformer Models</a></div></td>
-<td>Ziqi Zhang</td>
-<td><a href="http://arxiv.org/abs/2512.05287">2512.05287</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05288.html">Beyond Detection: A Comprehensive Benchmark and Study on Representation Learning for Fine-Grained Webshell Family Classification</a></div></td>
-<td>Feijiang Han</td>
-<td><a href="http://arxiv.org/abs/2512.05288">2512.05288</a></td>
 </tr>
 </tbody></table>

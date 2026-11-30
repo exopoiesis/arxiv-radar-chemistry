@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>generative-model — all</h1>
-  <span class="paper-count">888 papers</span>
+  <span class="paper-count">893 papers</span>
   <nav class="window-nav"><a href="generative-model-7d.html">7d</a> <a href="generative-model-30d.html">30d</a> <a href="generative-model-90d.html">90d</a> <a href="generative-model-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,10 +16,34 @@ current_window: all
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-11-27</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37801.html">Generating Graphs for a Reason: Explanation-Conditioned Adapters for Discrete Flow Matching</a></div><div class="paper-tags"><a href="gnn-all.html">gnn</a></div></td>
+<td>Jonas Teufel et al.</td>
+<td><a href="http://arxiv.org/abs/2611.37801">2611.37801</a></td>
+</tr>
+<tr class="paper">
+<td>2026-11-27</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37884.html">Exploring the Potential of Multi-objective Optimization for Single-task Model Learning</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="reinforcement-learning-all.html">reinforcement-learning</a></div></td>
+<td>Rasa Khosrowshahli et al.</td>
+<td><a href="http://arxiv.org/abs/2611.37884">2611.37884</a></td>
+</tr>
+<tr class="paper">
+<td>2026-11-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35567.html">GEM-x: Exploration-driven Materials Discovery using Gaussian Mixtures and Ensemble Learning</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="materials-discovery-all.html">materials-discovery</a></div></td>
+<td>Shauryaraj Jilkar et al.</td>
+<td><a href="http://arxiv.org/abs/2611.35567">2611.35567</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-25</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.34334.html">PineIR: 3D molecular structures from an infrared spectrum alone</a></div></td>
 <td>Giulio Benedini et al.</td>
 <td><a href="http://arxiv.org/abs/2611.34334">2611.34334</a></td>
+</tr>
+<tr class="paper">
+<td>2026-11-25</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35133.html">Hit Expansion via Localized Exploration of Synthesizable Chemical Space</a></div><div class="paper-tags"><a href="bayesian-optimization-all.html">bayesian-optimization</a> · <a href="chemical-space-all.html">chemical-space</a> · <a href="drug-discovery-all.html">drug-discovery</a> · <a href="molecular-generation-all.html">molecular-generation</a> · <a href="protein-ligand-all.html">protein-ligand</a></div></td>
+<td>Walter Virany et al.</td>
+<td><a href="http://arxiv.org/abs/2611.35133">2611.35133</a></td>
 </tr>
 <tr class="paper">
 <td>2026-11-24</td>
@@ -44,6 +68,12 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.30062.html">What Do Co-Folding Models Learn? Insights from Enhanced Transition Path Sampling</a></div><div class="paper-tags"><a href="monte-carlo-all.html">monte-carlo</a> · <a href="structure-prediction-all.html">structure-prediction</a></div></td>
 <td>Muhammad R. Hasyim</td>
 <td><a href="http://arxiv.org/abs/2611.30062">2611.30062</a></td>
+</tr>
+<tr class="paper">
+<td>2026-11-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35022.html">Scalable and Accurate Generative Sampling of Molecular Equilibrium Ensembles</a></div><div class="paper-tags"><a href="free-energy-all.html">free-energy</a></div></td>
+<td>Jiajun He et al.</td>
+<td><a href="http://arxiv.org/abs/2611.35022">2611.35022</a></td>
 </tr>
 <tr class="paper">
 <td>2026-11-22</td>

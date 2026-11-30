@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>ab-initio — 360d</h1>
-  <span class="paper-count">1506 papers</span>
+  <span class="paper-count">1502 papers</span>
   <nav class="window-nav"><a href="ab-initio-7d.html">7d</a> <a href="ab-initio-30d.html">30d</a> <a href="ab-initio-90d.html">90d</a> <strong>360d</strong> <a href="ab-initio-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -44,6 +44,12 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.34565.html">Origin of the anomalous shape of the $γ$-loop in paramagnetic Fe1-xCrx alloys from coupled Atomistic Spin Dynamics and ab initio Molecular Dynamics</a></div><div class="paper-tags"><a href="free-energy-360d.html">free-energy</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="thermodynamic-integration-360d.html">thermodynamic-integration</a></div></td>
 <td>Joakim Stenborg et al.</td>
 <td><a href="http://arxiv.org/abs/2611.34565">2611.34565</a></td>
+</tr>
+<tr class="paper">
+<td>2026-11-25</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35316.html">Agentic Deep Elastic Strain Engineering of Semiconductor Electronic Properties</a></div><div class="paper-tags"><a href="active-learning-360d.html">active-learning</a> · <a href="bayesian-optimization-360d.html">bayesian-optimization</a></div></td>
+<td>Zhe Shi</td>
+<td><a href="http://arxiv.org/abs/2611.35316">2611.35316</a></td>
 </tr>
 <tr class="paper">
 <td>2026-11-24</td>
@@ -9020,35 +9026,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06176.html">Polarons from first principles</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
 <td>Zhenbang Dai et al.</td>
 <td><a href="http://arxiv.org/abs/2512.06176">2512.06176</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.23557.html">Ab initio superionic-liquid phase diagram of Fe1-xOx under Earth&#x27;s inner core conditions</a></div><div class="paper-tags"><a href="free-energy-360d.html">free-energy</a></div></td>
-<td>Zepeng Wu et al.</td>
-<td><a href="http://arxiv.org/abs/2410.23557">2410.23557</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2502.18722.html">Ab Initio Calculations of the Carbon and Oxygen Isotopes: Energies, Correlations, and Superfluid Pairing</a></div></td>
-<td>Young-Ho Song et al.</td>
-<td><a href="http://arxiv.org/abs/2502.18722">2502.18722</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.03753.html">Real-Time Coupled Electron-Nuclear Dynamics of Chemical Bond Formation: Hydrogen Scattering from a Semiconductor Surface</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="excited-states-360d.html">excited-states</a></div></td>
-<td>Jialong Shi et al.</td>
-<td><a href="http://arxiv.org/abs/2512.03753">2512.03753</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.04835.html">Interband and kinetic corrections to the electronic Boltzmann transport equation</a></div><div class="paper-tags"><a href="thermal-properties-360d.html">thermal-properties</a></div></td>
-<td>Elena Trukhan et al.</td>
-<td><a href="http://arxiv.org/abs/2512.04835">2512.04835</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.04879.html">Valley Splittings in Si/SiGe Heterostructures from First Principles</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="dft-360d.html">dft</a></div></td>
-<td>Lukas Cvitkovich et al.</td>
-<td><a href="http://arxiv.org/abs/2512.04879">2512.04879</a></td>
 </tr>
 </tbody></table>

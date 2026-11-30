@@ -16,6 +16,18 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-11-27</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37684.html">Uncovering the Electronic and Structural Origins of Oxygen-Vacancy Formation Energies through Data-Driven Learning</a></div><div class="paper-tags"><a href="gnn-7d.html">gnn</a></div></td>
+<td>Zhenhao Zhou et al.</td>
+<td><a href="http://arxiv.org/abs/2611.37684">2611.37684</a></td>
+</tr>
+<tr class="paper">
+<td>2026-11-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36367.html">Agentic Inference of Adsorbate Configurations on Catalyst Surfaces from Vibrational Spectra</a></div><div class="paper-tags"><a href="bayesian-optimization-7d.html">bayesian-optimization</a> · <a href="catalysis-7d.html">catalysis</a> · <a href="electrocatalysis-7d.html">electrocatalysis</a></div></td>
+<td>Dong Hyeon Mok et al.</td>
+<td><a href="http://arxiv.org/abs/2611.36367">2611.36367</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-25</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33830.html">Geometry Sets the Neutral MLIP-DFT Gap in Non-Covalent Binding, and Charged Systems Fail</a></div><div class="paper-tags"><a href="dft-7d.html">dft</a> · <a href="quantum-chemistry-7d.html">quantum-chemistry</a></div></td>
 <td>Rui Ding et al.</td>
@@ -92,17 +104,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.30917.html">Molecular Pawns on a Surface Chessboard: Computational Investigation of Nanographenes with Atomistic Methods</a></div><div class="paper-tags"><a href="dft-7d.html">dft</a> · <a href="electronic-structure-7d.html">electronic-structure</a> · <a href="magnetic-properties-7d.html">magnetic-properties</a></div></td>
 <td>Antonio Lorenzo Mariano et al.</td>
 <td><a href="http://arxiv.org/abs/2611.30917">2611.30917</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.25178.html">The phase diagram of fluid hydrogen near melting from machine-learned interatomic potentials trained on quantum Monte Carlo</a></div><div class="paper-tags"><a href="molecular-dynamics-7d.html">molecular-dynamics</a> · <a href="monte-carlo-7d.html">monte-carlo</a> · <a href="phase-transition-7d.html">phase-transition</a></div></td>
-<td>Shubhang Goswami et al.</td>
-<td><a href="http://arxiv.org/abs/2611.25178">2611.25178</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.29574.html">MagPot: A magnetoelastic potential generator for molecular dynamics simulations</a></div><div class="paper-tags"><a href="materials-science-7d.html">materials-science</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
-<td>P. Nieves et al.</td>
-<td><a href="http://arxiv.org/abs/2611.29574">2611.29574</a></td>
 </tr>
 </tbody></table>

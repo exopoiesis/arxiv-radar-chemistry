@@ -16,6 +16,18 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-11-27</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37884.html">Exploring the Potential of Multi-objective Optimization for Single-task Model Learning</a></div><div class="paper-tags"><a href="generative-model-360d.html">generative-model</a> · <a href="reinforcement-learning-360d.html">reinforcement-learning</a></div></td>
+<td>Rasa Khosrowshahli et al.</td>
+<td><a href="http://arxiv.org/abs/2611.37884">2611.37884</a></td>
+</tr>
+<tr class="paper">
+<td>2026-11-25</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35133.html">Hit Expansion via Localized Exploration of Synthesizable Chemical Space</a></div><div class="paper-tags"><a href="bayesian-optimization-360d.html">bayesian-optimization</a> · <a href="chemical-space-360d.html">chemical-space</a> · <a href="generative-model-360d.html">generative-model</a> · <a href="molecular-generation-360d.html">molecular-generation</a> · <a href="protein-ligand-360d.html">protein-ligand</a></div></td>
+<td>Walter Virany et al.</td>
+<td><a href="http://arxiv.org/abs/2611.35133">2611.35133</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-24</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.30509.html">De Novo Generation of Odorant Molecules with Targeted Olfactory Receptor Activation Patterns</a></div><div class="paper-tags"><a href="reinforcement-learning-360d.html">reinforcement-learning</a></div></td>
 <td>Kexin Zhang et al.</td>
@@ -2780,17 +2792,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06141.html">Synergistic Computational Approaches for Accelerated Drug Discovery: Integrating Quantum Mechanics, Statistical Thermodynamics, and Quantum Computing</a></div><div class="paper-tags"><a href="free-energy-360d.html">free-energy</a> · <a href="protein-ligand-360d.html">protein-ligand</a> · <a href="thermodynamic-integration-360d.html">thermodynamic-integration</a></div></td>
 <td>Farzad Molani et al.</td>
 <td><a href="http://arxiv.org/abs/2512.06141">2512.06141</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.18870.html">Triangle Multiplication Is All You Need For Biomolecular Structure Representations</a></div><div class="paper-tags"><a href="protein-structure-360d.html">protein-structure</a> · <a href="structure-prediction-360d.html">structure-prediction</a></div></td>
-<td>Jeffrey Ouyang-Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2510.18870">2510.18870</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05080.html">OMTRA: A Multi-Task Generative Model for Structure-Based Drug Design</a></div></td>
-<td>Ian Dunn et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05080">2512.05080</a></td>
 </tr>
 </tbody></table>

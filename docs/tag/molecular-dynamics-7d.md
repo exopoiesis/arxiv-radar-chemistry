@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 7d</h1>
-  <span class="paper-count">21 papers</span>
+  <span class="paper-count">18 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="molecular-dynamics-30d.html">30d</a> <a href="molecular-dynamics-90d.html">90d</a> <a href="molecular-dynamics-360d.html">360d</a> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -122,23 +122,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.31404.html">Three-phase contact lines as distinct molecular adsorption environments</a></div></td>
 <td>Fabio Staniscia et al.</td>
 <td><a href="http://arxiv.org/abs/2611.31404">2611.31404</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.25178.html">The phase diagram of fluid hydrogen near melting from machine-learned interatomic potentials trained on quantum Monte Carlo</a></div><div class="paper-tags"><a href="mlip-7d.html">mlip</a> · <a href="monte-carlo-7d.html">monte-carlo</a> · <a href="phase-transition-7d.html">phase-transition</a></div></td>
-<td>Shubhang Goswami et al.</td>
-<td><a href="http://arxiv.org/abs/2611.25178">2611.25178</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.29174.html">An informational interpretation of the reverse nonequilibrium molecular dynamics</a></div></td>
-<td>Yuxing Jiao et al.</td>
-<td><a href="http://arxiv.org/abs/2611.29174">2611.29174</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.29574.html">MagPot: A magnetoelastic potential generator for molecular dynamics simulations</a></div><div class="paper-tags"><a href="materials-science-7d.html">materials-science</a> · <a href="mlip-7d.html">mlip</a></div></td>
-<td>P. Nieves et al.</td>
-<td><a href="http://arxiv.org/abs/2611.29574">2611.29574</a></td>
 </tr>
 </tbody></table>

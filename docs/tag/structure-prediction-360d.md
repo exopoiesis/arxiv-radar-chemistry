@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-11-25</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35048.html">Generative reasoning emulating expert curation moves protein functional annotation beyond pattern matching at scale</a></div><div class="paper-tags"><a href="protein-function-360d.html">protein-function</a></div></td>
+<td>Yumou Liu et al.</td>
+<td><a href="http://arxiv.org/abs/2611.35048">2611.35048</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-24</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33104.html">Evolutionary constraints on protein fold diversity</a></div><div class="paper-tags"><a href="protein-structure-360d.html">protein-structure</a></div></td>
 <td>Harutyun Sahakyan et al.</td>
@@ -1028,11 +1034,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.19532.html">Toward the Explainability of Protein Language Models</a></div><div class="paper-tags"><a href="protein-llm-360d.html">protein-llm</a></div></td>
 <td>Andrea Hunklinger et al.</td>
 <td><a href="http://arxiv.org/abs/2506.19532">2506.19532</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.18870.html">Triangle Multiplication Is All You Need For Biomolecular Structure Representations</a></div><div class="paper-tags"><a href="drug-discovery-360d.html">drug-discovery</a> · <a href="protein-structure-360d.html">protein-structure</a></div></td>
-<td>Jeffrey Ouyang-Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2510.18870">2510.18870</a></td>
 </tr>
 </tbody></table>

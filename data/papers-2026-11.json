@@ -18197,5 +18197,723 @@
    "Quantum Chemistry & Force Fields"
   ],
   "updated": "2026-11-25"
+ },
+ "2611.35022": {
+  "abstract": "Sampling equilibrium ensembles is central to predicting molecular behavior and thermodynamic properties, yet becomes increasingly difficult as systems grow. Generative models offer a promising route to accelerating these calculations, but scaling them while retaining reliable statistical estimates remains a major challenge. Here we introduce Archimedes, a multiscale diffusion framework that uses physical hierarchies to generate molecular configurations from coarse to fine while retaining evaluable path probabilities for statistical correction. The framework enables physically realistic all-atom protein generation beyond 1,000 atoms and supports highly accurate free energy calculations for solvent dielectric change, host-guest binding and protein mutation. Archimedes also enables establishing transferable neural samplers that train primarily from molecular energies and transfer to unseen peptide sequences. Beyond biomolecules, the spatial hierarchy transfers to CO$_2$ boxes containing eight times as many molecules as in training and reproduces both the local structure of molten and glassy Cu-Zr and the reduced free energy difference between them. Together, these results establish physical hierarchies as a route to scaling generative sampling while preserving access to molecular thermodynamics.",
+  "authors": [
+   "Jiajun He",
+   "Denis Blessing",
+   "Yuanqi Du",
+   "Carles Domingo-Enrich"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cs.LG",
+   "physics.comp-ph"
+  ],
+  "comment": "21 pages, 8 figures",
+  "first_author": "Jiajun He",
+  "pdf_url": "http://arxiv.org/pdf/2611.35022",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-11-23",
+  "tags": [
+   "free-energy",
+   "generative-model"
+  ],
+  "title": "Scalable and Accurate Generative Sampling of Molecular Equilibrium Ensembles",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-11-23"
+ },
+ "2611.35048": {
+  "abstract": "Protein functional annotation remains a bottleneck despite rapid advances in genomic sequencing and structure prediction. Expert curators integrate heterogeneous computational evidence and resolve biological conflicts, whereas automated pattern-matching tools often yield fragmented labels lacking mechanistic context. We ask whether this integrative reasoning can be emulated computationally at scale. We introduce SeqStudio, a generative system that integrates sequence homology, domain architecture, three-dimensional structural similarity, and membrane topology within a large language model reasoning framework. Benchmarked against expert-curated Swiss-Prot records, SeqStudio achieves over 91% annotation consistency, with performance maintained on a temporal benchmark of 1,057 Swiss-Prot entries first released in 2025. Applied to over 20 million UniProtKB proteins, most with minimal or absent functional characterization, SeqStudio increases median annotation completeness from 1-3 to 5-6 functional fields per protein and produces coherent mechanistic explanations. Confidence-based quality auditing yields estimated expert annotation cost reductions of 99.6% and a greater than 2,300-fold speedup relative to manual curation. Case studies illustrate evidence weighting by functional relevance, reconstruction of multi-domain functional logic, and detection of remote homologs missed by sequence-based search. These results support evidence-grounded generative reasoning as a scalable approach to extending expert protein annotation and characterizing the unannotated proteome.",
+  "authors": [
+   "Yumou Liu",
+   "Lingdong Shen",
+   "Yujun Wu",
+   "Tongyue Xu",
+   "Jinhang Xu",
+   "Chenkai Pan",
+   "Qi Liu",
+   "Jiabao Pan",
+   "Yijie Zhang",
+   "Jingxuan Wei",
+   "Siyuan Li",
+   "Jintao Chen",
+   "Xuanhe Zhou",
+   "Conghui He",
+   "Jinren Ni",
+   "Cheng Tan"
+  ],
+  "categories": [
+   "q-bio.QM",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Yumou Liu",
+  "pdf_url": "http://arxiv.org/pdf/2611.35048",
+  "primary_category": "q-bio.QM",
+  "published": "2026-11-25",
+  "tags": [
+   "protein-function",
+   "structure-prediction"
+  ],
+  "title": "Generative reasoning emulating expert curation moves protein functional annotation beyond pattern matching at scale",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-11-25"
+ },
+ "2611.35133": {
+  "abstract": "Generative models for drug discovery which directly produce synthesis routes have gained significant popularity due to their ability to constrain the search space to synthetically accessible molecules. However, existing methods have focused primarily on de novo molecular design, and rarely start the generation process from known binders. In this paper, we present HELiX: a template-based GFlowNet for localized exploration of chemical space. HELiX learns to partially decompose a given synthetic trajectory to an intermediate state, and then perform forward synthesis in a manner that preserves synthetic accessibility, leading to diverse, high-reward analog generation. Moreover, we prioritize sample efficiency by incorporating Bayesian optimization into the training procedure. We diagnose problems inherent to training GFlowNets with Bayesian optimization and introduce a greedy acquisition strategy which effectively balances between exploration and exploitation without the need for reward shaping. Finally, we show that local exploration is inherently robust to noisy oracle evaluations, a common problem in drug development when using unreliable proxies for binding affinity.",
+  "authors": [
+   "Walter Virany",
+   "Yidong Jin",
+   "Andrew Lian",
+   "Dmytro Shevchuk",
+   "Amir Mehdi Soufi Enayati",
+   "Mike Tyers",
+   "Robert A. Batey",
+   "Piotr Gaiński",
+   "Michał Koziarski"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "28 pages, 12 figures. NeurIPS 2026",
+  "first_author": "Walter Virany",
+  "pdf_url": "http://arxiv.org/pdf/2611.35133",
+  "primary_category": "cs.LG",
+  "published": "2026-11-25",
+  "tags": [
+   "bayesian-optimization",
+   "chemical-space",
+   "drug-discovery",
+   "generative-model",
+   "molecular-generation",
+   "protein-ligand"
+  ],
+  "title": "Hit Expansion via Localized Exploration of Synthesizable Chemical Space",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-11-25"
+ },
+ "2611.35316": {
+  "abstract": "Deep elastic strain engineering (ESE) seeks the strain tensor that reaches a target electronic property at the least elastic energy. Machine-learning surrogates made this six-dimensional search tractable, but each campaign still needs an expert to pose the constrained problem and check the answer. We delegate that step to large-language-model (LLM) agents. A designer agent converts a one-sentence target into a constrained inverse problem and solves it through first-principles active learning on a valley-resolved, symmetry-equivariant surrogate. An independent verifier agent re-checks each candidate with valley-sampled hybrid-functional (HSE06) band edges and elastic stability. On pre-registered held-out tasks for Si and diamond, 8 of 10 agent runs and 8 of 9 runs of a scripted, LLM-free version of the same toolkit returned verified designs, whereas constrained Bayesian optimization, lacking a higher-fidelity check, never met the diamond 2 eV target at full HSE06. The verified states include a multiaxial diamond state that reaches 2 eV at about half the elastic energy of $\\langle 110 \\rangle$ uniaxial tension, and a phonon-stable direct-gap Si state that needs 35-40% less energy than the published triaxial route evaluated at the same level of theory. Because the LLM-free version matched the agent's success count, reliability in these runs came from the toolkit and the verification loop; the LLM's contribution was to turn a one-sentence goal into a correct constrained problem. Pairing a language model that formalizes the problem with deterministic search tools and an independent higher-fidelity verifier offers a template for verifiable autonomous inverse design beyond strain engineering.",
+  "authors": [
+   "Zhe Shi"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Zhe Shi",
+  "pdf_url": "http://arxiv.org/pdf/2611.35316",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-11-25",
+  "tags": [
+   "ab-initio",
+   "active-learning",
+   "bayesian-optimization"
+  ],
+  "title": "Agentic Deep Elastic Strain Engineering of Semiconductor Electronic Properties",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-11-25"
+ },
+ "2611.35346": {
+  "abstract": "An Okada Mochizuki buffering structure is a set of species whose own rates, when perturbed, leave every equilibrium concentration outside the set unchanged; these sets form a distributive lattice. We ask when such a lattice protects a quantity of epidemiological interest, namely the invasion threshold of a competing strain. Our main example is a fourteen species two-strain model with two host groups, in which three maturation modules sit inside the infection loop, so that no subsystem carrying the thresholds is autonomous. Its resident- face lattice has six elements and is not a chain, and its two incomparable maximal buffers separate the rate perturbations that cannot move the strain invasion number from those that can. The largest buffer disjoint from the invasion relevant coordinates certifies ten rates, varied independently and including nonlinear catalytic conversions; the one branch the lattice does not protect produces an explicit threshold crossing. Uniform permanence of both strains survives nine of those rates at once. For the same model we ask what unequal maturation release rates cost. The positive resident equilibrium stays unique for every catalytic coefficient and every pair of release rates, so the obstruction is dynamical, not algebraic. Global attraction on the resident face, hence permanence, is proved on two explicit regions, neither containing the other: one makes the resident system cooperative, the other rests on a small-gain estimate that needs no sign condition and allows arbitrarily large catalysis. For comparison, a twenty-compartment two-patch model with selective vaccination and staged immunity has a buffering lattice of 83 elements, of which 81 are proper and nonempty. Adding reinfection reactions one at a time shrinks it to 47, then 11, then 3.",
+  "authors": [
+   "Florin Avram"
+  ],
+  "categories": [
+   "q-bio.PE",
+   "math.DS"
+  ],
+  "comment": "67 pages",
+  "first_author": "Florin Avram",
+  "pdf_url": "http://arxiv.org/pdf/2611.35346",
+  "primary_category": "q-bio.PE",
+  "published": "2026-11-26",
+  "tags": [
+   "catalysis"
+  ],
+  "title": "Okada Mochizuki buffering lattices and strain invasion in epidemic reaction networks",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-11-26"
+ },
+ "2611.35494": {
+  "abstract": "Large language models are increasingly used to explain legal and contractual information, but standard evaluations centred on answer accuracy can miss failures that are consequential in high-stakes settings. In lease interpretation, a response may appear correct while relying on inapplicable legal material, unsupported evidence, or an inappropriate decision to answer. We present an evaluation framework that characterises trustworthiness along three dimensions: legal correctness, evidence integrity, and decision safety, together with explicit hard-failure criteria for serious errors. We study this framework in New South Wales residential tenancy using a 2,000-question benchmark and a stepwise comparison of progressively safeguarded system configurations, from direct generation to applicability-aware retrieval, evidence-first generation, evidence checking, and selective response behaviour. On the protected test set, answer accuracy increases only from 82.3% to 84.0%, while the Trustworthy Response Rate (TRR) rises from 58.7% to 82.3% and the Hard Failure Rate (HFR) falls from 20.7% to 5.7%. Two configurations with identical 83.7% Answer Accuracy achieve different TRR (72.0% versus 78.0%) and HFR (11.7% versus 8.0%). These results show that configurations that appear equivalent under answer accuracy can differ substantially under response level trustworthiness measures.",
+  "authors": [
+   "Bin Liang",
+   "Yuxi Lu",
+   "Jin Wang",
+   "Zhidong Li"
+  ],
+  "categories": [
+   "cs.AI",
+   "cs.CL"
+  ],
+  "comment": null,
+  "first_author": "Bin Liang",
+  "pdf_url": "http://arxiv.org/pdf/2611.35494",
+  "primary_category": "cs.AI",
+  "published": "2026-11-26",
+  "tags": [],
+  "title": "When Accuracy Is Not Enough: Evaluating Trustworthiness in High-Stakes Lease Interpretation",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-11-26"
+ },
+ "2611.35504": {
+  "abstract": "Molecule-surface systems, in which molecules interact with material surfaces, are central to catalysis design and energy conversion. Unlike isolated molecules, the properties of such systems are governed by subtle surface geometries. Machine learning surrogates for predicting such systems' properties are computationally efficient, but they operate as black-box regressors: they fit target properties without exposing these subtle geometries that govern them. On the other hand, existing graph explanation methods are post-hoc: they merely reveal which local geometries a predictor output relies on. However, in scientific prediction, we should go beyond understanding model outputs and ask a more demanding question: how can we make the predictor rely on the physically plausible explanations for more reliable predictions? This raises two challenges: How to make the identified explanations actionable for prediction, and how to ensure that the identified explanations reflect physically meaningful geometries. To address these challenges, we propose Geomo to learn the underlying structure-property relationships by identifying physically meaningful key motifs for surface-bound molecular system property prediction. Specifically, Geomo formulates motif discovery as a multimodal information bottleneck problem, aiming to identify the motifs that maximally correlate with the target property while closely aligning with textual expert-crafted descriptors. These motifs are not merely post-hoc explanations. Rather, they serve as physical priors built into the model reasoning pathway to enhance prediction accuracy and reliability. In catalytic configurations, a representative class of molecule-surface systems, Geomo achieves competitive performance in energy prediction across diverse distribution splits and performs well in high-throughput screening for optimal-configuration discovery.",
+  "authors": [
+   "Zhenzhong Wang",
+   "Nianze Wu",
+   "Chenggong Huang",
+   "Lu Qiu",
+   "Min Jiang"
+  ],
+  "categories": [
+   "cs.CE"
+  ],
+  "comment": null,
+  "first_author": "Zhenzhong Wang",
+  "pdf_url": "http://arxiv.org/pdf/2611.35504",
+  "primary_category": "cs.CE",
+  "published": "2026-11-26",
+  "tags": [
+   "catalysis",
+   "property-prediction"
+  ],
+  "title": "Learning Physically Meaningful and Actionable Key Geometries via Multimodal Information Bottlenecks for Molecule--Surface System Discovery",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-11-26"
+ },
+ "2611.35536": {
+  "abstract": "Discovering the optimal catalytic configuration with global minimal energy is central to catalyst design. Conventionally, this requires computationally expensive theoretical calculations across a large pool of candidates to identify the global minimum, creating a fundamental efficiency bottleneck. Recently, geometric deep learning has emerged as a promising alternative, yet its computational cost in processing complex atomic geometries remains an impediment to large-scale high-throughput screening. By contrast, language models operate directly on compact expert-crafted textual descriptors, offering faster inference but sacrificing prediction accuracy. In this work, we propose a cross-modal transformation framework that distills atomic geometry knowledge into compact textual representations. We formulate this distillation as a coarse-to-fine optimal transport problem: we first establish distribution-level correspondences between the two modalities and then refine instance-level relationships within them. Through this transformation, the framework operates directly on textual descriptors and bypasses expensive processing of atomic geometries during inference, improving efficiency while maintaining prediction accuracy. Experimental results demonstrate that the proposed model achieves a competitive mean absolute error (MAE) of 0.515 eV on the IS2RE task, outperforming both geometry-based and text-only baselines across most training scales. Furthermore, on the OC20Dense screening benchmark, it achieves a Top-1 hit rate of 15.52\\%, with a median energy gap of only 0.10 eV relative to DFT-calculated energies, while maintaining an inference throughput of over 340 samples per second. These results highlight the model's ability to reconcile predictive accuracy with computational efficiency.",
+  "authors": [
+   "Zhenzhong Wang",
+   "Xiaobo Shang",
+   "Xiaojing Liu",
+   "Yiu-ming Cheung",
+   "Min Jiang"
+  ],
+  "categories": [
+   "cs.CE"
+  ],
+  "comment": null,
+  "first_author": "Zhenzhong Wang",
+  "pdf_url": "http://arxiv.org/pdf/2611.35536",
+  "primary_category": "cs.CE",
+  "published": "2026-11-26",
+  "tags": [
+   "catalysis",
+   "dft"
+  ],
+  "title": "Distilling Geometric Knowledge into Textual Representations via Modality Transformation for Efficient Catalytic Configuration Identification",
+  "topics": [
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-11-26"
+ },
+ "2611.35542": {
+  "abstract": "Density functional theory guides materials discovery by predicting reaction energies, including battery voltages. High-throughput calculations now use the r$^2$SCAN functional, to which a Hubbard $U$ can be added for transition metals. Accurate formation and reaction enthalpies of their oxides further require empirical energy corrections. However, such corrections are fitted at a $U$ chosen beforehand, and existing r$^2$SCAN+$U$ fits omit them or cover only 3d metals. Here we infer $U$ and an energy correction for each metal by Bayesian inference from experimental enthalpies and cathode voltages. The data determine $U$ for twelve 3d, 4d and 5d metals, each with its posterior distribution. The correction scheme lowers the mean absolute error of 145 fitted enthalpies from 0.084 to 0.027 eV/atom. For seven cathode voltages outside the fit, it cuts the error fourfold, from 0.48 to 0.11 V. The scheme can thus make high-throughput r$^2$SCAN+$U$ materials discovery more reliable for oxides of these metals.",
+  "authors": [
+   "Chikashi Shinagawa",
+   "Kohei Shinohara",
+   "Jun Oshiki",
+   "Tomoya Shiota",
+   "So Takamoto",
+   "Ju Li"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.comp-ph"
+  ],
+  "comment": "22 pages, 5 figures",
+  "first_author": "Chikashi Shinagawa",
+  "pdf_url": "http://arxiv.org/pdf/2611.35542",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-11-26",
+  "tags": [
+   "battery-materials",
+   "dft",
+   "materials-discovery"
+  ],
+  "title": "Uncertainty-quantified Hubbard $U$ and energy corrections for r$^2$SCAN+$U$ oxide thermochemistry",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-11-26"
+ },
+ "2611.35558": {
+  "abstract": "Block-replacement compression of large language models distils cheaper replacements for every layer, searches for the combination that minimises a distillation objective measured before recovery, and then recovers the chosen model by fine-tuning. Within one pool of block-replacement candidates and a fixed recovery budget, we compare several selection signals, measured before and after a short recovery, with the candidates' downstream accuracy after full recovery. On Qwen2.5-1.5B (full fine-tuning and LoRA) and Qwen2.5-3B (LoRA), with nine kinds of searched structure at three latency budgets and task examples held out from every selection, the mean calibration KL that the search optimises is not significantly better than chance at ordering the strong candidates. On the 1.5B model, signals measured closer to the task decisions rank better, and zero-shot accuracy before recovery already orders the candidates; on the 3B model none of the pre-specified pre-recovery signals does. After 100 of the 2,000 recovery steps, zero-shot accuracy on held-out examples has the highest point estimate of ranking accuracy in all three settings, above the divergence and the training loss. An exploratory statistic, the concentration of the pre-recovery divergence on few tokens, also predicts the ranking and awaits independent confirmation. A surrogate corrected for compounding lowers the pre-recovery objective without improving the recovered model.",
+  "authors": [
+   "Yuefeng Xu",
+   "Jun Yu"
+  ],
+  "categories": [
+   "cs.CL",
+   "cs.LG"
+  ],
+  "comment": "Includes supplementary material",
+  "first_author": "Yuefeng Xu",
+  "pdf_url": "http://arxiv.org/pdf/2611.35558",
+  "primary_category": "cs.CL",
+  "published": "2026-11-26",
+  "tags": [],
+  "title": "Which Signal Should Select a Compressed LLM? An Empirical Study of Pre- and Post-Recovery Selection in Block-Replacement Search",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-11-26"
+ },
+ "2611.35567": {
+  "abstract": "Generative modeling offers a promising route to discovering crystalline materials beyond known databases, yet existing models often sample densely populated regions of composition-structure space, limiting novelty of the generated candidates. Here, we introduce GEM-x, a Gaussian mixture flow-matching framework that operates in a learned latent space and models the denoising velocity as a Gaussian mixture parametrized by a sparsely gated mixture-of-experts network, enabling multimodal, exploration-oriented sampling. We benchmark GEM-x against six leading generative models, including the All-atom Diffusion Transformer (ADiT), and assess the energetic plausibility of 1,000 generated candidates using r2SCAN density functional theory calculations. GEM-x generates stable or metastable, unique, and novel structures at a rate of 12.3%, compared with 9.6% for ADiT, representing a 28% relative improvement. This advantage is driven primarily by the generation of metastable, unique, and novel structures, for which GEM-x achieves a rate of 10.4% versus 7.1% for ADiT, a 46% relative improvement. Metastable phases are particularly attractive targets for materials discovery, as they can be experimentally realizable while offering functional properties superior to those of their thermodynamically stable counterparts. The findings suggest that exploration-driven generative modeling can expand the accessible materials landscape.",
+  "authors": [
+   "Shauryaraj Jilkar",
+   "Shoubhanik Nath",
+   "Ali Mesbah"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "Submitted to nature Machine Intelligence",
+  "first_author": "Shauryaraj Jilkar",
+  "pdf_url": "http://arxiv.org/pdf/2611.35567",
+  "primary_category": "cs.LG",
+  "published": "2026-11-26",
+  "tags": [
+   "dft",
+   "generative-model",
+   "materials-discovery"
+  ],
+  "title": "GEM-x: Exploration-driven Materials Discovery using Gaussian Mixtures and Ensemble Learning",
+  "topics": [
+   "Generative Design & Molecule Optimization",
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-11-26"
+ },
+ "2611.35743": {
+  "abstract": "Controlling the pore-limiting diameter (PLD) of metal-organic frameworks (MOFs) requires connecting continuous pore geometry to discrete chemical assembly. We introduce CoFi-MOF, a coarse-to-fine framework that combines PLD-conditioned periodic diffusion, learned topology-aware structural realization, geometric verification and local linker editing. A Periodic U-DiT generates pore fields in a signed-distance-field latent space. A learned Constructor proposes building-block assignments, which are assembled and ranked by measured PLD. Multi-Edit-Former then proposes topology-preserving linker modifications, with reassembly and measurement determining the final structure. Under a fixed-upstream protocol with 25 measured realizations per attempt, CoFi-MOF achieves 86.20% Hit@0.5 across PLD targets of 3-7 angstroms, compared with at most 76.00% for the evaluated neural pipelines. CoFi-MOF concentrates chemically distinct candidates around each requested aperture, supplying measured shortlists for downstream physical validation and experimental selection. We also expand PORMAKE's carboxylate-based linker library and introduce MOF-Edit-DB, a resource of 138,771 framework records with 108,145 matched parent-edit comparisons. Together, these contributions support target-directed exploration of small-aperture MOFs and learning from measured structural edits.",
+  "authors": [
+   "Yuhan Li",
+   "Zhaoying Zhang",
+   "Xu Wang",
+   "Binwu Wang",
+   "Yang wang"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Yuhan Li",
+  "pdf_url": "http://arxiv.org/pdf/2611.35743",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-11-26",
+  "tags": [
+   "mof"
+  ],
+  "title": "Coarse-to-Fine MOF Generation with Periodic U-DiT and Verifier-Guided Linker Editing",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-11-26"
+ },
+ "2611.35784": {
+  "abstract": "Topological states in phononic crystals (PnCs) exhibit remarkable localization and robustness, making them highly advantageous for applications. However, the tailoring of specific topological states remains a challenge. Prior studies have largely focused on band gap characteristics and their topological properties, from which topological states are inferred indirectly. To address this limitation, we introduce a deep learning framework to engineer topological interface states (TISs) and corner states (TCSs) at predetermined frequencies within two-dimensional topological PnCs. The unit cells, represented as 32x32 pixels with free-form geometries, are compressed into a 10-D latent space via a conditional variational autoencoder, thereby improving design efficiency. Forward prediction models employing multilayer perceptrons are developed to estimate band gap boundaries, their topological properties, TIS gaps, and TCS frequencies. For the inverse design, we propose a Latent-Consistent Tandem Network that enables both direct and multi-objective design of target structural properties and topological states. By integrating the filling ratio as an additional design parameter, the framework enables multi-objective inverse design that simultaneously considers physical properties and geometric features. The approach generates PnCs with prescribed topological band gap boundaries and topological state frequencies, achieving correlation coefficients exceeding 0.96 between the target and achieved properties. Furthermore, the framework supports \"one-to-many\" inverse design and allows modulation of the filling ratio. Customized designs of TIS gaps and TCS frequencies are successfully realized and experimentally validated. This work underscores the potential of deep learning techniques for the smart design of topological PnCs and establishes a novel paradigm to engineer functional materials.",
+  "authors": [
+   "Xue-Qian Zhang",
+   "Jincheng Tang",
+   "Tian-Xue Ma",
+   "Yue-Sheng Wang",
+   "Vinícius Fonseca Dal Poggetto",
+   "Vicent Romero-García"
+  ],
+  "categories": [
+   "physics.app-ph",
+   "cond-mat.dis-nn"
+  ],
+  "comment": null,
+  "first_author": "Xue-Qian Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2611.35784",
+  "primary_category": "physics.app-ph",
+  "published": "2026-11-26",
+  "tags": [
+   "band-gap"
+  ],
+  "title": "Inverse Design of Topological Interface and Corner States in Two-Dimensional Phononic Crystals via Deep Learning",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-11-26"
+ },
+ "2611.36012": {
+  "abstract": "Large Language Models (LLMs) offer promising capabilities for automated grading, but their adoption in educational assessment raises concerns about grading reliability, transparency, and student data privacy. We present CHiLLER, an on-premise, human-in-the-loop grading system built on open-weight LLMs. The system combines calibrated confidence-based routing, which selectively defers uncertain predictions to teachers, with gradient-based token attribution and retrieval-grounded feedback from course materials. Teachers can inspect predictions, adjust grades, and provide corrections for subsequent model adaptation. Evaluated on 180 held-out student answers, the system routes only 16.1% of answers for human review while capturing 75% of large grading errors. By integrating selective grading, explainability, and source-grounded feedback in a locally deployable architecture, CHiLLER offers a practical approach to AI-assisted assessment that preserves teacher oversight and avoids transmitting student data to external providers.",
+  "authors": [
+   "Pranav Raikote",
+   "Korbinian Randl",
+   "Ioanna Miliou",
+   "Panagiotis Papapetrou"
+  ],
+  "categories": [
+   "cs.CL",
+   "cs.HC",
+   "cs.IR"
+  ],
+  "comment": "Accepted at WSDM 2027 (Demonstrations)",
+  "first_author": "Pranav Raikote",
+  "pdf_url": "http://arxiv.org/pdf/2611.36012",
+  "primary_category": "cs.CL",
+  "published": "2026-11-26",
+  "tags": [],
+  "title": "CHiLLER: Calibrated Human-in-the-Loop Short-Answer Grading with Grounded Feedback",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-11-26"
+ },
+ "2611.36150": {
+  "abstract": "Retrieval-Augmented Generation (RAG) has become a standard approach for grounding large language models in external knowledge, yet its performance depends critically on a large number of interacting design choices. Systematic optimization of these choices remains costly, as each configuration must be evaluated through full pipeline execution. In this work, we propose to treat RAG optimization as a prediction problem, using surrogate models to approximate the functional dependencies between configuration parameters and performance metrics. Using a stage-wise configurable RAG framework, we conduct large-scale experiments across three chemistry QA domains, systematically evaluating 648 configurations per domain and publicly releasing the resulting datasets of configurations and evaluation metrics. Surrogate models trained on this data achieve strong predictive accuracy ($R^2 \\geq 0.84$ across all metrics and domains), and SHAP-IQ-based analysis of the learned models reveals consistent parameter interaction patterns across domains, despite substantial differences in corpus characteristics. We exploit this cross-domain regularity in transfer experiments: surrogate predictions generalize to unseen domains without target-domain training data on two transfer-robust metrics, and achieve full transfer across all six metrics with as little as 10% of target-domain data for selected domain pairs. Finally, we apply surrogate models to optimize RAG configurations over an expanded search space of 61,152 candidates, recovering top-performing configurations in seconds rather than days, with gains of up to +0.09 in key retrieval and generation evaluation metrics. Together, these results demonstrate that RAG design spaces are structured, transferable, and efficiently optimizable via surrogate modeling.",
+  "authors": [
+   "Anastasia Orlova",
+   "Nina Gubina",
+   "Aleksei Dmitrenko",
+   "Arsen Sarkisyan",
+   "Nikita Vetoshkin",
+   "Anastasiia Gorbunova",
+   "Ivan Dubrovsky",
+   "Julia Razlivina",
+   "Bogdan Neterebskii",
+   "Andrei Dmitrenko"
+  ],
+  "categories": [
+   "cs.AI",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Anastasia Orlova",
+  "pdf_url": "http://arxiv.org/pdf/2611.36150",
+  "primary_category": "cs.AI",
+  "published": "2026-11-26",
+  "tags": [],
+  "title": "Machine Learning-Driven RAG System Design",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-11-26"
+ },
+ "2611.36367": {
+  "abstract": "Identifying adsorbate configurations on catalyst surfaces from vibrational spectra is essential for understanding catalytic reaction mechanisms, yet remains challenging because multiple species and binding environments can produce overlapping spectral features. Here, we introduce Spectroscopy-Informed Reasoning for Electrocatalytic Networks (SIREN), a large language model-based agent framework that iteratively infers adsorbate configurations through structural proposals, vibrational calculations and feedback-guided refinement. SIREN employs a machine learning force field to calculate vibrational fingerprints of proposed adsorbate configurations and uses spectral discrepancies to guide subsequent modifications to adsorbate identities, binding sites and spatial arrangements. Across computational benchmarks on four catalyst surfaces, SIREN achieved higher spectral recovery rates than Bayesian optimization alone. Applications to experimental high-resolution electron energy loss spectra of Rh (111) and potential-dependent surface-enhanced Raman spectra of oxide-derived Cu further demonstrated its ability to generate chemically interpretable surface state hypotheses. For CO2 electroreduction, the inferred intermediates were compared with reported product Faradaic efficiencies to explore possible reaction pathways. These results establish SIREN as a framework for translating vibrational spectral evidence into explicit atomistic hypotheses and supporting mechanistic interpretation of catalytic reactions.",
+  "authors": [
+   "Dong Hyeon Mok",
+   "Seungjun Cha",
+   "Jaekyum Kim",
+   "Seoin Back",
+   "Victor Fung",
+   "Guoxiang Hu"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Dong Hyeon Mok",
+  "pdf_url": "http://arxiv.org/pdf/2611.36367",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-11-26",
+  "tags": [
+   "bayesian-optimization",
+   "catalysis",
+   "electrocatalysis",
+   "mlip"
+  ],
+  "title": "Agentic Inference of Adsorbate Configurations on Catalyst Surfaces from Vibrational Spectra",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-11-26"
+ },
+ "2611.36383": {
+  "abstract": "Crystal discovery requires a generator to produce stable structures while continuing to sample distinct candidates. We introduce DAMi, a reinforcement learning approach to fine-tuning the pretrained MiAD crystal diffusion model with a stability reward derived from CHGNet energies. We adapt diffusion policy optimization with KL regularization (DPOK) and relative trajectory balance (RTB) to MiAD by evaluating denoising transitions for the lattice, periodic fractional coordinates, and atom types. Because the fraction of stable, unique, and novel (SUN) crystals depends on the generation budget, we evaluate checkpoints at multiple finite budgets rather than a single draw count. RTB fine-tuned MIAD achieves the highest SUN rates in this comparison at 10k and 100k draws, reaching 15.55% and 10.32%, respectively, compared with 15.05% and 7.70% for Chemeleon2-GRPO.",
+  "authors": [
+   "Andrei Nazarov",
+   "Maksim Nakhodnov",
+   "Nikita Morozov",
+   "Karina Kuchma",
+   "Nikita Kazeev",
+   "Andrey Ustyuzhanin",
+   "Mikhail Lazarev",
+   "Dmitry Vetrov",
+   "Andrey Okhotin"
+  ],
+  "categories": [
+   "cs.LG",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Andrei Nazarov",
+  "pdf_url": "http://arxiv.org/pdf/2611.36383",
+  "primary_category": "cs.LG",
+  "published": "2026-11-26",
+  "tags": [
+   "diffusion-model",
+   "reinforcement-learning"
+  ],
+  "title": "DAMi: RL Fine-Tuning of the MiAD Crystal Diffusion Model",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-11-26"
+ },
+ "2611.36416": {
+  "abstract": "Understanding how local structure encodes slow dynamics in supercooled liquids, and how it relates to competing crystalline order, remains a central challenge. We study Kob Andersen binary Lennard Jones mixtures with B particle fractions $χ_B=0$-$0.5$, whose frustration towards crystallisation varies with composition. Averaged smooth overlap of atomic positions (SOAP) descriptors are compressed into a two dimensional latent space by autoencoders trained without dynamical information or crystal labels. When cooling trajectories are projected onto this space, the Residual autoencoder places the crystallising compositions in the fcc/hcp and CsCl basins and keeps the frustrated compositions $χ_B=0.2$-$0.4$ in the liquid region. Unlike bond orientational order, it also separates liquid states at different temperatures and compositions, which we attribute mainly to the radial information in SOAP. The learned coordinates correlate with isoconfigurational mobility in independently simulated liquids, whereas the bond orientational order does not. Among the architectures tested, the Residual autoencoder and the Graph variational autoencoder give the strongest correlations. The learned coordinate closely tracks the microscopic mean field caging potential, with which it correlates at $0.49$ for bare values and $0.89$ after coarse graining. Spatial coarse graining of the machine learned order parameter further enhances its correlation with dynamics at low temperatures, with a maximum at a finite length scale that increases on cooling.",
+  "authors": [
+   "Sanket Kumawat",
+   "Dibyendu Maity",
+   "Mohit Sharma",
+   "Krishna Rijal",
+   "Ujjwal Kumar Nandi",
+   "Suman Chakrabarty",
+   "Sarika Maitra Bhattacharyya"
+  ],
+  "categories": [
+   "cond-mat.dis-nn",
+   "cond-mat.mtrl-sci",
+   "cond-mat.soft",
+   "cond-mat.stat-mech",
+   "physics.comp-ph"
+  ],
+  "comment": "22 pages, 17 figures",
+  "first_author": "Sanket Kumawat",
+  "pdf_url": "http://arxiv.org/pdf/2611.36416",
+  "primary_category": "cond-mat.dis-nn",
+  "published": "2026-11-26",
+  "tags": [],
+  "title": "Unsupervised autoencoder resolves crystal like order and structure dynamics correlations in Kob Andersen mixtures across compositions",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-11-26"
+ },
+ "2611.36616": {
+  "abstract": "Medical note transcription converts medical conversations or notes into structured fields, such as drug names, doses, and frequencies. Tools like cTAKES, Med7, and systems based on large language models (LLMs) are used for this task to reduce labor costs and increase throughput. In practice, the input to these systems may contain errors, for example from speech recognition. How do existing AI-based transcription systems handle such errors? Do they detect them, correct them, or propagate them downstream? This paper addresses these questions with a controlled perturbation study. Seven classes of documented medication errors are introduced, one at a time, into 7,256 medication entries from 555 MIMIC-IV discharge summaries, and the behavior of a dictionary-based system (cTAKES), a supervised tagger (Med7), and two open-weight language models (Llama and Qwen) is compared across eight configurations. The errors are a drug-name substitution, a tenfold dose error, two frequency misreadings, and the deletion of a dose, a frequency, or a route. For each edited entry, the output from the perturbed section is compared with the output from the unperturbed section. An error is masked when the two outputs agree and propagated when they differ. We found that drug-name substitutions and tenfold dose errors propagate in 98.6%-100% of cases across all configurations. Deleted doses, frequencies, or routes are masked primarily through information redundancy or default-value assignment rather than error detection. Configurations that process entire medication entries, including language models, recover more deleted values but may introduce cross-field misassignments and run-to-run variability under concurrent inference. These findings demonstrate that medication extraction alone cannot reliably safeguard against errors in clinical notes, highlighting the need for independent reference-based error detection.",
+  "authors": [
+   "Danica Blazanovic",
+   "Min Shi",
+   "Xingquan Zhu"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": "34 pages",
+  "first_author": "Danica Blazanovic",
+  "pdf_url": "http://arxiv.org/pdf/2611.36616",
+  "primary_category": "cs.AI",
+  "published": "2026-11-26",
+  "tags": [],
+  "title": "Error Propagation in AI Medical Note Transcription: A Controlled Perturbation Study",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-11-26"
+ },
+ "2611.36803": {
+  "abstract": "Explaining an organic reaction requires an account of how electron movements connect the reactants to the product under the stated conditions. A large language model can give a coherent account of how a known product forms even when the proposed electron movements fail to connect the intermediates it lists. Checking the product alone can miss such a spurious mechanism. We introduce Unified Mechanism Representation (UMR), an executable language in which polar, radical, pericyclic and organometallic processes share a state and event representation. The model proposes electron movements on the current Lewis structure, and the executor uses them to reconstruct the next state. The executor can independently verify the program by replaying it from the initial state and checking electron and material balance at each step. If a check fails, the executor identifies where and why, so the model can revise the path from the preceding intermediate. We find that UMR substantially improves GPT-6.2 Astra's ability to infer basic reaction mechanisms. We compared two ways of solving the 319 known-product problems in FukuyamaBench, giving the model the same substrates, products and conditions in both settings. When the model submitted intermediates directly, it matched every reference structural checkpoint in order on 62 problems (19.4%). With UMR and its executor, it did so on 83 (26.0%). Of the net gain of 21 problems, 14 came from the introductory set, five from the graduate-level set and two from the research-laboratory set.",
+  "authors": [
+   "Sirui Shao",
+   "Haichuan Tan",
+   "Tao Huang",
+   "Bowen Gao"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": "22 pages, 7 figures. Code and examples: https://github.com/SrCO3/UMR-Language",
+  "first_author": "Sirui Shao",
+  "pdf_url": "http://arxiv.org/pdf/2611.36803",
+  "primary_category": "cs.AI",
+  "published": "2026-11-27",
+  "tags": [],
+  "title": "UMR: A Lean-Style Language for Representation and Structural Verification of Organic Reaction Mechanisms",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-11-27"
+ },
+ "2611.37252": {
+  "abstract": "Accurate polymer property prediction requires representations that capture both the chemical environments of constituent monomers and the connectivity of polymer chains. Although graph neural networks have been adapted to model stochastic polymer connectivity, incorporating higher-level chemical context while retaining the underlying graph topology remains an important challenge. Here, we introduce an interface-conditioned extension of the weighted directed message passing neural network that enriches atom representations at polymerization interfaces through message regeneration, incorporating contextual information from recurring chemical motifs. We refer to our approach as IC-wD-MPNN and evaluate it on electron affinity (EA) and ionization potential (IP) prediction using the VIPEA dataset, and on glass-transition temperature (Tg) prediction using the PolyMetriX dataset. On VIPEA, the proposed formulation reduces mean RMSE by 36.3% for EA and 40.7% for IP relative to the baseline wD-MPNN on a comparable parameter budget. In contrast, no overall improvement is observed for Tg prediction. Ablation studies show that regenerating interface messages using contextualized atom embeddings already provides substantial gains, while incorporating motif information into these embeddings yields a further improvement. A random-message regeneration control further indicates that these gains depend on selecting messages originating from polymerization interfaces, rather than simply regenerating an equivalent number of messages. These results highlight the potential of localized interface conditioning to enrich polymer representations and improve the prediction of electronic properties.",
+  "authors": [
+   "Varun Ajith",
+   "Rocío Mercado"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Varun Ajith",
+  "pdf_url": "http://arxiv.org/pdf/2611.37252",
+  "primary_category": "cs.LG",
+  "published": "2026-11-27",
+  "tags": [
+   "gnn",
+   "property-prediction"
+  ],
+  "title": "Interface-Conditioned Message Passing for Polymer Property Prediction",
+  "topics": [
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-11-27"
+ },
+ "2611.37553": {
+  "abstract": "Applying a published chemical synthesis in an automated laboratory requires pre-execution review of whether current reagents, apparatus and controls support the proposed run. We evaluated how large language models convert local laboratory records into pre-execution decisions across 102 human-reviewed matched cases from 34 open-access publications, varying one decisive record so that a fixed proposal was supported, unresolved or contradicted. We compared a single-model reviewer (GPT-5.6 Sol), a specialist committee (ChemConsensus) and ChemTriage, a requirement-ledger workflow combining monotone early stopping with selective verification. The two baselines failed on opposite evidence states: across 82 shared cases, ChemConsensus approved 13 supported plans that Sol held, whereas Sol escalated 18 unresolved records that ChemConsensus approved or rejected. Youden's J showed that Sol's escalations barely separated supported from unresolved plans (+3.6 percentage points, pp), whereas ChemConsensus escalated supported plans more often (-16.7 pp). Offline replay of a conflicting selenation trace showed that the committee's fail-open integration rule converted an arbiter rejection into approval. ChemTriage raised balanced three-state accuracy by 11.5 pp over Sol (70.8% versus 59.4%, 96 shared cases) and 27.2 pp over ChemConsensus (73.1% versus 45.9%, 84 shared cases), cutting estimated token cost by 23.3% and 91.4% across all 102 requests. It was the only workflow whose escalation-discrimination interval excluded zero (+23.1 pp), cutting unsupported approvals by 21.8 pp versus ChemConsensus and unnecessary holds by 21.9 pp versus Sol, with zero false rejections (0/67). Isolated quantitative checks reached 93.8-98.4% accuracy, showing that remaining holds on supported plans reflect whole-protocol contextual judgement rather than misread quantities.",
+  "authors": [
+   "Zongmin Zhang",
+   "Kexiang Hao",
+   "Xinyi Liu",
+   "Lixue Cheng"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": "25 pages, 7 figures, 1 table; 20-page Supporting Information provided as an ancillary file",
+  "first_author": "Zongmin Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2611.37553",
+  "primary_category": "cs.AI",
+  "published": "2026-11-27",
+  "tags": [],
+  "title": "ChemTriage: Pre-Execution Feasibility and Safety Review of Chemical Synthesis Plans with Large Language Models",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-11-27"
+ },
+ "2611.37684": {
+  "abstract": "Point defects play important roles in a wide range of materials applications. The rich electronic and structural behavior of oxygen vacancies makes them a useful case study for understanding point-defect energetics. Here, we systematically separated their formation energies into relaxation and non-relaxation contributions and examined the information needed to predict each. We established the first large-scale database of experimental oxide phases to combine configurational searches using bond distortions and atomic rattling, complete sampling of inequivalent oxygen sites, and supercells with defect-image separations exceeding 10 A. The database contains 1,005 vacancy sites in 439 oxides. We identified distinct sets of descriptors for the two contributions. The models relate fixed-ion removal energies to pristine electronic spectra and eigenvalues, while data-driven analysis identifies band-edge positions as effective descriptors of the energy-level information. Structural relaxation emerges as the main bottleneck in predicting total formation energies. Using these descriptors, we trained multiple machine-learning models to predict the individual contributions and the total formation energy. Our models outperform defect graph neural networks and other models based on oxide formation enthalpy, oxygen p-band centres, band gaps and oxygen-cation electronegativity differences. We also achieve more accurate total formation energies than simulations using the machine-learning interatomic potentials (MLIPs) EqV3 for structural relaxation and energy evaluation. Finally, we provide relaxation trajectories recording atomic positions, energies, forces and stresses at every ionic step, offering the data for developing MLIPs in defective structures.",
+  "authors": [
+   "Zhenhao Zhou",
+   "Yi Li",
+   "Yang Cao",
+   "Zhenpeng Yao"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Zhenhao Zhou",
+  "pdf_url": "http://arxiv.org/pdf/2611.37684",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-11-27",
+  "tags": [
+   "gnn",
+   "mlip"
+  ],
+  "title": "Uncovering the Electronic and Structural Origins of Oxygen-Vacancy Formation Energies through Data-Driven Learning",
+  "topics": [
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-11-27"
+ },
+ "2611.37798": {
+  "abstract": "Prior work generates emissive materials for untextured meshes, whereas artists often need to add emission to assets whose materials are already authored. We introduce non-emissive textured 3D asset emissification, a task that adds controllable emission to an existing asset while preserving its geometry and all non-emissive PBR textures. Given text, a sketch, or both, an image editing model produces a reference-aligned emission control image that specifies the intended emitting regions and colors. Our core model, Emissify3D, adapts a pretrained image-to-video diffusion model to generate multi-view consistent emission maps jointly guided by this control image, reference image, and target-view normal maps. A vision-language model then judges the rendered brightness against the user's intent and drives iterative adjustment of a single emission strength while the texture stays fixed. We train Emissify3D on data constructed from Objaverse-Emission with automatic text annotation and overexposure filtering. On 200 held-out objects, Emissify3D outperforms a general-purpose image editor and an emission generation baseline, and ablations confirm the contribution of each architectural adaptation.",
+  "authors": [
+   "Zhiyuan Zhang",
+   "Linjun Li",
+   "Zijian Zhou",
+   "Haobo Yuan",
+   "Tiancheng Shen",
+   "Long Chen",
+   "Yichen Gong",
+   "Ming-Hsuan Yang"
+  ],
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": null,
+  "first_author": "Zhiyuan Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2611.37798",
+  "primary_category": "cs.CV",
+  "published": "2026-11-27",
+  "tags": [
+   "diffusion-model",
+   "multimodal-llm"
+  ],
+  "title": "Let It Glow: Controllable Emissification of Non-Emissive Textured 3D Assets with Video Diffusion Priors",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-11-27"
+ },
+ "2611.37801": {
+  "abstract": "Generative models based on discrete flow matching can now efficiently produce molecular graphs for a specified target property. The properties of a graph often result from particular structural motifs within it. However, since different motifs can lead to the same property value, conditioning on the value alone offers no control over which of them a generated graph contains. For predictive models, such motifs can be identified using methods from explainable artificial intelligence (XAI), a field that aims to explain why a model makes a given prediction. In this work, we use the explanations of a self-explaining graph neural network to inform the generation, so that a graph can be requested not only for a target property value but also for the structural concept through which it reaches that value. For this purpose, we propose an adapter-based approach, in which a pretrained discrete flow matching model is kept frozen and receives the property and the concept through separate trainable adapters. New conditions can thereby be added to the same pretrained generator at the cost of training one adapter each. To satisfy both conditions at once, we additionally apply Feynman-Kac steering, which discards unpromising candidates during generation. On a synthetic dataset with known structure-property relationships, the adapters and steering together raise the share of generated graphs that satisfy both conditions from 4% for the unconditional base model to 54%. We believe that our approach extends the role of explanations from interpreting predictive models to controlling generative ones, making it possible to generate graphs that exhibit a target property for a known structural reason.",
+  "authors": [
+   "Jonas Teufel",
+   "Clemens Binz",
+   "Pascal Friederich"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "comment": "39 pages (15 pages of main text and references, then the appendix); 12 figures, 18 tables",
+  "first_author": "Jonas Teufel",
+  "pdf_url": "http://arxiv.org/pdf/2611.37801",
+  "primary_category": "cs.LG",
+  "published": "2026-11-27",
+  "tags": [
+   "generative-model",
+   "gnn"
+  ],
+  "title": "Generating Graphs for a Reason: Explanation-Conditioned Adapters for Discrete Flow Matching",
+  "topics": [
+   "Generative Design & Molecule Optimization",
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-11-27"
+ },
+ "2611.37884": {
+  "abstract": "Single-task neural networks are often trained on a weighted sum of several criteria. Generative models balance reconstruction against latent regularization, self-supervised segmentation combines spatial and biological constraints, and reinforcement learning rewards aggregate several properties of one output. Even cross-entropy decomposes into class-conditional risks. The weighted sum of objectives reduces the objective-wise gradients to a single vector, so an update that minimizes the total objectives can maximize at least one of objectives. In this paper, we study when established multi-objective optimization methods that aggregate objective-wise gradients improve on fixed linear scalarization (LS) in single-task learning. We express four applications in a common Jacobian notation and state a first-order condition under which an LS step increases an individual loss. We then compare LS with MGDA and its normalized variants, AMTL, UPGrad, and smooth Tchebycheff scalarization on long-tailed classification with up to 100 class-wise objectives, self-supervised cell segmentation with six losses, variational and vector-quantized autoencoders with two to five objectives, and molecular lead optimization with three rewards. Objective-wise optimization improved selected outcomes such as normalized MGDA reduced VAE reconstruction FID on CelebA from 79.0 to 46.6, and multi-objective reinforcement learning raised the share of molecules meeting all three property criteria from 23.5% to 54.1%. The gains depended strongly on the decomposition, normalization, and aggregation method. Class-balanced decomposition with LS accounted for most classification gains, and UPGrad improved a five-objective VQ-VAE but degraded the three-objective base model. Measured runtime overhead ranged from 2% to 64% over the corresponding scalarized baselines. We derive practical guidance on when this added cost is justified.",
+  "authors": [
+   "Rasa Khosrowshahli",
+   "Brendan Park",
+   "Aws Al Jumaily",
+   "Tsz Yi Kwok",
+   "Qi Chen Gao",
+   "Maysara Al Jumaily",
+   "Beatrice Ombuki-Berman",
+   "Shahryar Rahnamayan",
+   "Yifeng Li"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "22 pages including appendix.9 figures in the main text",
+  "first_author": "Rasa Khosrowshahli",
+  "pdf_url": "http://arxiv.org/pdf/2611.37884",
+  "primary_category": "cs.LG",
+  "published": "2026-11-27",
+  "tags": [
+   "drug-discovery",
+   "generative-model",
+   "reinforcement-learning"
+  ],
+  "title": "Exploring the Potential of Multi-objective Optimization for Single-task Model Learning",
+  "topics": [
+   "Generative Design & Molecule Optimization",
+   "Property Prediction & ADMET"
+  ],
+  "updated": "2026-11-27"
  }
 }

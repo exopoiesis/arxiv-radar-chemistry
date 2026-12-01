@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>excited-states — all</h1>
-  <span class="paper-count">425 papers</span>
+  <span class="paper-count">412 papers</span>
   <nav class="window-nav"><a href="excited-states-7d.html">7d</a> <a href="excited-states-30d.html">30d</a> <a href="excited-states-90d.html">90d</a> <a href="excited-states-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2486,83 +2486,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00996.html">One-dimensional Plasmons and Hybridized Coupled Polaritons in Carbon Nanotubes</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="dft-all.html">dft</a></div></td>
 <td>James Kestyn et al.</td>
 <td><a href="http://arxiv.org/abs/2411.00996">2411.00996</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.22798.html">Coupled-cluster theory for the ground state and for excitations</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="quantum-chemistry-all.html">quantum-chemistry</a></div></td>
-<td>Andreas Grüneis et al.</td>
-<td><a href="http://arxiv.org/abs/2410.22798">2410.22798</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.02155.html">Quantum Electron Dynamics in Helium Ion Injection onto Tungsten Surfaces Based on Time-Dependent Density Functional Theory</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
-<td>Atsushi M. Ito et al.</td>
-<td><a href="http://arxiv.org/abs/2407.02155">2407.02155</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.21672.html">Scaling Law of Quantum Confinement in Single-Walled Carbon Nanotubes</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
-<td>Benjamin Eller et al.</td>
-<td><a href="http://arxiv.org/abs/2410.21672">2410.21672</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.22278.html">Fast and Scalable GPU-Accelerated Quantum Chemistry for Periodic Systems with Gaussian Orbitals: Implementation and Hybrid Density Functional Theory Calculations</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="materials-science-all.html">materials-science</a></div></td>
-<td>Yuanheng Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.22278">2410.22278</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.21168.html">Mixed Atomistic-Implicit Quantum/Classical Approach to Molecular Nanoplasmonics</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
-<td>Pablo Grobas Illobre et al.</td>
-<td><a href="http://arxiv.org/abs/2410.21168">2410.21168</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.16478.html">Semiclassical Nonadiabatic Molecular Dynamics for Molecular Exciton-Polaritons</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Xinyang Li et al.</td>
-<td><a href="http://arxiv.org/abs/2410.16478">2410.16478</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.05594.html">Unveiling the Design Rules for Tunable Emission in Graphene Quantum Dots: A High-Throughput TDDFT and Machine Learning Perspective</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="dft-all.html">dft</a></div></td>
-<td>Mustafa Çoşkun Özdemir et al.</td>
-<td><a href="http://arxiv.org/abs/2408.05594">2408.05594</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.07772.html">Quantum embedding study of strain and charge induced Stark effects on the NV$^{-}$ center in diamond</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
-<td>Gabriel I. López-Morales et al.</td>
-<td><a href="http://arxiv.org/abs/2406.07772">2406.07772</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14322.html">Ultrafast Processes in 1,2-Dichloroethene measured with a Universal XUV probe</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="free-energy-all.html">free-energy</a></div></td>
-<td>Henry G. McGhee et al.</td>
-<td><a href="http://arxiv.org/abs/2410.14322">2410.14322</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14357.html">Efficient charge-preserving excited state preparation with variational quantum algorithms</a></div><div class="paper-tags"><a href="quantum-chemistry-all.html">quantum-chemistry</a></div></td>
-<td>Zohim Chandani et al.</td>
-<td><a href="http://arxiv.org/abs/2410.14357">2410.14357</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.11406.html">Excited State Properties from the Bethe--Salpeter Equation: State-to-State Transitions and Spin-Orbit Coupling</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="magnetic-properties-all.html">magnetic-properties</a></div></td>
-<td>Paula Himmelsbach et al.</td>
-<td><a href="http://arxiv.org/abs/2410.11406">2410.11406</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.18105.html">State-specific density functionals for excited states from ensembles</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="dft-all.html">dft</a></div></td>
-<td>Tim Gould et al.</td>
-<td><a href="http://arxiv.org/abs/2406.18105">2406.18105</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.04294.html">Spectral Densities, Structured Noise and Ensemble Averaging within Open Quantum Dynamics</a></div><div class="paper-tags"><a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Yannick Marcel Holtkamp et al.</td>
-<td><a href="http://arxiv.org/abs/2410.04294">2410.04294</a></td>
 </tr>
 </tbody></table>

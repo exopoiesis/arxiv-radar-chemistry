@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>thermodynamic-integration — all</h1>
-  <span class="paper-count">264 papers</span>
+  <span class="paper-count">255 papers</span>
   <nav class="window-nav"><a href="thermodynamic-integration-7d.html">7d</a> <a href="thermodynamic-integration-30d.html">30d</a> <a href="thermodynamic-integration-90d.html">90d</a> <a href="thermodynamic-integration-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1544,59 +1544,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00583.html">Fragile altermagnetism and orbital disorder in Mott insulator LaTiO$_3$</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="magnetic-properties-all.html">magnetic-properties</a></div></td>
 <td>I. V. Maznichenko et al.</td>
 <td><a href="http://arxiv.org/abs/2411.00583">2411.00583</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.23983.html">Control of 2D plasmons in the topological insulator Bi2Se3 with highly crystalline C60 overlayers</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="dft-all.html">dft</a> · <a href="vdw-correction-all.html">vdw-correction</a></div></td>
-<td>Mairi McCauley et al.</td>
-<td><a href="http://arxiv.org/abs/2410.23983">2410.23983</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.04425.html">Atomistic Simulations of Wetting Dynamics of Water Nanodroplets on Nanotextured Titanium: Implications for Medical Implants</a></div><div class="paper-tags"><a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Ilemona S. Omeje et al.</td>
-<td><a href="http://arxiv.org/abs/2407.04425">2407.04425</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.05019.html">Enhancing Accuracy and Feature Insights in Hydration Free Energy Predictions for Small Molecules with Machine Learning</a></div><div class="paper-tags"><a href="free-energy-all.html">free-energy</a> · <a href="mlip-all.html">mlip</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Mingjun Han et al.</td>
-<td><a href="http://arxiv.org/abs/2411.05019">2411.05019</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.17165.html">Engineering correlated Dirac fermions and flat bands on SiC with transition-metal adatom lattices</a></div><div class="paper-tags"><a href="band-gap-all.html">band-gap</a> · <a href="dft-all.html">dft</a></div></td>
-<td>Henri Menke et al.</td>
-<td><a href="http://arxiv.org/abs/2410.17165">2410.17165</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.09544.html">Thermodynamics and Kinetics of Ti2N Formation by N Atom Intercalation in Ti</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
-<td>J. Varalakshmi et al.</td>
-<td><a href="http://arxiv.org/abs/2410.09544">2410.09544</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.08358.html">Tailoring the electronic properties of TiO$_2$ monolayers for solar driven catalysis through transition metal doping</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="band-gap-all.html">band-gap</a> · <a href="dft-all.html">dft</a> · <a href="electronic-structure-all.html">electronic-structure</a> · <a href="photocatalysis-all.html">photocatalysis</a></div></td>
-<td>Kati Asikainen et al.</td>
-<td><a href="http://arxiv.org/abs/2410.08358">2410.08358</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.03301.html">Boosting the transparency of metallic SrNbO3 through Ti doping</a></div><div class="paper-tags"><a href="crystal-structure-all.html">crystal-structure</a> · <a href="dft-all.html">dft</a></div></td>
-<td>Shammi Kumar et al.</td>
-<td><a href="http://arxiv.org/abs/2410.03301">2410.03301</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.02535.html">The Origin of Enhanced Conductivity and Structure Change in Defective Li4Ti5O12 or Blue-LTO : a study combined theoretical and experimental perspectives</a></div><div class="paper-tags"><a href="battery-materials-all.html">battery-materials</a> · <a href="dft-all.html">dft</a></div></td>
-<td>Yute Chan et al.</td>
-<td><a href="http://arxiv.org/abs/2410.02535">2410.02535</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.01301.html">Designing Hydrogen Permeation Barriers in Titanium Aluminium Nitride through First Principles Density Functional Theory Calculations</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="dft-all.html">dft</a></div></td>
-<td>Cem Örnek et al.</td>
-<td><a href="http://arxiv.org/abs/2410.01301">2410.01301</a></td>
 </tr>
 </tbody></table>

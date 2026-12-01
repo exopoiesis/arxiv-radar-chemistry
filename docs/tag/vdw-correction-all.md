@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>vdw-correction — all</h1>
-  <span class="paper-count">311 papers</span>
+  <span class="paper-count">304 papers</span>
   <nav class="window-nav"><a href="vdw-correction-7d.html">7d</a> <a href="vdw-correction-30d.html">30d</a> <a href="vdw-correction-90d.html">90d</a> <a href="vdw-correction-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1838,47 +1838,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01365.html">Pyridyl-functionalized tripod molecules on Au(111): Interplay between H-bonding and metal coordination</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="dft-all.html">dft</a> · <a href="thermal-properties-all.html">thermal-properties</a></div></td>
 <td>Sajjan Mohammad et al.</td>
 <td><a href="http://arxiv.org/abs/2411.01365">2411.01365</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.23983.html">Control of 2D plasmons in the topological insulator Bi2Se3 with highly crystalline C60 overlayers</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="dft-all.html">dft</a> · <a href="thermodynamic-integration-all.html">thermodynamic-integration</a></div></td>
-<td>Mairi McCauley et al.</td>
-<td><a href="http://arxiv.org/abs/2410.23983">2410.23983</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.20655.html">One-Dimensional Ionic-Bonded Structures in NiSe Nanowire</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="magnetic-properties-all.html">magnetic-properties</a></div></td>
-<td>Xiaozhi Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2410.20655">2410.20655</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.19664.html">Modeling the Superlattice Phase Diagram of Transition Metal Intercalation in Bilayer 2H-TaS$_2$</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="magnetic-properties-all.html">magnetic-properties</a> · <a href="monte-carlo-all.html">monte-carlo</a></div></td>
-<td>Isaac M. Craig et al.</td>
-<td><a href="http://arxiv.org/abs/2410.19664">2410.19664</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14196.html">Quantum-Confined Tunable Ferromagnetism on the Surface of a van der Waals Antiferromagnet NaCrTe2</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="ab-initio-all.html">ab-initio</a> · <a href="band-gap-all.html">band-gap</a> · <a href="electronic-structure-all.html">electronic-structure</a></div></td>
-<td>Yidian Li et al.</td>
-<td><a href="http://arxiv.org/abs/2410.14196">2410.14196</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14293.html">Tuning the Electronic Properties of Two-Dimensional Lepidocrocite Titanium Dioxide Based Heterojunctions</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="dft-all.html">dft</a> · <a href="electronic-structure-all.html">electronic-structure</a></div></td>
-<td>Kati Asikainen et al.</td>
-<td><a href="http://arxiv.org/abs/2410.14293">2410.14293</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14562.html">Chains of magnetic ions in NH$_4^+$-intercalated vanadium pentoxide</a></div><div class="paper-tags"><a href="battery-materials-all.html">battery-materials</a> · <a href="dft-all.html">dft</a> · <a href="magnetic-properties-all.html">magnetic-properties</a></div></td>
-<td>Anna A. Anisimova et al.</td>
-<td><a href="http://arxiv.org/abs/2410.14562">2410.14562</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.03195.html">Nano-Scale Manipulation of Single-Molecule Conformational Transition Through Vibrational Excitation</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="mlip-all.html">mlip</a></div></td>
-<td>Weike Quan et al.</td>
-<td><a href="http://arxiv.org/abs/2409.03195">2409.03195</a></td>
 </tr>
 </tbody></table>

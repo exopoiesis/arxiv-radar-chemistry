@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>property-prediction — all</h1>
-  <span class="paper-count">455 papers</span>
+  <span class="paper-count">442 papers</span>
   <nav class="window-nav"><a href="property-prediction-7d.html">7d</a> <a href="property-prediction-30d.html">30d</a> <a href="property-prediction-90d.html">90d</a> <a href="property-prediction-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2666,83 +2666,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00737.html">MolCap-Arena: A Comprehensive Captioning Benchmark on Language-Enhanced Molecular Property Prediction</a></div><div class="paper-tags"><a href="molecular-representation-all.html">molecular-representation</a></div></td>
 <td>Carl Edwards et al.</td>
 <td><a href="http://arxiv.org/abs/2411.00737">2411.00737</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00871.html">LLaMo: Large Language Model-based Molecular Graph Assistant</a></div></td>
-<td>Jinyoung Park et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00871">2411.00871</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.20711.html">Contextual Representation Anchor Network to Alleviate Selection Bias in Few-Shot Drug Discovery</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="molecular-representation-all.html">molecular-representation</a></div></td>
-<td>Ruifeng Li et al.</td>
-<td><a href="http://arxiv.org/abs/2410.20711">2410.20711</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.20667.html">PepDoRA: A Unified Peptide Language Model via Weight-Decomposed Low-Rank Adaptation</a></div><div class="paper-tags"><a href="chemical-llm-all.html">chemical-llm</a> · <a href="protein-llm-all.html">protein-llm</a></div></td>
-<td>Leyao Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.20667">2410.20667</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.16975.html">Publishing Neural Networks in Drug Discovery Might Compromise Training Data Privacy</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="molecular-representation-all.html">molecular-representation</a></div></td>
-<td>Fabian P. Krüger et al.</td>
-<td><a href="http://arxiv.org/abs/2410.16975">2410.16975</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.15165.html">Explaining Graph Neural Networks with Large Language Models: A Counterfactual Perspective for Molecular Property Prediction</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="gnn-all.html">gnn</a></div></td>
-<td>Yinhan He et al.</td>
-<td><a href="http://arxiv.org/abs/2410.15165">2410.15165</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.12950.html">MolecularGPT: Open Large Language Model (LLM) for Few-Shot Molecular Property Prediction</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="gnn-all.html">gnn</a> · <a href="molecular-llm-all.html">molecular-llm</a></div></td>
-<td>Yuyan Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2406.12950">2406.12950</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.11914.html">Large-Scale Knowledge Integration for Enhanced Molecular Property Prediction</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="materials-science-all.html">materials-science</a> · <a href="molecular-representation-all.html">molecular-representation</a></div></td>
-<td>Yasir Ghunaim et al.</td>
-<td><a href="http://arxiv.org/abs/2410.11914">2410.11914</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.10006.html">TapWeight: Reweighting Pretraining Objectives for Task-Adaptive Pretraining</a></div></td>
-<td>Ruiyi Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.10006">2410.10006</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.08131.html">Deconstructing equivariant representations in molecular systems</a></div></td>
-<td>Kin Long Kelvin Lee et al.</td>
-<td><a href="http://arxiv.org/abs/2410.08131">2410.08131</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.03342.html">Graph Residual based Method for Molecular Property Prediction</a></div><div class="paper-tags"><a href="gnn-all.html">gnn</a></div></td>
-<td>Kanad Sen et al.</td>
-<td><a href="http://arxiv.org/abs/2408.03342">2408.03342</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.03494.html">Generative Artificial Intelligence for Navigating Synthesizable Chemical Space</a></div><div class="paper-tags"><a href="chemical-space-all.html">chemical-space</a> · <a href="drug-discovery-all.html">drug-discovery</a> · <a href="materials-science-all.html">materials-science</a> · <a href="molecular-generation-all.html">molecular-generation</a></div></td>
-<td>Wenhao Gao et al.</td>
-<td><a href="http://arxiv.org/abs/2410.03494">2410.03494</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.12056.html">Learning Molecular Representation in a Cell</a></div><div class="paper-tags"><a href="molecular-representation-all.html">molecular-representation</a></div></td>
-<td>Gang Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2406.12056">2406.12056</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.00432.html">Scalable Multi-Task Transfer Learning for Molecular Property Prediction</a></div></td>
-<td>Chanhui Lee et al.</td>
-<td><a href="http://arxiv.org/abs/2410.00432">2410.00432</a></td>
 </tr>
 </tbody></table>

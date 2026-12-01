@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>battery-materials — all</h1>
-  <span class="paper-count">346 papers</span>
+  <span class="paper-count">338 papers</span>
   <nav class="window-nav"><a href="battery-materials-7d.html">7d</a> <a href="battery-materials-30d.html">30d</a> <a href="battery-materials-90d.html">90d</a> <a href="battery-materials-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2042,53 +2042,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10911.html">Constructing accurate machine-learned potentials and performing highly efficient atomistic simulations to predict structural and thermal properties</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="dft-all.html">dft</a> · <a href="mlip-all.html">mlip</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
 <td>Junlan Liu et al.</td>
 <td><a href="http://arxiv.org/abs/2411.10911">2411.10911</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.19204.html">A Data-driven Framework to Accelerate the Discovery of Hybrid Cathode Materials for Metal-based Batteries</a></div></td>
-<td>Ahmed H. Biby et al.</td>
-<td><a href="http://arxiv.org/abs/2410.19204">2410.19204</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.15309.html">The Association of Zn$^{2+}$-SO$_4^{2-}$ and Mg$^{2+}$-SO$_4^{2-}$ in Aqueous MgSO$_4$/ZnSO$_4$ Hybrid Electrolytes: Insights from All-Atom Molecular Dynamics Simulations Molecular Dynamics Simulations</a></div><div class="paper-tags"><a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Mayank Dixit et al.</td>
-<td><a href="http://arxiv.org/abs/2410.15309">2410.15309</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.15350.html">Li$_{14}$Mn$_{2}$S$_{9}$ and Li$_{10}$Si$_{2}$S$_{9}$ as a pair of all-electrochem-active electrode and solid-state electrolyte with chemical compatibility and low interface resistance</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="mlip-all.html">mlip</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Qifan Yang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.15350">2410.15350</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14562.html">Chains of magnetic ions in NH$_4^+$-intercalated vanadium pentoxide</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="magnetic-properties-all.html">magnetic-properties</a> · <a href="vdw-correction-all.html">vdw-correction</a></div></td>
-<td>Anna A. Anisimova et al.</td>
-<td><a href="http://arxiv.org/abs/2410.14562">2410.14562</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06136.html">Electrodeposition of amorphous molybdenum sulfo-selenide as a low-cost catalyst</a></div><div class="paper-tags"><a href="electrocatalysis-all.html">electrocatalysis</a></div></td>
-<td>Lee Kendall et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06136">2410.06136</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06284.html">Formation of Lattice Vacancies and their Effects on Lithium-ion Transport in LiBO2 Crystals: Comparative Ab Initio Studies</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
-<td>Carson Ziemke et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06284">2410.06284</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.02535.html">The Origin of Enhanced Conductivity and Structure Change in Defective Li4Ti5O12 or Blue-LTO : a study combined theoretical and experimental perspectives</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="thermodynamic-integration-all.html">thermodynamic-integration</a></div></td>
-<td>Yute Chan et al.</td>
-<td><a href="http://arxiv.org/abs/2410.02535">2410.02535</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14689.html">Excess Density as a Descriptor for Electrolyte Solvent Design</a></div><div class="paper-tags"><a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Celia Kelly et al.</td>
-<td><a href="http://arxiv.org/abs/2410.14689">2410.14689</a></td>
 </tr>
 </tbody></table>

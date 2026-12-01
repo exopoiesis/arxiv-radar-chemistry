@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>multimodal-llm — all</h1>
-  <span class="paper-count">142 papers</span>
+  <span class="paper-count">141 papers</span>
   <nav class="window-nav"><a href="multimodal-llm-7d.html">7d</a> <a href="multimodal-llm-30d.html">30d</a> <a href="multimodal-llm-90d.html">90d</a> <a href="multimodal-llm-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -860,11 +860,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.06024.html">TourSynbio-Search: A Large Language Model Driven Agent Framework for Unified Search Method for Protein Engineering</a></div><div class="paper-tags"><a href="protein-structure-all.html">protein-structure</a></div></td>
 <td>Yungeng Liu et al.</td>
 <td><a href="http://arxiv.org/abs/2411.06024">2411.06024</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.09798.html">Many-Shot In-Context Learning in Multimodal Foundation Models</a></div></td>
-<td>Yixing Jiang et al.</td>
-<td><a href="http://arxiv.org/abs/2405.09798">2405.09798</a></td>
 </tr>
 </tbody></table>

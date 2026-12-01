@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>chemical-space — all</h1>
-  <span class="paper-count">214 papers</span>
+  <span class="paper-count">205 papers</span>
   <nav class="window-nav"><a href="chemical-space-7d.html">7d</a> <a href="chemical-space-30d.html">30d</a> <a href="chemical-space-90d.html">90d</a> <a href="chemical-space-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1244,59 +1244,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.03987.html">Navigating Chemical Space with Latent Flows</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="generative-model-all.html">generative-model</a> · <a href="materials-discovery-all.html">materials-discovery</a></div></td>
 <td>Guanghao Wei et al.</td>
 <td><a href="http://arxiv.org/abs/2405.03987">2405.03987</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.23405.html">FlowLLM: Flow Matching for Material Generation with Large Language Models as Base Distributions</a></div><div class="paper-tags"><a href="generative-model-all.html">generative-model</a></div></td>
-<td>Anuroop Sriram et al.</td>
-<td><a href="http://arxiv.org/abs/2410.23405">2410.23405</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.17879.html">In silico design and prediction of metastable quaternary phases in Cu-Ni-Si-Cr alloys</a></div><div class="paper-tags"><a href="active-learning-all.html">active-learning</a></div></td>
-<td>Ángel Díaz Carral et al.</td>
-<td><a href="http://arxiv.org/abs/2410.17879">2410.17879</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.17005.html">Hybrid Generative AI for De Novo Design of Co-Crystals with Enhanced Tabletability</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="generative-model-all.html">generative-model</a></div></td>
-<td>Nina Gubina et al.</td>
-<td><a href="http://arxiv.org/abs/2410.17005">2410.17005</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.12771.html">Open Materials 2024 (OMat24) Inorganic Materials Dataset and Models</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="materials-discovery-all.html">materials-discovery</a> · <a href="materials-science-all.html">materials-science</a></div></td>
-<td>Luis Barroso-Luque et al.</td>
-<td><a href="http://arxiv.org/abs/2410.12771">2410.12771</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.12058.html">Molecular Quantum Chemical Data Sets and Databases for Machine Learning Potentials</a></div><div class="paper-tags"><a href="electronic-structure-all.html">electronic-structure</a> · <a href="quantum-chemistry-all.html">quantum-chemistry</a></div></td>
-<td>Arif Ullah et al.</td>
-<td><a href="http://arxiv.org/abs/2408.12058">2408.12058</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06433.html">Generative AI for Discovering Porous Oxide Materials for Next-Generation Energy Storage</a></div><div class="paper-tags"><a href="band-gap-all.html">band-gap</a> · <a href="dft-all.html">dft</a> · <a href="tmo-all.html">tmo</a></div></td>
-<td>Joy Datta et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06433">2410.06433</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.12817.html">Data-Driven Parametrization of Molecular Mechanics Force Fields for Expansive Chemical Space Coverage</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="gnn-all.html">gnn</a> · <a href="mlip-all.html">mlip</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Tianze Zheng et al.</td>
-<td><a href="http://arxiv.org/abs/2408.12817">2408.12817</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.03494.html">Generative Artificial Intelligence for Navigating Synthesizable Chemical Space</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="materials-science-all.html">materials-science</a> · <a href="molecular-generation-all.html">molecular-generation</a> · <a href="property-prediction-all.html">property-prediction</a></div></td>
-<td>Wenhao Gao et al.</td>
-<td><a href="http://arxiv.org/abs/2410.03494">2410.03494</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.03963.html">dZiner: Rational Inverse Design of Materials with AI Agents</a></div></td>
-<td>Mehrad Ansari et al.</td>
-<td><a href="http://arxiv.org/abs/2410.03963">2410.03963</a></td>
 </tr>
 </tbody></table>

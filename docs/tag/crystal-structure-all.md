@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>crystal-structure — all</h1>
-  <span class="paper-count">540 papers</span>
+  <span class="paper-count">520 papers</span>
   <nav class="window-nav"><a href="crystal-structure-7d.html">7d</a> <a href="crystal-structure-30d.html">30d</a> <a href="crystal-structure-90d.html">90d</a> <a href="crystal-structure-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3134,125 +3134,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01197.html">Combining graph deep learning and London dispersion interatomic potentials: A case study on pnictogen chalcohalides</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="gnn-all.html">gnn</a> · <a href="vdw-correction-all.html">vdw-correction</a></div></td>
 <td>Çetin Kılıç et al.</td>
 <td><a href="http://arxiv.org/abs/2411.01197">2411.01197</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.23679.html">Performance of the MACE-MP-0 potential for calculating viscosity in LiF molten salt</a></div><div class="paper-tags"><a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Harvey L. Devereux et al.</td>
-<td><a href="http://arxiv.org/abs/2410.23679">2410.23679</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.04966.html">Crystal Structure Prediction and Phase Stability in Highly Anharmonic Silver-Based Chalcohalide Anti-Perovskites</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="dft-all.html">dft</a> · <a href="free-energy-all.html">free-energy</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a> · <a href="phase-transition-all.html">phase-transition</a> · <a href="structure-prediction-all.html">structure-prediction</a> · <a href="thermal-properties-all.html">thermal-properties</a></div></td>
-<td>Pol Benítez et al.</td>
-<td><a href="http://arxiv.org/abs/2406.04966">2406.04966</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.20672.html">Orientational disorder and molecular correlations in hybrid organic-inorganic perovskites: From fundamental insights to technological applications</a></div><div class="paper-tags"><a href="molecular-dynamics-all.html">molecular-dynamics</a> · <a href="phase-transition-all.html">phase-transition</a></div></td>
-<td>Carlos Escorihuela-Sayalero et al.</td>
-<td><a href="http://arxiv.org/abs/2407.20672">2407.20672</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.20481.html">Design of novel organic proton-transfer acid-base (anti-)ferroelectric salts with crystal structure prediction</a></div><div class="paper-tags"><a href="structure-prediction-all.html">structure-prediction</a></div></td>
-<td>Seyedmojtaba Seyedraoufi et al.</td>
-<td><a href="http://arxiv.org/abs/2410.20481">2410.20481</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.19142.html">Tight-Binding Models for Lone Pair, Heteroanionic Solids, and Application to Layered Oxyhalides</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="photocatalysis-all.html">photocatalysis</a></div></td>
-<td>Emily G. Ward et al.</td>
-<td><a href="http://arxiv.org/abs/2410.19142">2410.19142</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.17588.html">High resistance of superconducting TiN thin films against environmental attacks</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
-<td>Zhangyuan Guo et al.</td>
-<td><a href="http://arxiv.org/abs/2410.17588">2410.17588</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.16847.html">Growth mechanisms of GaN/GaAs nanostructures by droplet epitaxy explained by complementary experiments and simulations</a></div><div class="paper-tags"><a href="monte-carlo-all.html">monte-carlo</a></div></td>
-<td>Guy Tsamo et al.</td>
-<td><a href="http://arxiv.org/abs/2410.16847">2410.16847</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.15298.html">Electronic correlations and spin-charge-density stripes in double-layer La$_3$Ni$_2$O$_7$</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="band-gap-all.html">band-gap</a> · <a href="dft-all.html">dft</a> · <a href="electronic-structure-all.html">electronic-structure</a> · <a href="magnetic-properties-all.html">magnetic-properties</a> · <a href="phase-transition-all.html">phase-transition</a></div></td>
-<td>I. V. Leonov</td>
-<td><a href="http://arxiv.org/abs/2410.15298">2410.15298</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.08843.html">Automated High-throughput Organic Crystal Structure Prediction via Population-based Sampling</a></div><div class="paper-tags"><a href="mlip-all.html">mlip</a> · <a href="structure-prediction-all.html">structure-prediction</a></div></td>
-<td>Qiang Zhu et al.</td>
-<td><a href="http://arxiv.org/abs/2408.08843">2408.08843</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14156.html">DFT exploration of novel direct band gap semiconducting halide double perovskites, A2AgIrCl6 (A = Cs, Rb, K), for solar cells application</a></div><div class="paper-tags"><a href="band-gap-all.html">band-gap</a> · <a href="dft-all.html">dft</a></div></td>
-<td>M. A. Rayhan et al.</td>
-<td><a href="http://arxiv.org/abs/2410.14156">2410.14156</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14542.html">La$_2$O$_3$Mn$_2$Se$_2$: a correlated insulating layered d-wave altermagnet</a></div><div class="paper-tags"><a href="band-gap-all.html">band-gap</a> · <a href="dft-all.html">dft</a> · <a href="materials-science-all.html">materials-science</a></div></td>
-<td>Chao-Chun Wei et al.</td>
-<td><a href="http://arxiv.org/abs/2410.14542">2410.14542</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.08495.html">Electronic Structure at the Perovskite Rubrene Interface: The Effect of Surface Termination</a></div><div class="paper-tags"><a href="band-gap-all.html">band-gap</a> · <a href="dft-all.html">dft</a> · <a href="electronic-structure-all.html">electronic-structure</a></div></td>
-<td>Nicholas P. Sloane et al.</td>
-<td><a href="http://arxiv.org/abs/2410.08495">2410.08495</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06198.html">Observation of polaronic state assisted sub-bandgap saturable absorption</a></div><div class="paper-tags"><a href="band-gap-all.html">band-gap</a> · <a href="dft-all.html">dft</a></div></td>
-<td>Li Zhou et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06198">2410.06198</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06323.html">High Pressure Structural Behavior of Silicon Telluride (Si2Te3) Nanoplates</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="band-gap-all.html">band-gap</a> · <a href="dft-all.html">dft</a> · <a href="phase-transition-all.html">phase-transition</a></div></td>
-<td>Bohan Li et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06323">2410.06323</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.03301.html">Boosting the transparency of metallic SrNbO3 through Ti doping</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="thermodynamic-integration-all.html">thermodynamic-integration</a></div></td>
-<td>Shammi Kumar et al.</td>
-<td><a href="http://arxiv.org/abs/2410.03301">2410.03301</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.03468.html">Polymorphism of monatomic iodine</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="phase-transition-all.html">phase-transition</a></div></td>
-<td>Alexander F. Goncharov et al.</td>
-<td><a href="http://arxiv.org/abs/2410.03468">2410.03468</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.03484.html">Accelerating Structure Prediction of Molecular Crystals using Actively Trained Moment Tensor Potential</a></div><div class="paper-tags"><a href="active-learning-all.html">active-learning</a> · <a href="mlip-all.html">mlip</a> · <a href="structure-prediction-all.html">structure-prediction</a></div></td>
-<td>Nikita Rybin et al.</td>
-<td><a href="http://arxiv.org/abs/2410.03484">2410.03484</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2403.04904.html">Insights into Chemical and Structural Order at Planar Defects in a Functional Oxide Using Multislice Electron Ptychography</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
-<td>Menglin Zhu et al.</td>
-<td><a href="http://arxiv.org/abs/2403.04904">2403.04904</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.02374.html">Importance of the indirect exchange interaction $via$ $s$-states in altermagnetic HgMnO$_3$</a></div><div class="paper-tags"><a href="band-gap-all.html">band-gap</a> · <a href="dft-all.html">dft</a> · <a href="electronic-structure-all.html">electronic-structure</a> · <a href="magnetic-properties-all.html">magnetic-properties</a></div></td>
-<td>Danil A. Myakotnikov et al.</td>
-<td><a href="http://arxiv.org/abs/2410.02374">2410.02374</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.01641.html">A method for the automatic generation of a minimal basis set of structural templates for material phase-space exploration</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="materials-discovery-all.html">materials-discovery</a> · <a href="structure-prediction-all.html">structure-prediction</a></div></td>
-<td>Caja Annweiler et al.</td>
-<td><a href="http://arxiv.org/abs/2410.01641">2410.01641</a></td>
 </tr>
 </tbody></table>

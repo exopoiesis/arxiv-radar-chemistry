@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>structure-prediction — all</h1>
-  <span class="paper-count">322 papers</span>
+  <span class="paper-count">311 papers</span>
   <nav class="window-nav"><a href="structure-prediction-7d.html">7d</a> <a href="structure-prediction-30d.html">30d</a> <a href="structure-prediction-90d.html">90d</a> <a href="structure-prediction-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1880,71 +1880,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00913.html">Ratio law: mathematical descriptions for a universal relationship between AI performance and input samples</a></div><div class="paper-tags"><a href="protein-structure-all.html">protein-structure</a></div></td>
 <td>Boming Kang et al.</td>
 <td><a href="http://arxiv.org/abs/2411.00913">2411.00913</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.04966.html">Crystal Structure Prediction and Phase Stability in Highly Anharmonic Silver-Based Chalcohalide Anti-Perovskites</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="crystal-structure-all.html">crystal-structure</a> · <a href="dft-all.html">dft</a> · <a href="free-energy-all.html">free-energy</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a> · <a href="phase-transition-all.html">phase-transition</a> · <a href="thermal-properties-all.html">thermal-properties</a></div></td>
-<td>Pol Benítez et al.</td>
-<td><a href="http://arxiv.org/abs/2406.04966">2406.04966</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.05347.html">MSAGPT: Neural Prompting Protein Structure Prediction via MSA Generative Pre-Training</a></div><div class="paper-tags"><a href="protein-structure-all.html">protein-structure</a> · <a href="reinforcement-learning-all.html">reinforcement-learning</a></div></td>
-<td>Bo Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2406.05347">2406.05347</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.20481.html">Design of novel organic proton-transfer acid-base (anti-)ferroelectric salts with crystal structure prediction</a></div><div class="paper-tags"><a href="crystal-structure-all.html">crystal-structure</a></div></td>
-<td>Seyedmojtaba Seyedraoufi et al.</td>
-<td><a href="http://arxiv.org/abs/2410.20481">2410.20481</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.15592.html">CPE-Pro: A Structure-Sensitive Deep Learning Method for Protein Representation and Origin Evaluation</a></div><div class="paper-tags"><a href="protein-llm-all.html">protein-llm</a> · <a href="protein-structure-all.html">protein-structure</a></div></td>
-<td>Wenrui Gou et al.</td>
-<td><a href="http://arxiv.org/abs/2410.15592">2410.15592</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.17815.html">TopoQA: a topological deep learning-based approach for protein complex structure interface quality assessment</a></div><div class="paper-tags"><a href="gnn-all.html">gnn</a> · <a href="protein-structure-all.html">protein-structure</a></div></td>
-<td>Bingqing Han et al.</td>
-<td><a href="http://arxiv.org/abs/2410.17815">2410.17815</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.08843.html">Automated High-throughput Organic Crystal Structure Prediction via Population-based Sampling</a></div><div class="paper-tags"><a href="crystal-structure-all.html">crystal-structure</a> · <a href="mlip-all.html">mlip</a></div></td>
-<td>Qiang Zhu et al.</td>
-<td><a href="http://arxiv.org/abs/2408.08843">2408.08843</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14898.html">Proteins with alternative folds reveal blind spots in AlphaFold-based protein structure prediction</a></div><div class="paper-tags"><a href="protein-structure-all.html">protein-structure</a></div></td>
-<td>Devlina Chakravarty et al.</td>
-<td><a href="http://arxiv.org/abs/2410.14898">2410.14898</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.06744.html">ProteinBench: A Holistic Evaluation of Protein Foundation Models</a></div><div class="paper-tags"><a href="protein-structure-all.html">protein-structure</a></div></td>
-<td>Fei Ye et al.</td>
-<td><a href="http://arxiv.org/abs/2409.06744">2409.06744</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.03484.html">Accelerating Structure Prediction of Molecular Crystals using Actively Trained Moment Tensor Potential</a></div><div class="paper-tags"><a href="active-learning-all.html">active-learning</a> · <a href="crystal-structure-all.html">crystal-structure</a> · <a href="mlip-all.html">mlip</a></div></td>
-<td>Nikita Rybin et al.</td>
-<td><a href="http://arxiv.org/abs/2410.03484">2410.03484</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.01641.html">A method for the automatic generation of a minimal basis set of structural templates for material phase-space exploration</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="crystal-structure-all.html">crystal-structure</a> · <a href="materials-discovery-all.html">materials-discovery</a></div></td>
-<td>Caja Annweiler et al.</td>
-<td><a href="http://arxiv.org/abs/2410.01641">2410.01641</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.01784.html">OmniGenBench: Automating Large-scale in-silico Benchmarking for Genomic Foundation Models</a></div></td>
-<td>Heng Yang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.01784">2410.01784</a></td>
 </tr>
 </tbody></table>

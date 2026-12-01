@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>magnetic-properties — all</h1>
-  <span class="paper-count">730 papers</span>
+  <span class="paper-count">710 papers</span>
   <nav class="window-nav"><a href="magnetic-properties-7d.html">7d</a> <a href="magnetic-properties-30d.html">30d</a> <a href="magnetic-properties-90d.html">90d</a> <a href="magnetic-properties-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -4274,125 +4274,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00583.html">Fragile altermagnetism and orbital disorder in Mott insulator LaTiO$_3$</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="thermodynamic-integration-all.html">thermodynamic-integration</a></div></td>
 <td>I. V. Maznichenko et al.</td>
 <td><a href="http://arxiv.org/abs/2411.00583">2411.00583</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.14449.html">QCD phase diagram in the $T-eB$ plane for varying pion mass</a></div><div class="paper-tags"><a href="catalysis-all.html">catalysis</a></div></td>
-<td>Mahammad Sabir Ali et al.</td>
-<td><a href="http://arxiv.org/abs/2407.14449">2407.14449</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.20655.html">One-Dimensional Ionic-Bonded Structures in NiSe Nanowire</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="vdw-correction-all.html">vdw-correction</a></div></td>
-<td>Xiaozhi Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2410.20655">2410.20655</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.20577.html">Manipulating ferroelectric topological polar structures with twisted light</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
-<td>Nimish Nazirkar et al.</td>
-<td><a href="http://arxiv.org/abs/2410.20577">2410.20577</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.19664.html">Modeling the Superlattice Phase Diagram of Transition Metal Intercalation in Bilayer 2H-TaS$_2$</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="monte-carlo-all.html">monte-carlo</a> · <a href="vdw-correction-all.html">vdw-correction</a></div></td>
-<td>Isaac M. Craig et al.</td>
-<td><a href="http://arxiv.org/abs/2410.19664">2410.19664</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.16815.html">Magnetic Catalysis for Heavy Quarks in Anisotropic Holographic Model</a></div><div class="paper-tags"><a href="catalysis-all.html">catalysis</a></div></td>
-<td>Ali Hajilou</td>
-<td><a href="http://arxiv.org/abs/2410.16815">2410.16815</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.16575.html">ExoMol line lists -- LXV. Mid-Infrared rovibronic spectroscopy of isotopologues of NiH</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="free-energy-all.html">free-energy</a></div></td>
-<td>Kirill Batrakov et al.</td>
-<td><a href="http://arxiv.org/abs/2410.16575">2410.16575</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2404.19343.html">Quantum Modelling of Magnetism in Strongly Correlated Materials: Evaluating Constrained DFT and the Hubbard Model for Y114</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="dft-all.html">dft</a> · <a href="electronic-structure-all.html">electronic-structure</a></div></td>
-<td>Christian Tantardini et al.</td>
-<td><a href="http://arxiv.org/abs/2404.19343">2404.19343</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.15298.html">Electronic correlations and spin-charge-density stripes in double-layer La$_3$Ni$_2$O$_7$</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="band-gap-all.html">band-gap</a> · <a href="crystal-structure-all.html">crystal-structure</a> · <a href="dft-all.html">dft</a> · <a href="electronic-structure-all.html">electronic-structure</a> · <a href="phase-transition-all.html">phase-transition</a></div></td>
-<td>I. V. Leonov</td>
-<td><a href="http://arxiv.org/abs/2410.15298">2410.15298</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.15190.html">Accounting all contributions for the Van Vleck paramagnetism and the Langevin diamagnetism from first principles: application to diamond</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a></div></td>
-<td>A. V. Nikolaev et al.</td>
-<td><a href="http://arxiv.org/abs/2410.15190">2410.15190</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14562.html">Chains of magnetic ions in NH$_4^+$-intercalated vanadium pentoxide</a></div><div class="paper-tags"><a href="battery-materials-all.html">battery-materials</a> · <a href="dft-all.html">dft</a> · <a href="vdw-correction-all.html">vdw-correction</a></div></td>
-<td>Anna A. Anisimova et al.</td>
-<td><a href="http://arxiv.org/abs/2410.14562">2410.14562</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.13162.html">First-principles study of the electronic structure, Z2 invariant and quantum oscillation in the kagome material CsV3Sb5</a></div><div class="paper-tags"><a href="band-gap-all.html">band-gap</a> · <a href="dft-all.html">dft</a> · <a href="electronic-structure-all.html">electronic-structure</a></div></td>
-<td>Shalika R. Bhandari et al.</td>
-<td><a href="http://arxiv.org/abs/2410.13162">2410.13162</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.11406.html">Excited State Properties from the Bethe--Salpeter Equation: State-to-State Transitions and Spin-Orbit Coupling</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="excited-states-all.html">excited-states</a></div></td>
-<td>Paula Himmelsbach et al.</td>
-<td><a href="http://arxiv.org/abs/2410.11406">2410.11406</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.09700.html">Microstructural Geometry Revealed by NMR Lineshape Analysis</a></div><div class="paper-tags"><a href="catalysis-all.html">catalysis</a> · <a href="materials-science-all.html">materials-science</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a> · <a href="thermal-properties-all.html">thermal-properties</a></div></td>
-<td>Mohamad Niknam et al.</td>
-<td><a href="http://arxiv.org/abs/2410.09700">2410.09700</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.09171.html">Selective synthesis and crystal chemistry of candidate rare earth Kitaev materials: honeycomb and hyperhoneycomb Na$_2$PrO$_3$</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a></div></td>
-<td>Ryutaro Okuma et al.</td>
-<td><a href="http://arxiv.org/abs/2410.09171">2410.09171</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2404.05917.html">Excited-State Dynamics and Optically Detected Magnetic Resonance of Solid-State Spin Defects from First Principles</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="electronic-structure-all.html">electronic-structure</a></div></td>
-<td>Kejun Li et al.</td>
-<td><a href="http://arxiv.org/abs/2404.05917">2404.05917</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.02754.html">Finite-element methods for noncollinear magnetism and spin-orbit coupling in real-space pseudopotential density functional theory</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
-<td>Nikhil Kodali et al.</td>
-<td><a href="http://arxiv.org/abs/2410.02754">2410.02754</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.01187.html">Enhanced room temperature ferromagnetism in nanostructured MoS2 flakes by hydrogen post-treatment: Combined experimental and first-principles-based studies</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="electronic-structure-all.html">electronic-structure</a> · <a href="thermal-properties-all.html">thermal-properties</a></div></td>
-<td>Sharmistha Dey et al.</td>
-<td><a href="http://arxiv.org/abs/2409.01187">2409.01187</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.02374.html">Importance of the indirect exchange interaction $via$ $s$-states in altermagnetic HgMnO$_3$</a></div><div class="paper-tags"><a href="band-gap-all.html">band-gap</a> · <a href="crystal-structure-all.html">crystal-structure</a> · <a href="dft-all.html">dft</a> · <a href="electronic-structure-all.html">electronic-structure</a></div></td>
-<td>Danil A. Myakotnikov et al.</td>
-<td><a href="http://arxiv.org/abs/2410.02374">2410.02374</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.02518.html">Spin waves with source-free time-dependent spin density functional theory</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
-<td>Jenna L. Bologa et al.</td>
-<td><a href="http://arxiv.org/abs/2410.02518">2410.02518</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.00851.html">Layer-dependent magnetic property in a superconducting quintuple-layer nickelate La6Ni5O12</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="dft-all.html">dft</a> · <a href="electronic-structure-all.html">electronic-structure</a></div></td>
-<td>Terri Yoon et al.</td>
-<td><a href="http://arxiv.org/abs/2410.00851">2410.00851</a></td>
 </tr>
 </tbody></table>

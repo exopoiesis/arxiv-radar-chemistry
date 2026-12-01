@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>protein-structure — all</h1>
-  <span class="paper-count">510 papers</span>
+  <span class="paper-count">491 papers</span>
   <nav class="window-nav"><a href="protein-structure-7d.html">7d</a> <a href="protein-structure-30d.html">30d</a> <a href="protein-structure-90d.html">90d</a> <a href="protein-structure-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2960,119 +2960,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00913.html">Ratio law: mathematical descriptions for a universal relationship between AI performance and input samples</a></div><div class="paper-tags"><a href="structure-prediction-all.html">structure-prediction</a></div></td>
 <td>Boming Kang et al.</td>
 <td><a href="http://arxiv.org/abs/2411.00913">2411.00913</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.23321.html">Beyond Current Boundaries: Integrating Deep Learning and AlphaFold for Enhanced Protein Structure Prediction from Low-Resolution Cryo-EM Maps</a></div><div class="paper-tags"><a href="gnn-all.html">gnn</a></div></td>
-<td>Xin et al.</td>
-<td><a href="http://arxiv.org/abs/2410.23321">2410.23321</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.21069.html">EMOCPD: Efficient Attention-based Models for Computational Protein Design Using Amino Acid Microenvironment</a></div></td>
-<td>Xiaoqi Ling et al.</td>
-<td><a href="http://arxiv.org/abs/2410.21069">2410.21069</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.05347.html">MSAGPT: Neural Prompting Protein Structure Prediction via MSA Generative Pre-Training</a></div><div class="paper-tags"><a href="reinforcement-learning-all.html">reinforcement-learning</a> · <a href="structure-prediction-all.html">structure-prediction</a></div></td>
-<td>Bo Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2406.05347">2406.05347</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.19222.html">Peptide-GPT: Generative Design of Peptides using Generative Pre-trained Transformers and Bio-informatic Supervision</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="protein-llm-all.html">protein-llm</a></div></td>
-<td>Aayush Shah et al.</td>
-<td><a href="http://arxiv.org/abs/2410.19222">2410.19222</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.15592.html">CPE-Pro: A Structure-Sensitive Deep Learning Method for Protein Representation and Origin Evaluation</a></div><div class="paper-tags"><a href="protein-llm-all.html">protein-llm</a> · <a href="structure-prediction-all.html">structure-prediction</a></div></td>
-<td>Wenrui Gou et al.</td>
-<td><a href="http://arxiv.org/abs/2410.15592">2410.15592</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.17815.html">TopoQA: a topological deep learning-based approach for protein complex structure interface quality assessment</a></div><div class="paper-tags"><a href="gnn-all.html">gnn</a> · <a href="structure-prediction-all.html">structure-prediction</a></div></td>
-<td>Bingqing Han et al.</td>
-<td><a href="http://arxiv.org/abs/2410.17815">2410.17815</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.17173.html">Reinforcement learning on structure-conditioned categorical diffusion for protein inverse folding</a></div><div class="paper-tags"><a href="diffusion-model-all.html">diffusion-model</a> · <a href="reinforcement-learning-all.html">reinforcement-learning</a></div></td>
-<td>Yasha Ektefaie et al.</td>
-<td><a href="http://arxiv.org/abs/2410.17173">2410.17173</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.14142.html">Geometric Self-Supervised Pretraining on 3D Protein Structures using Subgraphs</a></div><div class="paper-tags"><a href="gnn-all.html">gnn</a> · <a href="protein-function-all.html">protein-function</a></div></td>
-<td>Michail Chatzianastasis et al.</td>
-<td><a href="http://arxiv.org/abs/2406.14142">2406.14142</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.15010.html">FlexMol: A Flexible Toolkit for Benchmarking Molecular Relational Learning</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a></div></td>
-<td>Sizhe Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2410.15010">2410.15010</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.15128.html">Generalized Flow Matching for Transition Dynamics Modeling</a></div><div class="paper-tags"><a href="free-energy-all.html">free-energy</a></div></td>
-<td>Haibo Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.15128">2410.15128</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14898.html">Proteins with alternative folds reveal blind spots in AlphaFold-based protein structure prediction</a></div><div class="paper-tags"><a href="structure-prediction-all.html">structure-prediction</a></div></td>
-<td>Devlina Chakravarty et al.</td>
-<td><a href="http://arxiv.org/abs/2410.14898">2410.14898</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.13487.html">Automated Reasoning in Systems Biology: a Necessity for Precision Medicine</a></div></td>
-<td>Pedro Zuidberg Dos Martires et al.</td>
-<td><a href="http://arxiv.org/abs/2410.13487">2410.13487</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.13027.html">Geometric Trajectory Diffusion Models</a></div><div class="paper-tags"><a href="diffusion-model-all.html">diffusion-model</a> · <a href="generative-model-all.html">generative-model</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Jiaqi Han et al.</td>
-<td><a href="http://arxiv.org/abs/2410.13027">2410.13027</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00004.html">RapidDock: Unlocking Proteome-scale Molecular Docking</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="protein-ligand-all.html">protein-ligand</a></div></td>
-<td>Rafał Powalski et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00004">2411.00004</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.06744.html">ProteinBench: A Holistic Evaluation of Protein Foundation Models</a></div><div class="paper-tags"><a href="structure-prediction-all.html">structure-prediction</a></div></td>
-<td>Fei Ye et al.</td>
-<td><a href="http://arxiv.org/abs/2409.06744">2409.06744</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.16302.html">Computational design of target-specific linear peptide binders with TransformerBeta</a></div></td>
-<td>Haowen Zhao et al.</td>
-<td><a href="http://arxiv.org/abs/2410.16302">2410.16302</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.02143.html">Plug-and-Play Controllable Generation for Discrete Masked Models</a></div></td>
-<td>Wei Guo et al.</td>
-<td><a href="http://arxiv.org/abs/2410.02143">2410.02143</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.01773.html">Towards deep learning sequence-structure co-generation for protein design</a></div><div class="paper-tags"><a href="generative-model-all.html">generative-model</a></div></td>
-<td>Chentong Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.01773">2410.01773</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.00523.html">Building a simple oscillator based Ising machine for research and education</a></div></td>
-<td>Bernd Ulmann et al.</td>
-<td><a href="http://arxiv.org/abs/2410.00523">2410.00523</a></td>
 </tr>
 </tbody></table>

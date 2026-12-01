@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>enhanced-sampling — all</h1>
-  <span class="paper-count">86 papers</span>
+  <span class="paper-count">82 papers</span>
   <nav class="window-nav"><a href="enhanced-sampling-7d.html">7d</a> <a href="enhanced-sampling-30d.html">30d</a> <a href="enhanced-sampling-90d.html">90d</a> <a href="enhanced-sampling-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -506,29 +506,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.16330.html">A constant potential reactor framework for electrochemical reaction simulations</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="active-learning-all.html">active-learning</a> · <a href="dft-all.html">dft</a> · <a href="mlip-all.html">mlip</a></div></td>
 <td>Letian Chen et al.</td>
 <td><a href="http://arxiv.org/abs/2411.16330">2411.16330</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.22111.html">Inverse Design Method with Enhanced Sampling for Complex Open Crystals: Application to Novel Zeolite Self-Assembly in a Coarse-Grained Model</a></div><div class="paper-tags"><a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Chaohong Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.22111">2410.22111</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.18019.html">Advanced simulations with PLUMED: OPES and Machine Learning Collective Variables</a></div><div class="paper-tags"><a href="free-energy-all.html">free-energy</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Enrico Trizio et al.</td>
-<td><a href="http://arxiv.org/abs/2410.18019">2410.18019</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.09805.html">Inference of non-exponential kinetics through stochastic resetting</a></div><div class="paper-tags"><a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Ofir Blumer et al.</td>
-<td><a href="http://arxiv.org/abs/2410.09805">2410.09805</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.01626.html">Constant pH Simulation with FMM Electrostatics in GROMACS. (A) Design and Applications</a></div><div class="paper-tags"><a href="mlip-all.html">mlip</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Eliane Briand et al.</td>
-<td><a href="http://arxiv.org/abs/2410.01626">2410.01626</a></td>
 </tr>
 </tbody></table>

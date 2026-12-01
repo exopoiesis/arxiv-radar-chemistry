@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>thermal-properties — all</h1>
-  <span class="paper-count">625 papers</span>
+  <span class="paper-count">608 papers</span>
   <nav class="window-nav"><a href="thermal-properties-7d.html">7d</a> <a href="thermal-properties-30d.html">30d</a> <a href="thermal-properties-90d.html">90d</a> <a href="thermal-properties-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3662,107 +3662,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00454.html">Controlling electronic properties of hexagonal manganites through aliovalent doping and thermoatmospheric history</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="tmo-all.html">tmo</a></div></td>
 <td>Didrik R. Småbråten et al.</td>
 <td><a href="http://arxiv.org/abs/2411.00454">2411.00454</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.22836.html">Mesoscopic modelling of bio-compatible PLGA polymers with coarse-grained molecular dynamics simulations</a></div><div class="paper-tags"><a href="materials-science-all.html">materials-science</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Francesco Maria Bellussi et al.</td>
-<td><a href="http://arxiv.org/abs/2410.22836">2410.22836</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.04966.html">Crystal Structure Prediction and Phase Stability in Highly Anharmonic Silver-Based Chalcohalide Anti-Perovskites</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="crystal-structure-all.html">crystal-structure</a> · <a href="dft-all.html">dft</a> · <a href="free-energy-all.html">free-energy</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a> · <a href="phase-transition-all.html">phase-transition</a> · <a href="structure-prediction-all.html">structure-prediction</a></div></td>
-<td>Pol Benítez et al.</td>
-<td><a href="http://arxiv.org/abs/2406.04966">2406.04966</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.12156.html">Evaluating ion dynamics through Coulomb and Yukawa interaction potentials in one component strongly coupled plasmas</a></div><div class="paper-tags"><a href="free-energy-all.html">free-energy</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Swati Swagatika Mishra et al.</td>
-<td><a href="http://arxiv.org/abs/2408.12156">2408.12156</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.06557.html">Machine Learning and First-Principles Predictions of Materials with Low Lattice Thermal Conductivity</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
-<td>Chia-Min Lin et al.</td>
-<td><a href="http://arxiv.org/abs/2408.06557">2408.06557</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.15746.html">Dynamical Disorder in the Mesophase Ferroelectric HdabcoClO4: A Machine-Learned Force Field Study</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="mlip-all.html">mlip</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a> · <a href="phase-transition-all.html">phase-transition</a></div></td>
-<td>Elin Dypvik Sødahl et al.</td>
-<td><a href="http://arxiv.org/abs/2410.15746">2410.15746</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.13535.html">Million-atom heat transport simulations of polycrystalline graphene approaching first-principles accuracy enabled by neuroevolution potential on desktop GPUs</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="ab-initio-all.html">ab-initio</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Xiaoye Zhou et al.</td>
-<td><a href="http://arxiv.org/abs/2410.13535">2410.13535</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.12515.html">Thermal analysis of GaN-based photonic membranes for optoelectronics</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a></div></td>
-<td>Wilken Seemann et al.</td>
-<td><a href="http://arxiv.org/abs/2410.12515">2410.12515</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.09700.html">Microstructural Geometry Revealed by NMR Lineshape Analysis</a></div><div class="paper-tags"><a href="catalysis-all.html">catalysis</a> · <a href="magnetic-properties-all.html">magnetic-properties</a> · <a href="materials-science-all.html">materials-science</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Mohamad Niknam et al.</td>
-<td><a href="http://arxiv.org/abs/2410.09700">2410.09700</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2404.00467.html">Characterization of uncertainties in electron-argon collision cross sections</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a></div></td>
-<td>Seung Whan Chung et al.</td>
-<td><a href="http://arxiv.org/abs/2404.00467">2404.00467</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.08063.html">Electrical manipulation of intervalley trions in twisted MoSe$_2$ homobilayers at room temperature</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="dft-all.html">dft</a> · <a href="tmd-all.html">tmd</a></div></td>
-<td>Bárbara L. T. Rosa et al.</td>
-<td><a href="http://arxiv.org/abs/2407.08063">2407.08063</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.08664.html">Modelling of warm dense hydrogen via explicit real time electron dynamics: Electron transport properties</a></div><div class="paper-tags"><a href="molecular-dynamics-all.html">molecular-dynamics</a> · <a href="monte-carlo-all.html">monte-carlo</a></div></td>
-<td>Pontus Svensson et al.</td>
-<td><a href="http://arxiv.org/abs/2410.08664">2410.08664</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.09153.html">Lattice-Matched Multiple Channel AlScN/GaN Heterostructures</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="band-gap-all.html">band-gap</a></div></td>
-<td>Thai-Son Nguyen et al.</td>
-<td><a href="http://arxiv.org/abs/2410.09153">2410.09153</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06679.html">Effect of dynamical electron correlations on the tunnelling magnetoresistance of Fe/MgO/Fe(001) junctions</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="electronic-structure-all.html">electronic-structure</a></div></td>
-<td>Declan Nell et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06679">2410.06679</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.07539.html">Efficient Generation of Molecular Clusters with Dual-Scale Equivariant Flow Matching</a></div><div class="paper-tags"><a href="generative-model-all.html">generative-model</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Akshay Subramanian et al.</td>
-<td><a href="http://arxiv.org/abs/2410.07539">2410.07539</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.04059.html">An atomic-scale view at Fe4N as hydrogen barrier material</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
-<td>Aleksander Albrecht et al.</td>
-<td><a href="http://arxiv.org/abs/2410.04059">2410.04059</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.01187.html">Enhanced room temperature ferromagnetism in nanostructured MoS2 flakes by hydrogen post-treatment: Combined experimental and first-principles-based studies</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="electronic-structure-all.html">electronic-structure</a> · <a href="magnetic-properties-all.html">magnetic-properties</a></div></td>
-<td>Sharmistha Dey et al.</td>
-<td><a href="http://arxiv.org/abs/2409.01187">2409.01187</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.01311.html">Phonon coherence and minimum thermal conductivity in disordered superlattice</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Xin Wu et al.</td>
-<td><a href="http://arxiv.org/abs/2410.01311">2410.01311</a></td>
 </tr>
 </tbody></table>

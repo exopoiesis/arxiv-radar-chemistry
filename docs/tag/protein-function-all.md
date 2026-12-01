@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>protein-function — all</h1>
-  <span class="paper-count">85 papers</span>
+  <span class="paper-count">84 papers</span>
   <nav class="window-nav"><a href="protein-function-7d.html">7d</a> <a href="protein-function-30d.html">30d</a> <a href="protein-function-90d.html">90d</a> <a href="protein-function-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -518,11 +518,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01856.html">MeToken: Uniform Micro-environment Token Boosts Post-Translational Modification Prediction</a></div></td>
 <td>Cheng Tan et al.</td>
 <td><a href="http://arxiv.org/abs/2411.01856">2411.01856</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.14142.html">Geometric Self-Supervised Pretraining on 3D Protein Structures using Subgraphs</a></div><div class="paper-tags"><a href="gnn-all.html">gnn</a> · <a href="protein-structure-all.html">protein-structure</a></div></td>
-<td>Michail Chatzianastasis et al.</td>
-<td><a href="http://arxiv.org/abs/2406.14142">2406.14142</a></td>
 </tr>
 </tbody></table>

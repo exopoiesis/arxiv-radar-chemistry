@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>mof — all</h1>
-  <span class="paper-count">94 papers</span>
+  <span class="paper-count">93 papers</span>
   <nav class="window-nav"><a href="mof-7d.html">7d</a> <a href="mof-30d.html">30d</a> <a href="mof-90d.html">90d</a> <a href="mof-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -572,11 +572,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.16131.html">CrysToGraph: A Comprehensive Predictive Model for Crystal Materials Properties and the Benchmark</a></div></td>
 <td>Hongyi Wang et al.</td>
 <td><a href="http://arxiv.org/abs/2407.16131">2407.16131</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2404.14911.html">Photoinduced Spin Centers in Photocatalytic Metal-Organic Framework UiO-66</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="photocatalysis-all.html">photocatalysis</a></div></td>
-<td>Anastasiia Kultaeva et al.</td>
-<td><a href="http://arxiv.org/abs/2404.14911">2404.14911</a></td>
 </tr>
 </tbody></table>

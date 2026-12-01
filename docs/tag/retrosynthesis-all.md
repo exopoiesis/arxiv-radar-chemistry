@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>retrosynthesis — all</h1>
-  <span class="paper-count">155 papers</span>
+  <span class="paper-count">153 papers</span>
   <nav class="window-nav"><a href="retrosynthesis-7d.html">7d</a> <a href="retrosynthesis-30d.html">30d</a> <a href="retrosynthesis-90d.html">90d</a> <a href="retrosynthesis-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -932,17 +932,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.06334.html">Double-Ended Synthesis Planning with Goal-Constrained Bidirectional Search</a></div></td>
 <td>Kevin Yu et al.</td>
 <td><a href="http://arxiv.org/abs/2407.06334">2407.06334</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.01421.html">Disconnection Rules are Complete for Chemical Reactions</a></div></td>
-<td>Ella Gale et al.</td>
-<td><a href="http://arxiv.org/abs/2410.01421">2410.01421</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.13659.html">ReactZyme: A Benchmark for Enzyme-Reaction Prediction</a></div></td>
-<td>Chenqing Hua et al.</td>
-<td><a href="http://arxiv.org/abs/2408.13659">2408.13659</a></td>
 </tr>
 </tbody></table>

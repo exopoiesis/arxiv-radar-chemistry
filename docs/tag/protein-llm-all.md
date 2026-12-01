@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>protein-llm — all</h1>
-  <span class="paper-count">188 papers</span>
+  <span class="paper-count">182 papers</span>
   <nav class="window-nav"><a href="protein-llm-7d.html">7d</a> <a href="protein-llm-30d.html">30d</a> <a href="protein-llm-90d.html">90d</a> <a href="protein-llm-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1106,41 +1106,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.02142.html">Training Compute-Optimal Protein Language Models</a></div></td>
 <td>Xingyi Cheng et al.</td>
 <td><a href="http://arxiv.org/abs/2411.02142">2411.02142</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.20667.html">PepDoRA: A Unified Peptide Language Model via Weight-Decomposed Low-Rank Adaptation</a></div><div class="paper-tags"><a href="chemical-llm-all.html">chemical-llm</a> · <a href="property-prediction-all.html">property-prediction</a></div></td>
-<td>Leyao Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.20667">2410.20667</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.21127.html">Retrieval-Enhanced Mutation Mastery: Augmenting Zero-Shot Prediction of Protein Language Model</a></div><div class="paper-tags"><a href="protein-ligand-all.html">protein-ligand</a></div></td>
-<td>Yang Tan et al.</td>
-<td><a href="http://arxiv.org/abs/2410.21127">2410.21127</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.19222.html">Peptide-GPT: Generative Design of Peptides using Generative Pre-trained Transformers and Bio-informatic Supervision</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="protein-structure-all.html">protein-structure</a></div></td>
-<td>Aayush Shah et al.</td>
-<td><a href="http://arxiv.org/abs/2410.19222">2410.19222</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.15592.html">CPE-Pro: A Structure-Sensitive Deep Learning Method for Protein Representation and Origin Evaluation</a></div><div class="paper-tags"><a href="protein-structure-all.html">protein-structure</a> · <a href="structure-prediction-all.html">structure-prediction</a></div></td>
-<td>Wenrui Gou et al.</td>
-<td><a href="http://arxiv.org/abs/2410.15592">2410.15592</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.13782.html">DPLM-2: A Multimodal Diffusion Protein Language Model</a></div></td>
-<td>Xinyou Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.13782">2410.13782</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.08134.html">Steering Masked Discrete Diffusion Models via Discrete Denoising Posterior Prediction</a></div><div class="paper-tags"><a href="diffusion-model-all.html">diffusion-model</a></div></td>
-<td>Jarrid Rector-Brooks et al.</td>
-<td><a href="http://arxiv.org/abs/2410.08134">2410.08134</a></td>
 </tr>
 </tbody></table>

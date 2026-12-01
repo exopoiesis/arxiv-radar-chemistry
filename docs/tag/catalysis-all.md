@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>catalysis — all</h1>
-  <span class="paper-count">604 papers</span>
+  <span class="paper-count">593 papers</span>
   <nav class="window-nav"><a href="catalysis-7d.html">7d</a> <a href="catalysis-30d.html">30d</a> <a href="catalysis-90d.html">90d</a> <a href="catalysis-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3572,71 +3572,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00720.html">Machine Learning Potentials for Heterogeneous Catalysis</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="mlip-all.html">mlip</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
 <td>Amir Omranpour et al.</td>
 <td><a href="http://arxiv.org/abs/2411.00720">2411.00720</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00240.html">Is Ball Lightning a Signal of Magnetic Monopoles?</a></div></td>
-<td>John P. Ralston</td>
-<td><a href="http://arxiv.org/abs/2411.00240">2411.00240</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.14449.html">QCD phase diagram in the $T-eB$ plane for varying pion mass</a></div><div class="paper-tags"><a href="magnetic-properties-all.html">magnetic-properties</a></div></td>
-<td>Mahammad Sabir Ali et al.</td>
-<td><a href="http://arxiv.org/abs/2407.14449">2407.14449</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.22986.html">CO$_2$ Conversion in Cu-Pd based Disordered Network Metamaterials with Ultra-Small Mode Volume</a></div></td>
-<td>Jelena Wohlwend et al.</td>
-<td><a href="http://arxiv.org/abs/2410.22986">2410.22986</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.19608.html">Tuning the properties of metal surfaces by alloying: a DFT study of H2, O2, and H2O adsorption on Ni-Fe surfaces</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="electrocatalysis-all.html">electrocatalysis</a></div></td>
-<td>Changyuan Li et al.</td>
-<td><a href="http://arxiv.org/abs/2410.19608">2410.19608</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.16815.html">Magnetic Catalysis for Heavy Quarks in Anisotropic Holographic Model</a></div><div class="paper-tags"><a href="magnetic-properties-all.html">magnetic-properties</a></div></td>
-<td>Ali Hajilou</td>
-<td><a href="http://arxiv.org/abs/2410.16815">2410.16815</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.17871.html">Advances and Applications of Dynamic Surface-Enhanced Raman Spectroscopy (SERS) for Single Molecule Studies</a></div></td>
-<td>Yanqiu Zou et al.</td>
-<td><a href="http://arxiv.org/abs/2410.17871">2410.17871</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.00142.html">Machine Learning Boosted Entropy-Engineered Synthesis of CuCo Nanometric Solid Solution Alloys for Near-100% Nitrate-to-Ammonia Selectivity</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
-<td>Yao Hu et al.</td>
-<td><a href="http://arxiv.org/abs/2408.00142">2408.00142</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.14920.html">Extending GPU-Accelerated Gaussian Integrals in the TeraChem Software Package to f Type Orbitals: Implementation and Applications</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="quantum-chemistry-all.html">quantum-chemistry</a></div></td>
-<td>Yuanheng Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2406.14920">2406.14920</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.09700.html">Microstructural Geometry Revealed by NMR Lineshape Analysis</a></div><div class="paper-tags"><a href="magnetic-properties-all.html">magnetic-properties</a> · <a href="materials-science-all.html">materials-science</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a> · <a href="thermal-properties-all.html">thermal-properties</a></div></td>
-<td>Mohamad Niknam et al.</td>
-<td><a href="http://arxiv.org/abs/2410.09700">2410.09700</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.08778.html">Theory for sequence selection via phase separation and oligomerization</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a></div></td>
-<td>Ivar S. Haugerud et al.</td>
-<td><a href="http://arxiv.org/abs/2410.08778">2410.08778</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.01650.html">Accessing Numerical Energy Hessians with Graph Neural Network Potentials and Their Application in Heterogeneous Catalysis</a></div><div class="paper-tags"><a href="free-energy-all.html">free-energy</a></div></td>
-<td>Brook Wander et al.</td>
-<td><a href="http://arxiv.org/abs/2410.01650">2410.01650</a></td>
 </tr>
 </tbody></table>

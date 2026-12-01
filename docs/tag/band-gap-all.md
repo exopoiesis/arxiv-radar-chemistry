@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>band-gap — all</h1>
-  <span class="paper-count">896 papers</span>
+  <span class="paper-count">876 papers</span>
   <nav class="window-nav"><a href="band-gap-7d.html">7d</a> <a href="band-gap-30d.html">30d</a> <a href="band-gap-90d.html">90d</a> <a href="band-gap-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -5270,125 +5270,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00754.html">Structural and Energetic Stability of the Lowest Equilibrium Structures of Water Clusters</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="mlip-all.html">mlip</a></div></td>
 <td>Vishwa K. Bhatt et al.</td>
 <td><a href="http://arxiv.org/abs/2411.00754">2411.00754</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.22734.html">Origin of the charge density wave state in BaFe$_2$Al$_9$</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="dft-all.html">dft</a> · <a href="electronic-structure-all.html">electronic-structure</a> · <a href="phase-transition-all.html">phase-transition</a></div></td>
-<td>Yuping Li et al.</td>
-<td><a href="http://arxiv.org/abs/2410.22734">2410.22734</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.17165.html">Engineering correlated Dirac fermions and flat bands on SiC with transition-metal adatom lattices</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="thermodynamic-integration-all.html">thermodynamic-integration</a></div></td>
-<td>Henri Menke et al.</td>
-<td><a href="http://arxiv.org/abs/2410.17165">2410.17165</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.15298.html">Electronic correlations and spin-charge-density stripes in double-layer La$_3$Ni$_2$O$_7$</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="crystal-structure-all.html">crystal-structure</a> · <a href="dft-all.html">dft</a> · <a href="electronic-structure-all.html">electronic-structure</a> · <a href="magnetic-properties-all.html">magnetic-properties</a> · <a href="phase-transition-all.html">phase-transition</a></div></td>
-<td>I. V. Leonov</td>
-<td><a href="http://arxiv.org/abs/2410.15298">2410.15298</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14156.html">DFT exploration of novel direct band gap semiconducting halide double perovskites, A2AgIrCl6 (A = Cs, Rb, K), for solar cells application</a></div><div class="paper-tags"><a href="crystal-structure-all.html">crystal-structure</a> · <a href="dft-all.html">dft</a></div></td>
-<td>M. A. Rayhan et al.</td>
-<td><a href="http://arxiv.org/abs/2410.14156">2410.14156</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14196.html">Quantum-Confined Tunable Ferromagnetism on the Surface of a van der Waals Antiferromagnet NaCrTe2</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="ab-initio-all.html">ab-initio</a> · <a href="electronic-structure-all.html">electronic-structure</a> · <a href="vdw-correction-all.html">vdw-correction</a></div></td>
-<td>Yidian Li et al.</td>
-<td><a href="http://arxiv.org/abs/2410.14196">2410.14196</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14542.html">La$_2$O$_3$Mn$_2$Se$_2$: a correlated insulating layered d-wave altermagnet</a></div><div class="paper-tags"><a href="crystal-structure-all.html">crystal-structure</a> · <a href="dft-all.html">dft</a> · <a href="materials-science-all.html">materials-science</a></div></td>
-<td>Chao-Chun Wei et al.</td>
-<td><a href="http://arxiv.org/abs/2410.14542">2410.14542</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.13162.html">First-principles study of the electronic structure, Z2 invariant and quantum oscillation in the kagome material CsV3Sb5</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="electronic-structure-all.html">electronic-structure</a> · <a href="magnetic-properties-all.html">magnetic-properties</a></div></td>
-<td>Shalika R. Bhandari et al.</td>
-<td><a href="http://arxiv.org/abs/2410.13162">2410.13162</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.17360.html">Si/AlN p-n heterojunction interfaced with ultrathin SiO2</a></div></td>
-<td>Haris Naeem Abbasi et al.</td>
-<td><a href="http://arxiv.org/abs/2407.17360">2407.17360</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.08495.html">Electronic Structure at the Perovskite Rubrene Interface: The Effect of Surface Termination</a></div><div class="paper-tags"><a href="crystal-structure-all.html">crystal-structure</a> · <a href="dft-all.html">dft</a> · <a href="electronic-structure-all.html">electronic-structure</a></div></td>
-<td>Nicholas P. Sloane et al.</td>
-<td><a href="http://arxiv.org/abs/2410.08495">2410.08495</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.08515.html">Ab initio study on heavy-fermion behavior in LiV$_2$O$_4$: Role of Hund&#x27;s coupling and stability</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="dft-all.html">dft</a></div></td>
-<td>Steffen Backes et al.</td>
-<td><a href="http://arxiv.org/abs/2410.08515">2410.08515</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.09153.html">Lattice-Matched Multiple Channel AlScN/GaN Heterostructures</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="thermal-properties-all.html">thermal-properties</a></div></td>
-<td>Thai-Son Nguyen et al.</td>
-<td><a href="http://arxiv.org/abs/2410.09153">2410.09153</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.08358.html">Tailoring the electronic properties of TiO$_2$ monolayers for solar driven catalysis through transition metal doping</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="dft-all.html">dft</a> · <a href="electronic-structure-all.html">electronic-structure</a> · <a href="photocatalysis-all.html">photocatalysis</a> · <a href="thermodynamic-integration-all.html">thermodynamic-integration</a></div></td>
-<td>Kati Asikainen et al.</td>
-<td><a href="http://arxiv.org/abs/2410.08358">2410.08358</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06433.html">Generative AI for Discovering Porous Oxide Materials for Next-Generation Energy Storage</a></div><div class="paper-tags"><a href="chemical-space-all.html">chemical-space</a> · <a href="dft-all.html">dft</a> · <a href="tmo-all.html">tmo</a></div></td>
-<td>Joy Datta et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06433">2410.06433</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06810.html">Ultrafast momentum-resolved visualization of the interplay between phonon-mediated scattering and plasmons in graphite</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a></div></td>
-<td>Francesco Barantani et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06810">2410.06810</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06198.html">Observation of polaronic state assisted sub-bandgap saturable absorption</a></div><div class="paper-tags"><a href="crystal-structure-all.html">crystal-structure</a> · <a href="dft-all.html">dft</a></div></td>
-<td>Li Zhou et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06198">2410.06198</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06323.html">High Pressure Structural Behavior of Silicon Telluride (Si2Te3) Nanoplates</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="crystal-structure-all.html">crystal-structure</a> · <a href="dft-all.html">dft</a> · <a href="phase-transition-all.html">phase-transition</a></div></td>
-<td>Bohan Li et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06323">2410.06323</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.03142.html">Correlation Effects on Coupled Electronic and Structural Properties of Doped Rare-Earth Trihydrides</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="monte-carlo-all.html">monte-carlo</a></div></td>
-<td>Adam Denchfield et al.</td>
-<td><a href="http://arxiv.org/abs/2410.03142">2410.03142</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.03419.html">Band alignment study of the Sr$_{1-x}$Ca$_x$TaO$_2$N / H$_2$O interface for photoelectrochemical devices and Hydrogen production</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="dft-all.html">dft</a></div></td>
-<td>R. C. Bastidas Briceño et al.</td>
-<td><a href="http://arxiv.org/abs/2410.03419">2410.03419</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.03840.html">Density functional theory based investigation of heavy fermion band candidates in triplet superconductor UTe2</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
-<td>Shouzheng Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2410.03840">2410.03840</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.02374.html">Importance of the indirect exchange interaction $via$ $s$-states in altermagnetic HgMnO$_3$</a></div><div class="paper-tags"><a href="crystal-structure-all.html">crystal-structure</a> · <a href="dft-all.html">dft</a> · <a href="electronic-structure-all.html">electronic-structure</a> · <a href="magnetic-properties-all.html">magnetic-properties</a></div></td>
-<td>Danil A. Myakotnikov et al.</td>
-<td><a href="http://arxiv.org/abs/2410.02374">2410.02374</a></td>
 </tr>
 </tbody></table>

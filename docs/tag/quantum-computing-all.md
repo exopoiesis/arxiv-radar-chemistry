@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>quantum-computing — all</h1>
-  <span class="paper-count">232 papers</span>
+  <span class="paper-count">230 papers</span>
   <nav class="window-nav"><a href="quantum-computing-7d.html">7d</a> <a href="quantum-computing-30d.html">30d</a> <a href="quantum-computing-90d.html">90d</a> <a href="quantum-computing-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1394,17 +1394,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.03852.html">Self-consistent Quantum Linear Response with a Polarizable Embedding environment</a></div><div class="paper-tags"><a href="excited-states-all.html">excited-states</a> · <a href="quantum-chemistry-all.html">quantum-chemistry</a></div></td>
 <td>Peter Reinholdt et al.</td>
 <td><a href="http://arxiv.org/abs/2411.03852">2411.03852</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.13140.html">Let Students Take the Wheel: Introducing Post-Quantum Cryptography with Active Learning</a></div><div class="paper-tags"><a href="active-learning-all.html">active-learning</a></div></td>
-<td>Ainaz Jamshidi et al.</td>
-<td><a href="http://arxiv.org/abs/2410.13140">2410.13140</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.11567.html">Shortcut to Chemically Accurate Quantum Computing via Density-based Basis-set Correction</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="drug-discovery-all.html">drug-discovery</a> · <a href="materials-science-all.html">materials-science</a></div></td>
-<td>Diata Traore et al.</td>
-<td><a href="http://arxiv.org/abs/2405.11567">2405.11567</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>molecular-representation — all</h1>
-  <span class="paper-count">297 papers</span>
+  <span class="paper-count">290 papers</span>
   <nav class="window-nav"><a href="molecular-representation-7d.html">7d</a> <a href="molecular-representation-30d.html">30d</a> <a href="molecular-representation-90d.html">90d</a> <a href="molecular-representation-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1754,47 +1754,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00737.html">MolCap-Arena: A Comprehensive Captioning Benchmark on Language-Enhanced Molecular Property Prediction</a></div><div class="paper-tags"><a href="property-prediction-all.html">property-prediction</a></div></td>
 <td>Carl Edwards et al.</td>
 <td><a href="http://arxiv.org/abs/2411.00737">2411.00737</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.20711.html">Contextual Representation Anchor Network to Alleviate Selection Bias in Few-Shot Drug Discovery</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="property-prediction-all.html">property-prediction</a></div></td>
-<td>Ruifeng Li et al.</td>
-<td><a href="http://arxiv.org/abs/2410.20711">2410.20711</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.07981.html">MolMix: A Simple Yet Effective Baseline for Multimodal Molecular Representation Learning</a></div></td>
-<td>Andrei Manolache et al.</td>
-<td><a href="http://arxiv.org/abs/2410.07981">2410.07981</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.16975.html">Publishing Neural Networks in Drug Discovery Might Compromise Training Data Privacy</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="property-prediction-all.html">property-prediction</a></div></td>
-<td>Fabian P. Krüger et al.</td>
-<td><a href="http://arxiv.org/abs/2410.16975">2410.16975</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.11914.html">Large-Scale Knowledge Integration for Enhanced Molecular Property Prediction</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="materials-science-all.html">materials-science</a> · <a href="property-prediction-all.html">property-prediction</a></div></td>
-<td>Yasir Ghunaim et al.</td>
-<td><a href="http://arxiv.org/abs/2410.11914">2410.11914</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2404.13393.html">Transfer Learning for Molecular Property Predictions from Small Data Sets</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="gnn-all.html">gnn</a></div></td>
-<td>Thorren Kirschbaum et al.</td>
-<td><a href="http://arxiv.org/abs/2404.13393">2404.13393</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06119.html">E3STO: Orbital Inspired SE(3)-Equivariant Molecular Representation for Electron Density Prediction</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Ilan Mitnikov et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06119">2410.06119</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.12056.html">Learning Molecular Representation in a Cell</a></div><div class="paper-tags"><a href="property-prediction-all.html">property-prediction</a></div></td>
-<td>Gang Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2406.12056">2406.12056</a></td>
 </tr>
 </tbody></table>

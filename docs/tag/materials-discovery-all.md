@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>materials-discovery — all</h1>
-  <span class="paper-count">454 papers</span>
+  <span class="paper-count">446 papers</span>
   <nav class="window-nav"><a href="materials-discovery-7d.html">7d</a> <a href="materials-discovery-30d.html">30d</a> <a href="materials-discovery-90d.html">90d</a> <a href="materials-discovery-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2690,53 +2690,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.02579.html">EOSnet: Embedded Overlap Structures for Graph Neural Networks in Predicting Material Properties</a></div><div class="paper-tags"><a href="band-gap-all.html">band-gap</a> · <a href="gnn-all.html">gnn</a> · <a href="materials-science-all.html">materials-science</a> · <a href="property-prediction-all.html">property-prediction</a></div></td>
 <td>Shuo Tao et al.</td>
 <td><a href="http://arxiv.org/abs/2411.02579">2411.02579</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.22828.html">SLICES-PLUS: A Crystal Representation Leveraging Spatial Symmetry</a></div><div class="paper-tags"><a href="generative-model-all.html">generative-model</a></div></td>
-<td>Baoning Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.22828">2410.22828</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.20976.html">Large Language Model-Guided Prediction Toward Quantum Materials Synthesis</a></div></td>
-<td>Ryotaro Okabe et al.</td>
-<td><a href="http://arxiv.org/abs/2410.20976">2410.20976</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.20848.html">BMach: a Bayesian machine for optimizing Hubbard U parameters in DFT+U with machine learning</a></div><div class="paper-tags"><a href="bayesian-optimization-all.html">bayesian-optimization</a> · <a href="dft-all.html">dft</a> · <a href="materials-science-all.html">materials-science</a></div></td>
-<td>Ritwik Das</td>
-<td><a href="http://arxiv.org/abs/2407.20848">2407.20848</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.13768.html">Rapid and Automated Alloy Design with Graph Neural Network-Powered LLM-Driven Multi-Agent Systems</a></div><div class="paper-tags"><a href="gnn-all.html">gnn</a> · <a href="materials-science-all.html">materials-science</a></div></td>
-<td>Alireza Ghafarollahi et al.</td>
-<td><a href="http://arxiv.org/abs/2410.13768">2410.13768</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.12771.html">Open Materials 2024 (OMat24) Inorganic Materials Dataset and Models</a></div><div class="paper-tags"><a href="chemical-space-all.html">chemical-space</a> · <a href="dft-all.html">dft</a> · <a href="materials-science-all.html">materials-science</a></div></td>
-<td>Luis Barroso-Luque et al.</td>
-<td><a href="http://arxiv.org/abs/2410.12771">2410.12771</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.09290.html">Ranking over Regression for Bayesian Optimization and Molecule Selection</a></div><div class="paper-tags"><a href="bayesian-optimization-all.html">bayesian-optimization</a></div></td>
-<td>Gary Tom et al.</td>
-<td><a href="http://arxiv.org/abs/2410.09290">2410.09290</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.04314.html">Hierarchical Gaussian Process-Based Bayesian Optimization for Materials Discovery in High Entropy Alloy Spaces</a></div><div class="paper-tags"><a href="bayesian-optimization-all.html">bayesian-optimization</a> · <a href="materials-science-all.html">materials-science</a></div></td>
-<td>Sk Md Ahnaf Akif Alvi et al.</td>
-<td><a href="http://arxiv.org/abs/2410.04314">2410.04314</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.01641.html">A method for the automatic generation of a minimal basis set of structural templates for material phase-space exploration</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="crystal-structure-all.html">crystal-structure</a> · <a href="structure-prediction-all.html">structure-prediction</a></div></td>
-<td>Caja Annweiler et al.</td>
-<td><a href="http://arxiv.org/abs/2410.01641">2410.01641</a></td>
 </tr>
 </tbody></table>

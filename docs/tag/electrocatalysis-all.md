@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>electrocatalysis — all</h1>
-  <span class="paper-count">63 papers</span>
+  <span class="paper-count">58 papers</span>
   <nav class="window-nav"><a href="electrocatalysis-7d.html">7d</a> <a href="electrocatalysis-30d.html">30d</a> <a href="electrocatalysis-90d.html">90d</a> <a href="electrocatalysis-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -362,35 +362,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.12846.html">Data-Driven Catalyst Design: A Machine Learning Approach to Predicting Electrocatalytic Performance in Hydrogen Evolution and Oxygen Evolution Reactions</a></div><div class="paper-tags"><a href="catalysis-all.html">catalysis</a> · <a href="free-energy-all.html">free-energy</a></div></td>
 <td>Vipin K E et al.</td>
 <td><a href="http://arxiv.org/abs/2412.12846">2412.12846</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.22666.html">Phase transformation and water adsorption behavior of ALD deposited and annealed Ru and RuO2 films</a></div></td>
-<td>S. S. Nalawade et al.</td>
-<td><a href="http://arxiv.org/abs/2410.22666">2410.22666</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.21423.html">Porous metal nitride film synthesis without template</a></div></td>
-<td>Adrien Baut et al.</td>
-<td><a href="http://arxiv.org/abs/2410.21423">2410.21423</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.19608.html">Tuning the properties of metal surfaces by alloying: a DFT study of H2, O2, and H2O adsorption on Ni-Fe surfaces</a></div><div class="paper-tags"><a href="catalysis-all.html">catalysis</a> · <a href="dft-all.html">dft</a></div></td>
-<td>Changyuan Li et al.</td>
-<td><a href="http://arxiv.org/abs/2410.19608">2410.19608</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.17631.html">Exploring structure diversity in atomic resolution microscopy with graph neural networks</a></div><div class="paper-tags"><a href="gnn-all.html">gnn</a></div></td>
-<td>Zheng Luo et al.</td>
-<td><a href="http://arxiv.org/abs/2410.17631">2410.17631</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06136.html">Electrodeposition of amorphous molybdenum sulfo-selenide as a low-cost catalyst</a></div><div class="paper-tags"><a href="battery-materials-all.html">battery-materials</a></div></td>
-<td>Lee Kendall et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06136">2410.06136</a></td>
 </tr>
 </tbody></table>

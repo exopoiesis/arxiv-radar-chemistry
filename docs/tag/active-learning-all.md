@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>active-learning — all</h1>
-  <span class="paper-count">247 papers</span>
+  <span class="paper-count">242 papers</span>
   <nav class="window-nav"><a href="active-learning-7d.html">7d</a> <a href="active-learning-30d.html">30d</a> <a href="active-learning-90d.html">90d</a> <a href="active-learning-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1466,35 +1466,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10687.html">EDBooks: AI-Enhanced Interactive Narratives for Programming Education</a></div></td>
 <td>Steve Oney et al.</td>
 <td><a href="http://arxiv.org/abs/2411.10687">2411.10687</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.17879.html">In silico design and prediction of metastable quaternary phases in Cu-Ni-Si-Cr alloys</a></div><div class="paper-tags"><a href="chemical-space-all.html">chemical-space</a></div></td>
-<td>Ángel Díaz Carral et al.</td>
-<td><a href="http://arxiv.org/abs/2410.17879">2410.17879</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.17917.html">regAL: Python Package for Active Learning of Regression Problems</a></div><div class="paper-tags"><a href="materials-science-all.html">materials-science</a></div></td>
-<td>Elizaveta Surzhikova et al.</td>
-<td><a href="http://arxiv.org/abs/2410.17917">2410.17917</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.13140.html">Let Students Take the Wheel: Introducing Post-Quantum Cryptography with Active Learning</a></div><div class="paper-tags"><a href="quantum-computing-all.html">quantum-computing</a></div></td>
-<td>Ainaz Jamshidi et al.</td>
-<td><a href="http://arxiv.org/abs/2410.13140">2410.13140</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.10698.html">Random sampling versus active learning algorithms for machine learning potentials of quantum liquid water</a></div><div class="paper-tags"><a href="electronic-structure-all.html">electronic-structure</a> · <a href="mlip-all.html">mlip</a></div></td>
-<td>Nore Stolte et al.</td>
-<td><a href="http://arxiv.org/abs/2410.10698">2410.10698</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.03484.html">Accelerating Structure Prediction of Molecular Crystals using Actively Trained Moment Tensor Potential</a></div><div class="paper-tags"><a href="crystal-structure-all.html">crystal-structure</a> · <a href="mlip-all.html">mlip</a> · <a href="structure-prediction-all.html">structure-prediction</a></div></td>
-<td>Nikita Rybin et al.</td>
-<td><a href="http://arxiv.org/abs/2410.03484">2410.03484</a></td>
 </tr>
 </tbody></table>

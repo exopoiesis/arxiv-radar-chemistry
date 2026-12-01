@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>protein-ligand — all</h1>
-  <span class="paper-count">316 papers</span>
+  <span class="paper-count">305 papers</span>
   <nav class="window-nav"><a href="protein-ligand-7d.html">7d</a> <a href="protein-ligand-30d.html">30d</a> <a href="protein-ligand-90d.html">90d</a> <a href="protein-ligand-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1844,71 +1844,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04150.html">BAPULM: Binding Affinity Prediction using Language Models</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="molecular-representation-all.html">molecular-representation</a></div></td>
 <td>Radheesh Sharma Meda et al.</td>
 <td><a href="http://arxiv.org/abs/2411.04150">2411.04150</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.21127.html">Retrieval-Enhanced Mutation Mastery: Augmenting Zero-Shot Prediction of Protein Language Model</a></div><div class="paper-tags"><a href="protein-llm-all.html">protein-llm</a></div></td>
-<td>Yang Tan et al.</td>
-<td><a href="http://arxiv.org/abs/2410.21127">2410.21127</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.01648.html">Aligning Target-Aware Molecule Diffusion Models with Exact Energy Optimization</a></div><div class="paper-tags"><a href="diffusion-model-all.html">diffusion-model</a> · <a href="drug-discovery-all.html">drug-discovery</a> · <a href="generative-model-all.html">generative-model</a></div></td>
-<td>Siyi Gu et al.</td>
-<td><a href="http://arxiv.org/abs/2407.01648">2407.01648</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.19634.html">Binding memory of liquid molecules</a></div></td>
-<td>Shiyi Qin et al.</td>
-<td><a href="http://arxiv.org/abs/2410.19634">2410.19634</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.16818.html">An evaluation of machine learning/molecular mechanics end-state corrections with mechanical embedding to calculate relative protein-ligand binding free energies</a></div><div class="paper-tags"><a href="free-energy-all.html">free-energy</a> · <a href="mlip-all.html">mlip</a></div></td>
-<td>Johannes Karwounopoulos et al.</td>
-<td><a href="http://arxiv.org/abs/2410.16818">2410.16818</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.16474.html">QuickBind: A Light-Weight And Interpretable Molecular Docking Model</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a></div></td>
-<td>Wojtek Treyde et al.</td>
-<td><a href="http://arxiv.org/abs/2410.16474">2410.16474</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.11224.html">DeltaDock: A Unified Framework for Accurate, Efficient, and Physically Reliable Molecular Docking</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a></div></td>
-<td>Jiaxian Yan et al.</td>
-<td><a href="http://arxiv.org/abs/2410.11224">2410.11224</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00004.html">RapidDock: Unlocking Proteome-scale Molecular Docking</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="protein-structure-all.html">protein-structure</a></div></td>
-<td>Rafał Powalski et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00004">2411.00004</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.10423.html">OpenCUBE: Building an Open Source Cloud Blueprint with EPI Systems</a></div></td>
-<td>Ivy Peng et al.</td>
-<td><a href="http://arxiv.org/abs/2410.10423">2410.10423</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.10447.html">Accelerating Drug Discovery in AutoDock-GPU with Tensor Cores</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a></div></td>
-<td>Gabin Schieffer et al.</td>
-<td><a href="http://arxiv.org/abs/2410.10447">2410.10447</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.10634.html">A GPU-accelerated Molecular Docking Workflow with Kubernetes and Apache Airflow</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a></div></td>
-<td>Daniel Medeiros et al.</td>
-<td><a href="http://arxiv.org/abs/2410.10634">2410.10634</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.06841.html">CompassDock: Comprehensive Accurate Assessment Approach for Deep Learning-Based Molecular Docking in Inference and Fine-Tuning</a></div></td>
-<td>Ahmet Sarigun et al.</td>
-<td><a href="http://arxiv.org/abs/2406.06841">2406.06841</a></td>
 </tr>
 </tbody></table>

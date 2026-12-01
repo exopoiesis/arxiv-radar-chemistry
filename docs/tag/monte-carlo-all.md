@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>monte-carlo — all</h1>
-  <span class="paper-count">606 papers</span>
+  <span class="paper-count">588 papers</span>
   <nav class="window-nav"><a href="monte-carlo-7d.html">7d</a> <a href="monte-carlo-30d.html">30d</a> <a href="monte-carlo-90d.html">90d</a> <a href="monte-carlo-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3542,113 +3542,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.01306.html">Highly Accurate Real-space Electron Densities with Neural Networks</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="quantum-chemistry-all.html">quantum-chemistry</a></div></td>
 <td>Lixue Cheng et al.</td>
 <td><a href="http://arxiv.org/abs/2409.01306">2409.01306</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.15383.html">Generating Code World Models with Large Language Models Guided by Monte Carlo Tree Search</a></div><div class="paper-tags"><a href="reinforcement-learning-all.html">reinforcement-learning</a></div></td>
-<td>Nicola Dainese et al.</td>
-<td><a href="http://arxiv.org/abs/2405.15383">2405.15383</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2404.05998.html">Efficient quantum Gibbs samplers with Kubo--Martin--Schwinger detailed balance condition</a></div><div class="paper-tags"><a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Zhiyan Ding et al.</td>
-<td><a href="http://arxiv.org/abs/2404.05998">2404.05998</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.22570.html">Orb: A Fast, Scalable Neural Network Potential</a></div><div class="paper-tags"><a href="mlip-all.html">mlip</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Mark Neumann et al.</td>
-<td><a href="http://arxiv.org/abs/2410.22570">2410.22570</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.02748.html">A Bayesian mixture model approach to quantifying the empirical nuclear saturation point</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
-<td>C. Drischler et al.</td>
-<td><a href="http://arxiv.org/abs/2405.02748">2405.02748</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.16238.html">Improved modularity and new features in ipie: Toward even larger AFQMC calculations on CPUs and GPUs at zero and finite temperatures</a></div><div class="paper-tags"><a href="quantum-chemistry-all.html">quantum-chemistry</a></div></td>
-<td>Tong Jiang et al.</td>
-<td><a href="http://arxiv.org/abs/2406.16238">2406.16238</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.19664.html">Modeling the Superlattice Phase Diagram of Transition Metal Intercalation in Bilayer 2H-TaS$_2$</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="magnetic-properties-all.html">magnetic-properties</a> · <a href="vdw-correction-all.html">vdw-correction</a></div></td>
-<td>Isaac M. Craig et al.</td>
-<td><a href="http://arxiv.org/abs/2410.19664">2410.19664</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.18421.html">Atomistic understanding of hydrogen coverage on RuO2(110) surface under electrochemical conditions from ab initio statistical thermodynamics</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="tmo-all.html">tmo</a></div></td>
-<td>Lei Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.18421">2410.18421</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.18816.html">Ferroelectric Fractals: Switching Mechanism of Wurtzite AlN</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Drew Behrendt et al.</td>
-<td><a href="http://arxiv.org/abs/2410.18816">2410.18816</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.16791.html">$\textit{Ab initio}$ dynamical mean-field theory with natural orbitals renormalization group impurity solver: Formalism and applications</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="dft-all.html">dft</a></div></td>
-<td>Jia-Ming Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.16791">2410.16791</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.16847.html">Growth mechanisms of GaN/GaAs nanostructures by droplet epitaxy explained by complementary experiments and simulations</a></div><div class="paper-tags"><a href="crystal-structure-all.html">crystal-structure</a></div></td>
-<td>Guy Tsamo et al.</td>
-<td><a href="http://arxiv.org/abs/2410.16847">2410.16847</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.15965.html">Partial Orientation Retrieval of Proteins From Coulomb Explosions</a></div><div class="paper-tags"><a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Tomas André et al.</td>
-<td><a href="http://arxiv.org/abs/2410.15965">2410.15965</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.02415.html">An Efficient Monte Carlo Simulation for Radiation Transport Based on Global Optimal Reference Field</a></div><div class="paper-tags"><a href="gnn-all.html">gnn</a></div></td>
-<td>Minsheng Huang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.02415">2411.02415</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.08664.html">Modelling of warm dense hydrogen via explicit real time electron dynamics: Electron transport properties</a></div><div class="paper-tags"><a href="molecular-dynamics-all.html">molecular-dynamics</a> · <a href="thermal-properties-all.html">thermal-properties</a></div></td>
-<td>Pontus Svensson et al.</td>
-<td><a href="http://arxiv.org/abs/2410.08664">2410.08664</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06133.html">Control of Cu morphology on TaN barrier and combined Ru-TaN barrier/liner substrates for nanoscale interconnects from atomistic kinetic Monte Carlo simulations</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
-<td>Samuel Aldana et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06133">2410.06133</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.07246.html">Full Quantum dynamics study for H atom scattering from graphene</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="free-energy-all.html">free-energy</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Lei Shi et al.</td>
-<td><a href="http://arxiv.org/abs/2410.07246">2410.07246</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.18974.html">Neural Product Importance Sampling via Warp Composition</a></div></td>
-<td>Joey Litalien et al.</td>
-<td><a href="http://arxiv.org/abs/2409.18974">2409.18974</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2404.15513.html">Grain boundary segregation prediction with a dual-solute model</a></div><div class="paper-tags"><a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Zuoyong Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2404.15513">2404.15513</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.03142.html">Correlation Effects on Coupled Electronic and Structural Properties of Doped Rare-Earth Trihydrides</a></div><div class="paper-tags"><a href="band-gap-all.html">band-gap</a> · <a href="dft-all.html">dft</a></div></td>
-<td>Adam Denchfield et al.</td>
-<td><a href="http://arxiv.org/abs/2410.03142">2410.03142</a></td>
 </tr>
 </tbody></table>

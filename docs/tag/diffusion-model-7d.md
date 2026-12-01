@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>diffusion-model — 7d</h1>
-  <span class="paper-count">7 papers</span>
+  <span class="paper-count">5 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="diffusion-model-30d.html">30d</a> <a href="diffusion-model-90d.html">90d</a> <a href="diffusion-model-360d.html">360d</a> <a href="diffusion-model-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -44,17 +44,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.34724.html">LiDAR Intensity Reconstruction with Limited Real Data: An Architecture Benchmark under Fixed-Epoch Training</a></div></td>
 <td>Christopher M. Coovrey et al.</td>
 <td><a href="http://arxiv.org/abs/2611.34724">2611.34724</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.29935.html">GABIF: An Adaptive Guided Graph Denoising Framework for Antibody Conditional Inverse Folding</a></div><div class="paper-tags"><a href="drug-discovery-7d.html">drug-discovery</a> · <a href="generative-model-7d.html">generative-model</a> · <a href="protein-ligand-7d.html">protein-ligand</a> · <a href="protein-structure-7d.html">protein-structure</a></div></td>
-<td>Mingwei Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2611.29935">2611.29935</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.30219.html">RoomTokens: Masked Diffusion over Structured Tokens for Indoor Scene Synthesis</a></div></td>
-<td>Xiaohao Sun et al.</td>
-<td><a href="http://arxiv.org/abs/2611.30219">2611.30219</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 360d</h1>
-  <span class="paper-count">1548 papers</span>
+  <span class="paper-count">1541 papers</span>
   <nav class="window-nav"><a href="molecular-dynamics-7d.html">7d</a> <a href="molecular-dynamics-30d.html">30d</a> <a href="molecular-dynamics-90d.html">90d</a> <strong>360d</strong> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -9260,47 +9260,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06520.html">Hierarchical geometric deep learning enables scalable analysis of molecular dynamics</a></div><div class="paper-tags"><a href="gnn-360d.html">gnn</a></div></td>
 <td>Zihan Pengmei et al.</td>
 <td><a href="http://arxiv.org/abs/2512.06520">2512.06520</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.07240.html">Short-wavelength mesophases in the ground states of core-softened particles in two-dimensions</a></div><div class="paper-tags"><a href="phase-transition-360d.html">phase-transition</a></div></td>
-<td>Rômulo Cenci et al.</td>
-<td><a href="http://arxiv.org/abs/2507.07240">2507.07240</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05347.html">Phonon density of states of silica (SiO2) nanopore via molecular dynamics simulations</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="mlip-360d.html">mlip</a></div></td>
-<td>Pablo Galaviz et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05347">2512.05347</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05471.html">Observation-Time-Induced Crossover from Fluctuating Diffusivity</a></div></td>
-<td>Masahiro Shirataki et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05471">2512.05471</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05617.html">Toward a Theoretical Roadmap for Organic Memristive Materials</a></div><div class="paper-tags"><a href="quantum-chemistry-360d.html">quantum-chemistry</a></div></td>
-<td>Salvador Cardona-Serra</td>
-<td><a href="http://arxiv.org/abs/2512.05617">2512.05617</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05741.html">On the role of nuclear quantum effects on the stability of peptides</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="mlip-360d.html">mlip</a> · <a href="protein-structure-360d.html">protein-structure</a></div></td>
-<td>Jing Shen et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05741">2512.05741</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05818.html">Machine-learning-enabled interpretation of tribological deformation patterns in large-scale MD data</a></div></td>
-<td>Hendrik J. Ehrich et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05818">2512.05818</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05870.html">Computational Design of Low-Volatility Lubricants for Space Using Interpretable Machine Learning</a></div><div class="paper-tags"><a href="drug-discovery-360d.html">drug-discovery</a></div></td>
-<td>Daniel Miliate et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05870">2512.05870</a></td>
 </tr>
 </tbody></table>

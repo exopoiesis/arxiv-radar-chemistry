@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>thermal-properties — 7d</h1>
-  <span class="paper-count">8 papers</span>
+  <span class="paper-count">3 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="thermal-properties-30d.html">30d</a> <a href="thermal-properties-90d.html">90d</a> <a href="thermal-properties-360d.html">360d</a> <a href="thermal-properties-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -32,35 +32,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33338.html">On the binding and stability of CeO2 molecules on low-index Au surfaces</a></div><div class="paper-tags"><a href="dft-7d.html">dft</a> · <a href="free-energy-7d.html">free-energy</a></div></td>
 <td>Ying-Cheng Chen et al.</td>
 <td><a href="http://arxiv.org/abs/2611.33338">2611.33338</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.30015.html">Nonmonotonic In-Plane Thermal Transport in Metal-Embedded Graphitic Carbon Nitride</a></div><div class="paper-tags"><a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
-<td>Wenwu Jiang et al.</td>
-<td><a href="http://arxiv.org/abs/2611.30015">2611.30015</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.30344.html">High-Throughput Screening of Phononic Bandgap in Experimentally Realized Materials</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="band-gap-7d.html">band-gap</a> · <a href="dft-7d.html">dft</a></div></td>
-<td>Mohammad Bagheri et al.</td>
-<td><a href="http://arxiv.org/abs/2611.30344">2611.30344</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.30565.html">Asymmetrical transport distribution function: skewness as a key to enhance thermoelectric performance</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a></div></td>
-<td>Jin-Cheng Zheng</td>
-<td><a href="http://arxiv.org/abs/2611.30565">2611.30565</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.30681.html">Strain-induced non-trivial band topology and large magnetoresistance in epitaxial SrTaO$_3$ thin films</a></div><div class="paper-tags"><a href="band-gap-7d.html">band-gap</a> · <a href="dft-7d.html">dft</a> · <a href="tmo-7d.html">tmo</a></div></td>
-<td>Aditya Mehta et al.</td>
-<td><a href="http://arxiv.org/abs/2611.30681">2611.30681</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.30688.html">The effect of isotopically-enriched 70Ge on the Raman scattering in Cr2Ge2Te6</a></div><div class="paper-tags"><a href="dft-7d.html">dft</a></div></td>
-<td>Grzegorz Krasucki et al.</td>
-<td><a href="http://arxiv.org/abs/2611.30688">2611.30688</a></td>
 </tr>
 </tbody></table>

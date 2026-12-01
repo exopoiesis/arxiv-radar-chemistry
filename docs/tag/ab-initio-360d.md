@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>ab-initio — 360d</h1>
-  <span class="paper-count">1502 papers</span>
+  <span class="paper-count">1496 papers</span>
   <nav class="window-nav"><a href="ab-initio-7d.html">7d</a> <a href="ab-initio-30d.html">30d</a> <a href="ab-initio-90d.html">90d</a> <strong>360d</strong> <a href="ab-initio-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -8990,41 +8990,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2508.13360.html">A Haldane-Anderson Hamiltonian Model for Hyperthermal Hydrogen Scattering from a Semiconductor Surface</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
 <td>Xuexun Lu et al.</td>
 <td><a href="http://arxiv.org/abs/2508.13360">2508.13360</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2501.10188.html">Dynamical response of noncollinear spin systems at constrained magnetic moments</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
-<td>Miquel Royo et al.</td>
-<td><a href="http://arxiv.org/abs/2501.10188">2501.10188</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05741.html">On the role of nuclear quantum effects on the stability of peptides</a></div><div class="paper-tags"><a href="mlip-360d.html">mlip</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="protein-structure-360d.html">protein-structure</a></div></td>
-<td>Jing Shen et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05741">2512.05741</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05851.html">Lattice field theory for superconducting circuits</a></div><div class="paper-tags"><a href="quantum-computing-360d.html">quantum-computing</a></div></td>
-<td>Joshua Lin et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05851">2512.05851</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05874.html">Topical issue on the intersection of low-energy nuclear structure and high-energy nuclear collisions</a></div><div class="paper-tags"><a href="excited-states-360d.html">excited-states</a></div></td>
-<td>T. Duguet et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05874">2512.05874</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05938.html">Adsorption energies are necessary but not sufficient to identify good catalysts</a></div><div class="paper-tags"><a href="catalysis-360d.html">catalysis</a> · <a href="electrocatalysis-360d.html">electrocatalysis</a></div></td>
-<td>Shahana Chatterjee et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05938">2512.05938</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06176.html">Polarons from first principles</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
-<td>Zhenbang Dai et al.</td>
-<td><a href="http://arxiv.org/abs/2512.06176">2512.06176</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dft — 360d</h1>
-  <span class="paper-count">2022 papers</span>
+  <span class="paper-count">2013 papers</span>
   <nav class="window-nav"><a href="dft-7d.html">7d</a> <a href="dft-30d.html">30d</a> <a href="dft-90d.html">90d</a> <strong>360d</strong> <a href="dft-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -12092,59 +12092,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06404.html">GENIUS: An Agentic AI Framework for Autonomous Design and Execution of Simulation Protocols</a></div><div class="paper-tags"><a href="materials-discovery-360d.html">materials-discovery</a></div></td>
 <td>Mohammad Soleymanibrojeni et al.</td>
 <td><a href="http://arxiv.org/abs/2512.06404">2512.06404</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2501.10188.html">Dynamical response of noncollinear spin systems at constrained magnetic moments</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
-<td>Miquel Royo et al.</td>
-<td><a href="http://arxiv.org/abs/2501.10188">2501.10188</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.04447.html">GPU-Portable Real-Space Density Functional Theory Implementation on Unified-Memory Architectures</a></div></td>
-<td>Atsushi M. Ito</td>
-<td><a href="http://arxiv.org/abs/2512.04447">2512.04447</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.04860.html">Stochastic Density Functional Theory Through the Lens of Multilevel Monte Carlo Method</a></div><div class="paper-tags"><a href="electronic-structure-360d.html">electronic-structure</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
-<td>Xue Quan et al.</td>
-<td><a href="http://arxiv.org/abs/2512.04860">2512.04860</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05347.html">Phonon density of states of silica (SiO2) nanopore via molecular dynamics simulations</a></div><div class="paper-tags"><a href="mlip-360d.html">mlip</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Pablo Galaviz et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05347">2512.05347</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05363.html">Awakening catalytically active surface of BaRuO3 thin film for alkaline hydrogen evolution</a></div><div class="paper-tags"><a href="catalysis-360d.html">catalysis</a></div></td>
-<td>Jegon Lee et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05363">2512.05363</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05664.html">Improving 2D-ness to enhance thermopower in oxide superlattices</a></div><div class="paper-tags"><a href="crystal-structure-360d.html">crystal-structure</a> · <a href="thermodynamic-integration-360d.html">thermodynamic-integration</a></div></td>
-<td>Dongwon Shin et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05664">2512.05664</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05879.html">Relating the dynamics of photo de-mixing in mixed bromide-iodide perovskites to ionic and electronic transport</a></div><div class="paper-tags"><a href="crystal-structure-360d.html">crystal-structure</a></div></td>
-<td>Ya-Ru Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05879">2512.05879</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05886.html">Uncovering surface states of the Dirac semimetal BaMg2Bi2</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="electronic-structure-360d.html">electronic-structure</a> · <a href="thermal-properties-360d.html">thermal-properties</a></div></td>
-<td>A. De Vita et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05886">2512.05886</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06176.html">Polarons from first principles</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
-<td>Zhenbang Dai et al.</td>
-<td><a href="http://arxiv.org/abs/2512.06176">2512.06176</a></td>
 </tr>
 </tbody></table>

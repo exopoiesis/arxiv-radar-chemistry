@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>dft — 7d</h1>
-  <span class="paper-count">40 papers</span>
+  <span class="paper-count">24 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="dft-30d.html">30d</a> <a href="dft-90d.html">90d</a> <a href="dft-360d.html">360d</a> <a href="dft-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -158,101 +158,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33377.html">Dressed Time-Dependent Density Functional Theory: Opening and Closing a Pandora&#x27;s box</a></div><div class="paper-tags"><a href="excited-states-7d.html">excited-states</a></div></td>
 <td>Jack T. Taylor et al.</td>
 <td><a href="http://arxiv.org/abs/2611.33377">2611.33377</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.22108.html">Perturbative Recovery of Stabilizer-Subspace Correlations for Quantum Computational Chemistry</a></div><div class="paper-tags"><a href="electronic-structure-7d.html">electronic-structure</a> · <a href="quantum-chemistry-7d.html">quantum-chemistry</a></div></td>
-<td>Qianjun Yao et al.</td>
-<td><a href="http://arxiv.org/abs/2611.22108">2611.22108</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.29902.html">Autonomous Multireference Quantum Chemistry with Artificial Intelligence Agents</a></div><div class="paper-tags"><a href="electronic-structure-7d.html">electronic-structure</a> · <a href="free-energy-7d.html">free-energy</a> · <a href="quantum-chemistry-7d.html">quantum-chemistry</a></div></td>
-<td>Younghwan Kim et al.</td>
-<td><a href="http://arxiv.org/abs/2611.29902">2611.29902</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.30066.html">Diagnostic Accuracy Is Not Deployment Value: Decision-Aligned Reliability Evaluation for Foundation MLIPs in Materials Discovery</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="materials-discovery-7d.html">materials-discovery</a> · <a href="mlip-7d.html">mlip</a></div></td>
-<td>Harry Sevi et al.</td>
-<td><a href="http://arxiv.org/abs/2611.30066">2611.30066</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.30229.html">Accelerating interatomic potential development through student-driven exploration and reliability-aware distillation</a></div><div class="paper-tags"><a href="battery-materials-7d.html">battery-materials</a> · <a href="mlip-7d.html">mlip</a> · <a href="mof-7d.html">mof</a></div></td>
-<td>Ruiqi Dong et al.</td>
-<td><a href="http://arxiv.org/abs/2611.30229">2611.30229</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.30344.html">High-Throughput Screening of Phononic Bandgap in Experimentally Realized Materials</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="band-gap-7d.html">band-gap</a> · <a href="thermal-properties-7d.html">thermal-properties</a></div></td>
-<td>Mohammad Bagheri et al.</td>
-<td><a href="http://arxiv.org/abs/2611.30344">2611.30344</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.30348.html">Strain-Induced Tetragonal-to-Cubic Transition in MAPbI$_3$ from Machine-Learned Molecular Dynamics</a></div><div class="paper-tags"><a href="crystal-structure-7d.html">crystal-structure</a> · <a href="mlip-7d.html">mlip</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
-<td>Daan Holleman et al.</td>
-<td><a href="http://arxiv.org/abs/2611.30348">2611.30348</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.30681.html">Strain-induced non-trivial band topology and large magnetoresistance in epitaxial SrTaO$_3$ thin films</a></div><div class="paper-tags"><a href="band-gap-7d.html">band-gap</a> · <a href="thermal-properties-7d.html">thermal-properties</a> · <a href="tmo-7d.html">tmo</a></div></td>
-<td>Aditya Mehta et al.</td>
-<td><a href="http://arxiv.org/abs/2611.30681">2611.30681</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.30688.html">The effect of isotopically-enriched 70Ge on the Raman scattering in Cr2Ge2Te6</a></div><div class="paper-tags"><a href="thermal-properties-7d.html">thermal-properties</a></div></td>
-<td>Grzegorz Krasucki et al.</td>
-<td><a href="http://arxiv.org/abs/2611.30688">2611.30688</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.30865.html">Altermagnetism of MnSiN2 and MnGeN2 in a wurtzite-based crystal structure</a></div><div class="paper-tags"><a href="crystal-structure-7d.html">crystal-structure</a></div></td>
-<td>Ilteris K. Turan et al.</td>
-<td><a href="http://arxiv.org/abs/2611.30865">2611.30865</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.30917.html">Molecular Pawns on a Surface Chessboard: Computational Investigation of Nanographenes with Atomistic Methods</a></div><div class="paper-tags"><a href="electronic-structure-7d.html">electronic-structure</a> · <a href="magnetic-properties-7d.html">magnetic-properties</a> · <a href="mlip-7d.html">mlip</a></div></td>
-<td>Antonio Lorenzo Mariano et al.</td>
-<td><a href="http://arxiv.org/abs/2611.30917">2611.30917</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.30974.html">Interface-Engineered Piezoelectricity and Electromechanical Coupling in Two-Dimensional van der Waals Heterostructures</a></div><div class="paper-tags"><a href="2d-materials-7d.html">2d-materials</a> · <a href="vdw-correction-7d.html">vdw-correction</a></div></td>
-<td>Shivanand Yadav et al.</td>
-<td><a href="http://arxiv.org/abs/2611.30974">2611.30974</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.31141.html">Emulator-enabled calibration and uncertainty quantification of $β$-decay calculations within the energy density functional theory</a></div></td>
-<td>Yukiya Saito et al.</td>
-<td><a href="http://arxiv.org/abs/2611.31141">2611.31141</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.31362.html">Band-Selective Coupling to Charge Density Wave Fluctuations in Kagome Superconductors AV3Sb5</a></div></td>
-<td>Peter C. Moen et al.</td>
-<td><a href="http://arxiv.org/abs/2611.31362">2611.31362</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.31432.html">Current-Dependent Meta-GGA and Local Hybrid Functionals for Relativistic NMR Shifts</a></div><div class="paper-tags"><a href="magnetic-properties-7d.html">magnetic-properties</a> · <a href="quantum-chemistry-7d.html">quantum-chemistry</a></div></td>
-<td>Yannick J. Franzke et al.</td>
-<td><a href="http://arxiv.org/abs/2611.31432">2611.31432</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.31548.html">Spin Hamiltonian, magnetic anisotropy and excitation spectrum in altermagnetic $α$-MnTe from first principles</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="electronic-structure-7d.html">electronic-structure</a></div></td>
-<td>Matteo Costa et al.</td>
-<td><a href="http://arxiv.org/abs/2611.31548">2611.31548</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.31672.html">Photocatalytic Water Splitting in GeC/ReS$_2$ van der Waals Heterostructures</a></div><div class="paper-tags"><a href="2d-materials-7d.html">2d-materials</a> · <a href="ab-initio-7d.html">ab-initio</a> · <a href="band-gap-7d.html">band-gap</a> · <a href="free-energy-7d.html">free-energy</a> · <a href="photocatalysis-7d.html">photocatalysis</a> · <a href="vdw-correction-7d.html">vdw-correction</a></div></td>
-<td>Parisa Beyranvand et al.</td>
-<td><a href="http://arxiv.org/abs/2611.31672">2611.31672</a></td>
 </tr>
 </tbody></table>

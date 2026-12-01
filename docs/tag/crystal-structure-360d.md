@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>crystal-structure — 360d</h1>
-  <span class="paper-count">255 papers</span>
+  <span class="paper-count">253 papers</span>
   <nav class="window-nav"><a href="crystal-structure-7d.html">7d</a> <a href="crystal-structure-30d.html">30d</a> <a href="crystal-structure-90d.html">90d</a> <strong>360d</strong> <a href="crystal-structure-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1532,17 +1532,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06954.html">Probing Anharmonic Lattice Dynamics and Thermal Transport in Layered Perovskite LiYTiO4 Anode</a></div><div class="paper-tags"><a href="battery-materials-360d.html">battery-materials</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="thermal-properties-360d.html">thermal-properties</a></div></td>
 <td>Lin Zhang et al.</td>
 <td><a href="http://arxiv.org/abs/2512.06954">2512.06954</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05664.html">Improving 2D-ness to enhance thermopower in oxide superlattices</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="thermodynamic-integration-360d.html">thermodynamic-integration</a></div></td>
-<td>Dongwon Shin et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05664">2512.05664</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05879.html">Relating the dynamics of photo de-mixing in mixed bromide-iodide perovskites to ionic and electronic transport</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
-<td>Ya-Ru Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05879">2512.05879</a></td>
 </tr>
 </tbody></table>

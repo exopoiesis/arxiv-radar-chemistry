@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>diffusion-model — 360d</h1>
-  <span class="paper-count">413 papers</span>
+  <span class="paper-count">412 papers</span>
   <nav class="window-nav"><a href="diffusion-model-7d.html">7d</a> <a href="diffusion-model-30d.html">30d</a> <a href="diffusion-model-90d.html">90d</a> <strong>360d</strong> <a href="diffusion-model-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2486,11 +2486,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.23008.html">ARSS: Taming Decoder-only Autoregressive Visual Generation for View Synthesis From Single View</a></div></td>
 <td>Wenbin Teng et al.</td>
 <td><a href="http://arxiv.org/abs/2509.23008">2509.23008</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.03540.html">CookAnything: A Framework for Flexible and Consistent Multi-Step Recipe Image Generation</a></div></td>
-<td>Ruoxuan Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.03540">2512.03540</a></td>
 </tr>
 </tbody></table>

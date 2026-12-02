@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>quantum-chemistry — 360d</h1>
-  <span class="paper-count">342 papers</span>
+  <span class="paper-count">341 papers</span>
   <nav class="window-nav"><a href="quantum-chemistry-7d.html">7d</a> <a href="quantum-chemistry-30d.html">30d</a> <a href="quantum-chemistry-90d.html">90d</a> <strong>360d</strong> <a href="quantum-chemistry-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2060,11 +2060,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06939.html">Numerical Algebraic Geometry for Energy Computations on Tensor Train Varieties</a></div></td>
 <td>Viktoriia Borovik et al.</td>
 <td><a href="http://arxiv.org/abs/2512.06939">2512.06939</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06579.html">Rotational Spectra and Search for Aromatic Imines: 9-Iminofluorene and Benzophenone imine</a></div><div class="paper-tags"><a href="free-energy-360d.html">free-energy</a></div></td>
-<td>Huanyu Ren et al.</td>
-<td><a href="http://arxiv.org/abs/2512.06579">2512.06579</a></td>
 </tr>
 </tbody></table>

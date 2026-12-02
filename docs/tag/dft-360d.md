@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dft — 360d</h1>
-  <span class="paper-count">2013 papers</span>
+  <span class="paper-count">2011 papers</span>
   <nav class="window-nav"><a href="dft-7d.html">7d</a> <a href="dft-30d.html">30d</a> <a href="dft-90d.html">90d</a> <strong>360d</strong> <a href="dft-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -12080,17 +12080,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06986.html">Remote epitaxial frustration</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a></div></td>
 <td>Taehwan Jung et al.</td>
 <td><a href="http://arxiv.org/abs/2512.06986">2512.06986</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.06553.html">Intrinsic defects as a source of $\textit{n}$-type conductivity in CrSBr</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="vdw-correction-360d.html">vdw-correction</a></div></td>
-<td>Timur Biktagirov et al.</td>
-<td><a href="http://arxiv.org/abs/2506.06553">2506.06553</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06404.html">GENIUS: An Agentic AI Framework for Autonomous Design and Execution of Simulation Protocols</a></div><div class="paper-tags"><a href="materials-discovery-360d.html">materials-discovery</a></div></td>
-<td>Mohammad Soleymanibrojeni et al.</td>
-<td><a href="http://arxiv.org/abs/2512.06404">2512.06404</a></td>
 </tr>
 </tbody></table>

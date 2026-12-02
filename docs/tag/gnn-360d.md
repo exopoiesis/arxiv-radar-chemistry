@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01844.html">A Hybrid Equivariant-Scalar Message Passing Framework for Geometric Molecular Graphs</a></div></td>
+<td>Anna Katharina Picha et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01844">2612.01844</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-27</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37252.html">Interface-Conditioned Message Passing for Polymer Property Prediction</a></div><div class="paper-tags"><a href="property-prediction-360d.html">property-prediction</a></div></td>
 <td>Varun Ajith et al.</td>
@@ -2132,11 +2138,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06752.html">Multi-Scale Protein Structure Modelling with Geometric Graph U-Nets</a></div><div class="paper-tags"><a href="protein-function-360d.html">protein-function</a></div></td>
 <td>Chang Liu et al.</td>
 <td><a href="http://arxiv.org/abs/2512.06752">2512.06752</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06520.html">Hierarchical geometric deep learning enables scalable analysis of molecular dynamics</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Zihan Pengmei et al.</td>
-<td><a href="http://arxiv.org/abs/2512.06520">2512.06520</a></td>
 </tr>
 </tbody></table>

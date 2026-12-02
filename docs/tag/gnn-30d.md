@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01844.html">A Hybrid Equivariant-Scalar Message Passing Framework for Geometric Molecular Graphs</a></div></td>
+<td>Anna Katharina Picha et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01844">2612.01844</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-27</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37252.html">Interface-Conditioned Message Passing for Polymer Property Prediction</a></div><div class="paper-tags"><a href="property-prediction-30d.html">property-prediction</a></div></td>
 <td>Varun Ajith et al.</td>
@@ -164,11 +170,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.05100.html">Exploring the World of Lipids with Machine-Learned Coarse-Grained Models</a></div><div class="paper-tags"><a href="2d-materials-30d.html">2d-materials</a></div></td>
 <td>Aldo S. Pasos-Trejo et al.</td>
 <td><a href="http://arxiv.org/abs/2611.05100">2611.05100</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.02277.html">Atom-Wise Allocation of Message-Passing Scale for Molecular Property Prediction</a></div><div class="paper-tags"><a href="free-energy-30d.html">free-energy</a></div></td>
-<td>Regina Qianru Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2611.02277">2611.02277</a></td>
 </tr>
 </tbody></table>

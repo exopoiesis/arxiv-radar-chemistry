@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>dft — 7d</h1>
-  <span class="paper-count">24 papers</span>
+  <span class="paper-count">13 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="dft-30d.html">30d</a> <a href="dft-90d.html">90d</a> <a href="dft-360d.html">360d</a> <a href="dft-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -92,71 +92,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.34732.html">A general-purpose electron density model for molecular chemistry</a></div><div class="paper-tags"><a href="electronic-structure-7d.html">electronic-structure</a> · <a href="magnetic-properties-7d.html">magnetic-properties</a></div></td>
 <td>Paolo Pegolo et al.</td>
 <td><a href="http://arxiv.org/abs/2611.34732">2611.34732</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.32265.html">First-principles phase diagram of monolayer CrS$_2$ polymorphs under biaxial strain and its sensitivity to the Hubbard U parameter</a></div><div class="paper-tags"><a href="2d-materials-7d.html">2d-materials</a></div></td>
-<td>Rashmi Ranjan Routaray et al.</td>
-<td><a href="http://arxiv.org/abs/2611.32265">2611.32265</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.32370.html">AI-assisted formal proofs for static and time-dependent density functional theory on lattices</a></div><div class="paper-tags"><a href="excited-states-7d.html">excited-states</a> · <a href="magnetic-properties-7d.html">magnetic-properties</a></div></td>
-<td>Miguel A. L. Marques et al.</td>
-<td><a href="http://arxiv.org/abs/2611.32370">2611.32370</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.32599.html">Total kinetic energy of fission fragments within time-dependent density functional theory: role of particle-number projection and collective deformations</a></div><div class="paper-tags"><a href="excited-states-7d.html">excited-states</a></div></td>
-<td>B. Li et al.</td>
-<td><a href="http://arxiv.org/abs/2611.32599">2611.32599</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.32611.html">Modulations of the photoswitching performances of azobenzene-based molecular devices by the π-conjugated spacers</a></div></td>
-<td>Laurette-Apolline Jerro et al.</td>
-<td><a href="http://arxiv.org/abs/2611.32611">2611.32611</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.32701.html">A macroscopic-atom spectral theory of grain-boundary segregation in multicomponent alloys</a></div></td>
-<td>Dennis Boakye et al.</td>
-<td><a href="http://arxiv.org/abs/2611.32701">2611.32701</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.32723.html">Mixing and Preserving Properties of Non-van der Waals 2D Materials in Sandwich-like Heterostructures</a></div><div class="paper-tags"><a href="2d-materials-7d.html">2d-materials</a> · <a href="ab-initio-7d.html">ab-initio</a> · <a href="band-gap-7d.html">band-gap</a> · <a href="electronic-structure-7d.html">electronic-structure</a> · <a href="vdw-correction-7d.html">vdw-correction</a></div></td>
-<td>Anastasiia Nihei et al.</td>
-<td><a href="http://arxiv.org/abs/2611.32723">2611.32723</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.32761.html">Lattice Thermal Conductivity of MgO and the MgSiO$_3$ Polymorphs Bridgmanite and Post-Perovskite at Lower-Mantle Conditions Using Fine-Tuned MACE Potentials</a></div><div class="paper-tags"><a href="crystal-structure-7d.html">crystal-structure</a> · <a href="thermal-properties-7d.html">thermal-properties</a></div></td>
-<td>Amrendra Kumar Tiwari et al.</td>
-<td><a href="http://arxiv.org/abs/2611.32761">2611.32761</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33060.html">Native vacancy energetics and association in TiN and CrN: chemical potential dependence, clustering, and surface effects</a></div><div class="paper-tags"><a href="thermodynamic-integration-7d.html">thermodynamic-integration</a></div></td>
-<td>Barsha Bhattacharjee et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33060">2611.33060</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33298.html">Spin-Wave Excitations in $\mathrm{La_3Ni_2O_7}$: A Dynamical Mean-Field Theory and Bethe-Salpeter Equation Study</a></div><div class="paper-tags"><a href="2d-materials-7d.html">2d-materials</a></div></td>
-<td>Zhihui Luo et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33298">2611.33298</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33338.html">On the binding and stability of CeO2 molecules on low-index Au surfaces</a></div><div class="paper-tags"><a href="free-energy-7d.html">free-energy</a> · <a href="thermal-properties-7d.html">thermal-properties</a></div></td>
-<td>Ying-Cheng Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33338">2611.33338</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33377.html">Dressed Time-Dependent Density Functional Theory: Opening and Closing a Pandora&#x27;s box</a></div><div class="paper-tags"><a href="excited-states-7d.html">excited-states</a></div></td>
-<td>Jack T. Taylor et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33377">2611.33377</a></td>
 </tr>
 </tbody></table>

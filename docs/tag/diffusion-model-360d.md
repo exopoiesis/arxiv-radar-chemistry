@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02234.html">ENACT: Single-Image Human-Scene Interaction Motion from Language via Foundation-Model Orchestration</a></div><div class="paper-tags"><a href="multimodal-llm-360d.html">multimodal-llm</a></div></td>
+<td>Sreehari Rajan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.02234">2612.02234</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-27</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37798.html">Let It Glow: Controllable Emissification of Non-Emissive Textured 3D Assets with Video Diffusion Priors</a></div><div class="paper-tags"><a href="multimodal-llm-360d.html">multimodal-llm</a></div></td>
 <td>Zhiyuan Zhang et al.</td>
@@ -2480,11 +2486,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07289.html">Equivariant Diffusion for Crystal Structure Prediction</a></div><div class="paper-tags"><a href="crystal-structure-360d.html">crystal-structure</a> · <a href="generative-model-360d.html">generative-model</a> · <a href="structure-prediction-360d.html">structure-prediction</a></div></td>
 <td>Peijia Lin et al.</td>
 <td><a href="http://arxiv.org/abs/2512.07289">2512.07289</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.23008.html">ARSS: Taming Decoder-only Autoregressive Visual Generation for View Synthesis From Single View</a></div></td>
-<td>Wenbin Teng et al.</td>
-<td><a href="http://arxiv.org/abs/2509.23008">2509.23008</a></td>
 </tr>
 </tbody></table>

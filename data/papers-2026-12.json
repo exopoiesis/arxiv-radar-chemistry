@@ -1,0 +1,223 @@
+{
+ "2612.00661": {
+  "abstract": "IFU observations deliver a 3D datacube. We present POS3D: a novel approach fitting the full 3D datacube simultaneously with a population-orbit superposition method. The model produces similar quality fits to the spectra as the traditional pPXF method, but leverages the tightly linked stellar population and kinematic spatial distributions. We apply the technique to eleven early-type galaxies in the Fornax cluster observed with MUSE as part of the Fornax3D project, and demonstrate its power in uncovering chemo-dynamical structures and assembly signatures. We decompose each galaxy into a cold disk, a dynamically hot and spatially compact bulge, a hot inner stellar halo more extended than the bulge, and a warm component. Across these eleven Fornax early-type galaxies, we find evidence for two distinct formation pathways. In the eight massive systems, the structures follow a clear buildup sequence: bulge stars are predominantly old and metal-rich, suggesting rapid early star formation and metal enrichment consistent with short gas depletion times; disks are comparatively younger and the most metal-rich, in line with continued in-situ mass growth; whereas the hot inner stellar halos are significantly more metal-poor and more alpha-enhanced, pointing to a merger-driven origin either accreted from satellite galaxies or from dynamical heating of the earliest in-situ populations. By contrast, the three lower-mass galaxies show more prolonged star formation in both bulges and disks with similar chemical enrichment, lack evidence for prompt bulge formation.",
+  "authors": [
+   "Ling Zhu",
+   "Hanyuan Zhang",
+   "Jesús Falcón-Barroso",
+   "Yuchen Ding",
+   "Ryan Leaman",
+   "Tao Qiu",
+   "Glenn van de Ven"
+  ],
+  "categories": [
+   "astro-ph.GA"
+  ],
+  "comment": "Submitted to A&A, 18 pages",
+  "first_author": "Ling Zhu",
+  "pdf_url": "http://arxiv.org/pdf/2612.00661",
+  "primary_category": "astro-ph.GA",
+  "published": "2026-12-01",
+  "tags": [],
+  "title": "Direct fitting of IFU datacubes by orbit-superposition models: application to early-type galaxies",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.00791": {
+  "abstract": "Biological design problems naturally have continuous (e.g. molecular structures), discrete (e.g. DNA residue types) and often both modalities (e.g. protein structure-sequence co-design). Diffusion and CTMC-based methods have been developed for multimodal generation, and, for cross-modal tasks, the two are typically combined. However, it remains challenging to adapt these methods at inference-time to fulfill design constraints. Recent developments of one-shot samplers such as Meta Flow Maps (MFM) have demonstrated high controllability for image generation, showcasing the power of inference-time steering with accurately estimated reward gradients. Here, we adapt Meta Flow Maps to biological domains, and develop an MFM framework both in discrete (dMFM) and multimodal settings (multiMFM). We demonstrate dMFM by designing DNA sequences with a target mechanical property. MultiMFM trained on the molecular datasets QM9 and GEOM-Drugs are applied to design molecules of a given physical property. Once distilled, a single sampler can steer its base generator toward new design objectives without retraining. On QM9, the same multiMFM sampler achieves lower mean absolute error than the published TFG-Flow reference on all six properties, counting all generated molecules. On a four-motif design task with 400-base-pair DNA sequences, dMFM meets the same accuracy, diversity, and uniqueness thresholds as Feynman-Kac steering in about one-third of the sampling time.",
+  "authors": [
+   "Ulrik Unneberg",
+   "Shiyi Wang",
+   "Dinko Franceschi",
+   "Ziyu Xiong",
+   "Boris Kozinsky",
+   "Ellen D. Zhong",
+   "Michael S. Albergo"
+  ],
+  "categories": [
+   "q-bio.QM",
+   "cs.LG"
+  ],
+  "comment": "52 pages (14 main text), 12 figures, 34 tables. Project page: https://tullebulle.github.io/projects/multimfm",
+  "first_author": "Ulrik Unneberg",
+  "pdf_url": "http://arxiv.org/pdf/2612.00791",
+  "primary_category": "q-bio.QM",
+  "published": "2026-12-01",
+  "tags": [
+   "protein-structure"
+  ],
+  "title": "Inference-time Steering in Biological Design with Multimodal Meta Flow Maps",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.00952": {
+  "abstract": "Adaptive learning and curricular coordination are strategies for student success that work by opposite means. Adaptive learning increases variation among learners, whereas coordination holds a common core across sections. Earlier adaptive systems contained the conflict by selecting and sequencing content written in advance. Agents built on large language models compose content at the moment of use, so the content itself varies across learners. This article presents the AI-Enhanced Dynamic Curriculum Integration Framework (AID-CIF), a synthesis of Activity Theory, Technological Pedagogical Content Knowledge, curriculum coherence, and design-based research in which AI agent systems mediate instruction. The framework places two requirements on the mediating layer. Structural coherence is an invariant: the paths that agents assign must remain within the set that the coordinated curriculum admits, and the content that they generate must do so within a stated tolerance. Instructional integrity requires delivered content to respect the curriculum's constraints of fact, logic, norm, and format. The framework states four propositions, each with proposed observations. Both requirements are defined relative to a curriculum specification; thus the manuscript states what a course must specify before a generative agent can serve it: outcomes with an observable verb, content, conditions, and a criterion; tasks that elicit the stated performance; and criteria for interpreting the evidence. A fifth proposition offers a way to test that dependence. A worked example from gateway mathematics illustrates the specification. The article closes with implications for instructional design practice and for research on agent-mediated instruction.",
+  "authors": [
+   "Juan B. Gutiérrez"
+  ],
+  "categories": [
+   "cs.CY",
+   "cs.AI",
+   "math.HO"
+  ],
+  "comment": null,
+  "first_author": "Juan B. Gutiérrez",
+  "pdf_url": "http://arxiv.org/pdf/2612.00952",
+  "primary_category": "cs.CY",
+  "published": "2026-12-01",
+  "tags": [],
+  "title": "AID-CIF: An AI-Enhanced Dynamic Curriculum Integration Framework for Agent-Mediated Education",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01287": {
+  "abstract": "A companion essay (arXiv:2611.10171) told how light interacts with transparent matter in the language of oscillating dipoles and retarded fields. Living tissue is a harder case: it is disordered on every scale from nanometres to millimetres, it contains strongly absorbing molecules, and it reacts to the energy it absorbs -- it warms, changes chemically, breaks. This text follows light into tissue with the same tools. Disorder turns the sideways scattering that cancels in glass into the dominant process, and order on a scale smaller than the wavelength explains why cornea and lens are transparent. The chromophores -- hemoglobin, melanin, water, the proteins and the nucleic acids -- are oscillators with broad bands; their spectra, together with scattering, fix how deep light of each colour penetrates and open the \"optical window\" of the red and near infrared. Laser light adds two controls that sunlight lacks, time and intensity, and with them the classical map of laser-tissue interactions: photochemical, photothermal, photoablative, photomechanical and plasma-mediated -- each reduced to a comparison of a few lengths and times. Ultrashort pulses end before the energy thermalizes, and before the free electrons reach the critical density or the plume can shield the target: this is why they cut with little heat. In a tissue, multiple scattering spreads the light in space and stretches it in time, and the heat left behind diffuses in three dimensions; a short pulse confines it in a buried target, a long one spreads it around. The main medical applications are then reviewed, from dermatology and tattoo removal to refractive surgery, urology, oncology and optical diagnostics. A short section turns the story around: in the light organ of a small squid, light is made by bacteria that switch it on only when they are many, and shaped by tissue that acts as reflector, lens, filter and shutter.",
+  "authors": [
+   "Giancarlo Reali"
+  ],
+  "categories": [
+   "physics.optics",
+   "physics.bio-ph",
+   "physics.med-ph"
+  ],
+  "comment": "37 pages, 16 figures. Companion to arXiv:2611.10171. Ancillary files: three animations and the Python codes that produce the figures",
+  "first_author": "Giancarlo Reali",
+  "pdf_url": "http://arxiv.org/pdf/2612.01287",
+  "primary_category": "physics.optics",
+  "published": "2026-12-01",
+  "tags": [],
+  "title": "Light and living matter: from the optics of tissue to laser surgery",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01462": {
+  "abstract": "Taking a ten-year treatment diary of frozen shoulder written by the third author as the data source, this paper uses a large language model(LLM) to perform information extraction and construct a frozen shoulder knowledge graph. Each extracted record takes a fixed four-field form (thing, disease, effect, record), in which 'thing' denotes drugs, foods, behaviors and other factors acting on the disease, 'disease' is confined to frozen shoulder and triceps brachii soreness, and 'effect' is confined to effective, ineffective and aggravating; each record quotes the corresponding original sentence verbatim so that it can be traced back manually. The 4232-character diary is split at paragraph boundaries into 6 chunks, each of which is sent to the cloud-based Doubao LLM to output a JSON array; the whole extraction takes 43 s and yields 127 records. The records are then written into the Neo4j graph database with MERGE statements, forming a knowledge graph of 103 nodes and 127 relationships. The results show that a colloquial treatment diary can be converted, through information extraction with a general-purpose LLM, into a visualizable and queryable knowledge graph.",
+  "authors": [
+   "Leye Zhang",
+   "Shijiao Tang",
+   "Hongjun Zhang"
+  ],
+  "categories": [
+   "cs.CL",
+   "cs.AI"
+  ],
+  "comment": "9 pages, 5 figures",
+  "first_author": "Leye Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.01462",
+  "primary_category": "cs.CL",
+  "published": "2026-12-01",
+  "tags": [],
+  "title": "From Treatment Diary of Frozen Shoulder to Knowledge Graph: LLM-Based Information Extraction",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01844": {
+  "abstract": "Geometric graph neural networks are widely applied to molecular systems, typically relying on local neighborhoods and a common message passing scheme across all distances. However, the distinct physical nature of short-range many-body effects and long-range behavior suggests using separate, distance-dependent representations. We propose a hybrid message passing framework combining equivariant local updates with scalar longer-range interactions. We evaluate the approach on molecular energy and force prediction tasks, analyzing the trade-off between accuracy and computational cost across cutoff configurations. Our results show that combining equivariant and scalar updates can achieve accuracy comparable to fully equivariant models while substantially reducing computational cost.",
+  "authors": [
+   "Anna Katharina Picha",
+   "Stefan Boresch",
+   "Nils Morten Kriege",
+   "Esther Heid"
+  ],
+  "categories": [
+   "cs.LG",
+   "physics.chem-ph",
+   "physics.comp-ph"
+  ],
+  "comment": "14 pages, 4 figures. Accepted at two workshops at the 40th Conference on Neural Information Processing Systems (NeurIPS 2026): ML4Molecules: Agentic Systems for Molecular Sciences and Representations for the Physical Sciences",
+  "first_author": "Anna Katharina Picha",
+  "pdf_url": "http://arxiv.org/pdf/2612.01844",
+  "primary_category": "cs.LG",
+  "published": "2026-12-01",
+  "tags": [
+   "gnn"
+  ],
+  "title": "A Hybrid Equivariant-Scalar Message Passing Framework for Geometric Molecular Graphs",
+  "topics": [
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01864": {
+  "abstract": "Cell perturbation response prediction asks how gene expression changes after a genetic or chemical intervention. LLM-based methods cast this task as conditional gene-sequence generation, but destructive transcriptomic profiling yields independently sampled control and perturbed populations without observed cell-level counterfactual pairs. Fixing one randomly sampled, condition-matched response for each control turns an arbitrary correspondence into token-level supervision, introducing pairing bias. We introduce PerturbAlign, a multi-reference learning framework for LLM-based gene-sequence training on unpaired perturbation data. Dynamic Matching adaptively updates supervised fine-tuning targets through confidence-gated balanced matching, while a multi-reference reward evaluates each Group Relative Policy Optimization (GRPO) rollout against multiple condition-matched references. Across sci-Plex3 and LINCS L1000, PerturbAlign improves Kendall correlation by 8.7 percentage points and reduces MMD by 0.074 on average across out-of-distribution (OOD) evaluations relative to Random-pairing SFT. Its multi-reference reward also consistently outperforms its single-reference counterpart. By preserving response multiplicity rather than fixing arbitrary cell-level pairs, PerturbAlign aligns LLM supervision with the set-valued structure of perturbation data.",
+  "authors": [
+   "Jie Deng",
+   "Dan Liu",
+   "Libo Zhang"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Jie Deng",
+  "pdf_url": "http://arxiv.org/pdf/2612.01864",
+  "primary_category": "cs.LG",
+  "published": "2026-12-01",
+  "tags": [],
+  "title": "PerturbAlign: Adaptive Multi-Reference Learning for Cell Perturbation Response Prediction with LLMs",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02080": {
+  "abstract": "Multiplication by constants is a fundamental operation in digital hardware design, with applications in many different areas. Costly generic multipliers are commonly replaced by tailored sequences of shift and add/subtract operations, giving rise to the Single Constant, Multiple Constant and Constant Matrix Multiplication (SCM, MCM, CMM) problems, and their pipelined variants (PSCM, PMCM, PCMM) in which operation outputs are registered and leave the same pipeline stage. Exact synthesis approaches based on SAT, ILP or CP are routinely observed to scale exponentially, and the problems have long been treated as intractable. The exact complexity classification of the shift-add straight-line program formulation has remained open, though, and the results usually cited as evidence of NP-hardness concern different computational models or do not transfer by polynomial-time reduction.   Here we close this gap for five problems: we show that CMM, MCM, PMCM, PCMM, and MCM with fixed topology are all NP-complete. NP-hardness of CMM and PCMM hold for targets over binary vectors with only three non-zero entries already, the remaining three hold for targets with three non-zero digits in Canonical Signed Digit representation. We also show that these restrictions are tight, because the fragment over two non-zeros is decidable in polynomial time. Hardness therefore does not stem from complexity of the individual targets but rather from the combinatorial structure of the target set and the interaction between the targets.",
+  "authors": [
+   "Nicolai Fiege",
+   "Théo Cantaloube",
+   "Martin Lange",
+   "Christine Solnon"
+  ],
+  "categories": [
+   "cs.CC"
+  ],
+  "comment": "50 pages, 14 figures, 3 tables. Extended version of \"Optimising Constant Matrix Multiplication Circuits is NP-complete\" (FMCAD 2026, doi:10.34727/2026/isbn.978-3-85448-093-8_21). Lean 4 formalisation: https://gitlab.uni-kassel.de/uk025743/leancmm. In v1, the NP-hardness of MCM (Sect. 9) is proven in Lean only; a human-readable proof will follow in v2",
+  "first_author": "Nicolai Fiege",
+  "pdf_url": "http://arxiv.org/pdf/2612.02080",
+  "primary_category": "cs.CC",
+  "published": "2026-12-01",
+  "tags": [],
+  "title": "Reopening Pandora's Box: Complexity Results of Shift-Addition/Subtraction Sequences",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02234": {
+  "abstract": "Given a single image of a room and a text prompt, producing a 3D motion sequence of a virtual person performing the described action is out of reach for existing methods. Scene-conditioned methods need hours of paired (scene, motion, language) capture. Zero-shot methods need a pre-scanned 3D scene. Image-based methods produce only static poses. We propose a training-free pipeline that synthesizes scene-aware human-scene interaction (HSI) motion from a single RGB image and a free-form text prompt, with no HSI-specific training and no pre-scanned 3D scene. The key observation is that every needed capability already exists as a frozen foundation model: the bottleneck is composition, not capability. Our method, ENACT, uses a vision-language model (VLM) for high-level reasoning. The VLM parses the input image and prompt into one structured keyframe per sentence, listing the action verb, the body part, the target object, a six-bin contact yaw, an image-edit prompt, and a foot-grounding flag. The keyframe then drives seven frozen specialists: a monocular 3D model for the scene point cloud, an open-vocabulary segmenter for object localization, a single-view mesh reconstructor for object geometry, an instruction-following image editor for a synthetic interaction image, an image-conditioned human-mesh recoverer for pose initialization, a 2D-grounded 3D contact predictor for object affordance, and a constraint-conditioned motion diffusion model for motion synthesis. Per-keyframe contact poses are optimized under a whole-body diffusion prior, and the motion diffusion model connects successive keyframes into one continuous motion. ENACT achieves the lowest mean and maximum scene penetration and foot sliding among all baselines on a standard HSI benchmark, despite using the least input. It also generalizes to synthetic dataset and in-the-wild phone images, including chained multi-step interactions.",
+  "authors": [
+   "Sreehari Rajan",
+   "Kunal Bhosikar",
+   "Charu Sharma",
+   "Nikos Athanasiou"
+  ],
+  "categories": [
+   "cs.CV",
+   "cs.RO"
+  ],
+  "comment": "Conference on Neural Information Processing Systems (NeurIPS) 2026. Project page: https://sreeharirajan.github.io/projects/ENACT/",
+  "first_author": "Sreehari Rajan",
+  "pdf_url": "http://arxiv.org/pdf/2612.02234",
+  "primary_category": "cs.CV",
+  "published": "2026-12-01",
+  "tags": [
+   "diffusion-model",
+   "multimodal-llm"
+  ],
+  "title": "ENACT: Single-Image Human-Scene Interaction Motion from Language via Foundation-Model Orchestration",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-01"
+ }
+}

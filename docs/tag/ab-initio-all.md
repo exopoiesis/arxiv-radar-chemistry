@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>ab-initio — all</h1>
-  <span class="paper-count">2924 papers</span>
+  <span class="paper-count">2938 papers</span>
   <nav class="window-nav"><a href="ab-initio-7d.html">7d</a> <a href="ab-initio-30d.html">30d</a> <a href="ab-initio-90d.html">90d</a> <a href="ab-initio-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,90 @@ current_window: all
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02947.html">Chiral Interference Controls Spin Transport in Te-Encapsulated Carbon Nanotubes</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="dft-all.html">dft</a> · <a href="magnetic-properties-all.html">magnetic-properties</a></div></td>
+<td>Brandon Momanyi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.02947">2612.02947</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03238.html">Large-scale calculations of non-adiabatic couplings from time-dependent density functional theory and the Bethe-Salpeter equation</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="excited-states-all.html">excited-states</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
+<td>Stefano Paolo Villani et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03238">2612.03238</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03400.html">TOD-MACE: A Physics-Aware Component-Resolved Equivariant Neural Network for Non-Covalent Interactions</a></div></td>
+<td>Qiang Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03400">2612.03400</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03405.html">First-Principles Strong-Field Large-Amplitude Real-Time Electron Dynamics</a></div></td>
+<td>Shuo-Yi Hu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03405">2612.03405</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03485.html">LiPNOF: A Predicted Mixed-Anion Deep-Ultraviolet Nonlinear Optical Material</a></div><div class="paper-tags"><a href="band-gap-all.html">band-gap</a> · <a href="crystal-structure-all.html">crystal-structure</a> · <a href="structure-prediction-all.html">structure-prediction</a></div></td>
+<td>Polina Yu. Cherezova et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03485">2612.03485</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03502.html">\textit{Ab Initio} Systematics of Nuclear Radiative Corrections to Superallowed Beta Decays: Implications for $V_{ud}$</a></div></td>
+<td>A. N. Wu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03502">2612.03502</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03865.html">Electronic crossovers in configuration coordinate diagrams for nonradiative capture: four point defects in sp-bonded semiconductors</a></div><div class="paper-tags"><a href="free-energy-all.html">free-energy</a></div></td>
+<td>Thi Ngoc Huyen Vu</td>
+<td><a href="http://arxiv.org/abs/2612.03865">2612.03865</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01458.html">Off-Axis Circular Dichroism and Second-Harmonic Circular Dichroism in Molecular Solutions</a></div><div class="paper-tags"><a href="quantum-chemistry-all.html">quantum-chemistry</a></div></td>
+<td>Mariia Poleva et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01458">2612.01458</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01477.html">Origin of magnetoelectricity in a multiferroic oxide with spin liquid-like correlations</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
+<td>David W. Tam et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01477">2612.01477</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01867.html">Probing the $j$-Dependence of Angular Distributions and $N=20$ Shell Rigidity via the $^{36}$S($p,d$)$^{35}$S Reaction</a></div></td>
+<td>S. Jongile et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01867">2612.01867</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02177.html">Interfacial water solvates electrons in narrow-band 2D materials</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a> · <a href="thermal-properties-all.html">thermal-properties</a></div></td>
+<td>Hao Lu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.02177">2612.02177</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02278.html">Hydrodynamic diffusive correlations in the integrable Non-Linear Schrödinger equation</a></div></td>
+<td>Maciej Łebek et al.</td>
+<td><a href="http://arxiv.org/abs/2612.02278">2612.02278</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02598.html">Quantum Paraelectricity in SrTiO3 from the Electron-Phonon Functional Renormalization Group</a></div><div class="paper-tags"><a href="band-gap-all.html">band-gap</a></div></td>
+<td>Lennart Klebl</td>
+<td><a href="http://arxiv.org/abs/2612.02598">2612.02598</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02709.html">All-electron GW and BSE methods with numeric atom-centered orbitals: A review</a></div><div class="paper-tags"><a href="excited-states-all.html">excited-states</a></div></td>
+<td>Ruiyi Zhou et al.</td>
+<td><a href="http://arxiv.org/abs/2612.02709">2612.02709</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-25</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33824.html">Revisiting Monocular In-Hand Object Scanning: Dataset, Pose Estimation, and Surface Reconstruction</a></div></td>

@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>generative-model — 30d</h1>
-  <span class="paper-count">36 papers</span>
+  <span class="paper-count">37 papers</span>
   <nav class="window-nav"><a href="generative-model-7d.html">7d</a> <strong>30d</strong> <a href="generative-model-90d.html">90d</a> <a href="generative-model-360d.html">360d</a> <a href="generative-model-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.00609.html">Trivialized Generative Models on Lie Groups</a></div></td>
+<td>Neil He et al.</td>
+<td><a href="http://arxiv.org/abs/2612.00609">2612.00609</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01015.html">Inference-time noise as a control axis for frozen diffusion models</a></div><div class="paper-tags"><a href="diffusion-model-30d.html">diffusion-model</a></div></td>
+<td>Hamidreza Behjoo et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01015">2612.01015</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-27</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37801.html">Generating Graphs for a Reason: Explanation-Conditioned Adapters for Discrete Flow Matching</a></div><div class="paper-tags"><a href="gnn-30d.html">gnn</a></div></td>
@@ -224,11 +236,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.05207.html">Multi-Objective Generative Optimization via Expected Hypervolume Fine-Tuning</a></div><div class="paper-tags"><a href="protein-ligand-30d.html">protein-ligand</a></div></td>
 <td>Juan Guevara et al.</td>
 <td><a href="http://arxiv.org/abs/2611.05207">2611.05207</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.02906.html">Site-orbit masked twin-branch Transformer for symmetry-constrained crystal generation</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="crystal-structure-30d.html">crystal-structure</a> · <a href="materials-discovery-30d.html">materials-discovery</a> · <a href="structure-prediction-30d.html">structure-prediction</a></div></td>
-<td>Junchi Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2611.02906">2611.02906</a></td>
 </tr>
 </tbody></table>

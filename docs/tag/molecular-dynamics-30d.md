@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 30d</h1>
-  <span class="paper-count">121 papers</span>
+  <span class="paper-count">129 papers</span>
   <nav class="window-nav"><a href="molecular-dynamics-7d.html">7d</a> <strong>30d</strong> <a href="molecular-dynamics-90d.html">90d</a> <a href="molecular-dynamics-360d.html">360d</a> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,90 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03238.html">Large-scale calculations of non-adiabatic couplings from time-dependent density functional theory and the Bethe-Salpeter equation</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="dft-30d.html">dft</a> · <a href="excited-states-30d.html">excited-states</a></div></td>
+<td>Stefano Paolo Villani et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03238">2612.03238</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03303.html">Chromium reshapes deformation and damage in tungsten carbide-cobalt composites</a></div></td>
+<td>Zheng Zhong et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03303">2612.03303</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03837.html">MTP-GPU: Accelerating moment tensor potential evaluation and training on graphics processors</a></div></td>
+<td>Pavel Maslov et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03837">2612.03837</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04058.html">A Hidden-Order Perspective on Polyamorphism in CuZr Metallic Glasses</a></div></td>
+<td>Xiaodong Yang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04058">2612.04058</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04144.html">Surface free energy of CsPbBr3 perovskites from molecular simulations</a></div><div class="paper-tags"><a href="free-energy-30d.html">free-energy</a></div></td>
+<td>T. Demchuk et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04144">2612.04144</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04288.html">PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale</a></div><div class="paper-tags"><a href="dft-30d.html">dft</a> · <a href="protein-structure-30d.html">protein-structure</a></div></td>
+<td>Sebastian Dick et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04288">2612.04288</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.00813.html">Molecular Origins of the Intermolecular Vibrational Sum-Frequency Generation Spectrum at the Air-Water Interface Revealed by Instantaneous Normal Mode Analysis</a></div></td>
+<td>Masaki Kondo et al.</td>
+<td><a href="http://arxiv.org/abs/2612.00813">2612.00813</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.00998.html">MRes-PIFM: Physics-Informed Flow Matching for Multi-Resolution Molecular Backmapping</a></div></td>
+<td>Yuling Yang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.00998">2612.00998</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01232.html">Surface Roughness Effects on Gas-Surface Scattering in VLEO</a></div></td>
+<td>Woonghwi Park et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01232">2612.01232</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01280.html">Accelerating Dynamical Systems Simulation via Modified-Equation-Aware Learning</a></div><div class="paper-tags"><a href="dft-30d.html">dft</a></div></td>
+<td>Haotian Jiang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01280">2612.01280</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01911.html">Influence of Organic-Chain Engineering on Phase Transition Thermodynamics and Phonon Dynamics in Mixed-Ligand 2D Perovskites</a></div><div class="paper-tags"><a href="phase-transition-30d.html">phase-transition</a></div></td>
+<td>Ariel Nonato et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01911">2612.01911</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02037.html">Impact of reverse coarse-graining on 1H-NMR relaxation rates: Insights from a united-atom model of propane</a></div></td>
+<td>Simon Gravelle et al.</td>
+<td><a href="http://arxiv.org/abs/2612.02037">2612.02037</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02177.html">Interfacial water solvates electrons in narrow-band 2D materials</a></div><div class="paper-tags"><a href="2d-materials-30d.html">2d-materials</a> · <a href="ab-initio-30d.html">ab-initio</a> · <a href="thermal-properties-30d.html">thermal-properties</a></div></td>
+<td>Hao Lu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.02177">2612.02177</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02244.html">Sampling the melting point with nested sampling: insights into the transition and finite-size effects</a></div></td>
+<td>Vincent G. Fletcher et al.</td>
+<td><a href="http://arxiv.org/abs/2612.02244">2612.02244</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-25</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33770.html">Solvent-Mediated Disintegration of a Vitrimer Network</a></div><div class="paper-tags"><a href="monte-carlo-30d.html">monte-carlo</a></div></td>
@@ -704,41 +788,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.05752.html">Shock-driven Jetting at HMX Crystal Surface Asperities</a></div></td>
 <td>Ethan Holbrook et al.</td>
 <td><a href="http://arxiv.org/abs/2611.05752">2611.05752</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.02606.html">Nonadiabatic molecular dynamics simulation with external field</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="crystal-structure-30d.html">crystal-structure</a></div></td>
-<td>Chengji Li et al.</td>
-<td><a href="http://arxiv.org/abs/2611.02606">2611.02606</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.02617.html">Collective dipole effects amplify field-driven ion transport in amorphous Li$_3$PO$_4$</a></div><div class="paper-tags"><a href="battery-materials-30d.html">battery-materials</a></div></td>
-<td>Haruka Doyu et al.</td>
-<td><a href="http://arxiv.org/abs/2611.02617">2611.02617</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.03276.html">FACTO: fast atom-centered tensor operator for accurate and efficient foundational machine-learned interatomic potentials</a></div><div class="paper-tags"><a href="mlip-30d.html">mlip</a></div></td>
-<td>Siyuan Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2611.03276">2611.03276</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.03310.html">Membrane particle wrapping across methods and shapes</a></div></td>
-<td>Pietro Sillano et al.</td>
-<td><a href="http://arxiv.org/abs/2611.03310">2611.03310</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.03499.html">Shadow Molecular Dynamics for General Nonlinear Flexible-Charge Models</a></div><div class="paper-tags"><a href="mlip-30d.html">mlip</a></div></td>
-<td>Jos Thomas et al.</td>
-<td><a href="http://arxiv.org/abs/2611.03499">2611.03499</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.04008.html">Triboelectric nanogenerators across length scales: linking materials, multiscale modelling and applications</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="materials-science-30d.html">materials-science</a></div></td>
-<td>MD Tanzib Ehsan Sanglap et al.</td>
-<td><a href="http://arxiv.org/abs/2611.04008">2611.04008</a></td>
 </tr>
 </tbody></table>

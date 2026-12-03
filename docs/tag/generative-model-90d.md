@@ -16,6 +16,18 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.00609.html">Trivialized Generative Models on Lie Groups</a></div></td>
+<td>Neil He et al.</td>
+<td><a href="http://arxiv.org/abs/2612.00609">2612.00609</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01015.html">Inference-time noise as a control axis for frozen diffusion models</a></div><div class="paper-tags"><a href="diffusion-model-90d.html">diffusion-model</a></div></td>
+<td>Hamidreza Behjoo et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01015">2612.01015</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-27</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37801.html">Generating Graphs for a Reason: Explanation-Conditioned Adapters for Discrete Flow Matching</a></div><div class="paper-tags"><a href="gnn-90d.html">gnn</a></div></td>
 <td>Jonas Teufel et al.</td>
@@ -746,17 +758,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.05328.html">Embedded Graph Flows for Categorical Graph Generation</a></div></td>
 <td>Ethan Ma et al.</td>
 <td><a href="http://arxiv.org/abs/2609.05328">2609.05328</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.03377.html">SimpleDesign: A Joint Model for Protein Sequence and Structure Codesign</a></div><div class="paper-tags"><a href="drug-discovery-90d.html">drug-discovery</a> · <a href="protein-structure-90d.html">protein-structure</a></div></td>
-<td>Jiarui Lu et al.</td>
-<td><a href="http://arxiv.org/abs/2609.03377">2609.03377</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.04465.html">The physical foundation beneath protein generative modeling</a></div><div class="paper-tags"><a href="drug-discovery-90d.html">drug-discovery</a> · <a href="protein-structure-90d.html">protein-structure</a></div></td>
-<td>Tianyu Lu et al.</td>
-<td><a href="http://arxiv.org/abs/2609.04465">2609.04465</a></td>
 </tr>
 </tbody></table>

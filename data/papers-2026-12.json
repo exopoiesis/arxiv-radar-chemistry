@@ -1,4 +1,32 @@
 {
+ "2612.00609": {
+  "abstract": "Many problems in diverse fields involve data that naturally live on Lie groups. However, existing Riemannian and Lie group generative models still face several limitations. Riemannian flow and consistency models often require position-dependent vector fields, and expensive geometric terms such as covariant derivatives or Euler-Arnold simulation on Lie groups without a bi-invariant metric. Existing Lie group flow models are usually tied to collinear exponential paths, while momentum-based Lie group diffusion relies on compactness assumptions and does not naturally extend to non-compact groups. To address these limitations, we propose Trivialized Generative Models (TGM), a family of generative models that learns endpoint-constrained paths in the fixed Lie algebra and lifts them to the Lie group. In particular, we propose Trivialized Flow Matching (TFM), Trivialized Consistency Models (TCM), and momentum-based extensions with endpoint correction, enabling flexible path design, simpler few-step objectives, and generation on non-compact Lie groups. We evaluate TGM on compact SO(3) benchmarks, non-compact $\\mathrm{Sp}(4,\\mathbb{R})$ datasets motivated by continuous quantum systems and paraxial optics, and real-world protein backbone and robot grasp generation. Across these settings, TGM improves sample quality over existing Riemannian and Lie group baselines, and is more efficient on Lie groups without a bi-invariant metric.",
+  "authors": [
+   "Neil He",
+   "Meenal Jhajharia",
+   "Qianxi Wu",
+   "Chaoran Cheng",
+   "Arindam Banerjee",
+   "Ge Liu"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "comment": "NeurIPS 2026, 42 pages",
+  "first_author": "Neil He",
+  "pdf_url": "http://arxiv.org/pdf/2612.00609",
+  "primary_category": "cs.LG",
+  "published": "2026-12-01",
+  "tags": [
+   "generative-model"
+  ],
+  "title": "Trivialized Generative Models on Lie Groups",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-01"
+ },
  "2612.00661": {
   "abstract": "IFU observations deliver a 3D datacube. We present POS3D: a novel approach fitting the full 3D datacube simultaneously with a population-orbit superposition method. The model produces similar quality fits to the spectra as the traditional pPXF method, but leverages the tightly linked stellar population and kinematic spatial distributions. We apply the technique to eleven early-type galaxies in the Fornax cluster observed with MUSE as part of the Fornax3D project, and demonstrate its power in uncovering chemo-dynamical structures and assembly signatures. We decompose each galaxy into a cold disk, a dynamically hot and spatially compact bulge, a hot inner stellar halo more extended than the bulge, and a warm component. Across these eleven Fornax early-type galaxies, we find evidence for two distinct formation pathways. In the eight massive systems, the structures follow a clear buildup sequence: bulge stars are predominantly old and metal-rich, suggesting rapid early star formation and metal enrichment consistent with short gas depletion times; disks are comparatively younger and the most metal-rich, in line with continued in-situ mass growth; whereas the hot inner stellar halos are significantly more metal-poor and more alpha-enhanced, pointing to a merger-driven origin either accreted from satellite galaxies or from dynamical heating of the earliest in-situ populations. By contrast, the three lower-mass galaxies show more prolonged star formation in both bulges and disks with similar chemical enrichment, lack evidence for prompt bulge formation.",
   "authors": [
@@ -22,6 +50,36 @@
   "title": "Direct fitting of IFU datacubes by orbit-superposition models: application to early-type galaxies",
   "topics": [
    "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.00782": {
+  "abstract": "Equivariant flow-matching models co-evolving nuclear coordinates with discrete atom types, formal charges, and bond graphs have become a leading paradigm for 3D molecular generation. Yet existing architectures remain restricted to narrow main-group vocabularies, omit transition-metal coordinate bonding, rely on heavy graph libraries, and train task-specific models from scratch at high cost. Here we introduce MolGPF, a standalone pure-PyTorch $SE(3)$-equivariant continuous-discrete flow model spanning all 118 periodic-table elements, 11 formal-charge states, and 6 explicit bond classes including dative bonds. Pre-trained on a unified five-source corpus of 4.86M conformers across organic and transition-metal domains, MolGPF combines a periodic-table bilinear readout, size-adaptive chirality-preserving Kabsch coupling, geometry-guarded mixed-precision self-conditioning, and an overshoot-free Heun and annealed CTMC solver. Scaling capacity from 4.23M to 40.19M parameters yields monotonic validation gains across every modality and domain, steepest on transition-metal complexes, while retaining high validity under unconstrained 118-element sampling in 25 steps. On zero-leakage conditional benchmarks, LoRA adaptation prevents from-scratch collapse on organometallic complexes, cutting frontier-gap error by 57.6% and lifting single-fragment connectivity $39.3\\times$. On QM9, equivariant AdaLN-Zero conditioning with decoupled self-conditioning guidance beats single-draw diffusion baselines on all six quantum properties, unlocks multi-property steering, and surpasses six-model PropMolFlow by 44.7% to 61.2% under zero-leakage self-verification at $12\\times$ to $24\\times$ lower compute. Finally, a factorized, quantized Rust and WebGPU runtime enables native client-side execution without Python.",
+  "authors": [
+   "Shangqian Chen",
+   "Guojiang Zhao",
+   "Jiawen Wang",
+   "Jiankun Wang",
+   "Hongshuai Wang",
+   "Zhifeng Gao",
+   "Linfeng Zhang"
+  ],
+  "categories": [
+   "cs.AI",
+   "physics.chem-ph",
+   "q-bio.BM"
+  ],
+  "comment": "14 pages, 5 figures, 7 tables",
+  "first_author": "Shangqian Chen",
+  "pdf_url": "http://arxiv.org/pdf/2612.00782",
+  "primary_category": "cs.AI",
+  "published": "2026-12-01",
+  "tags": [
+   "molecular-generation"
+  ],
+  "title": "MolGPF: A Periodic-Table-Wide Generative Pre-trained Flow Model for 3D Molecules",
+  "topics": [
+   "Generative Design & Molecule Optimization"
   ],
   "updated": "2026-12-01"
  },
@@ -54,6 +112,31 @@
   ],
   "updated": "2026-12-01"
  },
+ "2612.00813": {
+  "abstract": "The low-frequency vibrational sum-frequency generation (SFG) spectrum of the air-water interface reflects the intermolecular vibrational motions of interfacial water, yet the molecular origins of its spectral features remain poorly understood. Here, we investigate these origins using instantaneous normal mode analysis combined with molecular dynamics simulations. The calculated SFG spectrum shows the negative librational band ($\\sim$400-950 cm$^{-1}$), including the prominent peak at 825 cm$^{-1}$ and the shoulder at 435 cm$^{-1}$, as well as the positive peak at $\\sim$95 cm$^{-1}$. Spectral decomposition reveals that the 825 cm$^{-1}$ peak is dominated by intermolecular rotational correlations, whereas the 435 cm$^{-1}$ shoulder arises mainly from rotational self-correlations. The 95 cm$^{-1}$ peak arises from a delicate balance among contributions involving translational and rotational motions and their correlations. The 825 cm$^{-1}$ peak appears at a higher frequency than the corresponding bulk-water infrared peak at 660 cm$^{-1}$. This high-frequency shift reflects long-range intermolecular correlations extending to at least 13 angstroms rather than local stiffening of molecular motions. Furthermore, we identify the molecular environments contributing to these spectral features. The orientation-resolved analysis reveals the orientation dependence of the spectral sign at the per-molecule level, while population weighting can still influence the net spectral sign particularly at 95 cm$^{-1}$, where it is sensitive to the H-up/H-down population balance. Our results provide molecular-level insights into the intermolecular vibrational SFG spectrum, which will aid the interpretation of future experimental spectra and advance our understanding of intermolecular vibrational dynamics at the air-water interface.",
+  "authors": [
+   "Masaki Kondo",
+   "Taichi Inagaki",
+   "Miho Hatanaka"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cond-mat.soft"
+  ],
+  "comment": "15 pages, 9 figures, with supplementary information. Accepted for publication in Physical Chemistry Chemical Physics",
+  "first_author": "Masaki Kondo",
+  "pdf_url": "http://arxiv.org/pdf/2612.00813",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-01",
+  "tags": [
+   "molecular-dynamics"
+  ],
+  "title": "Molecular Origins of the Intermolecular Vibrational Sum-Frequency Generation Spectrum at the Air-Water Interface Revealed by Instantaneous Normal Mode Analysis",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-01"
+ },
  "2612.00952": {
   "abstract": "Adaptive learning and curricular coordination are strategies for student success that work by opposite means. Adaptive learning increases variation among learners, whereas coordination holds a common core across sections. Earlier adaptive systems contained the conflict by selecting and sequencing content written in advance. Agents built on large language models compose content at the moment of use, so the content itself varies across learners. This article presents the AI-Enhanced Dynamic Curriculum Integration Framework (AID-CIF), a synthesis of Activity Theory, Technological Pedagogical Content Knowledge, curriculum coherence, and design-based research in which AI agent systems mediate instruction. The framework places two requirements on the mediating layer. Structural coherence is an invariant: the paths that agents assign must remain within the set that the coordinated curriculum admits, and the content that they generate must do so within a stated tolerance. Instructional integrity requires delivered content to respect the curriculum's constraints of fact, logic, norm, and format. The framework states four propositions, each with proposed observations. Both requirements are defined relative to a curriculum specification; thus the manuscript states what a course must specify before a generative agent can serve it: outcomes with an observable verb, content, conditions, and a criterion; tasks that elicit the stated performance; and criteria for interpreting the evidence. A fifth proposition offers a way to test that dependence. A worked example from gateway mathematics illustrates the specification. The article closes with implications for instructional design practice and for research on agent-mediated instruction.",
   "authors": [
@@ -73,6 +156,106 @@
   "title": "AID-CIF: An AI-Enhanced Dynamic Curriculum Integration Framework for Agent-Mediated Education",
   "topics": [
    "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.00998": {
+  "abstract": "Molecular dynamics (MD) simulations often employ coarse-grained (CG) models to access larger spatial and temporal scales. However, recovering all-atom (AA) structures from CG representations, commonly referred to as backmapping, remains critical for accurate energetic, thermodynamic, and kinetic analyses. Existing generative backmapping methods struggle to simultaneously satisfy CG constraints, generalize across CG resolutions, and preserve physical realism. We introduce MRes-PIFM, a physics-informed, SE(3)-equivariant flow-matching framework for molecular backmapping that generates AA structures directly on the CG constraint manifold induced by a null-space decomposition of the CG mapping operator. By decoupling resolution-specific CG mappings from a shared full-space velocity field, MRes-PIFM rigorously enforces CG constraints throughout the generative process while naturally enabling transfer across diverse CG resolutions. We further derive manifold-conditioned probability densities and score functions that yield both supervised and unsupervised physics-informed learning objectives for aligning flow dynamics with molecular energetics. Experiments on fast-folding proteins and DNA-protein complexes demonstrate state-of-the-art backmapping performance. MRes-PIFM substantially reduces steric clashes, improves recovery of DNA base-pair geometries, and generates structures with enhanced geometric accuracy and physical plausibility relative to existing methods. Collectively, these results establish MRes-PIFM as a unified, physically grounded, and transferable framework for molecular backmapping across heterogeneous coarse-grained resolutions.",
+  "authors": [
+   "Yuling Yang",
+   "Wei Xie",
+   "Paul C. Whitford"
+  ],
+  "categories": [
+   "q-bio.BM"
+  ],
+  "comment": "18 pages, 3 figures",
+  "first_author": "Yuling Yang",
+  "pdf_url": "http://arxiv.org/pdf/2612.00998",
+  "primary_category": "q-bio.BM",
+  "published": "2026-12-01",
+  "tags": [
+   "molecular-dynamics"
+  ],
+  "title": "MRes-PIFM: Physics-Informed Flow Matching for Multi-Resolution Molecular Backmapping",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01015": {
+  "abstract": "Generative diffusion models synthesize samples by progressively removing noise,   yet the amount of noise injected at each step is fixed by convention rather than   chosen for the task. We show that this noise amplitude is a control variable:   with the trained network frozen, changing it---and compensating the drift so that   an exact model would be unaffected---reshapes the generated ensemble without   retraining. An optimal-control formulation yields a solvable Gaussian model in   which the optimal correction acts late in generation, is directed by the model's   variance error, and vanishes when the model is exact. The resulting two-parameter   controller is a two-line change to standard DDPM samplers. In the protein   structure model Boltz-2, opposite noise settings shift up to 23\\% of generated   structures between the open and closed conformations of two-state proteins, with   the direction reversing on a fold-switching protein; controls matched on which   steps are modified attribute the shifts to noise injection itself. A late-noise   window selected on one peptide transfers to four further fast-folding proteins   and, with a reference-informed per-system gain, reduces divergence from   molecular-dynamics reference ensembles by 10--31\\%. On a latent-diffusion model of   disordered proteins, strong gains compact ensembles, improving small-angle   X-ray-scattering agreement for over-expanded ensembles and degrading it for   already-compact ones, with no median change detected at any gain. Inference-time   noise is thus a tunable, theory-guided control axis of frozen generative models.",
+  "authors": [
+   "Hamidreza Behjoo",
+   "Yang Zhang"
+  ],
+  "categories": [
+   "cs.AI",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Hamidreza Behjoo",
+  "pdf_url": "http://arxiv.org/pdf/2612.01015",
+  "primary_category": "cs.AI",
+  "published": "2026-12-01",
+  "tags": [
+   "diffusion-model",
+   "generative-model"
+  ],
+  "title": "Inference-time noise as a control axis for frozen diffusion models",
+  "topics": [
+   "Generative Design & Molecule Optimization",
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01232": {
+  "abstract": "Aerodynamic drag in very low Earth orbit (VLEO) is governed by momentum transfer between atmospheric particles and spacecraft surfaces. This momentum transfer depends on the incident velocity and the reflected velocity distribution, which is described by gas-surface interaction (GSI) models. Atomic oxygen (AO) scattering from amorphous silica is relevant to VLEO because AO is a major atmospheric species and amorphous silica is used in protective coatings on spacecraft surfaces. The reflected velocity distribution in these collisions is affected by surface roughness, which has been incorporated into GSI models through variations in local surface orientation. However, local surface orientation alone does not specify the arrangement of surface atoms encountered during a collision. This study uses reactive molecular dynamics (MD) simulations of 5 eV AO scattering from amorphous silica to examine how interactions with surface atoms affect the reflected velocity distribution. Trajectory analysis distinguishes between close contact (CC) and glancing contact (GL) according to how closely AO approaches surface atoms. CC trajectories approach a surface O or Si atom closely before reflection, whereas GL trajectories remain farther from both species. The two contact types exhibit different angular distributions and distributions of fractional energy transfer. To represent these differences, the Cercignani-Lampis-Lord (CLL) model is fitted separately to these distributions for CC and GL. The resulting reflected velocity distributions are combined to form a two-component CLL model. Compared with a single CLL model, the two-component CLL model better reproduces the MD angular distributions and distributions of fractional energy transfer across the fitted incidence angles.",
+  "authors": [
+   "Woonghwi Park",
+   "Eunji Jun"
+  ],
+  "categories": [
+   "astro-ph.EP",
+   "physics.flu-dyn"
+  ],
+  "comment": null,
+  "first_author": "Woonghwi Park",
+  "pdf_url": "http://arxiv.org/pdf/2612.01232",
+  "primary_category": "astro-ph.EP",
+  "published": "2026-12-01",
+  "tags": [
+   "molecular-dynamics"
+  ],
+  "title": "Surface Roughness Effects on Gas-Surface Scattering in VLEO",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01280": {
+  "abstract": "Learned dynamical models are usually trained to match the continuous-time vector field, so their simulations inherit the discretization error of the integrator and require small timesteps. We propose Modified-Equation-Aware Learning (MEAL), which moves this cost from inference to training. Using backward error analysis, MEAL trains the vector field so that the modified equation of the chosen integrator, rather than the field itself, matches the target dynamics at a prescribed timestep. The additional derivatives are computed only during training, so a cheap low-order integrator can be used at inference while achieving the accuracy of a higher-order method. For molecular dynamics, where only the potential is learned, we prove that leapfrog integration leaves a momentum-dependent error that no potential can cancel, and show that a processed leapfrog integrator removes it, making fourth-order accuracy attainable with a potential trained on ordinary force labels. On a double-well system, MEAL with a second-order Runge-Kutta method reduces the long-time error by a factor of about 200 and is comparable to classical fourth-order Runge-Kutta at half the number of field evaluations. On rMD17, MEAL with processed leapfrog raises the fitted convergence order from 2.0 to 3.6 and, with output every 10 fs, is up to 6.8x faster than leapfrog at equal accuracy against a teacher potential and 3.3x faster against independent DFT trajectories.",
+  "authors": [
+   "Haotian Jiang",
+   "Yue Guo",
+   "Aiqing Zhu",
+   "Qianxiao Li"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "49 pages, 21 figures, 16 tables. Code: https://fhat.dev/methods/processed-dkd-meal/",
+  "first_author": "Haotian Jiang",
+  "pdf_url": "http://arxiv.org/pdf/2612.01280",
+  "primary_category": "cs.LG",
+  "published": "2026-12-01",
+  "tags": [
+   "dft",
+   "molecular-dynamics"
+  ],
+  "title": "Accelerating Dynamical Systems Simulation via Modified-Equation-Aware Learning",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
   ],
   "updated": "2026-12-01"
  },
@@ -98,6 +281,59 @@
   ],
   "updated": "2026-12-01"
  },
+ "2612.01325": {
+  "abstract": "The $GW$ approximation to the self energy within many-body perturbation theory successfully predicts energy levels and band structures of many molecules and materials. In practice, however, the ingredients of perturbative $GW$ calculations are chosen according to different recipes, producing many flavors whose relative accuracy is poorly assessed, mainly because the individual error sources are difficult to disentangle. Here, we investigate the behavior of different $GW$ approximations for the asymmetric Hubbard dimer as a function of the Hubbard interaction $U$ and the difference in on-site potentials between the two sites $Δv$. We derive analytical expressions for the $GW$ self-energy in terms of model parameters and physical observables. In particular, we find that $GW$ corrections depend quadratically on the site-occupation differences, explaining the large impact of the zero-order mean-field starting points. Neither the exact site occupations nor the exact test-charge-test-charge screened interaction $W$ improve the results. Rather, a fine balance between individual approximations proves necessary for the accuracy of quasiparticle energies. The $GW$ approximation performs better when larger flexibility is given to the self-energy in terms of its ingredients, in particular by allowing spin-symmetry breaking. The best screened potential for the $GW$ self-energy is obtained with the test-charge-test-electron screened interaction built using the exact exchange-correlation kernel of time-dependent density functional theory.",
+  "authors": [
+   "Jean Goossaert",
+   "Vitaly Gorelov",
+   "George Volonakis",
+   "Matteo Gatti"
+  ],
+  "categories": [
+   "cond-mat.str-el"
+  ],
+  "comment": null,
+  "first_author": "Jean Goossaert",
+  "pdf_url": "http://arxiv.org/pdf/2612.01325",
+  "primary_category": "cond-mat.str-el",
+  "published": "2026-12-01",
+  "tags": [
+   "dft",
+   "excited-states"
+  ],
+  "title": "Analytical diagnosis of $GW$ approximations: the asymmetric Hubbard dimer",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01458": {
+  "abstract": "Molecular chirality links structure and function. Chirality means that molecules with identical composition and connectivity can exhibit different behaviour because they have opposite handedness. Sensing the handedness is important for various applications and can be achieved using optical measurements. In the linear regime, circular dichroism (CD) probes molecular chirality in solution by measuring the often small difference in optical response to left- and right-circularly polarized light. In the nonlinear regime, second-harmonic circular dichroism (SHG-CD) probes the difference in SHG signal from molecules when excited with left- and right-circularly polarized light. SHG-CD can offer greater chiral contrast, although the second-harmonic signal from molecular solutions can be weak. The question concerning which of the two measurement techniques is more suitable has remained open so far. Here, we combine ab-initio quantum chemistry calculations with T-matrix and hyper-T-matrix theory to compare CD and SHG-CD in molecular solutions, and examine their dependence on the angle of measurement. For the molecules studied, the absolute values of SHG-CD consistently exceed those of linear CD by two orders of magnitude. Both CD and SHG-CD vary little over the detection angles for most wavelengths. We estimate how many photons would reach the detector per second and find that the rates are high enough to measure both the linear and second-harmonic signals. Accounting for pump depletion by two-photon absorption has little effect on the second-harmonic photon rates. These findings suggest that SHG-CD may offer an advantage over CD in the linear optical regime as an optical probe of chirality in molecular solutions.",
+  "authors": [
+   "Mariia Poleva",
+   "Marjan Krstić",
+   "Carsten Rockstuhl",
+   "Ivan Fernandez-Corbaton"
+  ],
+  "categories": [
+   "physics.optics",
+   "physics.chem-ph"
+  ],
+  "comment": null,
+  "first_author": "Mariia Poleva",
+  "pdf_url": "http://arxiv.org/pdf/2612.01458",
+  "primary_category": "physics.optics",
+  "published": "2026-12-01",
+  "tags": [
+   "ab-initio",
+   "quantum-chemistry"
+  ],
+  "title": "Off-Axis Circular Dichroism and Second-Harmonic Circular Dichroism in Molecular Solutions",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-01"
+ },
  "2612.01462": {
   "abstract": "Taking a ten-year treatment diary of frozen shoulder written by the third author as the data source, this paper uses a large language model(LLM) to perform information extraction and construct a frozen shoulder knowledge graph. Each extracted record takes a fixed four-field form (thing, disease, effect, record), in which 'thing' denotes drugs, foods, behaviors and other factors acting on the disease, 'disease' is confined to frozen shoulder and triceps brachii soreness, and 'effect' is confined to effective, ineffective and aggravating; each record quotes the corresponding original sentence verbatim so that it can be traced back manually. The 4232-character diary is split at paragraph boundaries into 6 chunks, each of which is sent to the cloud-based Doubao LLM to output a JSON array; the whole extraction takes 43 s and yields 127 records. The records are then written into the Neo4j graph database with MERGE statements, forming a knowledge graph of 103 nodes and 127 relationships. The results show that a colloquial treatment diary can be converted, through information extraction with a general-purpose LLM, into a visualizable and queryable knowledge graph.",
   "authors": [
@@ -118,6 +354,67 @@
   "title": "From Treatment Diary of Frozen Shoulder to Knowledge Graph: LLM-Based Information Extraction",
   "topics": [
    "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01477": {
+  "abstract": "Understanding the origin and phenomenology of ferroelectric materials remains of significant interest for technological applications such as computing, nonvolatile memory, low-power electronics, and multifunctional magnetoelectric devices. Ferroelectricity in CoCr$_2$O$_4$ is associated with a ferrimagnetic spin spiral whose large incommensurate wavevector lies outside the stability region predicted by the classical theory of spinels, pointing to a missing ingredient in the conventional description. Here, we determine the magnetic Hamiltonian of CoCr$_2$O$_4$ using density-functional theory calculations with Hubbard $U$ corrections. We compute the magnetic exchange interactions using two complementary first-principles approaches: the magnetic force theorem and total-energy differences. The resulting Heisenberg Hamiltonian is used within linear spin-wave theory to calculate the magnon dispersion, which we compare with inelastic neutron scattering measurements on a single crystal. We find that Hubbard $U$ parameters obtained from linear-response theory yield exchange interactions that are substantially underestimated compared with experiment. Agreement with the measured exchange interactions is achieved by empirically reducing the $U$ parameters, which leads to a dramatic enhancement of both the direct Cr-Cr exchange and the Co-Cr superexchange. The enhanced direct exchange gives rise to a liquid-like manifold of low-energy spin fluctuations extending along the entire antiferromagnetic zone boundary at nearly constant wavevector magnitude $|Q|$, characteristic of a spiral spin liquid. The ground-state spiral order emerges at low temperatures when the rotational degeneracy of this manifold is lifted. We establish a hierarchy of magnetic energy scales underlying the magnetoelectric behavior of CoCr$_2$O$_4$.",
+  "authors": [
+   "David W. Tam",
+   "Ermanno Botti",
+   "Flaviano José dos Santos",
+   "Christof Niedermayer",
+   "David Voneshen",
+   "Alexandra A. Turrini",
+   "Bertrand Roessli",
+   "Ryusuke Misawa",
+   "Tsuyoshi Kimura",
+   "Iurii Timrov",
+   "Michel Kenzelmann"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "David W. Tam",
+  "pdf_url": "http://arxiv.org/pdf/2612.01477",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-01",
+  "tags": [
+   "ab-initio",
+   "dft"
+  ],
+  "title": "Origin of magnetoelectricity in a multiferroic oxide with spin liquid-like correlations",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01831": {
+  "abstract": "Strongly interacting hexagonal boron nitride (h-BN)/metal interfaces are characterized by hybridization between metal d states and N $p_z$ orbitals, often modulated by moire-induced corrugation, rendering the interaction site dependent. To date, this hybridization has been predicted by density functional theory (DFT) and probed experimentally only through spatially averaging techniques, which lack the lateral resolution to resolve differences across distinct moire regions. Here, the site-dependent interaction between monolayer h-BN and Pt(110) is investigated by combining scanning probe microscopy (SPM) and DFT. The h-BN/Pt(110) interface forms a moire superstructure with pronounced corrugation, causing a modulation of the Pt electronic states across the moire, consistent with an adsorbate-induced modification of the surface barrier. An antibonding Pt $d$-N $p_z$ hybrid state is resolved near the Fermi level ($E_\\mathrm{F}$) and is pushed above $E_\\mathrm{F}$ at strongly coupled sites, indicating partial charge transfer and local bond formation. Field-emission resonance spectroscopy reveals a spatially modulated work function for the h-BN-covered Pt(110) surface. These results provide the first site-resolved experimental observation of N $p_z$-metal $d$ hybridization at an h-BN/metal interface and identify a microscopic approach for engineering charge transfer and work-function landscapes in 2D adlayer/metal systems.",
+  "authors": [
+   "Marco Thaler",
+   "Florian Mittendorfer",
+   "Erminald Bertel",
+   "Laerte L. Patera"
+  ],
+  "categories": [
+   "cond-mat.mes-hall",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Marco Thaler",
+  "pdf_url": "http://arxiv.org/pdf/2612.01831",
+  "primary_category": "cond-mat.mes-hall",
+  "published": "2026-12-01",
+  "tags": [
+   "2d-materials",
+   "band-gap",
+   "dft"
+  ],
+  "title": "Probing Site-Dependent Hybridization in h-BN/Pt(110): Nanoscale Interplay between Corrugation, Electronic States, and Work Function",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
   ],
   "updated": "2026-12-01"
  },
@@ -170,6 +467,166 @@
   ],
   "updated": "2026-12-01"
  },
+ "2612.01867": {
+  "abstract": "An investigation of the $N=20$ $^{36}$S nucleus has been performed through a detailed study of the $^{36}$S($p,d$)$^{35}$S neutron-removal reaction, employing a 66 MeV proton beam at iThemba LABS and an innovative target design. Using the high-resolution K=600 magnetic spectrometer, 98 states in $^{35}$S were identified up to 16 MeV excitation energy, including 47 previously unobserved states. Angular distributions and spectroscopic factors, including isobaric analog state contributions, were extracted for 81 levels. A pronounced $j$-dependence in the angular distributions of $\\ell=2$ states provides refined insights into the spin-orbit splitting. Finite-range adiabatic distorted wave approximation calculations qualitatively reproduce the observed $j$-dependence. Comparisons of the measured $1d_{5/2}$ spectroscopic strength distribution with large-scale shell-model and ab-initio calculations show good agreement overall, and the robustness of the $N = 20$ shell closure in $^{36}$S is confirmed when comparing the relatively low $fp$ orbital occupancies in $^{40}$Ca and $^{36}$S across the Fermi surface. This study underscores the utility of neutron-removal reactions in probing nuclear structure and the Fermi surface of $sd$ nuclei and beyond. The findings advance our understanding of shell evolution and offer constraining data for theoretical models.",
+  "authors": [
+   "S. Jongile",
+   "M. Wiedeking",
+   "O. Sorlin",
+   "R. Neveling",
+   "C. Hebborn",
+   "N. Keeley",
+   "F. Nowacki",
+   "V. Somà",
+   "A. Lemasson",
+   "P. Papka",
+   "P. Adsley",
+   "A. A. Avaa",
+   "F. Azaiez",
+   "L. M. Donaldson",
+   "F. Flavigny",
+   "H. Jivan",
+   "P. Jones",
+   "D. Kenfack",
+   "N. Y. Kheswa",
+   "T. C. Khumalo",
+   "L. Makhathini",
+   "K. L. Malatji",
+   "S. H. Mthembu",
+   "F. Nemulodi",
+   "A. A. Netshiya",
+   "L. Pellegri",
+   "F. D. Smit"
+  ],
+  "categories": [
+   "nucl-ex"
+  ],
+  "comment": "19 pages, 9 figures",
+  "first_author": "S. Jongile",
+  "pdf_url": "http://arxiv.org/pdf/2612.01867",
+  "primary_category": "nucl-ex",
+  "published": "2026-12-01",
+  "tags": [
+   "ab-initio"
+  ],
+  "title": "Probing the $j$-Dependence of Angular Distributions and $N=20$ Shell Rigidity via the $^{36}$S($p,d$)$^{35}$S Reaction",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01905": {
+  "abstract": "Most explainability methods for molecular property prediction target predictions rather than uncertainty. Techniques for localizing predictive uncertainty to specific substructures remain comparatively underdeveloped, limiting our ability to identify which substructures drive uncertainty and which chemical patterns the model has not learned reliably. We present Molecular Uncertainty Gradients (MUG), a method that distributes a model's epistemic uncertainty, estimated as the variance across ensemble predictions, over the atoms of a molecule. By differentiating this variance with respect to intermediate atom representations, MUG computes signed atom-level contributions that sum exactly to the molecule's predictive variance, up to a fixed constant. These attributions can be aggregated over any group of atoms using a single backward pass. MUG requires no retraining and works with the dropout-based uncertainty estimates already standard in practice. We show that MUG localizes uncertainty to molecular substructures absent from the training data. Across six molecular property prediction benchmarks, MUG is as faithful under occlusion as the best attribution we tested, and its decomposition holds. Crucially, masking the features of its highest-ranked atoms reduces model uncertainty substantially more than masking other fragments. We further demonstrate that MUG's fragment-level uncertainty attributions can guide iterative library design toward compounds with favorable docking scores. Together, these results establish MUG as a complete and faithful approach to localizing predictive uncertainty, with practical applications in uncertainty-guided molecular design.",
+  "authors": [
+   "Łukasz Janisiów",
+   "Anna Bielawska",
+   "Aneta Pawelec",
+   "Bartosz Zieliński",
+   "Tomasz Danel"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Łukasz Janisiów",
+  "pdf_url": "http://arxiv.org/pdf/2612.01905",
+  "primary_category": "cs.LG",
+  "published": "2026-12-01",
+  "tags": [
+   "property-prediction"
+  ],
+  "title": "Molecular Uncertainty Gradients: Exact Decomposition of Predictive Variance Onto Molecular Substructures",
+  "topics": [
+   "Property Prediction & ADMET"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01907": {
+  "abstract": "In drug discovery, designing new molecules for CNS targets is challenging when target-specific data is scarce and desirable properties cannot be reduced to a single reward. We study whether a pretrained chemical language model can be adapted under a constrained regime using nested active learning (AL). Starting with $138$ Salt-Inducible Kinase~3 (SIK3) related molecules, the inner loop filters new chemical entities (NCEs) for drug-likeness, synthetic accessibility (SA), novelty, and BBB-relevant descriptors; an outer loop uses Glide Standard Precision docking to select molecules and write them back into the training corpus. Across six iterations, the model repeatedly improves within fixed constraint levels: property-filter pass rates increase from $54.3\\%$ to $60.9\\%$ and docking-hit rates from $6.4\\%$ to $7.4\\%$ in the first iteration pair, with analogous recovery under stricter cutoffs. A fixed-corpus control does not show this recovery, supporting a role for iterative training corpus updating in guiding the search toward the desired chemical space. An alternative Chemformer setup with beam search decoding loses diversity under the same schedule. We therefore present AL as a promising low-data strategy for computationally constrained tasks such as CNS molecular design, while emphasising that the reported evidence is computational and requires experimental validation.",
+  "authors": [
+   "Shahzeb Khan",
+   "Chiara Pallara",
+   "Barbara Monti",
+   "Isaac Filella-Merce",
+   "Victor Guallar",
+   "Alexis Molina"
+  ],
+  "categories": [
+   "q-bio.BM"
+  ],
+  "comment": null,
+  "first_author": "Shahzeb Khan",
+  "pdf_url": "http://arxiv.org/pdf/2612.01907",
+  "primary_category": "q-bio.BM",
+  "published": "2026-12-01",
+  "tags": [
+   "active-learning",
+   "chemical-space",
+   "drug-discovery"
+  ],
+  "title": "Dual-Loop Active Learning for Low-Data De Novo Molecular Generation under CNS and Docking Constraints",
+  "topics": [
+   "Generative Design & Molecule Optimization",
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01911": {
+  "abstract": "Here, we investigate the compositional series $(\\mathrm{DDA})_{2-n}(\\mathrm{OA})_n\\mathrm{CuCl}_4$ ($n = 2.0, 1.1, 1.0, 0.8, 0.5,$ and $0.0$), where DDA and OA denote the dodecylammonium and octylammonium cations, respectively, to establish how the organic-sublattice composition influences structural transformations, caloric properties, and lattice dynamics. Structural and calorimetric measurements reveal composition-dependent phase transitions accompanied by marked changes in transition enthalpy and entropy, providing insight into the order-disorder character of these transformations. Temperature-dependent Raman spectroscopy reveals distinct discontinuities in the frequencies and linewidths of selected phonons at the phase transitions, with particularly pronounced effects in compositions containing longer organic chains. Since phonon linewidth is inversely proportional to the characteristic phonon lifetime, these anomalies provide a microscopic fingerprint of the changes in lattice and molecular dynamics that accompany the structural transformations. The structural changes, transition entropy, and vibrational anomalies observed across the phase transitions are consistent with substantial conformational reorganization of the organic sublattice, supporting its important role in the order-disorder behavior of these materials. These results establish organic-chain composition as an effective molecular-level parameter for tuning phase transitions and thermal properties in layered hybrid perovskites.",
+  "authors": [
+   "Ariel Nonato",
+   "Beatriz Sánchez Batalla",
+   "Manuel Molina-Muriel",
+   "Breogán Pato-Doldán",
+   "Rui Vilarinho",
+   "J. Agostinho Moreira",
+   "L. Claudia Gómez-Aguirre"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Ariel Nonato",
+  "pdf_url": "http://arxiv.org/pdf/2612.01911",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-01",
+  "tags": [
+   "molecular-dynamics",
+   "phase-transition"
+  ],
+  "title": "Influence of Organic-Chain Engineering on Phase Transition Thermodynamics and Phonon Dynamics in Mixed-Ligand 2D Perovskites",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02037": {
+  "abstract": "The 1H-NMR relaxation rates of molecular systems can be computed from all-atom molecular dynamics simulations, providing essential support for experimental measurements. In a previous publication, we showed that these rates can also be obtained from coarse-grained simulations, provided that the positions of the spin carriers are reconstructed before the calculation. However, reconstructed trajectories often exhibit limitations, such as the omission of high-frequency motions and modified interatomic distances, whose impact on NMR observables remains poorly quantified. Here, we address this gap by applying an analytical reverse coarse- graining scheme based on the equilibrium configuration of a single propane molecule to reconstruct atomistic details from a united-atom model. The resulting NMR relaxation rates are compared to a reference all-atom model, and the signal is decomposed into intra- and intermolecular contributions to isolate reconstruction effects. We find that the error in the total R1 induced by reverse coarse-graining is at most a few percent for the propane systems considered here, owing to a partial cancellation between intra- and intermolecular contributions; the individual components deviate more strongly, up to 15 % for the intramolecular contribution at 100 K. This error arises from two combined effects: changes in typical interatomic distances due to the reconstructed structure, and slight shifts in the characteristic correlation times of the molecular dynamics. Our findings suggest that reverse coarse-graining provides a reliable route to NMR relaxation rates for small molecules and motivate future work on larger, more complex systems where reconstruction errors are expected to increase.",
+  "authors": [
+   "Simon Gravelle",
+   "David Beyer",
+   "Mariano Brito",
+   "Alexander Schlaich",
+   "Christian Holm"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Simon Gravelle",
+  "pdf_url": "http://arxiv.org/pdf/2612.02037",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-01",
+  "tags": [
+   "molecular-dynamics"
+  ],
+  "title": "Impact of reverse coarse-graining on 1H-NMR relaxation rates: Insights from a united-atom model of propane",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-01"
+ },
  "2612.02080": {
   "abstract": "Multiplication by constants is a fundamental operation in digital hardware design, with applications in many different areas. Costly generic multipliers are commonly replaced by tailored sequences of shift and add/subtract operations, giving rise to the Single Constant, Multiple Constant and Constant Matrix Multiplication (SCM, MCM, CMM) problems, and their pipelined variants (PSCM, PMCM, PCMM) in which operation outputs are registered and leave the same pipeline stage. Exact synthesis approaches based on SAT, ILP or CP are routinely observed to scale exponentially, and the problems have long been treated as intractable. The exact complexity classification of the shift-add straight-line program formulation has remained open, though, and the results usually cited as evidence of NP-hardness concern different computational models or do not transfer by polynomial-time reduction.   Here we close this gap for five problems: we show that CMM, MCM, PMCM, PCMM, and MCM with fixed topology are all NP-complete. NP-hardness of CMM and PCMM hold for targets over binary vectors with only three non-zero entries already, the remaining three hold for targets with three non-zero digits in Canonical Signed Digit representation. We also show that these restrictions are tight, because the fragment over two non-zeros is decidable in polynomial time. Hardness therefore does not stem from complexity of the individual targets but rather from the combinatorial structure of the target set and the interaction between the targets.",
   "authors": [
@@ -190,6 +647,39 @@
   "title": "Reopening Pandora's Box: Complexity Results of Shift-Addition/Subtraction Sequences",
   "topics": [
    "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02177": {
+  "abstract": "Interfaces between liquids and 2D materials are central to energy storage, nanofluidic and electrochemical systems. A liquid is usually assumed to act on a material's electrons only through static screening. Yet polar liquids such as water are far from static, hosting charge fluctuations at terahertz frequencies. Here, we show that water can solvate the frontier-orbital electrons of 2D materials, turning coherent band transport into correlated dynamics of \"hydropolarons\". Combining a field theory of the liquid-electron system with quantum embedding, we establish two solvation regimes. At strong coupling, electrons self-trap and hop between sites following Marcus electron-transfer theory; at much weaker coupling, a transient form of solvation persists, characterized by slow and correlated charge dynamics. Integrating molecular dynamics and first-principles downfolding into this framework, we predict transient solvation at the water-$\\rm Nb_3Br_8$ interface, and strong solvation in moiré transition-metal dichalcogenides: in a $\\rm WSe_2/WS_2$ heterobilayer at room temperature, water turns bad-metallic transport into hopping of solvated electrons. Our results establish liquids as a dynamic handle on the correlated electronic properties of 2D materials, and bridge correlated electron physics with electrochemistry and nanofluidics.",
+  "authors": [
+   "Hao Lu",
+   "Jacques Mandriota",
+   "Mikołaj J. Gawkowski",
+   "Benjamin X. Shi",
+   "Venkat Kapil",
+   "Erik G. C. P. van Loon",
+   "Malte Rösner",
+   "Nikita Kavokine"
+  ],
+  "categories": [
+   "cond-mat.mes-hall",
+   "cond-mat.str-el"
+  ],
+  "comment": null,
+  "first_author": "Hao Lu",
+  "pdf_url": "http://arxiv.org/pdf/2612.02177",
+  "primary_category": "cond-mat.mes-hall",
+  "published": "2026-12-01",
+  "tags": [
+   "2d-materials",
+   "ab-initio",
+   "molecular-dynamics",
+   "thermal-properties"
+  ],
+  "title": "Interfacial water solvates electrons in narrow-band 2D materials",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
   ],
   "updated": "2026-12-01"
  },
@@ -219,5 +709,1871 @@
    "Protein & Biomolecules"
   ],
   "updated": "2026-12-01"
+ },
+ "2612.02244": {
+  "abstract": "We investigate the effect of system size and the $h_\\mathrm{min}$ cell shape restriction parameter on the thermodynamic property predictions calculated from nested sampling. By systematically studying the effects using a range of Embedded Atom Method (EAM) potentials, we provide an assessment of the specific impact to the accuracy of nested sampling compared to large-scale Molecular Dynamics (MD) simulations. The analysis acts as guidance for parameter choices in nested sampling, particularly for studies sampling the isothermal-isobaric ($NPT$) ensemble.",
+  "authors": [
+   "Vincent G. Fletcher",
+   "Livia B. Pártay"
+  ],
+  "categories": [
+   "cond-mat.stat-mech"
+  ],
+  "comment": null,
+  "first_author": "Vincent G. Fletcher",
+  "pdf_url": "http://arxiv.org/pdf/2612.02244",
+  "primary_category": "cond-mat.stat-mech",
+  "published": "2026-12-01",
+  "tags": [
+   "molecular-dynamics"
+  ],
+  "title": "Sampling the melting point with nested sampling: insights into the transition and finite-size effects",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02278": {
+  "abstract": "Hydrodynamics yields quantitative predictions for propagation of correlations in many-body nonlinear systems, based on few universal ingredients such as conservation laws and symmetries. Although in integrable systems the Euler (ballistic) scale dominates correlation functions, the next-to-leading diffusive scale is also determined by hydrodynamics, precisely generalized hydrodynamics (GHD) or the complementary approach of soliton gases. In this work, we study diffusive scale correlation functions in the repulsive (defocusing) classical non-linear Schrödinger equation, validate such hydrodynamic predictions with ab initio microscopic numerical data and discuss their relevance for realistic photonic experiments.",
+  "authors": [
+   "Maciej Łebek",
+   "Miłosz Panfil",
+   "Alvise Bastianello"
+  ],
+  "categories": [
+   "cond-mat.stat-mech",
+   "cond-mat.quant-gas",
+   "nlin.SI",
+   "quant-ph"
+  ],
+  "comment": "17 pages, 3 figures",
+  "first_author": "Maciej Łebek",
+  "pdf_url": "http://arxiv.org/pdf/2612.02278",
+  "primary_category": "cond-mat.stat-mech",
+  "published": "2026-12-01",
+  "tags": [
+   "ab-initio"
+  ],
+  "title": "Hydrodynamic diffusive correlations in the integrable Non-Linear Schrödinger equation",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02286": {
+  "abstract": "We report the implementation of the neural-network exchange-correlation functional Skala in TURBOMOLE through GauXC and its use in real-time time-dependent density functional theory with the current-corrected kinetic energy density. Although Skala contains no exact exchange and was trained without molecular excitation energies, it gives a mean absolute error of 0.21 eV for 34 bright valence states selected from the QUEST database, compared with 0.26 eV for CAM-B3LYP and 0.39 eV for the meta-generalized gradient approximations TPSS and r$^2$SCAN, and for the 26 $π\\toπ^*$ states among them it has the smallest mean absolute error of the nine functionals tested. It is less accurate than PBE0 and CAM-B3LYP for the compounds of the QUEST charge-transfer set, where its error increases with the charge-transfer character assigned in QUEST, and for Rydberg states in the def2-TZVPD basis set; over all 49 valence states its mean absolute error of 0.24 eV is close to the 0.23 eV of CAM-B3LYP. The current correction lowers all 50 valence excitation energies examined, by 0.022 eV on average for $π\\toπ^*$ states and by up to 0.306 eV for $n\\toπ^*$ and $σ\\toπ^*$ states of small molecules, in agreement with a first-order estimate, and changes the mean absolute errors by 0.02 eV or less.",
+  "authors": [
+   "Pulkit Joshi",
+   "Marek Sierka"
+  ],
+  "categories": [
+   "physics.chem-ph"
+  ],
+  "comment": "10 pages, 4 figures; Supporting Information as ancillary file",
+  "first_author": "Pulkit Joshi",
+  "pdf_url": "http://arxiv.org/pdf/2612.02286",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-01",
+  "tags": [
+   "dft",
+   "excited-states"
+  ],
+  "title": "Real-Time TDDFT with the Skala Neural-Network Functional: Excitation Energies and Current-Density Correction",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02346": {
+  "abstract": "Equivariant diffusion models are widely used to generate three-dimensional molecular structures because they respect the rotational symmetry of molecular geometry. Two properties of chiral molecules remain difficult for them: the relative configuration of stereocenters, which sparse message passing struggles to keep consistent across a structure, and the enantiomeric ratio, which reflection-equivariant generation with reflection-invariant inputs forces to be racemic. We introduce learned handed frames (LHF), which condition an equivariant denoiser on a learned right-handed orthonormal frame represented by three ordered auxiliary nodes connected to every atom. The frame lets reflection-equivariant backbones respond to handedness and adds two-hop paths between atoms, while the backbone, its edge rule, and its diffusion objective stay unchanged. A linear-time encoder learns the frame from clean conformations jointly with the denoiser. Generation fixes the frame to the identity without evaluating the encoder, which preserves the data distribution of every rotation-invariant observable. On Chignolin with 30\\% of conformations reflected into the D-enantiomer, LHF improves homochirality and geometric validity over edge-matched controls for all five backbones tested. For EGNN, the homochiral fraction rises from 45.6\\% to 85.2\\% and validity from 12.0\\% to 70.3\\%. All LHF models give L fractions of 67.3--70.6\\% among homochiral samples against a 70\\% target, whereas the reflection-equivariant baselines are nearly racemic.",
+  "authors": [
+   "Chengyi Zhang",
+   "Xuanxi Zhang",
+   "Weizhou Wang"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "Chengyi Zhang and Xuanxi Zhang contributed equally. Xuanxi Zhang is the corresponding author",
+  "first_author": "Chengyi Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.02346",
+  "primary_category": "cs.LG",
+  "published": "2026-12-01",
+  "tags": [
+   "diffusion-model"
+  ],
+  "title": "Learned Handed Frames for Chirality-Aware Equivariant Molecular Diffusion",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02384": {
+  "abstract": "Diamond has attracted significant attention for high-performance electronic devices owing to its exceptional electrical and thermal properties. However, integrating diamond with other wide-bandgap semiconductors remains challenging due to lattice and thermal-expansion mismatches. Although diamond/GaN p-n diodes have previously been demonstrated through semiconductor grafting using an ultrathin Al2O3 interfacial layer, their performance was limited by significant elemental interdiffusion at the heterointerface and high on-resistance associated with a non-optimized p-type contact, accompanied by relatively low forward current density and pronounced J-V hysteresis. Here, we demonstrate enhanced diamond/GaN p-n diode performance through interfacial engineering using an ultrathin Al2O3/SiNx bilayer and a reduced bonding thermal budget. Compared with our previous work, the fabricated diodes exhibit a higher (22 times) rectification ratio, increased (29 times) forward current density, reduced (40 times) specific on-resistance, and negligible J-V hysteresis. Structural characterization further reveals a more clearly defined diamond/GaN interface with reduced elemental interdiffusion. These results demonstrate the importance of interfacial engineering for improving the performance of grafted diamond/GaN heterojunction devices.",
+  "authors": [
+   "Tsung-Han Tsai",
+   "Xuanyu Zhou",
+   "Qingxiao Wang",
+   "Luke Suter",
+   "Chenyu Wang",
+   "Aaron Hardy",
+   "Tien Khee Ng",
+   "Yang Liu",
+   "Michael Eller",
+   "Stephanie Liu",
+   "Connor S. Bailey",
+   "Chunbo Zhang",
+   "Matthias Muehle",
+   "Jung-Hun Seo",
+   "Boon S. Ooi",
+   "Katherine Fountaine",
+   "Vincent Gambin",
+   "Zhenqiang Ma"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "22 pages, 3 figures",
+  "first_author": "Tsung-Han Tsai",
+  "pdf_url": "http://arxiv.org/pdf/2612.02384",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-01",
+  "tags": [
+   "2d-materials",
+   "band-gap"
+  ],
+  "title": "Enhanced Performance of Grafted Diamond/GaN p-n Diodes via Bilayer Interfacial Engineering and Thermal Budget Optimization",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02449": {
+  "abstract": "The ruby lattice, an Archimedean tiling of triangles, squares, and hexagons, is predicted to host exotic phases such as quantum spin liquids, valence-bond crystals, and magnetization plateaus. Its topologically ordered phases have also made it prominent in the context of quantum computing. While some of us recently identified two chromium and iron fluorides as classical antiferromagnets on the ruby lattice, a quantum analogue has so far been missing. Here, we synthesize CsBaTi$_3$F$_{12}$, in which Ti$^{3+}$ ions with $S=1/2$ form a nearly perfect ruby lattice. Thermodynamic and high-field magnetization measurements show no signature of magnetic order down to 2 K. Using density functional theory based energy mapping, we find all nearest-neighbour couplings of the Heisenberg Hamiltonian to be antiferromagnetic. However, the distortions of the ruby lattice result in a Hamiltonian characterized by unusual spin chains of alternating squares and triangles. Using a combination of tensor network techniques we show that CsBaTi$_3$F$_{12}$ has a gapped ground state and features a sequence of quantum plateaus at 1/3 and 2/3 of the saturation magnetization.",
+  "authors": [
+   "Pratyay Ghosh",
+   "Daniel Guterding",
+   "Akira Matsuo",
+   "Koichi Kindo",
+   "Taketo Nakatani",
+   "Chishiro Michioka",
+   "Harald O. Jeschke",
+   "Hiroaki Ueda"
+  ],
+  "categories": [
+   "cond-mat.str-el",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "8+10 pages, 5+7 figures",
+  "first_author": "Pratyay Ghosh",
+  "pdf_url": "http://arxiv.org/pdf/2612.02449",
+  "primary_category": "cond-mat.str-el",
+  "published": "2026-12-01",
+  "tags": [
+   "dft",
+   "quantum-computing",
+   "thermodynamic-integration"
+  ],
+  "title": "Towards a quantum ruby lattice antiferromagnet",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02550": {
+  "abstract": "We present a probabilistic framework based on statistical model distillation to discover inelastic constitutive material models with quantified uncertainties. Noisy and finite stress-strain observations are subject to non-negligible uncertainty. As a consequence, relying on a deterministic point estimate of the material parameters can lead to overconfident constitutive model identification and predictions. The proposed framework infers a joint probability density over the parameters of a generalized standard material model by matching its history-dependent stress response density to a Gaussian process conditioned on noisy stress-strain observations. Neural network based normalizing flows represent expressive material parameter densities, which are determined by minimizing the Wasserstein-1 distance between the target and the response density induced by the constitutive model. This transfers the uncertainty from the stress-strain response level to the constitutive parameters without requiring an explicit prior density on material parameters. We subsequently sparsify the initially distilled model based on parameter sensitivities to remove unsupported mechanisms and discover the structure of the constitutive model supported by the data. We assess the framework on five incompressible benchmark models representing elastic, viscoelastic, viscoelastic-elastoplastic, elastic-viscoplastic, and viscoelastic-viscoplastic responses and analyze the results statistically.",
+  "authors": [
+   "Atharva Potnis",
+   "Jorge-Humberto Urrea-Quintero",
+   "David Anton",
+   "Henning Wessels"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Atharva Potnis",
+  "pdf_url": "http://arxiv.org/pdf/2612.02550",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-01",
+  "tags": [],
+  "title": "Statistical model distillation for discovery of inelastic constitutive models with quantified uncertainty",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02598": {
+  "abstract": "SrTiO3 is the archetypal quantum paraelectric: its polar phonon softens on cooling, yet the ferroelectric transition never occurs. This is commonly attributed to quantum fluctuations of the lattice, while the role of the electrons has remained unclear. We address this question with the recently developed ab initio electron-phonon functional renormalization group [EPFRG; https://doi.org/10.1103/mvyv-cp9d], which treats electron-electron and electron-phonon interactions from a unified perspective. The phonons are renormalized by all electronic fluctuation channels, which generates phonon self-energies as well as anharmonic effects, i.e., the part of the electronic vertex that cannot be represented by phonon exchange. Starting from first principles, the EPFRG finds the antiferrodistortive instability at the R point. Once this instability is suppressed, the random phase approximation predicts a ferroelectric ground state, whereas in the EPFRG the polar phonons remain stable. Resolving the flow by fluctuation channel shows that pair and spin fluctuations counteract the ferroelectric tendency: the former act on energy scales between the electronic bandwidth and the band gap, the latter only once the flow reaches energies inside the gap. Electronic correlations thus help stabilize the quantum paraelectric ground state of SrTiO3.",
+  "authors": [
+   "Lennart Klebl"
+  ],
+  "categories": [
+   "cond-mat.str-el",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "10 pages, 4 figures",
+  "first_author": "Lennart Klebl",
+  "pdf_url": "http://arxiv.org/pdf/2612.02598",
+  "primary_category": "cond-mat.str-el",
+  "published": "2026-12-01",
+  "tags": [
+   "ab-initio",
+   "band-gap"
+  ],
+  "title": "Quantum Paraelectricity in SrTiO3 from the Electron-Phonon Functional Renormalization Group",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02709": {
+  "abstract": "Many-body perturbation theory based on Green's functions has become an established first-principles framework for excited states: the $GW$ approximation describes charged excitations, and the Bethe--Salpeter equation (BSE) describes neutral, optical excitations. Although these methods originated in condensed-matter physics, atom-centered basis sets enable direct comparison with quantum-chemistry methods and an explicit treatment of core electrons. This review summarizes the theoretical background of $GW$ and BSE and describes their all-electron formulation with numeric atom-centered orbitals (NAOs). We discuss key developments for periodic systems: the localized resolution of the identity, the treatment of the $Γ$-point Coulomb singularity, a space--time algorithm that lowers the scaling of periodic $GW$, and the reconstruction of the screened interaction from the irreducible Brillouin zone. Benchmarks for molecules and solids show that the all-electron NAO implementation is accurate and systematically improvable. We close by discussing open challenges, including starting-point dependence, vertex corrections, dynamical screening, and Brillouin-zone convergence.",
+  "authors": [
+   "Ruiyi Zhou",
+   "Min-Ye Zhang",
+   "Xinguo Ren",
+   "Yosuke Kanai"
+  ],
+  "categories": [
+   "physics.chem-ph"
+  ],
+  "comment": null,
+  "first_author": "Ruiyi Zhou",
+  "pdf_url": "http://arxiv.org/pdf/2612.02709",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-01",
+  "tags": [
+   "ab-initio",
+   "excited-states"
+  ],
+  "title": "All-electron GW and BSE methods with numeric atom-centered orbitals: A review",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02733": {
+  "abstract": "Carbon Atomic Wires (CAWs), based on carbon in the sp hybridisation state, are important as tunable building blocks for molecular electronics. Yet, few studies have directly investigated the effects of charge injection on their structure and optical response. This represents a fundamental obstacle as the material properties are expected to be highly influenced by the presence of excess charge carriers during device operation. Here, we employ in operando UV-Visible and Raman spectroelectrochemistry to directly produce and characterize the accessible charge states of phenyl-capped cumulenes in solution. By comparing odd [n]cumulenes of increasing conjugation length, we show the progressive redshift of the optical absorption induced by reduction and oxidation correlates with the stiffening of the Raman-active effective conjugation coordinate mode and thus an increase in bond length alternation along the sp carbon chain. Density functional theory calculations, supported by Fukui-function analysis, confirm that the injected charge is preferentially localized on the sp-carbon chain. These results provide a basis for the rational design of CAW-based devices and establish the charge state as an additional, reversible parameter for tuning the electronic and vibrational properties of CAWs.",
+  "authors": [
+   "Marco Agozzino",
+   "Chiara Picarelli",
+   "Claudio Notarnicola",
+   "Vishvam S. Patel",
+   "Rik R. Tykwinski",
+   "Matteo Tommasini",
+   "Carlo S. Casari"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "M. A. and C. P. contributed equally to this work. Main text: 13 pages, 4 figures, SI: 12 pages, 7 figures",
+  "first_author": "Marco Agozzino",
+  "pdf_url": "http://arxiv.org/pdf/2612.02733",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-01",
+  "tags": [
+   "dft",
+   "materials-science"
+  ],
+  "title": "Charge-Tunable Optical and Vibrational Fingerprints of Odd [n]Cumulenes for Organic Electronics",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02848": {
+  "abstract": "Any-order autoregressive models are trained under an objective that is symmetric over decoding orders, but at sampling time a single order must be committed to. A common task with such models is to evaluate the log-probability of a candidate sequence. We show that this evaluation depends substantially on the decoding order used to compute it: for a model trained on a synthetic grammar, different orders yield different most-likely completions; for a model pre-trained on OpenWebText, different orders rank the same candidates differently on most inputs. We characterize this phenomenon and propose Order-Marginalized Scoring (OMS), a simple Monte Carlo estimator of the per-order log-probability averaged over decoding orders. We use it in two algorithms: a reranker over a fixed candidate pool, and a stochastic best-of-N decoder. OMS helps on two structurally order-agnostic tasks: on Sudoku puzzles with 28 given digits, we show that OMS improves exact-match accuracy from 67% with single-order scoring to 85%; on a zero-shot protein-stability benchmark, OMS improves the Spearman correlation between log-probability scores and experimental folding stabilities for 335 out of 337 wild-type proteins. On text infilling, however, OMS does not improve accuracy over reranking with a single random order. These results suggest that OMS is a useful alternative to per-order scoring for order-agnostic tasks where log-likelihood tracks the quantity of interest.",
+  "authors": [
+   "Arthur Deng",
+   "Sebastian Thrun"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Arthur Deng",
+  "pdf_url": "http://arxiv.org/pdf/2612.02848",
+  "primary_category": "cs.LG",
+  "published": "2026-12-01",
+  "tags": [
+   "monte-carlo"
+  ],
+  "title": "Order-Marginalized Scoring for Any-Order Autoregressive Models",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02947": {
+  "abstract": "We show, using first-principles density functional theory and quantum transport, that spin transport in tellurium-encapsulated chiral carbon nanotubes can be controlled by the relative handedness of two coupled chiral subsystems. Both homochiral and heterochiral configurations generate substantial spin polarization (15%-17%), yet with opposite signs: reversing the relative chirality reverses the preferred spin-transport channel while largely preserving the polarization magnitude. We identify this effect as chiral interference. Strong spin-orbit coupling from the helical Te chain, combined with structural chirality and host-guest hybridization, produces pronounced momentum-dependent spin splitting with opposite spin projections at opposite momenta, subject to Kramers degeneracy at the time-reversal-invariant momenta. Quantum-transport calculations for p-i-p junctions reveal bias-tunable spin filtering without magnetic order. These results establish chiral one-dimensional heterostructures as a distinct platform for structure-controlled spin transport in which the sign of the spin polarization is encoded by relative handedness rather than magnetization.",
+  "authors": [
+   "Brandon Momanyi",
+   "Xiaozheng Fan",
+   "Yipeng An",
+   "Ruqian Wu"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Brandon Momanyi",
+  "pdf_url": "http://arxiv.org/pdf/2612.02947",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-02",
+  "tags": [
+   "2d-materials",
+   "ab-initio",
+   "dft",
+   "magnetic-properties"
+  ],
+  "title": "Chiral Interference Controls Spin Transport in Te-Encapsulated Carbon Nanotubes",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03137": {
+  "abstract": "Accurate determination of the temporal overlap between optical pump and electron probe pulses is a prerequisite for ultrafast electron diffraction (UED) experiments. Conventional approaches rely on iterative human-guided delay scans requiring approximately 250 measurements with manual interpretation, imposing significant overhead on experimental throughput and reproducibility. Here we demonstrate fully autonomous closed-loop time-zero determination at the SLAC MeV-UED facility using Bayesian optimal experimental design (BOED), achieving sub-100 fs temporal precision within 50 measurements, a fivefold improvement in measurement efficiency over conventional methods. Using the Debye-Waller suppression of Bragg peak intensities in a photo-excited bismuth thin film as the observable, we implement and compare two BOED approaches: an amortized method using a pre-trained neural posterior sampling model that enables real-time inference, and an online Bayesian method that optimizes an acquisition function to determine the most informative next measurement. Both approaches are paired with automated uncertainty quantification routines, enabling objective convergence criteria absent in manual methods; when a beam realignment shifted time-zero by 0.5 ps, both methods automatically re-established the new time-zero. The automated framework applies directly to UED and X-ray free-electron-laser facilities, supporting time-resolved studies of ultrafast phenomena including coherent phonon dynamics, photoinduced phase transitions, and non-equilibrium carrier-lattice coupling in quantum materials.",
+  "authors": [
+   "Samuel Klein",
+   "Zhe Zhang",
+   "Dylan Kennedy",
+   "Surjendu Bhattacharyya",
+   "Xinxin Cheng",
+   "Sharon Philip",
+   "Auralee Edelen",
+   "Robert Joel England",
+   "Daniel Ratner",
+   "Ryan Roussel",
+   "Sean Gasiorowski",
+   "Fuhao Ji"
+  ],
+  "categories": [
+   "physics.acc-ph",
+   "cond-mat.mtrl-sci",
+   "physics.data-an"
+  ],
+  "comment": "12 pages, 8 figures",
+  "first_author": "Samuel Klein",
+  "pdf_url": "http://arxiv.org/pdf/2612.03137",
+  "primary_category": "physics.acc-ph",
+  "published": "2026-12-02",
+  "tags": [
+   "phase-transition"
+  ],
+  "title": "Bayesian Optimal Experimental Design for Time-zero determination",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03238": {
+  "abstract": "Non-adiabatic couplings (NACs) between electronic states govern ultrafast photochemistry, charge and energy transfer, and internal conversion processes. Their accurate description in extended systems, however, remains challenging. We present here an efficient implementation of NAC vectors within the linear-response time-dependent density functional theory and the $G_0W_0$ Bethe-Salpeter equation frameworks implemented in the WEST code, including spin-flip excitations and hybrid functionals. We verify our implementation for several systems, ranging from prototypical molecules to solids, showing excellent scaling for the calculation of NAC vectors in a thousand-atom supercell, thanks to parallelization strategies and GPU acceleration schemes implemented in WEST. We also present results for internal conversion rates in spin defects computed including the contributions of all phonon modes. The efficient calculation of NAC vectors, together with that of excited-state energies and forces, opens the way to \\textit{ab initio} non-adiabatic molecular dynamics for heterogeneous solids in large supercells.",
+  "authors": [
+   "Stefano Paolo Villani",
+   "Yu Jin",
+   "Victor Wen-zhe Yu",
+   "Giulia Galli"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cond-mat.other"
+  ],
+  "comment": "16 pages, 5 figures",
+  "first_author": "Stefano Paolo Villani",
+  "pdf_url": "http://arxiv.org/pdf/2612.03238",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-02",
+  "tags": [
+   "ab-initio",
+   "dft",
+   "excited-states",
+   "molecular-dynamics"
+  ],
+  "title": "Large-scale calculations of non-adiabatic couplings from time-dependent density functional theory and the Bethe-Salpeter equation",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03303": {
+  "abstract": "Alloying modifies the chemistry of interfaces and metallic phases in metal-ceramic composites, influencing how these materials deform and fail. Chromium is widely used to inhibit grain growth in tungsten carbide-cobalt, yet its effects on local deformation and damage remain poorly understood. Here, we develop a W-C-Co-Cr machine-learning interatomic potential and employ molecular dynamics simulations to investigate these effects. Chromium preferentially segregates to misfit-dislocation nodes and lines, pinning the interfacial network and impeding sliding, while facilitating partial-dislocation nucleation and emission into cobalt. Under normal tension, increasing chromium content shifts damage from void growth within cobalt toward interfacial decohesion, reducing the deformation work density by up to 49%. Dissolved chromium also promotes deformation-induced FCC-HCP transformation in cobalt, consistent with its reduction of the stacking-fault energy. These findings link the local distribution of chromium to the mechanisms of deformation and failure, providing an atomistic basis for alloy design beyond grain refinement.",
+  "authors": [
+   "Zheng Zhong",
+   "Jianfeng Cai",
+   "Hongjian Chen",
+   "Yifan Zheng",
+   "Jiacheng Shen",
+   "Kaibo Zou",
+   "Bowen Huang",
+   "Zhuoming Xie",
+   "Chao Yin",
+   "Shequan Wang",
+   "Hao Zhang",
+   "Wangyu Hu",
+   "Jie Hou"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Zheng Zhong",
+  "pdf_url": "http://arxiv.org/pdf/2612.03303",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-02",
+  "tags": [
+   "molecular-dynamics"
+  ],
+  "title": "Chromium reshapes deformation and damage in tungsten carbide-cobalt composites",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03366": {
+  "abstract": "Large language model agents can solve increasingly complex tool-using tasks, yet adapting them to specialized domains remains difficult when model weights are fixed and task-specific supervision is limited. Recent context optimization methods improve agents by updating external prompts or playbooks based on past executions. However, existing methods often either rewrite monolithic playbooks, which risks eroding domain knowledge, or accumulate new guidance in an append-only manner, which inflates context length and dilutes relevant guidance. We introduce \\textsc{RACE} (Rule-evolving Agentic Context Engineering), a framework that reconceptualizes playbook maintenance as rule-level evolutionary optimization: each rule is treated as an individual with empirically estimated utility, and the playbook evolves through principled variation, evaluation, and selection. Concretely, tree-structured rollouts expose contrastive behavioral evidence across execution branches for extracting reusable rule-level insights, an Upper Confidence Bound (UCB)-guided leave-out valuation estimates each rule's empirical utility, and a gated protocol ensures that only beneficial edits survive. We evaluate \\textsc{RACE} on three specialized tasks: our newly introduced \\textsc{GDVBench}, a benchmark grounded in Gene-Disease Validity curation that requires agents to extract experimental evidence from scientific papers following expert-defined criteria; biomedical search-based question answering, where agents retrieve evidence from biomedical sources to answer domain-specific questions; and retrosynthesis planning, where agents use an available product library and a single-step retrosynthesis model to construct feasible synthesis routes. Across these tasks, \\textsc{RACE} improves task performance while maintaining compact guidance, yielding a favorable trade-off between performance and context length.",
+  "authors": [
+   "Zihao Chen",
+   "Xiangyue Zhao",
+   "Peilin Zhao"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Zihao Chen",
+  "pdf_url": "http://arxiv.org/pdf/2612.03366",
+  "primary_category": "cs.AI",
+  "published": "2026-12-02",
+  "tags": [
+   "retrosynthesis"
+  ],
+  "title": "RACE: Rule-evolving Agentic Context Engineering",
+  "topics": [
+   "Large Language Models & Materials",
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03400": {
+  "abstract": "Non-covalent interactions are central to chemistry and biomolecular functions, yet accurate ab initio calculations remain computationally prohibitive. These interactions comprise components spanning orders of magnitude in energy, a scale separation that limits models trained on a single regression target. We introduce the Topologically Decoupled Message Passing Atomic Cluster Expansion (TOD-MACE), a component-resolved equivariant network that separates intramonomer from intermonomer message passing by construction. The model achieves total interaction energy mean absolute errors of 0.050 kcal/mol on the 8,298 dimer DES370K test set and 0.120 kcal/mol on 167,010 Splinter SAPT0 dimers, versus 0.219 kcal/mol for our reimplementation of AP-Net. Transfer to 3,464 protein-derived BFDb dimers (0.474 kcal/mol) and lower errors for every SAPT0 component support topology-decoupled, physics-aware learning as an accurate route to component-resolved interaction energies.",
+  "authors": [
+   "Qiang Zhang",
+   "Weihao Jiang",
+   "Jian Jiang",
+   "Wei Wu",
+   "Peifeng Su"
+  ],
+  "categories": [
+   "physics.chem-ph"
+  ],
+  "comment": null,
+  "first_author": "Qiang Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.03400",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-02",
+  "tags": [
+   "ab-initio"
+  ],
+  "title": "TOD-MACE: A Physics-Aware Component-Resolved Equivariant Neural Network for Non-Covalent Interactions",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03404": {
+  "abstract": "Scientific dynamical systems often contain mechanisms that are partly known, such as diffusion, local reactions, and particle interactions, while their relative contributions and unmodeled components must be learned from data. We propose TaskKernel-GNN, which represents known local mechanisms as parameterized candidate task kernels and adds neural kernels to compensate for dynamics outside the prior library. Independent mixture weights are learned for message generation and node update, separating inter-node interactions from local responses. Candidate analytical kernels are calibrated using fixed root-mean-square scales estimated from training data. We evaluate the model on two-dimensional reaction--diffusion dynamics, three-dimensional cardiac electrophysiology, and molecular energy and force prediction. In the in-distribution PDEBench test, relative to the strongest baseline for each structural metric, TaskKernel-GNN reduces the deviations of the final-step amplitude and gradient-norm ratios from the ideal value of one by 69.3\\% and 83.9\\%, respectively. In openCARP fine-mesh extrapolation, it reduces local-activation-time mean absolute error by about 85\\% relative to MeshGraphNet on jointly activated nodes. On entirely unseen ISO17 molecules, it reduces mean absolute error in atomic force components by 11.3\\% relative to PaiNN. Controlled ablations further show that neural completion lowers rollout error when candidate mechanisms are incomplete and 4, 16, or 64 training trajectories are available, whereas error increases with only one trajectory. TaskKernel-GNN therefore provides a unified framework for grey-box scientific dynamics in which useful but incomplete priors can be combined with data-driven compensation.Code is available at https://github.com/CXY0112/TaskKernel-GNN.",
+  "authors": [
+   "Yue Zhang",
+   "Xingyu Chen",
+   "Jun Guo",
+   "Jingcai Guo",
+   "Yanchao Shi"
+  ],
+  "categories": [
+   "cs.LG",
+   "stat.ML"
+  ],
+  "comment": null,
+  "first_author": "Yue Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.03404",
+  "primary_category": "cs.LG",
+  "published": "2026-12-02",
+  "tags": [],
+  "title": "TaskKernel-GNN: Adaptive Task-Kernel Graph Neural Networks for Scientific Dynamics",
+  "topics": [
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03405": {
+  "abstract": "Modeling large-amplitude electronic motion in molecules under strong laser fields is crucial for understanding strong-field chemical processes. Such fields can drive correlated electrons beyond atom-centered Gaussian orbitals, whereas real-space grids extend beyond molecules but struggle with Coulomb singularities. We develop an orbital-optimized Gaussian-discrete variable representation (GDVR) for ab initio time-dependent density matrix renormalization group (TDDMRG). Transverse orbital optimization retains only one optimized orbital per longitudinal slice, preserving density-density interactions and a compact matrix-product-operator Hamiltonian. Longitudinal orbital contraction further reduces the static active space. Applying GDVR to hydrogen chains, ground-state H$_{20}$ computations varying interatomic distance find three distinct electronic states: Peierls, antiferromagnetic, and edge-localized states. Real-time H$_{10}$ calculations under a strong laser pulse reveal qualitative differences: Peierls charge remains localized, the antiferromagnetic state exhibits the largest dipole response, and edge-localized charge travels toward the absorbing region. GDVR provides a compact basis enabling strongly correlated large-amplitude electronic dynamics, especially for quasi-one-dimensional systems.",
+  "authors": [
+   "Shuo-Yi Hu",
+   "Bing Gu"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cond-mat.str-el",
+   "physics.comp-ph"
+  ],
+  "comment": "20 pages total, with 7 pages and 3 figures in the main text and 13 pages and 6 figures in the Supplemental Material",
+  "first_author": "Shuo-Yi Hu",
+  "pdf_url": "http://arxiv.org/pdf/2612.03405",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-02",
+  "tags": [
+   "ab-initio"
+  ],
+  "title": "First-Principles Strong-Field Large-Amplitude Real-Time Electron Dynamics",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03485": {
+  "abstract": "We combine evolutionary crystal structure prediction with first-principles calculations to determine the ground-state structure of the equiatomic Li-P-N-O-F composition and identify LiPNOF, a mixed-anion compound that is predicted to be dynamically and thermodynamically stable and to exhibit promising NLO properties. LiPNOF crystallizes in the noncentrosymmetric monoclinic space group Cc (No. 9) and forms a three-dimensional framework of PN$_2$OF and LiO$_2$FN tetrahedra that share anions and alternate throughout the structure. HSE06 calculations yield an indirect band gap of 7.0 eV and a nearly equal direct gap, corresponding to a band-gap-derived cutoff wavelength of approximately 177 nm. The largest second-harmonic generation coefficient, $|d_{33}|$ = 1.61-1.66 pm V$^{-1}$, is about three times the value obtained for KDP within the same computational scheme, and the maximum birefringence reaches $Δn$ = 0.105 at 1064 nm. The calculated refractive-index dispersion further indicates that phase matching is possible at a fundamental wavelength of 378.9 nm, corresponding to second-harmonic generation at 189.5 nm in the DUV region. Relative to a broad NLO dataset, LiPNOF lies on the three-dimensional Pareto front of cutoff edge, birefringence, and SHG coefficient --- three mutually competing figures of merit, so that no compound in the dataset is simultaneously better in all of them, and data-driven models predict it to be synthesizable. These results indicate that phosphorus-centered P-N-O-F units may serve as building blocks for Be-free non-$π$-conjugated DUV NLO materials.",
+  "authors": [
+   "Polina Yu. Cherezova",
+   "Dmitry V. Rybkovskiy",
+   "Artem R. Oganov"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.optics"
+  ],
+  "comment": "15 pages, 6 figures",
+  "first_author": "Polina Yu. Cherezova",
+  "pdf_url": "http://arxiv.org/pdf/2612.03485",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-02",
+  "tags": [
+   "ab-initio",
+   "band-gap",
+   "crystal-structure",
+   "structure-prediction"
+  ],
+  "title": "LiPNOF: A Predicted Mixed-Anion Deep-Ultraviolet Nonlinear Optical Material",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03502": {
+  "abstract": "We present \\textit{ab initio} calculations of nuclear-structure-dependent radiative corrections to superallowed $0^+\\rightarrow0^+$ $β$ decays, a major source of uncertainty in precision tests of first-row Cabibbo--Kobayashi--Maskawa (CKM) unitarity. We combine electroweak operators derived from effective field theory with the valence-space in-medium similarity renormalization group to evaluate these corrections over a broad mass range from $^{10}$C to $^{74}$Rb. Calculations with two chiral nuclear interactions yield similar $\\mathcal{F}t$ systematics consistent with the conserved vector current hypothesis, but different absolute normalizations, leading to $|V_{ud}|=0.97306(80)$ and $0.97350(92)$. These \\textit{ab initio} nuclear structure calculations provide a microscopic perspective on the role of nuclear RCs in the extraction of $|V_{ud}|$ and precision tests of first-row CKM unitarity.",
+  "authors": [
+   "A. N. Wu",
+   "W. D. Wang",
+   "H. H. Li",
+   "K. H. Li",
+   "L. Y. Shen",
+   "J. G. Li"
+  ],
+  "categories": [
+   "nucl-th",
+   "nucl-ex"
+  ],
+  "comment": "7 pages, 3 figures",
+  "first_author": "A. N. Wu",
+  "pdf_url": "http://arxiv.org/pdf/2612.03502",
+  "primary_category": "nucl-th",
+  "published": "2026-12-02",
+  "tags": [
+   "ab-initio"
+  ],
+  "title": "\\textit{Ab Initio} Systematics of Nuclear Radiative Corrections to Superallowed Beta Decays: Implications for $V_{ud}$",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03515": {
+  "abstract": "We present a high-performance framework for simulating fermionic dynamics generated by quadratic and quartic operators acting on arbitrary products of fermionic creation and annihilation operators. This method is a direct fermionic extension of the recently developed or-represented quantum algebra (ORQA) framework for large-scale simulations of spin systems. Analogous to Pauli-propagation approaches, the central idea is to dynamically track a restricted set of fermionic operator strings, enabling highly accurate approximations to quantum many-body dynamics that are otherwise computationally intractable. This strategy allows efficient simulation of Trotterized real- and imaginary-time evolution as well as quantum circuits across a broad class of fermionic systems relevant to condensed matter physics and quantum chemistry. As a timely application, we first demonstrate large-scale simulations of Trotterized quantum annealing in a spinless Fermi-Hubbard model on an $8\\times 8$ square lattice. Secondly, we perform large-scale simulations of local unitary cluster Jastrow (LUCJ) circuits for polycyclic aromatic hydrocarbon polymers, reaching system sizes up to decacene $\\mathrm{C}_{42}\\mathrm{H}_{24}$. Additionally, we introduce an early-evaluation heuristic that reduces the computational complexity of circuit simulations by several orders of magnitude without any loss of accuracy. Overall, the framework presented here substantially expands the computational toolkit of quantum many-body physics and extends recent sparse operator-propagation methods into a new direction for fermionic systems.",
+  "authors": [
+   "Lukas Broers",
+   "Seiji Yunoki"
+  ],
+  "categories": [
+   "quant-ph",
+   "cond-mat.other"
+  ],
+  "comment": null,
+  "first_author": "Lukas Broers",
+  "pdf_url": "http://arxiv.org/pdf/2612.03515",
+  "primary_category": "quant-ph",
+  "published": "2026-12-02",
+  "tags": [
+   "quantum-chemistry"
+  ],
+  "title": "Large-scale Simulation of Fermionic Dynamics with Or-Represented Quantum Algebra",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03554": {
+  "abstract": "Complex-valued Hamiltonians and wave functions arise naturally in quantum chemistry, particularly in the presence of external magnetic fields, spin--orbit coupling, and time-dependent dynamics. Their treatment on quantum computers requires quantum circuits capable of implementing complex-parameterized fermionic transformations. We present an exact circuit construction for individual exponentiated skew-Hermitian operators of the form $\\mathcal{U}_A(τ)=\\exp[τ\\hat A-τ^*\\hat A^\\dagger]$, when a Hermitian operator $\\hat N$ satisfying $[\\hat N,\\hat A]=\\hat A$ exists. By writing $τ=θe^{iλ}$ in polar form, the complex phase is transferred to unitary conjugations generated by $\\hat N$, while the magnitude is implemented using the corresponding real-parameter circuit. For fermionic single and double excitations, these conjugations reduce to local $R_z$ rotations under the Jordan--Wigner transformation, enabling an exact implementation of each complex-parameterized excitation unitary without an inner Trotter approximation and with nearly the same logical circuit depth as the real-parameter case. Applied to a complex-parameterized UCCSD ansatz in VQE calculations for BH in a magnetic field, the proposed implementation closely reproduces the FCI energy and kinetic angular momentum, with an energy accuracy comparable to CCSD. For an H$_6$ ring, the proposed polar-factorized implementation preserves orbital-phase invariance under molecular-orbital rephasing, whereas the Trotterized implementation introduces an artificial dependence on the orbital-phase convention. The underlying polar factorization also admits a straightforward extension to non-unitary transformations.",
+  "authors": [
+   "Moeko Harada",
+   "Haifeng Lang",
+   "Hiromichi Hayashi",
+   "Erik I. Tellgren",
+   "Takeshi Sato"
+  ],
+  "categories": [
+   "quant-ph"
+  ],
+  "comment": null,
+  "first_author": "Moeko Harada",
+  "pdf_url": "http://arxiv.org/pdf/2612.03554",
+  "primary_category": "quant-ph",
+  "published": "2026-12-02",
+  "tags": [
+   "magnetic-properties",
+   "quantum-chemistry"
+  ],
+  "title": "Exact and Efficient Quantum Circuits for Complex-Parameterized Fermionic Excitations",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03643": {
+  "abstract": "In many real-world search problems, obtaining ground-truth labels is expensive. Biological sequence design is one such problem, where the positions governing function are often unknown a priori. Although general active learning methods apply to this setting, the leading approaches on protein design benchmarks rely on hand-designed, domain-specific features. We introduce ExploreByExplaining (EbX), a learned alternative to the alanine scan used by SILO, the strongest method in our comparison. Viewing this scan as a removal-based explanation, EbX replaces its application-specific alanine substitutions with Shapley-based attribution from a learned, mask-aware model. Across 8 protein environments and 11 baselines, without additional hyperparameter tuning, EbX significantly improves on SILO in 3 environments, with significant deterioration in none, for both the best proposed fitness and the mean fitness of the top 100 proposed sequences. A learned, residue-independent removal-based score is therefore a valid replacement for protein-specific alanine scanning, and needs no predefined replacement residue.",
+  "authors": [
+   "Yannick Vogt",
+   "Kiana Farhadyar",
+   "Mehdi Naouar",
+   "Maria Kalweit",
+   "Gabriel Kalweit"
+  ],
+  "categories": [
+   "q-bio.BM"
+  ],
+  "comment": "6 pages, 1 figure, 1 table. Submitted to ESANN 2027",
+  "first_author": "Yannick Vogt",
+  "pdf_url": "http://arxiv.org/pdf/2612.03643",
+  "primary_category": "q-bio.BM",
+  "published": "2026-12-02",
+  "tags": [
+   "active-learning",
+   "protein-structure"
+  ],
+  "title": "EbX: Explanation-Guided Acquisition for Active Learning under Expensive Oracles",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03706": {
+  "abstract": "Self-consistent field (SCF) calculations in Hartree-Fock and Kohn-Sham density functional theory underpin practically all of quantum chemistry, yet the standard accelerator - direct inversion in the iterative subspace (DIIS) - can stagnate, oscillate, or even converge silently onto saddle points instead of stable minima. Second-order trust region methods avoid these failures but remain inherently expensive. The augmented Roothaan-Hall (ARH) method learns the electronic Hessian from the SCF history at first-order cost, but its asymmetric approximation voids the guarantees of trust region optimization. To overcome these difficulties, the present work introduces a multisecant symmetric rank-one quasi-Newton update for SCF theory - MS-SR1 - which takes the form of a Nyström approximation of the Coulomb and exchange kernels: exact along every sampled direction and never exceeding their true curvature elsewhere. Within a trust region framework, MS-SR1 delivers the robustness of second-order methods at first-order cost. When converged tightly, its history samples the negative curvature itself, thus rendering a subsequent stability analysis on the solution redundant. On difficult transition-metal and actinide systems, MS-SR1 is the most efficient method tested, about $10\\%$ cheaper than our implementation of the ARH method, itself an improvement of more than $40\\%$ over the original formulation. In applications to a selection of larger organic and inorganic molecules, MS-SR1 reaches a genuine minimum in every calculation, and never at a higher cost than DIIS, which, alongside four popular convergence aids, reaches saddle points or fails to converge in almost half of these. Given its reliability, favorable cost, and availability in our open-source OpenTrustRegion library, we recommend MS-SR1 as a new community default for SCF calculations.",
+  "authors": [
+   "Jonas Greiner",
+   "Janus J. Eriksen"
+  ],
+  "categories": [
+   "physics.chem-ph"
+  ],
+  "comment": "42+16 pages, 5 figures, 1 table. SI as an ancillary file",
+  "first_author": "Jonas Greiner",
+  "pdf_url": "http://arxiv.org/pdf/2612.03706",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-02",
+  "tags": [
+   "dft",
+   "quantum-chemistry"
+  ],
+  "title": "MS-SR1: Self-Consistent Field Optimization with Second-Order Robustness at First-Order Cost",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03738": {
+  "abstract": "The Gaia mission has transformed the study of Galactic star clusters. We use a broad range of Gaia DR4 data to showcase new science opportunities for open clusters (OCs), as laboratories of stellar evolution and tracers of disc structure, and for globular clusters (GCs), as fossil tracers of the Galaxy's halo assembly. We detected new clusters as astrometric overdensities and redetermined memberships with a modified pyUPMASK pipeline that includes photometric cleaning. From these memberships we derived mean astrometry and radial velocities, Bayesian isochrone ages, internal velocity fields, epoch-spectra time series, and population-level kinematics and chemistry. A search of the Galactic anticentre yielded 50 new OCs (39 re-detections and 11 reported for the first time), enabled by proper motions and parallaxes that are on average 3 and 2.5 times more concentrated than in DR3. For most OCs hosting white dwarfs, the new isochrone ages agree with cooling-sequence ages within 3σ. Velocity fields confirm previously ambiguous DR3 rotation and expansion patterns in two example clusters. Epoch BP/RP spectra reveal 89 Hα-variable sources, including a probable Be-star disc-decretion event. For 4119 OCs, we report a sign-alternating radial-velocity pattern across the ridges in the azimuthal velocity versus Galactocentric radius plane, in qualitative agreement with field stars and, to our knowledge, not previously reported for OCs; we also report a low-scatter metallicity gradient from 2199 clusters. For 131 GCs, radial-velocity membership numbers more than double and the variable-star census grows from about 3000 to nearly 70000. These gains follow from DR4's longer baseline and should reach OC and GC science broadly. [Abridged]",
+  "authors": [
+   " Gaia Collaboration",
+   "A. Castro-Ginard",
+   "S. Moreira",
+   "E. Poggio",
+   "D. Almeida",
+   "M. Weiler",
+   "I. N. Kallimanis",
+   "E. Pancino",
+   "C. Soubiran",
+   "R. Blomme",
+   "M. A. Barstow",
+   "F. Anders",
+   "L. Balaguer-Núñez",
+   "J. M. Carrasco",
+   "L. Casamiquela",
+   "C. Fabricius",
+   "C. Jordi",
+   "X. Luri",
+   "E. Masana",
+   "A. Moitinho",
+   "A. Vallenari",
+   "A. G. A. Brown",
+   "J. Sahlmann",
+   "J. H. J. de Bruijne",
+   "T. Prusti",
+   "F. Arenou",
+   "C. Babusiaux",
+   "J. Bakker",
+   "A. Barbier",
+   "M. Biermann",
+   "O. L. Creevey",
+   "C. Ducourant",
+   "D. W. Evans",
+   "L. Eyer",
+   "S. A. Klioner",
+   "U. Lammers",
+   "L. Lindegren",
+   "F. Mignard",
+   "S. Randich",
+   "P. Sartoretti",
+   "R. Smiljanic",
+   "P. Tanga",
+   "D. Teyssier",
+   "N. A. Walton",
+   "C. Aerts",
+   "C. A. L. Bailer-Jones",
+   "U. Bastian",
+   "M. Cropper",
+   "R. Drimmel",
+   "A. Hutton",
+   "F. Jansen",
+   "D. Katz",
+   "M. G. Lattanzi",
+   "C. Nicolas",
+   "F. Thévenin",
+   "F. van Leeuwen",
+   "R. Andrae",
+   "M. Audard",
+   "J. Castañeda",
+   "F. De Angeli",
+   "M. Fouesneau",
+   "Y. Frémat",
+   "L. Galluccio",
+   "A. Guerrier",
+   "U. Heiter",
+   "R. Messineo",
+   "K. Nienartowicz",
+   "F. Pailler",
+   "P. Panuzzo",
+   "W. Roux",
+   "G. M. Seabroke",
+   "R. Sordo",
+   "G. Gracia-Abril",
+   "A. Mora",
+   "J. Portell",
+   "M. Altmann",
+   "K. Benson",
+   "J. Berthier",
+   "P. W. Burgess",
+   "D. Busonero",
+   "G. Busso",
+   "H. Cánovas",
+   "B. Carry",
+   "A. Cellino",
+   "N. Cheek",
+   "G. Clementini",
+   "Y. Damerdji",
+   "M. Davidson",
+   "P. de Teodoro",
+   "L. Delchambre",
+   "A. Dell'Oro",
+   "E. Fraile Garcia",
+   "D. Garabato",
+   "P. García-Lario",
+   "N. Garralda Torres",
+   "P. Gavras",
+   "R. Haigron",
+   "N. C. Hambly",
+   "D. L. Harrison",
+   "D. Hatzidimitriou",
+   "J. Hernández",
+   "S. T. Hodgkin",
+   "B. Holl",
+   "S. Jamal",
+   "G. Jevardat de Fombelle",
+   "S. Jordan",
+   "A. Krone-Martins",
+   "A. C. Lanzafame",
+   "A. Lobel",
+   "W. Löffler",
+   "A. Lorca",
+   "O. Marchal",
+   "P. M. Marrese",
+   "P. Montegriffo",
+   "K. Muinonen",
+   "M. Nuñez Campos",
+   "I. Oreshina-Slezak",
+   "P. Osborne",
+   "T. Pauwels",
+   "A. Recio-Blanco",
+   "M. Riello",
+   "A. C. Robin",
+   "T. Roegiers",
+   "L. M. Sarro",
+   "C. Siopis",
+   "M. Smith",
+   "A. Sozzetti",
+   "E. Utrilla",
+   "K. Weingrill",
+   "H. Zhao",
+   "U. Abbas",
+   "P. Ábrahám",
+   "A. Abreu Aramburu",
+   "S. Ahmed",
+   "V. S. Akhmetov",
+   "B. Alessi",
+   "G. Altavilla",
+   "M. A. Álvarez",
+   "R. I. Anderson",
+   "E. Anglada Varela",
+   "T. Antoja",
+   "S. Baig",
+   "D. Baines",
+   "S. G. Baker",
+   "Z. Balog",
+   "C. Barache",
+   "A. Barbieri",
+   "S. Bartolomé",
+   "D. Bashi",
+   "J. -L. Bassilana",
+   "N. Baudeau",
+   "U. Becciani",
+   "M. Bellazzini",
+   "W. Beordo",
+   "M. Bernet",
+   "C. Bertolotto",
+   "S. Bertone",
+   "L. Bianchi",
+   "A. Binnenfeld",
+   "J. Bland-Hawthorn",
+   "T. Boch",
+   "C. Boeche",
+   "F. Boix Duran",
+   "A. Bombrun",
+   "D. Bossini",
+   "S. Bouquillon",
+   "J. Braine",
+   "L. Bramante",
+   "E. Breedt",
+   "N. Brouillet",
+   "B. Bucciarelli",
+   "A. G. Butkevich",
+   "R. Buzzi",
+   "I. Caballero",
+   "D. Cabezas",
+   "E. Caffau",
+   "R. Cancelliere",
+   "T. Cantat-Gaudin",
+   "D. Capilla Guilarte",
+   "R. Carballo",
+   "M. I. Carnerero",
+   "A. R. Casey",
+   "M. Castellani",
+   "V. Cesare",
+   "S. Chamarthi",
+   "P. Charlot",
+   "C. Chaudet",
+   "L. Chemin",
+   "A. Chiavassa",
+   "N. Chornay",
+   "D. Chosson",
+   "M. Chritin",
+   "W. J. Cooper",
+   "T. Cornez",
+   "A. Couanon",
+   "S. Cowell",
+   "N. Cristi-Cambiaso",
+   "M. Crosta",
+   "C. Crowley",
+   "M. Cruz Reyes",
+   "C. Dafonte",
+   "M. Dal Ponte",
+   "M. David",
+   "P. de Laverny",
+   "R. De March",
+   "J. De Ridder",
+   "G. De Somma",
+   "R. de Souza",
+   "A. de Torres",
+   "E. F. del Peloso",
+   "M. Delbo",
+   "A. Delgado",
+   "J. -B. Delisle",
+   "L. Denglos",
+   "T. E. Dharmawardena",
+   "F. Di Giacomo",
+   "C. Diener",
+   "E. Distefano",
+   "C. Dolding",
+   "I. Dolgakov",
+   "K. Dsilva",
+   "K. El-Badry",
+   "H. Enke",
+   "J. J. Escribano",
+   "P. Esquej",
+   "M. Fabrizio",
+   "S. Faes",
+   "S. Faigler",
+   "M. Fatović",
+   "G. Fedorets",
+   "A. Fernandez Centeno",
+   "J. Fernández-Hernández",
+   "P. Fernique",
+   "A. Fienga",
+   "F. Figueras",
+   "L. Filipello",
+   "C. Fouron",
+   "M. Gai",
+   "N. Gaillard",
+   "M. Galinier",
+   "A. Garcia-Serrano",
+   "A. Garofalo",
+   "E. Gerlach",
+   "R. Geyer",
+   "P. Giacobbe",
+   "G. Gilmore",
+   "S. Girona",
+   "G. Giuffrida",
+   "A. Gomboc",
+   "A. Gomez",
+   "J. González-Núñez",
+   "E. Gosset",
+   "M. Granvik",
+   "V. Gregori Barrera",
+   "B. Grieger",
+   "R. Guerra",
+   "R. Gutiérrez-Sánchez",
+   "S. Harnqvist",
+   "M. Haywood",
+   "A. Helmi",
+   "S. L. Hidalgo",
+   "T. Hilger",
+   "D. Hobbs",
+   "C. Hottier",
+   "H. E. Huckle",
+   "P. Huijse",
+   "J. Hurtado Moreno",
+   "M. Illingworth",
+   "Ó. Jiménez-Arranz",
+   "A. Jorissen",
+   "J. Juaristi Campillo",
+   "T. Juhasz",
+   "Z. Kaczmarek",
+   "P. Kervella",
+   "S. Khanna",
+   "G. Kordopatis",
+   "A. J. Korn",
+   "Á. Kóspál",
+   "Z. Kostrzewa-Rutkowska",
+   "K. Kruszyńska",
+   "V. Lainey",
+   "S. Lambert",
+   "A. F. Lanza",
+   "C. F. P. Laporte",
+   "A. Latorre",
+   "J. -F. Le Campion",
+   "Y. Lebreton",
+   "T. Lebzelter",
+   "S. Leccia",
+   "N. Leclerc",
+   "I. Lecoeur-Taibi",
+   "G. Lecoutre",
+   "S. Liao",
+   "L. Liberato",
+   "E. Licata",
+   "T. A. Lister",
+   "Z. Liu",
+   "J. López-Miralles",
+   "C. Loup",
+   "M. Madarász",
+   "L. Mahy",
+   "K. Makan",
+   "H. Manche",
+   "R. Manick",
+   "R. G. Mann",
+   "M. Manteiga",
+   "C. P. Marcellino",
+   "J. M. Marchant",
+   "M. Marconi",
+   "D. Marín Pina",
+   "S. Marinoni",
+   "D. J. Marshall",
+   "J. Martín Lozano",
+   "L. Martin Polo",
+   "J. M. Martín-Fleitas",
+   "G. Marton",
+   "C. Mas",
+   "D. Mascarenhas",
+   "A. Masip",
+   "S. Massalkhi",
+   "T. Mazeh",
+   "P. J. McMillan",
+   "J. Meichsner",
+   "J. Merc",
+   "S. Messina",
+   "Sz. Mészáros",
+   "N. R. Millar",
+   "A. Mints",
+   "D. Mohamed",
+   "A. Mohandasan",
+   "D. Molina",
+   "R. Molinaro",
+   "L. Molnár",
+   "G. Monari",
+   "M. Monguió",
+   "A. Montero",
+   "L. Monti",
+   "D. Morris",
+   "N. Mowlavi",
+   "R. Mudimadugula",
+   "T. Muraveva",
+   "C. Murphy",
+   "I. Musella",
+   "Z. Nagy",
+   "N. Nardetto",
+   "C. Navarrete",
+   "B. O'Brien",
+   "A. Ogden",
+   "J. Oliveira",
+   "C. Ordenovic",
+   "O. Orenstein",
+   "I. Ortiz de Landaluce",
+   "C. Pagani",
+   "I. Pagano",
+   "J. Palacios Calatayud",
+   "L. Palaversa",
+   "P. A. Palicio",
+   "L. Pallas-Quintela",
+   "M. Pawlak",
+   "S. Payne-Wardenaar",
+   "S. Pearson",
+   "A. Penttilä",
+   "X. Pérez-Couto",
+   "S. Perina",
+   "J. Phillips",
+   "M. Pinamonti",
+   "F. -X. Pineau",
+   "E. Plachy",
+   "G. Plum",
+   "A. Polidoro",
+   "D. Pourbaix",
+   "A. Prša",
+   "L. Pulone",
+   "M. Rainer",
+   "C. M. Raiteri",
+   "P. Ramos",
+   "M. Ramos-Lerate",
+   "M. Ratajczak",
+   "P. Re Fiorentin",
+   "C. Reylé",
+   "L. Rimoldini",
+   "C. Rios Diaz",
+   "V. Ripepi",
+   "A. Riva",
+   "H. -W. Rix",
+   "G. Rixon",
+   "N. Robichon",
+   "C. Robin",
+   "M. Romero-Gómez",
+   "N. Rowell",
+   "D. Ruz Mieres",
+   "K. A. Rybicki",
+   "G. Sadowski",
+   "A. Sáez Núñez",
+   "A. Sagristà Sellés",
+   "L. Sairam",
+   "J. Saiz Santos",
+   "V. Sanchez Gimenez",
+   "N. Sanna",
+   "T. Santana-Ros",
+   "M. Sarasso",
+   "M. Schölch",
+   "M. Schultheis",
+   "E. Sciacca",
+   "D. Ségransan",
+   "M. Semczuk",
+   "E. Serpell",
+   "S. Shahaf",
+   "A. Siebert",
+   "L. Siltala",
+   "E. Slezak",
+   "R. L. Smart",
+   "O. N. Snaith",
+   "E. Solano",
+   "T. Soler-Terricabras",
+   "F. Solitro",
+   "D. Souami",
+   "F. Spoto",
+   "L. A. Squillante",
+   "I. A. Steele",
+   "H. Steidelmüller",
+   "M. Stuhlinger",
+   "L. Szabados",
+   "M. Szilágyi",
+   "F. Taris",
+   "M. B. Taylor",
+   "R. Teixeira",
+   "T. Tepper-Garcia",
+   "W. Thuillot",
+   "L. Tolomei",
+   "N. Tonello",
+   "F. Torra",
+   "G. Torralba Elipe",
+   "M. Trabucchi",
+   "E. Trentin",
+   "M. Tsantaki",
+   "C. Turon",
+   "A. Ulla",
+   "N. Unger",
+   "M. van Leeuwen",
+   "O. Vanel",
+   "A. Vecchiato",
+   "M. Dirk",
+   "D. Vicente",
+   "E. Villar",
+   "S. Voutsinas",
+   "M. Wicker",
+   "Ł. Wyrzykowski",
+   "A. Yoldas",
+   "J. Zorec",
+   "S. Zucker",
+   "A. Župić"
+  ],
+  "categories": [
+   "astro-ph.GA"
+  ],
+  "comment": "accepted by A&A. published under Gaia DR4's Special Issue. 30 pages, 23 figures, including appendices. This paper contains tables that are made available only through the Gaia archive under performance verification",
+  "first_author": " Gaia Collaboration",
+  "pdf_url": "http://arxiv.org/pdf/2612.03738",
+  "primary_category": "astro-ph.GA",
+  "published": "2026-12-02",
+  "tags": [],
+  "title": "Gaia Data Release 4: Star clusters: Detection, dynamics, and stellar variability",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03802": {
+  "abstract": "Quantum-selected configuration interaction (QSCI) is a promising method for applying noisy intermediate-scale quantum and early fault-tolerant quantum computing devices to quantum chemistry, but its accuracy on near-term hardware is often limited by noise, finite sampling, and the lack of clear guidelines for choosing effective input states. In this study, we propose QSCI-seeded DMRG, which uses a superposition of a random matrix product state and the QSCI wave function as the initial state of the density matrix renormalization group (DMRG), a powerful classical method for quantum chemistry. We evaluate the proposed method for polycyclic aromatic hydrocarbons and transition-metal complexes with 20 to 34 spatial orbitals, using classical selected configuration interaction wave functions and QSCI wave functions with classically simulated sampling. We show that the proposed method can improve convergence by avoiding spin contamination, which can occur with random initial states, and can also achieve slightly lower variational energies than with an initial state based only on orbital occupation numbers. We also demonstrate a workflow that applies $N$-electron valence state second-order perturbation theory to QSCI-seeded DMRG. Our results suggest a promising quantum-classical hybrid strategy that combines near-term quantum devices with established classical methods such as DMRG and subsequent perturbation theory.",
+  "authors": [
+   "Yuya O. Nakagawa",
+   "Soichiro Nishio",
+   "Wataru Mizukami"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cond-mat.str-el",
+   "quant-ph"
+  ],
+  "comment": "20+14 pages, 5+2 figures, 2+11 tables",
+  "first_author": "Yuya O. Nakagawa",
+  "pdf_url": "http://arxiv.org/pdf/2612.03802",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-02",
+  "tags": [
+   "quantum-chemistry",
+   "quantum-computing"
+  ],
+  "title": "QSCI-Seeded DMRG: Initializing Density Matrix Renormalization Group Calculations with Quantum-Selected Configuration Interaction Wave Functions",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03837": {
+  "abstract": "Universal machine-learning potentials can describe almost any chemistry, but their cost restricts them to modest system sizes and time scales. For large-scale molecular dynamics (MD), compact system-specific potentials such as moment tensor potentials (MTPs) remain the practical choice, but their speed advantage shrinks at high model levels. We present MTP-GPU, a CUDA implementation of MTP evaluation in LAMMPS and potential fitting in MLIP-3, which reaches 0.55 $μ$s/day for a 1000-atom system with a level-12 potential on a single H200 and 0.26 $μ$s/day on a lower-cost RTX 4500 Ada. The speedup comes from avoiding storage of the moment Jacobian, evaluating independent contractions in parallel at each dependency level and choosing shared- or global-memory storage at run time, so that large models are not limited by shared memory. Loss gradients and least-squares assembly for fitting also run on the GPU, and an optional single-precision mode is available for MD. We benchmarked MD against MTP-Kokkos for metals, silicon, silica and a Ta--V--Cr--W alloy. MTP-GPU is 2--3 times faster for level-16 metal potentials on A100 and H200 GPUs and leads in all tested comparisons at levels 16 and above, whereas MTP-Kokkos is faster for the level-8 alloy model. Single precision gives a further 1.5-fold speedup on data-centre GPUs and a 7-fold speedup on an RTX 4500 Ada, and for a level-24 model GPU least-squares assembly almost halves the total fitting time. The same algorithm also yields a faster CPU evaluator: on AMD EPYC Zen 4 processors it runs level-16 metal potentials 3.4--6.2 times faster than MLIP-2 and 2.1--3.6 times faster than the CPU version of MTP-Kokkos. Finally, for the multicomponent alloy we relate accuracy to MD cost from level 4 to 28, giving a practical basis for choosing the model level.",
+  "authors": [
+   "Pavel Maslov",
+   "Mikhail Logunov",
+   "Alexander Shapeev",
+   "Nikita Orekhov"
+  ],
+  "categories": [
+   "physics.comp-ph",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "29 pages, 6 figures. Supplementary material: 35 pages, 5 figures, 24 tables. Ancillary files include the vacancy-aggregation video, benchmark data, and a worked example",
+  "first_author": "Pavel Maslov",
+  "pdf_url": "http://arxiv.org/pdf/2612.03837",
+  "primary_category": "physics.comp-ph",
+  "published": "2026-12-02",
+  "tags": [
+   "molecular-dynamics"
+  ],
+  "title": "MTP-GPU: Accelerating moment tensor potential evaluation and training on graphics processors",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03865": {
+  "abstract": "First-principles calculations of nonradiative carrier capture commonly rely on one-dimensional configuration coordinate diagrams (CCDs), built from the potential energy surfaces (PESs) of the initial, free-carrier configuration and the final, carrier-trapped configuration. At the crossing of the two PESs the two configurations have the same energy and, ideally, the Kohn-Sham (KS) level of the trapped carrier reaches the band edge. Near this point the carrier can move to a band-edge state, or to another state that has become lower in energy, and its electronic state changes. We call this change an electronic crossover. Which crossover occurs, and how it can be recognized, has not been discussed in detail. Using hybrid functional calculations, we identify and name four kinds of electronic crossover in defects in sp-bonded semiconductors. In the Si$_\\mathrm{Ga}$ DX center in GaAs the electrons move from the localized DX orbital to a delocalized conduction-band-like state; in the P vacancy in NaP the electron pair of a stretched bond changes from a spin-paired to a spin-polarized state; in the trivacancy V$_3$ in Si the electron moves from a localized orbital to an equivalent orbital; and in Be$_\\mathrm{Ga}$ in GaN the hole moves from a localized polaron to a shallow bound state. Depending on where another state becomes lower in energy than the carrier-trapped state, the crossover occurs before, at or after the CCD crossing. Following the KS level, the orbital and spin densities and the local moments of the carrier-trapped state at every CCD point shows where the crossover begins. The crossing is then read directly, extrapolated from the points before the crossover, or obtained from a spin-restricted or constrained-occupation ($Δ$SCF) calculation. Understanding what happens at the crossing is of fundamental interest and guides the later steps of a capture calculation.",
+  "authors": [
+   "Thi Ngoc Huyen Vu"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "12 pages, 4 figures",
+  "first_author": "Thi Ngoc Huyen Vu",
+  "pdf_url": "http://arxiv.org/pdf/2612.03865",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-02",
+  "tags": [
+   "ab-initio",
+   "free-energy"
+  ],
+  "title": "Electronic crossovers in configuration coordinate diagrams for nonradiative capture: four point defects in sp-bonded semiconductors",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03934": {
+  "abstract": "Copper iodide (CuI) is a promising p-type transparent semiconductor for optoelectronic applications, yet the atomic and electronic structure of its polar (111) surface, the dominant orientation in epitaxial thin films, remains poorly understood. Using density functional theory, we investigate Cu-terminated and I-terminated CuI (111) surfaces with vacancy and trimer reconstruction models. Our structural analysis reveals that Cu-terminated surfaces with Cu vacancies and I-terminated surfaces with I vacancies exhibit nearly identical surface energies in the Cu-rich limit, reflecting equivalent polarity compensation, whereas the I-trimer reconstruction becomes the most stable termination under I-rich conditions. The Cu-vacancy reconstruction is semiconducting and free of states in the gap, making it suitable for hole transport applications, while the I-vacancy reconstruction on the I-terminated surface introduces dispersive Cu s-derived bands in the gap, close to the valence band edge. In contrast, I-trimer reconstructions introduce localized mid-gap surface states that can act as recombination centers. The calculated work functions range from 4.34 eV for the Cu vacancy surface to 4.70 eV for the I-trimer surface, reflecting the distinct surface dipoles established by each reconstruction. These reconstruction-specific properties, which can be selected through the growth conditions, determine the susceptibility to oxygen-induced passivation or degradation, and the results offer atomic-level guidance for interface engineering and encapsulation in CuI-based transparent electronics and photovoltaic devices.",
+  "authors": [
+   "Preeti Sharma",
+   "Tomas Rauch",
+   "Silvana Botti"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.chem-ph"
+  ],
+  "comment": "15 pages, 9 figures, 3 tables",
+  "first_author": "Preeti Sharma",
+  "pdf_url": "http://arxiv.org/pdf/2612.03934",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-02",
+  "tags": [
+   "dft",
+   "electronic-structure"
+  ],
+  "title": "Vacancy and trimer reconstructions on polar CuI (111): stability, surface states, and work function",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03943": {
+  "abstract": "Dirichlet Flow Matching generates discrete data through integrating a vector field on the probability simplex. At finite step size, this incurs two approximations: an Euler discretization of the conditional flow and averaging conditional vector fields over the posterior. We show that neither is necessary. The exact conditional flow reduces to a Beta quantile map, which is faster to evaluate than the vector field and remains stable where the vector field collapses. Sampling an endpoint from the posterior and transporting toward it yields a sampler that preserves the per-position path marginals for any step size under the true posterior. This sampler belongs to a two-parameter design space of training-free samplers that also contains the deterministic transport map and the independent resampling. It also includes a corrector sampler on the simplex that contracts per-position errors. On DNA sequence design and molecular graph generation, a light corrector improves or matches DFM on all benchmarks, with large gains on molecular graphs.",
+  "authors": [
+   "Yoann Boget",
+   "Alexandros Kalousis"
+  ],
+  "categories": [
+   "cs.AI",
+   "cs.LG",
+   "q-bio.QM",
+   "stat.ML"
+  ],
+  "comment": null,
+  "first_author": "Yoann Boget",
+  "pdf_url": "http://arxiv.org/pdf/2612.03943",
+  "primary_category": "cs.AI",
+  "published": "2026-12-02",
+  "tags": [],
+  "title": "Generalized Dirichlet Flow Matching. A Generative Model for Discrete Data Applied to Biology and Chemistry",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.04012": {
+  "abstract": "In quantum electrodynamics (QED) Hartree-Fock theory and in QED density-functional theory without electron-photon correlation, the cavity mode is a coherent state, and the cavity-induced change of the static polarizability does not depend on the cavity frequency. We show that this change is the zero-frequency limit of the exact change at any coupling strength, evaluated with a mean-field wave function. At second order in the coupling, its ratio to the exact change is therefore a product of two factors, an electron-correlation error and the missing dependence on the cavity frequency. In the exact ground state, this dependence is given at any coupling strength by the change of the vacuum-field squeezing caused by a static field, which a coherent state cannot describe. For the hydrogen atom, where only the second factor remains, QED Hartree-Fock overestimates the exact change by a factor of 1.5 at a cavity frequency of 2 eV. QED coupled-cluster results for six molecules, from water to p-nitroaniline, show that the magnitude of the change decreases with the cavity frequency. At 0.1 eV, a cavity frequency of vibrational strong coupling, their electronic change is within 4% of its zero-frequency limit, whereas at visible and ultraviolet frequencies both factors contribute, and the mean-field error can change sign.",
+  "authors": [
+   "Kurt R. Brorsen"
+  ],
+  "categories": [
+   "physics.chem-ph"
+  ],
+  "comment": "21 pages, 4 figures, 2 tables; supplementary material (15 pages) included",
+  "first_author": "Kurt R. Brorsen",
+  "pdf_url": "http://arxiv.org/pdf/2612.04012",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-02",
+  "tags": [
+   "dft"
+  ],
+  "title": "Cavity-Frequency Dependence of Static Molecular Polarizabilities beyond Mean-Field QED",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.04058": {
+  "abstract": "Detecting structural polyamorphism in highly coordinated amorphous materials, including metallic glasses, remains challenging because the associated transformations can be subtle and are often obscured by apparently smooth densification. Using molecular dynamics simulations of a prototypical CuZr metallic glass former, we identify a pronounced reconfiguration of the medium-range atomic structure by tracking the pressure evolution of radial correlation features and angular-order metrics. Under compression, the second peak of the Cu-Zr pair correlation broadens and resolves into two branches, revealing a redistribution of second-neighbor distances that cannot be explained by uniform contraction. This radial reorganization is accompanied by a selective reduction in angular order linked to tetrahedral symmetry. The weakening primarily reflects decreased coherence of these local motifs across different atomic environments, whereas the dense-packing-related angular background remains relatively stable, indicating a coupled radial-angular transformation within the medium-range network. During decompression, both radial and angular descriptors exhibit hysteresis that becomes more pronounced with increasing temperature, revealing a structural memory of the pressure history. These results demonstrate that medium-range order and its path dependence can reveal polyamorphic structural responses that are not readily inferred from bulk density alone, thereby providing microscopic insight into amorphous-amorphous transitions in densely packed glasses.",
+  "authors": [
+   "Xiaodong Yang",
+   "Lin Ma",
+   "Xinjia Zhou",
+   "Zhen Wei Wu"
+  ],
+  "categories": [
+   "cond-mat.dis-nn"
+  ],
+  "comment": "29 pages, 9 figures",
+  "first_author": "Xiaodong Yang",
+  "pdf_url": "http://arxiv.org/pdf/2612.04058",
+  "primary_category": "cond-mat.dis-nn",
+  "published": "2026-12-02",
+  "tags": [
+   "molecular-dynamics"
+  ],
+  "title": "A Hidden-Order Perspective on Polyamorphism in CuZr Metallic Glasses",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.04074": {
+  "abstract": "Large language model (LLM) merging has become a key technique in modern LLM development pipelines, enabling the integration of multiple task- or domain-specific expert models without retraining. However, as the number of experts grows, existing merging implementations treat model parameters as unstructured files and execute merges in a stateless, one-shot manner, leading to excessive I/O, redundant parameter scans, and poor scalability. In this paper, we present MergePipe, a data management system for scalable LLM merging. MergePipe is the first system that treats LLM merging as a data management and execution problem, and introduces a catalog-driven abstraction over model parameters, merge plans, and execution lineage. At its core, MergePipe employs a cost-aware planner that explicitly models expert parameter I/O and enforces user-specified I/O budgets, followed by an execution engine that materializes complete merged checkpoints with replayable manifests. Our key insight is that while base model reads and output writes are unavoidable, expert parameter reads dominate merge cost and constitute the primary controllable optimization target. By making expert access budget-aware throughout planning and execution, MergePipe reduces repeated full-expert scans. On real-world foundation-model checkpoints with growing pools of specialized experts, MergePipe reduces expert reads by up to 78.7% under a 25% I/O budget and achieves a 6.86x end-to-end speedup when repeated merges reuse operator preparation. Across eight benchmarks, dense and sparse merges remain competitive at about one-quarter expert access and can outperform full-read merging. Our system is available at https://github.com/wyy-code/mergepipe.",
+  "authors": [
+   "Yuanyi Wang",
+   "Guanghao Zhu",
+   "Yanggan Gu",
+   "Su Lu",
+   "Yifan Yang",
+   "Xijun Xiang",
+   "Xuhuan Li",
+   "Kunxi Li",
+   "Zihao Wang",
+   "Zhaoyi Yan",
+   "Congkai Xie",
+   "Jianmin Wu",
+   "Hongxia Yang"
+  ],
+  "categories": [
+   "cs.DB",
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Yuanyi Wang",
+  "pdf_url": "http://arxiv.org/pdf/2612.04074",
+  "primary_category": "cs.DB",
+  "published": "2026-12-02",
+  "tags": [],
+  "title": "MergePipe: A Budget-Aware Data Management System for Scalable LLM Merging",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.04121": {
+  "abstract": "Anchoring molecular complexes to a WO3 surface is a promising strategy for developing improved photoelectrochemical or photocatalytic water splitting systems. However, it is decisive that the an- choring is stable in aqueous environments. Using density functional theory we determine the binding strength of the possible anchoring groups benzoic acid, benzenesulfonic acid, benzohydroxamic acid, phenylphosphonic acid, and phenylsilanetriol on an explicitly hydrated WO3 surface with and without implicit solvation. The calculations show phenylphosphonic acid and phenylsilanetriol to be promising candidates for providing stable anchoring on the hydrated WO3 surface.",
+  "authors": [
+   "Matthias Knodt",
+   "Stephan Kümmel"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "8 pages, 6 figures",
+  "first_author": "Matthias Knodt",
+  "pdf_url": "http://arxiv.org/pdf/2612.04121",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-02",
+  "tags": [
+   "dft",
+   "photocatalysis"
+  ],
+  "title": "Identifying anchoring groups that are stable on the WO3 surface in aqueous environments",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.04144": {
+  "abstract": "We evaluate surface tension constants, $γ_{\\mathrm{top}}$ and $γ_{\\mathrm{side}}$, for different facets of CsPbBr3 nanocrystals using molecular dynamics and absolute Helmholtz free-energy calculations. Bulk crystals and nonstoichiometric slabs exposing two nonequivalent, CsBr-terminated facets, were studied at several lateral sizes and extrapolated to the thermodynamic limit. The resulting absolute surface free energy constants were found to be in the range of 65-99~$k_B T$~nm$^{-2}$ (269-410mN/m) for both facets. Notably, the difference between $γ_{\\mathrm{top}}$ and $γ_{\\mathrm{side}}$ was only about $10^{-2}~k_B T$~nm$^{-2}$, which is close to three orders of magnitude smaller than the absolute value. Such small differences would require surfaces of gigantic dimensions to achieve appreciable differences in the total free energy, suggesting that the surface contribution in finite nanocrystals will always favor cubic geometry.",
+  "authors": [
+   "T. Demchuk",
+   "A. Stelmakh",
+   "M. Kopcha",
+   "R. Melnyk",
+   "Ya. Patsahan",
+   "M. I. Bodnarchuk",
+   "M. V. Kovalenko",
+   "A. Baumketner"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cond-mat.soft"
+  ],
+  "comment": null,
+  "first_author": "T. Demchuk",
+  "pdf_url": "http://arxiv.org/pdf/2612.04144",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-02",
+  "tags": [
+   "free-energy",
+   "molecular-dynamics"
+  ],
+  "title": "Surface free energy of CsPbBr3 perovskites from molecular simulations",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.04257": {
+  "abstract": "Explicit finite-element analysis is the main tool for assessing crash safety in vehicle development. Simulations reduce the need for physical crash tests, but they remain expensive. A single full-vehicle run takes hours or days on hundreds to thousands of CPU cores, and tens of thousands of virtual crash tests are needed before a new vehicle reaches production. AI models that approximate the solver output in seconds rather than hours would enable engineers to accelerate this development cycle by orders of magnitude. We introduce \\emph{Crashtral}, the first foundation model for frontal full-vehicle crash simulation. It generalizes across vehicles and across their variations in shape, materials, and part thicknesses. As with large language models, this generalization is unlocked by data and scale. We train on the largest crash dataset to date, with 55k simulations (40k for pretraining), and find that generalization emerges as the model grows: with enough capacity, a single Crashtral model outperforms per-vehicle specialists at equal compute. Crashtral is based on the \\emph{Armadillo} architecture, a novel multi-scale transformer using geodesic patches, which advances the accuracy--compute Pareto frontier beyond previous state-of-the-art architectures. In industrial settings, AI models are limited by data. Each new vehicle or mesh resolution requires new simulations to train on. On meshes ten times finer than in pretraining, close to industrial fidelity, fine-tuning Crashtral reaches 3\\% relative error with $18\\times$ fewer simulations than training from scratch. The more vehicle designs Crashtral is pretrained on, the more data-efficient fine-tuning becomes, opening a scalable path toward crash simulation models for industrial use.",
+  "authors": [
+   "Benjamin Holzschuh",
+   "Cristiana Diaconu",
+   "Yann Dreze",
+   "Louis Serrano",
+   "Maria Marchenko",
+   "Bernhard Stadlbauer",
+   "Quercus Hernández",
+   "Nathan Simpson",
+   "Léo Cotteleer",
+   "Colin Bonatti",
+   "Iván Cuevas Salazar",
+   "Aaron Abentheuer",
+   "Dennis Just",
+   "Félix Chrétien",
+   "Gabriel Mitchell",
+   "Hugo Puflett",
+   "Miks Mikelsons",
+   "Nikolay Nikolov",
+   "Sophia Escheu",
+   "Vedant Gurav",
+   "Abdelaziz Bounhar",
+   "Abhijeet Somani",
+   "Aditi Kabra",
+   "Adrian Valente",
+   "Adrien Petralia",
+   "Adrien Sadé",
+   "Alan Jeffares",
+   "Albert Jiang",
+   "Alberto Bietti",
+   "Aleksandr Timashov",
+   "Alexandre Cahill",
+   "Alexandre Gavaudan",
+   "Alexandre Laval",
+   "Alexandre Sablayrolles",
+   "Alexandros Sanchez Vassopoulos",
+   "Amelie Heliou",
+   "Amos You",
+   "André Jonasson",
+   "Andreas Fürst",
+   "Andrew Bai",
+   "Andrew Zhao",
+   "Andy Ehrenberg",
+   "Andy Lo",
+   "Angele Lenglemetz",
+   "Anmol Agarwal",
+   "Antonia Calvi",
+   "Antonio Tirone",
+   "Anupriya Singh",
+   "Arata Suzuki",
+   "Arjun Majumdar",
+   "Arthur Fournier",
+   "Artjom Joosen",
+   "Ash Kumar",
+   "Augustin Lombard",
+   "Avi Sooriyarachchi",
+   "Aylin Guliz Akkus",
+   "Aysenur Karaduman Utkur",
+   "Bachir Djermani",
+   "Baptiste Bout",
+   "Baptiste Rozière",
+   "Barna Pásztor",
+   "Baudouin De Monicault",
+   "Benjamin Tibi",
+   "Benno Stein",
+   "Bhargavi Bhaskar",
+   "Binbing Hou",
+   "Błażej Osiński",
+   "Boris van Breugel",
+   "Brennan Sprinkle",
+   "Camille Le Scao",
+   "Chaoran Yu",
+   "Charlotte Cronjäger",
+   "Chen-Yo Sun",
+   "Chris Bamford",
+   "Christian Wallenwein",
+   "Christophe Renaudin",
+   "Clémence Lanfranchi",
+   "Corentin Barreau",
+   "Corentin Sautier",
+   "Cyprien Courtot",
+   "Daniel Lopes",
+   "Daniel Marczak",
+   "Darius Dabert",
+   "David Pohl",
+   "Diba Hashemi",
+   "Dylan Rubini",
+   "Dzmitry Soupel",
+   "Elizaveta Demyanenko",
+   "Elliot Chane-Sane",
+   "Emilien Fugier",
+   "Emma Bou Hanna",
+   "Emmanuel Gottlob",
+   "Erik Aas",
+   "Etienne Duchesne",
+   "Etienne Goffinet",
+   "Fabian Paischer",
+   "Fabian Schlager",
+   "Faruk Ahmed",
+   "Federico Baldassarre",
+   "Félix Rosseeuw",
+   "Filip Szatkowski",
+   "Filippo Vicentini",
+   "Florian Wiesner",
+   "Gabrielle Berrada",
+   "Gaëtan Ecrepont",
+   "Gaspard Blanchet",
+   "Gaspard Donada Vidal",
+   "Gaurav Mahajan",
+   "Gauthier Guinet",
+   "Genevieve Hayes",
+   "George Christoglou",
+   "Georgii Novikov",
+   "Giada Pistilli",
+   "Gonzague de Carpentier",
+   "Graeme Nail",
+   "Guillaume Breton",
+   "Guillaume Kunsch",
+   "Guillaume Lample",
+   "Guillaume Martin",
+   "Guillaume Raille",
+   "Guillaume Richard",
+   "Guillem Simeon Miquel",
+   "Gunjan Dhanuka",
+   "Gunshi Gupta",
+   "Hamza Senhaji Rhazi",
+   "Han Zhou",
+   "Hédi Hadiji",
+   "Himanshu Jaju",
+   "Hope McGovern",
+   "Hubert de Parseval",
+   "Hugo Cisneros",
+   "Hugo Germain",
+   "Hugo Thimonier",
+   "Hugo Venturini",
+   "Iliass Lasri",
+   "Ilyas Oulkadda",
+   "Jacques Sun",
+   "Jade Hardouin",
+   "Jan Den Uijl",
+   "Jan Ludziejewski",
+   "Jason Rute",
+   "Jean de Becdelièvre",
+   "Jean-Malo Delignon",
+   "Jean Quentin",
+   "Jessica Chudnovsky",
+   "Jianchao Li",
+   "Jie Zhang",
+   "Joachim Studnia",
+   "Joep Barmentlo",
+   "John Harvill",
+   "Jonas Amar",
+   "Jonas Schweizer",
+   "Jonathan Roberts",
+   "Joséphine Delas",
+   "Josselin Somerville Roberts",
+   "Jules Depersin",
+   "Julia Jankowska",
+   "Julien Denize",
+   "Julien Tauran",
+   "Julien Verlaguet",
+   "Kartik Khandelwal",
+   "Kathleen Butler",
+   "Kelvin Ou",
+   "Keming Yi",
+   "Khyathi Chandu",
+   "Kilian Tep",
+   "Konstantin Mishchenko",
+   "Kriz Chan",
+   "Kush Jain",
+   "Larissa Laich",
+   "Laura Calem",
+   "Laurence Aitchison",
+   "Laurent Callot",
+   "Laurent Direr",
+   "Laurent Fainsin",
+   "Léonard Blier",
+   "Loic Chadoutaud",
+   "Loïck Chambon",
+   "Lorenzo Proietti",
+   "Louis Faucon",
+   "Louis Martin",
+   "Lu Li",
+   "Luc Boudier",
+   "Lucas Fernandes Martins",
+   "Lucas Mebille",
+   "Lucile Saulnier",
+   "Ludovic Ho Fuh",
+   "Luis Montero",
+   "Łukasz Borchmann",
+   "Maarten Buyl",
+   "Malik Hassan Raza",
+   "Manon Chossegros",
+   "Marcin Możejko",
+   "Margaret Jennings",
+   "Maria Cuder Vera",
+   "Martin Alexandre",
+   "Mathieu Poirée",
+   "Mathieu Schmitt",
+   "Mathilde Guillaumin",
+   "Mathis Felardos Saint Jean",
+   "Matthieu André",
+   "Matthieu Dinot",
+   "Matthieu Futeral",
+   "Mauro Comi",
+   "Max Mynter",
+   "Maxim Hugo Berman",
+   "Maxime Darrin",
+   "Maxime Louis",
+   "Maximilian Augustin",
+   "Maximilian Müller",
+   "Mehdi Bouaziz",
+   "Melina Jingting binti Laimon",
+   "Mert Unsal",
+   "Mia Chiquier",
+   "Michael Pilcer",
+   "Michał Pietruszka",
+   "Michał Zając",
+   "Mickaël Seznec",
+   "Mikhail Biriuchinskii",
+   "Minh-Quang Pham",
+   "Minwoo Kang",
+   "Mircea Lica",
+   "Morgane Rivière",
+   "Namit Katariya",
+   "Nathan Bout",
+   "Nathan Grinsztajn",
+   "Neeraj Aggarwal",
+   "Neil Mallinar",
+   "Nick Bührer",
+   "Nicolas Moreau",
+   "Nicolas Schuhl",
+   "Nicolò Lucchesi",
+   "Ola Mysiak",
+   "Oliver Leicht",
+   "Olivier Bousquet",
+   "Olivier Koch",
+   "Parag Jain",
+   "Patricia Wang",
+   "Patrick von Platen",
+   "Patryk Saffer",
+   "Paul Jacob",
+   "Paul Teiletche",
+   "Paul Wambergue",
+   "Paula Kurylowicz",
+   "Pavankumar Reddy Muddireddy",
+   "Philippe Formont",
+   "Philippe Pinel",
+   "Philomène Chagniot",
+   "Pierre-André Savalle",
+   "Pierre Stock",
+   "Piotr Miłoś",
+   "Poojan Shah",
+   "Prateek Gupta",
+   "Pravesh Agrawal",
+   "Quentin Desreumaux",
+   "Quentin Selle",
+   "Quentin Torroba",
+   "Quentin Wargnier",
+   "Ram Ramrakhya",
+   "Randall Isenhour",
+   "Ranjit Parva",
+   "Raphaël Balouka",
+   "Raphael Rialland",
+   "Raul Perez Pelaez",
+   "Rémi Delacourt",
+   "Rishi Shah",
+   "Rob Romijnders",
+   "Rohan Shah",
+   "Rohin Arora",
+   "Romain Sauvestre",
+   "Roman Soletskyi",
+   "Ronan Riochet",
+   "Rosalie Millner",
+   "Ruben Ohlsson",
+   "Rupert Menneer",
+   "Sagar Vaze",
+   "Samira Zahidi",
+   "Samuel Barry",
+   "Samuel Belkadi",
+   "Samuel Humeau",
+   "Samuele Papa",
+   "Sanchit Gandhi",
+   "Sandeep Subramanian",
+   "Sandeep Suresh Cranganore",
+   "Sarthak Mittal",
+   "Saskia Marie Adaime",
+   "Sean Cha",
+   "Sebastian Kaltenbach",
+   "Shashwat Verma",
+   "Sherif Waly",
+   "Shrimai Prabhumoye",
+   "Siddhant Ramesh Waghjale",
+   "Siddharth Gandhi",
+   "Simon Lepage",
+   "Siva Reddy Goli",
+   "Soham Ghosh",
+   "Sophie Marbach",
+   "Srijan Mishra",
+   "Stanislas Lange",
+   "Steve Hong",
+   "Sumukh Aithal",
+   "Szymon Antoniak",
+   "Tarun Kumar Vangani",
+   "Teddy Turquet",
+   "Teven Le Scao",
+   "Théo Cachet",
+   "Thibaut Lavril",
+   "Thomas Chabal",
+   "Thomas Coste",
+   "Thomas Defard",
+   "Thomas Foubert",
+   "Thomas Loux",
+   "Thomas Robert",
+   "Thomas Wang",
+   "Tim Dockhorn",
+   "Tim Lawson",
+   "Tim Wallis",
+   "Tobias Kronlachner",
+   "Tom Bewley",
+   "Tom Edwards",
+   "Tomas Hodan",
+   "Triantafyllos Afouras",
+   "Tuhin Das",
+   "Tyler Wang",
+   "Udit Saxena",
+   "Ulrick Blé",
+   "Umar Jamil",
+   "Umberto Tomasini",
+   "Valentin Macé",
+   "Van Phung",
+   "Vibha Masti",
+   "Victor Jouault",
+   "Victor Letzelter",
+   "Victor Paltz",
+   "Victor Poucheret",
+   "Vincent Maladière",
+   "Vincent Pfister",
+   "Virgile Richard",
+   "Vladislav Bataev",
+   "Wassim Bouaziz",
+   "Wen Ding Li",
+   "Will Flanagan",
+   "William Havard",
+   "William Marshall",
+   "Witold Jędrzejewski",
+   "Xing Han Lu",
+   "Xinghui Li",
+   "Xingran Guo",
+   "Xinyu Yang",
+   "Xuanyu Zhang",
+   "Yann Viegas",
+   "Yannic Neuhaus",
+   "Yassine El Ouahidi",
+   "Yassine Turki",
+   "Yassir Bendou",
+   "Yeajin Ahn",
+   "Yessin Moakher",
+   "Yi He",
+   "Yihan Wang",
+   "Yimu Pan",
+   "Yuying Zhu",
+   "Yves Martin",
+   "Zaccharie Ramzi",
+   "Zhenlin Xu",
+   "Zsófia Csákány",
+   "Neil Ashton",
+   "Dominik Nuss",
+   "Johannes Brandstetter"
+  ],
+  "categories": [
+   "cs.LG",
+   "physics.comp-ph"
+  ],
+  "comment": "Webpage: https://mistral.ai/news/mistral-crash-dynamics",
+  "first_author": "Benjamin Holzschuh",
+  "pdf_url": "http://arxiv.org/pdf/2612.04257",
+  "primary_category": "cs.LG",
+  "published": "2026-12-02",
+  "tags": [],
+  "title": "Crashtral: A Foundation Model for Full-Vehicle Crash Simulation",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.04288": {
+  "abstract": "Accurate prediction of the energies and forces governing biomolecular interactions, which could enable accurate simulations of complex processes such as protein folding and drug-target binding, has long been a goal of computational chemistry and biophysics. In principle, these energies and forces could be calculated with high-accuracy quantum-mechanical (QM) methods, such as those based on coupled-cluster theory, but in practice the computational demands of these calculations make them intractable for simulating such processes. Here, we introduce PENNe (Physics-Enhanced Neural Network), a machine-learned interatomic potential (MLIP) that accurately approximates energies and forces using orders of magnitude less computation than QM calculations, allowing it to scale to approximately 100,000 atoms on a single GPU. PENNe, which was trained exclusively on QM and QM-derived data, combines a short-range neural network architecture with explicit physically motivated functions that capture long-range interactions. Its ability to reproduce highly accurate interaction energies generalizes to systems larger than those in its coupled-cluster training data; for these larger systems, its errors relative to local coupled-cluster calculations are several times smaller than those of other MLIPs we tested. Notably, PENNe's accuracy on our interaction energy benchmarks exceeds that of density functional theory (specifically, $ω$B97M-V), the reference method most MLIPs have been trained against. In addition, PENNe closely aligns with experimentally determined densities of liquids and hydration free energies of neutral and charged molecules, despite not having been trained on experimental data. PENNe also demonstrated its ability to model biomolecular systems by folding the miniprotein CLN025 to its experimentally determined structure in an unbiased molecular dynamics simulation.",
+  "authors": [
+   "Sebastian Dick",
+   "Peter Skopp",
+   "Alexander G. Donchev",
+   "Michael Bergdorf",
+   "Abhijit Raman",
+   "Simon Axelrod",
+   "Milena Mathew",
+   "Mihail Bogojeski",
+   "Mark A. Moraes",
+   "David E. Shaw"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Sebastian Dick",
+  "pdf_url": "http://arxiv.org/pdf/2612.04288",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-02",
+  "tags": [
+   "dft",
+   "molecular-dynamics",
+   "protein-structure"
+  ],
+  "title": "PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale",
+  "topics": [
+   "Protein & Biomolecules",
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.04304": {
+  "abstract": "Understanding and predicting protein fitness is central to basic biology and protein design. In nature, protein fitness landscapes are probed by random mutations, genetic drift, and selection. Experimentally, deep mutational scanning maps local fitness landscapes under controlled conditions. Protein language models provide a computational route for estimating hidden regions of these landscapes. Masked-token objectives are well suited for modeling amino acid substitutions, whereas insertions and deletions are challenging to represent as they alter sequence length. We show that continued training of a protein language model with a new permuted homologous sequence-to-sequence denoising objective substantially improves zero-shot variant effect prediction on the ProteinGym benchmarks relative to baseline ProtT5. For substitutions, the Spearman correlation increased from 0.397 to 0.432, surpassing the strongest single-sequence model, ESM2 at 0.414. Gains were even more pronounced for indels, increasing from 0.215 to 0.491, falling short of the best predictor, PoET at 0.517, while outperforming it in 7 out of 11 subcategories.",
+  "authors": [
+   "Saar Shoer",
+   "Etowah Adams",
+   "Robert Steele",
+   "Mohammed AlQuraishi"
+  ],
+  "categories": [
+   "cs.AI",
+   "cs.LG",
+   "q-bio.BM",
+   "q-bio.PE"
+  ],
+  "comment": "40th Conference on Neural Information Processing Systems (NeurIPS 2026). Workshops: AI for Drug Discovery - Bridging the Translation Gap (AI4DD), and Generative and Experimental Perspectives for Biomolecular Design (GEM)",
+  "first_author": "Saar Shoer",
+  "pdf_url": "http://arxiv.org/pdf/2612.04304",
+  "primary_category": "cs.AI",
+  "published": "2026-12-02",
+  "tags": [
+   "protein-llm",
+   "protein-structure"
+  ],
+  "title": "Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-02"
  }
 }

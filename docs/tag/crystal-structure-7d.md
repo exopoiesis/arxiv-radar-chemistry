@@ -16,9 +16,9 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33913.html">PerovAgent: Autonomous Ligand Design for Halide Perovskite Nanocrystals</a></div><div class="paper-tags"><a href="dft-7d.html">dft</a></div></td>
-<td>Seungjun Cha et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33913">2611.33913</a></td>
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03485.html">LiPNOF: A Predicted Mixed-Anion Deep-Ultraviolet Nonlinear Optical Material</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="band-gap-7d.html">band-gap</a> · <a href="structure-prediction-7d.html">structure-prediction</a></div></td>
+<td>Polina Yu. Cherezova et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03485">2612.03485</a></td>
 </tr>
 </tbody></table>

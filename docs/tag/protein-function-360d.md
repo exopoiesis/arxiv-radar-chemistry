@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>protein-function — 360d</h1>
-  <span class="paper-count">38 papers</span>
+  <span class="paper-count">37 papers</span>
   <nav class="window-nav"><a href="protein-function-7d.html">7d</a> <a href="protein-function-30d.html">30d</a> <a href="protein-function-90d.html">90d</a> <strong>360d</strong> <a href="protein-function-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -236,11 +236,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.08613.html">Protein Secondary Structure Prediction Using Transformers</a></div></td>
 <td>Manzi Kevin Maxime</td>
 <td><a href="http://arxiv.org/abs/2512.08613">2512.08613</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06752.html">Multi-Scale Protein Structure Modelling with Geometric Graph U-Nets</a></div><div class="paper-tags"><a href="gnn-360d.html">gnn</a></div></td>
-<td>Chang Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.06752">2512.06752</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>gnn — 360d</h1>
-  <span class="paper-count">354 papers</span>
+  <span class="paper-count">352 papers</span>
   <nav class="window-nav"><a href="gnn-7d.html">7d</a> <a href="gnn-30d.html">30d</a> <a href="gnn-90d.html">90d</a> <strong>360d</strong> <a href="gnn-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2126,17 +2126,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07358.html">Edge-Aware Graph Attention Model for Structural Optimization of High Entropy Carbides</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="dft-360d.html">dft</a></div></td>
 <td>Neethu Mohan Mangalassery et al.</td>
 <td><a href="http://arxiv.org/abs/2512.07358">2512.07358</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2403.17507.html">Ensemble Learning of Machine Learning Force Fields</a></div><div class="paper-tags"><a href="mlip-360d.html">mlip</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Bangchen Yin et al.</td>
-<td><a href="http://arxiv.org/abs/2403.17507">2403.17507</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06752.html">Multi-Scale Protein Structure Modelling with Geometric Graph U-Nets</a></div><div class="paper-tags"><a href="protein-function-360d.html">protein-function</a></div></td>
-<td>Chang Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.06752">2512.06752</a></td>
 </tr>
 </tbody></table>

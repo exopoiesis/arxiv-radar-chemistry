@@ -17,9 +17,21 @@ current_window: 90d
 <tbody>
 <tr class="paper">
 <td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01015.html">Inference-time noise as a control axis for frozen diffusion models</a></div><div class="paper-tags"><a href="generative-model-90d.html">generative-model</a></div></td>
+<td>Hamidreza Behjoo et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01015">2612.01015</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02234.html">ENACT: Single-Image Human-Scene Interaction Motion from Language via Foundation-Model Orchestration</a></div><div class="paper-tags"><a href="multimodal-llm-90d.html">multimodal-llm</a></div></td>
 <td>Sreehari Rajan et al.</td>
 <td><a href="http://arxiv.org/abs/2612.02234">2612.02234</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02346.html">Learned Handed Frames for Chirality-Aware Equivariant Molecular Diffusion</a></div></td>
+<td>Chengyi Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.02346">2612.02346</a></td>
 </tr>
 <tr class="paper">
 <td>2026-11-27</td>
@@ -596,17 +608,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.05404.html">Diffusion TV: Experiencing Diffusion Models through Tangible, Embodied Interaction</a></div></td>
 <td>Sihwa Park</td>
 <td><a href="http://arxiv.org/abs/2609.05404">2609.05404</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.04432.html">Recovering molecules from coarse-grained beads: free-energy-conditioned generative backmapping across chemical space</a></div><div class="paper-tags"><a href="chemical-space-90d.html">chemical-space</a> · <a href="free-energy-90d.html">free-energy</a> · <a href="mlip-90d.html">mlip</a></div></td>
-<td>Luis Itza Vazquez-Salazar et al.</td>
-<td><a href="http://arxiv.org/abs/2609.04432">2609.04432</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.04516.html">Pitch-class Steering for Diffusion-based Music Generation via Latent-space Probes</a></div></td>
-<td>Yushi Ye et al.</td>
-<td><a href="http://arxiv.org/abs/2609.04516">2609.04516</a></td>
 </tr>
 </tbody></table>

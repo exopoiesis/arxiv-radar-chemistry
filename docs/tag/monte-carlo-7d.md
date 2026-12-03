@@ -16,9 +16,9 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33770.html">Solvent-Mediated Disintegration of a Vitrimer Network</a></div><div class="paper-tags"><a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
-<td>Manoj K Patel et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33770">2611.33770</a></td>
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02848.html">Order-Marginalized Scoring for Any-Order Autoregressive Models</a></div></td>
+<td>Arthur Deng et al.</td>
+<td><a href="http://arxiv.org/abs/2612.02848">2612.02848</a></td>
 </tr>
 </tbody></table>

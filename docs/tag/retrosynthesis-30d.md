@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03366.html">RACE: Rule-evolving Agentic Context Engineering</a></div></td>
+<td>Zihao Chen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03366">2612.03366</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-25</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33557.html">DiffER$^2$: Diffusion Ensembles for Retrosynthesis Prediction with SMILES Adapted Particle Guidance</a></div><div class="paper-tags"><a href="diffusion-model-30d.html">diffusion-model</a> · <a href="molecular-generation-30d.html">molecular-generation</a></div></td>
 <td>Sean Current et al.</td>
@@ -56,11 +62,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.04809.html">RAHC: Rule-Augmented Hyper-Relational Knowledge Graph Completion for Materials Synthesis</a></div></td>
 <td>Jiawei Sun et al.</td>
 <td><a href="http://arxiv.org/abs/2611.04809">2611.04809</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.02826.html">RxnMiner: A Multimodal Agent for Structured Reaction Data Extraction from Chemistry Figures</a></div></td>
-<td>Jinbo Hu et al.</td>
-<td><a href="http://arxiv.org/abs/2611.02826">2611.02826</a></td>
 </tr>
 </tbody></table>

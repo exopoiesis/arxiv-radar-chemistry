@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>retrosynthesis — 360d</h1>
-  <span class="paper-count">96 papers</span>
+  <span class="paper-count">93 papers</span>
   <nav class="window-nav"><a href="retrosynthesis-7d.html">7d</a> <a href="retrosynthesis-30d.html">30d</a> <a href="retrosynthesis-90d.html">90d</a> <strong>360d</strong> <a href="retrosynthesis-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -572,23 +572,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12139.html">Layered Monoidal Theories</a></div></td>
 <td>Leo Lobski</td>
 <td><a href="http://arxiv.org/abs/2512.12139">2512.12139</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.10645.html">Trustworthy Retrosynthesis: Eliminating Hallucinations with a Diverse Ensemble of Reaction Scorers</a></div><div class="paper-tags"><a href="generative-model-360d.html">generative-model</a></div></td>
-<td>Michal Sadowski et al.</td>
-<td><a href="http://arxiv.org/abs/2510.10645">2510.10645</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.06449.html">FLEX: Continuous Agent Evolution via Forward Learning from Experience</a></div></td>
-<td>Zhicheng Cai et al.</td>
-<td><a href="http://arxiv.org/abs/2511.06449">2511.06449</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07079.html">Procrustean Bed for AI-Driven Retrosynthesis: A Unified Framework for Reproducible Evaluation</a></div></td>
-<td>Anton Morgunov et al.</td>
-<td><a href="http://arxiv.org/abs/2512.07079">2512.07079</a></td>
 </tr>
 </tbody></table>

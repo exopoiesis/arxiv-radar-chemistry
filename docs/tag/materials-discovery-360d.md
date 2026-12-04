@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05139.html">The Transition Metal Oxide Nanogenerator Landscape: Materials, Mechanisms, and Applications</a></div><div class="paper-tags"><a href="tmo-360d.html">tmo</a></div></td>
+<td>Smita Chaturvedi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05139">2612.05139</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-26</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35542.html">Uncertainty-quantified Hubbard $U$ and energy corrections for r$^2$SCAN+$U$ oxide thermochemistry</a></div><div class="paper-tags"><a href="battery-materials-360d.html">battery-materials</a> · <a href="dft-360d.html">dft</a></div></td>
 <td>Chikashi Shinagawa et al.</td>
@@ -1538,11 +1544,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09169.html">AI-Driven Expansion and Application of the Alexandria Database</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="generative-model-360d.html">generative-model</a> · <a href="gnn-360d.html">gnn</a> · <a href="mlip-360d.html">mlip</a></div></td>
 <td>Théo Cavignac et al.</td>
 <td><a href="http://arxiv.org/abs/2512.09169">2512.09169</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07091.html">A Flexible Funnel-Shaped Robotic Hand with an Integrated Single-Sheet Valve for Milligram-Scale Powder Handling</a></div></td>
-<td>Tomoya Takahashi et al.</td>
-<td><a href="http://arxiv.org/abs/2512.07091">2512.07091</a></td>
 </tr>
 </tbody></table>

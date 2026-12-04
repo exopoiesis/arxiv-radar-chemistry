@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dft — 360d</h1>
-  <span class="paper-count">2023 papers</span>
+  <span class="paper-count">2015 papers</span>
   <nav class="window-nav"><a href="dft-7d.html">7d</a> <a href="dft-30d.html">30d</a> <a href="dft-90d.html">90d</a> <strong>360d</strong> <a href="dft-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -12104,53 +12104,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09169.html">AI-Driven Expansion and Application of the Alexandria Database</a></div><div class="paper-tags"><a href="generative-model-360d.html">generative-model</a> · <a href="gnn-360d.html">gnn</a> · <a href="materials-discovery-360d.html">materials-discovery</a> · <a href="mlip-360d.html">mlip</a></div></td>
 <td>Théo Cavignac et al.</td>
 <td><a href="http://arxiv.org/abs/2512.09169">2512.09169</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05568.html">Revealing interstitial energetics in Ti-23Nb-0.7Ta-2Zr gum metal base alloy via universal machine learning interatomic potentials</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="mlip-360d.html">mlip</a> · <a href="thermodynamic-integration-360d.html">thermodynamic-integration</a></div></td>
-<td>Miroslav Lebeda et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05568">2512.05568</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07358.html">Edge-Aware Graph Attention Model for Structural Optimization of High Entropy Carbides</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="gnn-360d.html">gnn</a></div></td>
-<td>Neethu Mohan Mangalassery et al.</td>
-<td><a href="http://arxiv.org/abs/2512.07358">2512.07358</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07398.html">Multiplet structure of chromium(III) dopants in wide band gap materials</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="electronic-structure-360d.html">electronic-structure</a> · <a href="excited-states-360d.html">excited-states</a> · <a href="quantum-chemistry-360d.html">quantum-chemistry</a></div></td>
-<td>Ilya Popov et al.</td>
-<td><a href="http://arxiv.org/abs/2512.07398">2512.07398</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07447.html">Improving the Stability of Colloidal CsPbBr3 Nanocrystals with an Alkylphosphonium Bromide as Surface Ligand Pair</a></div></td>
-<td>Meenakshi Pegu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.07447">2512.07447</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07505.html">Valence band-satellite, temperature dependent magnetic and spectral study of α-Fe</a></div></td>
-<td>Trishu Verma et al.</td>
-<td><a href="http://arxiv.org/abs/2512.07505">2512.07505</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07642.html">Computational Studies on O2-P2 Phase-Transition Dynamics in Layered-Oxide Sodium-Ion Cathode Materials</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="battery-materials-360d.html">battery-materials</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="phase-transition-360d.html">phase-transition</a></div></td>
-<td>Konstantin Köster et al.</td>
-<td><a href="http://arxiv.org/abs/2512.07642">2512.07642</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.08043.html">Magnetic properties of the Fe$_5$SiB$_2$-Fe$_5$PB$_2$ system</a></div><div class="paper-tags"><a href="magnetic-properties-360d.html">magnetic-properties</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
-<td>Daniel Hedlund et al.</td>
-<td><a href="http://arxiv.org/abs/2512.08043">2512.08043</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.08102.html">Ab initio study of highly charged ion-induced Coulomb explosion imaging</a></div></td>
-<td>Misa Viveiros et al.</td>
-<td><a href="http://arxiv.org/abs/2512.08102">2512.08102</a></td>
 </tr>
 </tbody></table>

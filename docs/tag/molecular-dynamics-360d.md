@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 360d</h1>
-  <span class="paper-count">1550 papers</span>
+  <span class="paper-count">1546 papers</span>
   <nav class="window-nav"><a href="molecular-dynamics-7d.html">7d</a> <a href="molecular-dynamics-30d.html">30d</a> <a href="molecular-dynamics-90d.html">90d</a> <strong>360d</strong> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -9290,29 +9290,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09141.html">Binding Kinetics Oppositely Regulates type II Topoisomerase Relaxation and Decatenation Activities</a></div></td>
 <td>Cleis Battaglia et al.</td>
 <td><a href="http://arxiv.org/abs/2512.09141">2512.09141</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.00549.html">Charge Regulation Effect on Nanoparticles Interaction Mediated by Polyelectrolyte</a></div><div class="paper-tags"><a href="battery-materials-360d.html">battery-materials</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
-<td>Vijay Yadav et al.</td>
-<td><a href="http://arxiv.org/abs/2507.00549">2507.00549</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.25773.html">Latent Spaces for Langevin Dynamics</a></div></td>
-<td>Andy Bruce et al.</td>
-<td><a href="http://arxiv.org/abs/2510.25773">2510.25773</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07642.html">Computational Studies on O2-P2 Phase-Transition Dynamics in Layered-Oxide Sodium-Ion Cathode Materials</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="battery-materials-360d.html">battery-materials</a> · <a href="dft-360d.html">dft</a> · <a href="phase-transition-360d.html">phase-transition</a></div></td>
-<td>Konstantin Köster et al.</td>
-<td><a href="http://arxiv.org/abs/2512.07642">2512.07642</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07693.html">Conservative adaptive-precision interatomic potentials</a></div></td>
-<td>David Immel et al.</td>
-<td><a href="http://arxiv.org/abs/2512.07693">2512.07693</a></td>
 </tr>
 </tbody></table>

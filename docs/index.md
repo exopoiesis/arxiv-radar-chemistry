@@ -5,15 +5,45 @@ title: "Chemistry arxiv-radar"
 
 # Chemistry arxiv-radar
 
-_Updated 2026-12-03._
+_Updated 2026-12-04._
 
-**16550** chemistry-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**16555** chemistry-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05139.html">The Transition Metal Oxide Nanogenerator Landscape: Materials, Mechanisms, and Applications</a></div><div class="paper-tags"><a href="tag/materials-discovery-30d.html">materials-discovery</a> · <a href="tag/tmo-30d.html">tmo</a></div></td>
+<td>Smita Chaturvedi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05139">2612.05139</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05165.html">Lookahead Bias in Large Language Models: Measurement and Mitigation</a></div></td>
+<td>Joseph Engelberg et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05165">2612.05165</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05260.html">SemMV: Materialized Views for Semantic Query Processing over Evolving Data</a></div></td>
+<td>Wanting Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05260">2612.05260</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05382.html">Privacy-Preserving Classification of German Thoracic CT Reports Under Resource Constraints Using Large Language Models and Fine-Tuned Encoders</a></div></td>
+<td>Franziska Weber et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05382">2612.05382</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05672.html">Beyond the Drafting Boundary: Bi-Grained Self-Speculative Decoding via Verifier-Aligned Draft Subnets</a></div></td>
+<td>Xinxin Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05672">2612.05672</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.02947.html">Chiral Interference Controls Spin Transport in Te-Encapsulated Carbon Nanotubes</a></div><div class="paper-tags"><a href="tag/2d-materials-30d.html">2d-materials</a> · <a href="tag/ab-initio-30d.html">ab-initio</a> · <a href="tag/dft-30d.html">dft</a> · <a href="tag/magnetic-properties-30d.html">magnetic-properties</a></div></td>
@@ -163,35 +193,5 @@ _Updated 2026-12-03._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.04144.html">Surface free energy of CsPbBr3 perovskites from molecular simulations</a></div><div class="paper-tags"><a href="tag/free-energy-30d.html">free-energy</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
 <td>T. Demchuk et al.</td>
 <td><a href="http://arxiv.org/abs/2612.04144">2612.04144</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.04257.html">Crashtral: A Foundation Model for Full-Vehicle Crash Simulation</a></div></td>
-<td>Benjamin Holzschuh et al.</td>
-<td><a href="http://arxiv.org/abs/2612.04257">2612.04257</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.04288.html">PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale</a></div><div class="paper-tags"><a href="tag/dft-30d.html">dft</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a> · <a href="tag/protein-structure-30d.html">protein-structure</a></div></td>
-<td>Sebastian Dick et al.</td>
-<td><a href="http://arxiv.org/abs/2612.04288">2612.04288</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.04304.html">Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction</a></div><div class="paper-tags"><a href="tag/protein-llm-30d.html">protein-llm</a> · <a href="tag/protein-structure-30d.html">protein-structure</a></div></td>
-<td>Saar Shoer et al.</td>
-<td><a href="http://arxiv.org/abs/2612.04304">2612.04304</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.00609.html">Trivialized Generative Models on Lie Groups</a></div><div class="paper-tags"><a href="tag/generative-model-30d.html">generative-model</a></div></td>
-<td>Neil He et al.</td>
-<td><a href="http://arxiv.org/abs/2612.00609">2612.00609</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.00661.html">Direct fitting of IFU datacubes by orbit-superposition models: application to early-type galaxies</a></div></td>
-<td>Ling Zhu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.00661">2612.00661</a></td>
 </tr>
 </tbody></table>

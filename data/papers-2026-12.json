@@ -2575,5 +2575,137 @@
    "Protein & Biomolecules"
   ],
   "updated": "2026-12-02"
+ },
+ "2612.05139": {
+  "abstract": "Transition metal oxides (TMOs) are attractive materials for mechanical energy harvesting because of their strong electromechanical properties, tunable surface chemistry, high dielectric permittivity and compatibility with flexible substrates. This review covers TMO-based piezoelectric (PENG) and triboelectric (TENG) nanogenerators, including TiO$_2$, ZnO, BaTiO$_3$, Fe$_2$O$_3$/Fe$_3$O$_4$, MnO$_2$, SnO$_2$, Zn$_3$V$_2$O$_8$, WO$_3$, CoFe$_2$O$_4$@BaTiO$_3$, SrTiO$_3$, BNT, CBTO, BiFeO$_3$, V$_2$O$_5$, NiO/NiO-CuO and double perovskites, among others. The review first sets out cross-cutting engineering strategies (nanostructure control, surface functionalization, polymer composites and domain engineering) that govern performance across all TMO systems, and then discusses individual materials. Working mechanisms, performance metrics and application demonstrations are covered, including wearable health monitoring, self-powered sensing, drug delivery, corrosion protection and luminescent devices. Comparative tables summarise materials parameters, device performance, synthesis routes, durability and figures of merit as a design reference. Challenges and future directions are assessed, including humidity stability, scalable manufacturing, biocompatibility and machine-learning-guided materials discovery.",
+  "authors": [
+   "Smita Chaturvedi",
+   "Shivshankar Jokare",
+   "Shruti Kharadkar"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "14 figures",
+  "first_author": "Smita Chaturvedi",
+  "pdf_url": "http://arxiv.org/pdf/2612.05139",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-03",
+  "tags": [
+   "materials-discovery",
+   "tmo"
+  ],
+  "title": "The Transition Metal Oxide Nanogenerator Landscape: Materials, Mechanisms, and Applications",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05165": {
+  "abstract": "Large language models are increasingly central to finance research, yet their training on recent data raises lookahead bias concerns. Whether this bias materially affects a given application is an empirical question, but answering it requires benchmarks themselves free of lookahead bias. We survey two complementary strategies. The first, changing the text, anonymizes inputs so the model cannot link them to its training data; we focus on entity neutering, which uses the language model itself to iteratively remove identifying information. The second, changing the model, trains models exclusively on data available before each historical period; we focus on chronologically consistent language models for pretraining and instruction tuning. We illustrate both approaches when predicting stock returns from news and offer guidance on tool selection across research contexts.",
+  "authors": [
+   "Joseph Engelberg",
+   "Songrun He",
+   "Linying Lv",
+   "Asaf Manela",
+   "William Mullins",
+   "Luka Vulicevic",
+   "Jimmy Wu"
+  ],
+  "categories": [
+   "q-fin.GN",
+   "cs.CL",
+   "econ.EM"
+  ],
+  "comment": null,
+  "first_author": "Joseph Engelberg",
+  "pdf_url": "http://arxiv.org/pdf/2612.05165",
+  "primary_category": "q-fin.GN",
+  "published": "2026-12-03",
+  "tags": [],
+  "title": "Lookahead Bias in Large Language Models: Measurement and Mitigation",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05260": {
+  "abstract": "Semantic query processing extends databases with semantic predicates evaluated by large language models (LLMs). Since LLM inference dominates the cost of semantic queries, existing systems employ various query optimization strategies to reduce this cost. Optimizing queries in isolation, however, overlooks redundant LLM calls across related queries that repeatedly access incrementally changing data. Exploiting this redundancy poses three challenges: determining which prior results can be reused, efficiently evaluating the rows those results leave undecided, and deciding when to refresh stored results as data change. In this paper, we present SemMV, a system that reduces semantic query processing cost by reusing prior results through materialized views. Specifically, SemMV comprises four components to address the aforementioned challenges. First, the validator conservatively judges relations between predicates to reduce the risk of incorrect reuse. Second, the query rewriter translates these relations into execution plans that reuse stored decisions to eliminate redundant LLM calls. Third, the two-sided scan algorithm reduces LLM calls on undecided rows, stopping when estimated precision and recall reach the specified target. Fourth, the maintenance manager proactively refreshes a view only when the expected savings from its reuse outweigh the refresh cost. Experiments on various real-world datasets and query workloads show that SemMV achieves a 57% reduction in total LLM calls and a 40% reduction in average query latency compared with re-executing every query, while keeping recall and precision against reference labels within 1% of the re-execution baseline.",
+  "authors": [
+   "Wanting Li",
+   "Hengze Lu",
+   "Zixin Wei",
+   "Shanghao Liu",
+   "Yongjun He",
+   "Wenqi Jiang"
+  ],
+  "categories": [
+   "cs.DB"
+  ],
+  "comment": "15 pages, 7 figures",
+  "first_author": "Wanting Li",
+  "pdf_url": "http://arxiv.org/pdf/2612.05260",
+  "primary_category": "cs.DB",
+  "published": "2026-12-03",
+  "tags": [],
+  "title": "SemMV: Materialized Views for Semantic Query Processing over Evolving Data",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05382": {
+  "abstract": "Purpose: To evaluate local large language models (LLMs) and ModernBERT variants for privacy-preserving retrospective curation of thoracic computed tomography (CT) report datasets in a resource-constrained hospital setting, using a radiologist-defined report-section-based proxy for the actionability of findings.   Materials and Methods: In this retrospective study, German adult thoracic CT reports from 2020 to 2025 were used to create patient-disjoint subsets for model development (n = 1000), internal in-distribution (n = 800), and temporal holdout testing (n = 200). External testing used English CT-RATE reports (n = 1000). Reports were manually labeled as normal, findings-level abnormal, or impression-level abnormal, corresponding to no current lung abnormality, a current lung abnormality mentioned only in the findings, or a current lung abnormality mentioned in the impressions. Fine-tuned ModernBERT models, CPU-based small LLMs, and GPU-based large LLMs were evaluated across model variants, prompting strategies, and original German versus English-translated internal reports. The best configuration per model category by macro F1 was evaluated on the test sets using class-wise F1, macro F1, accuracy, and output-format failure rate. Paired bootstrap testing with 10 000 iterations compared macro F1 between final model configurations.   Results: GPT-OSS 120B with rule-guided prompting achieved the highest macro F1 on the internal in-distribution (0.96), temporal holdout (0.99), and external (0.98) test sets, significantly outperforming the second-best model. BioClinical-ModernBERT-base achieved macro F1 0.92, 0.93, and 0.51, and Llama 3.1 8B with two-step prompting 0.70, 0.75, and 0.77.   Conclusion: GPT-OSS 120B performed best and most robust, while BioClinical-ModernBERT-base provided a fast CPU-feasible option for internal retrospective dataset curation.",
+  "authors": [
+   "Franziska Weber",
+   "Tri-Thien Nguyen",
+   "Nadine Bayerl",
+   "Johanna P. Müller",
+   "Siming Bayer",
+   "Andreas Maier",
+   "Bernhard Kainz",
+   "Matthias S. May",
+   "Michael Uder",
+   "Niklas A. Lackner"
+  ],
+  "categories": [
+   "cs.CL",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Franziska Weber",
+  "pdf_url": "http://arxiv.org/pdf/2612.05382",
+  "primary_category": "cs.CL",
+  "published": "2026-12-03",
+  "tags": [],
+  "title": "Privacy-Preserving Classification of German Thoracic CT Reports Under Resource Constraints Using Large Language Models and Fine-Tuned Encoders",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05672": {
+  "abstract": "With the widespread deployment of large language models (LLMs) in long-sequence generation, the core optimization objective is shifting from solely improving model quality to balancing generation performance with autoregressive decoding efficiency. Existing self-speculative decoding methods address this challenge by reusing the target model as its own drafter; however, most designs rely on coarse-grained depth or module shortcuts, leaving substantial fine-grained computational redundancy on the draft side underutilized. To this end, we propose training-free bi-grained self-speculative decoding(Bi-SSD), a framework that achieves fine-grained optimization of draft-side computation by searching for verifier-aligned draft subnets within the unchanged target model. Specifically, we first perform analysis at both the block level and the MLP channel level to evaluate their impact on verifier acceptance rate and actual inference latency, based on which we construct draft subnets. Bi-SSD then jointly searches and materializes candidate draft subnets, determines whether to enable compensation based on validation set performance, and selects effective subnets according to the actual acceptance rate and inference speed observed during draft-verification processes. Finally, we introduce probe aware dynamic routing (PADR), which adaptively selects among candidate dynamic draft subnets, and integrates it with exact batched verification to improve inference throughput while preserving the output distribution of the target model. Experimental results demonstrate that Bi-SSD effectively reduces redundant computation on the draft side and improves practical inference throughput, achieving exact verification with the full target model without requiring additional training or introducing an independent draft model.",
+  "authors": [
+   "Xinxin Zhang",
+   "Pu Zhao",
+   "Cheng Ji",
+   "Chao Wu"
+  ],
+  "categories": [
+   "cs.CL"
+  ],
+  "comment": null,
+  "first_author": "Xinxin Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.05672",
+  "primary_category": "cs.CL",
+  "published": "2026-12-03",
+  "tags": [],
+  "title": "Beyond the Drafting Boundary: Bi-Grained Self-Speculative Decoding via Verifier-Aligned Draft Subnets",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-03"
  }
 }

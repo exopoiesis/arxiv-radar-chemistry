@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>protein-structure — 90d</h1>
-  <span class="paper-count">53 papers</span>
+  <span class="paper-count">54 papers</span>
   <nav class="window-nav"><a href="protein-structure-7d.html">7d</a> <a href="protein-structure-30d.html">30d</a> <strong>90d</strong> <a href="protein-structure-360d.html">360d</a> <a href="protein-structure-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05134.html">GROVE: Rethinking Evaluation of Function-Conditioned Protein Design -- Target Specificity or Reference Overlap?</a></div><div class="paper-tags"><a href="protein-llm-90d.html">protein-llm</a></div></td>
+<td>Leandro Yu Jin Liang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05134">2612.05134</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05675.html">Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?</a></div><div class="paper-tags"><a href="mlip-90d.html">mlip</a></div></td>
+<td>Tong Zheng et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05675">2612.05675</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03643.html">EbX: Explanation-Guided Acquisition for Active Learning under Expensive Oracles</a></div><div class="paper-tags"><a href="active-learning-90d.html">active-learning</a></div></td>
@@ -326,11 +338,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.19770.html">TorchCraft: Unified binder design by inverting an all-atom structure predictor</a></div></td>
 <td> TorchCraft Team et al.</td>
 <td><a href="http://arxiv.org/abs/2609.19770">2609.19770</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.05818.html">Agentic BAIM-LLM Evaluation (ABLE): Benchmarking LLM Use of Protein Design Tools</a></div></td>
-<td>Bryce Cai et al.</td>
-<td><a href="http://arxiv.org/abs/2609.05818">2609.05818</a></td>
 </tr>
 </tbody></table>

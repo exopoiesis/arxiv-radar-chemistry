@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05361.html">GPCRproc: Predicting ligand-dependent activation transition-state structures of G-Protein-Coupled-Receptors</a></div><div class="paper-tags"><a href="generative-model-360d.html">generative-model</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
+<td>Jianyu Yang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05361">2612.05361</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03485.html">LiPNOF: A Predicted Mixed-Anion Deep-Ultraviolet Nonlinear Optical Material</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="band-gap-360d.html">band-gap</a> · <a href="crystal-structure-360d.html">crystal-structure</a></div></td>
 <td>Polina Yu. Cherezova et al.</td>
@@ -1022,11 +1028,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10066.html">Classifying Metamorphic versus Single-Fold Proteins with Statistical Learning and AlphaFold2</a></div><div class="paper-tags"><a href="protein-structure-360d.html">protein-structure</a></div></td>
 <td>Yongkai Chen et al.</td>
 <td><a href="http://arxiv.org/abs/2512.10066">2512.10066</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2505.20589.html">Prot2Token: A Unified Framework for Protein Modeling via Next-Token Prediction</a></div><div class="paper-tags"><a href="protein-llm-360d.html">protein-llm</a></div></td>
-<td>Mahdi Pourmirzaei et al.</td>
-<td><a href="http://arxiv.org/abs/2505.20589">2505.20589</a></td>
 </tr>
 </tbody></table>

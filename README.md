@@ -1,8 +1,8 @@
-## Updated on 2026.12.04
+## Updated on 2026.12.05
 
 > Top 50 most recent papers per topic. For full filtering by date or tag, see [GitHub Pages](./docs/).
 
-**Total corpus:** 16555 papers across 26 months.
+**Total corpus:** 16573 papers across 26 months.
 
 <details>
   <summary>Table of Contents</summary>
@@ -48,6 +48,7 @@
 
 |Publish Date|Title|Authors|arXiv|Abstract|
 |---|---|---|---|---|
+|**2026-12-03**|**ExCellRep: Explicit Cellular Representations for Biologically Grounded Molecular Prediction from Histology**|Bangxu Tian et al.|[2612.06177](http://arxiv.org/abs/2612.06177)|[md](abstracts/2612.06177.md)|
 |**2026-12-02**|**TaskKernel-GNN: Adaptive Task-Kernel Graph Neural Networks for Scientific Dynamics**|Yue Zhang et al.|[2612.03404](http://arxiv.org/abs/2612.03404)|[md](abstracts/2612.03404.md)|
 |**2026-12-01**|**A Hybrid Equivariant-Scalar Message Passing Framework for Geometric Molecular Graphs**|Anna Katharina Picha et al.|[2612.01844](http://arxiv.org/abs/2612.01844)|[md](abstracts/2612.01844.md)|
 |**2026-11-27**|**Interface-Conditioned Message Passing for Polymer Property Prediction**|Varun Ajith et al.|[2611.37252](http://arxiv.org/abs/2611.37252)|[md](abstracts/2611.37252.md)|
@@ -97,16 +98,22 @@
 |**2026-10-18**|**M-JEPA: Predictive Self-Supervised Learning for Molecular Graphs with Scaffold-Shift Evaluation on Tox21**|Karthik Iyer et al.|[2610.25163](http://arxiv.org/abs/2610.25163)|[md](abstracts/2610.25163.md)|
 |**2026-10-17**|**Microcomb spectral fingerprinting enables parts-per-trillion methane detection with low humidity cross-sensitivity**|Shiyan Cao et al.|[2610.24338](http://arxiv.org/abs/2610.24338)|[md](abstracts/2610.24338.md)|
 |**2026-10-17**|**Generative Retrieval for Reverse Target Fishing with a Proteome-Scale Benchmark**|Zhichao Deng et al.|[2610.24458](http://arxiv.org/abs/2610.24458)|[md](abstracts/2610.24458.md)|
-|**2026-10-14**|**Effective Graph Neural Representation of Chain Architectures of Block Copolymers Tested by Predicting RPA Instability Limits**|Xiyue Zhang et al.|[2610.20374](http://arxiv.org/abs/2610.20374)|[md](abstracts/2610.20374.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Generative Design & Molecule Optimization
 
 |Publish Date|Title|Authors|arXiv|Abstract|
 |---|---|---|---|---|
+|**2026-12-03**|**GPCRproc: Predicting ligand-dependent activation transition-state structures of G-Protein-Coupled-Receptors**|Jianyu Yang et al.|[2612.05361](http://arxiv.org/abs/2612.05361)|[md](abstracts/2612.05361.md)|
+|**2026-12-03**|**InterPlay: Bridging Physical Simulation and Flexible Video Generation**|León Begiristain et al.|[2612.05419](http://arxiv.org/abs/2612.05419)|[md](abstracts/2612.05419.md)|
+|**2026-12-03**|**Anharmonic Lattice Free Energies of Molecular Crystals from Normalizing Flows and Fine-Tuned Machine Learning Interatomic Potentials**|Harveen Kaur et al.|[2612.05888](http://arxiv.org/abs/2612.05888)|[md](abstracts/2612.05888.md)|
+|**2026-12-03**|**Diffusion Adaptation Under Distribution Shifts via Distributionally Robust Optimization**|Zifan Wang et al.|[2612.06059](http://arxiv.org/abs/2612.06059)|[md](abstracts/2612.06059.md)|
+|**2026-12-03**|**RealRecon: Learning 3D Reconstruction on Real-World Data**|Nicolas von Lützow et al.|[2612.06201](http://arxiv.org/abs/2612.06201)|[md](abstracts/2612.06201.md)|
+|**2026-12-03**|**Electronic origins of Brillouin-zone sampling effects on potential-energy surfaces of defects in solids**|Shanshan Wang et al.|[2612.06242](http://arxiv.org/abs/2612.06242)|[md](abstracts/2612.06242.md)|
 |**2026-12-02**|**Electronic crossovers in configuration coordinate diagrams for nonradiative capture: four point defects in sp-bonded semiconductors**|Thi Ngoc Huyen Vu|[2612.03865](http://arxiv.org/abs/2612.03865)|[md](abstracts/2612.03865.md)|
 |**2026-12-02**|**Generalized Dirichlet Flow Matching. A Generative Model for Discrete Data Applied to Biology and Chemistry**|Yoann Boget et al.|[2612.03943](http://arxiv.org/abs/2612.03943)|[md](abstracts/2612.03943.md)|
+|**2026-12-02**|**Lego-Diffusion: Compositional Structure-Preserving Generative Operators for Multiphysics PDEs from Sparse Observations**|Bongseok Kim et al.|[2612.04622](http://arxiv.org/abs/2612.04622)|[md](abstracts/2612.04622.md)|
 |**2026-12-01**|**Trivialized Generative Models on Lie Groups**|Neil He et al.|[2612.00609](http://arxiv.org/abs/2612.00609)|[md](abstracts/2612.00609.md)|
 |**2026-12-01**|**MolGPF: A Periodic-Table-Wide Generative Pre-trained Flow Model for 3D Molecules**|Shangqian Chen et al.|[2612.00782](http://arxiv.org/abs/2612.00782)|[md](abstracts/2612.00782.md)|
 |**2026-12-01**|**Inference-time noise as a control axis for frozen diffusion models**|Hamidreza Behjoo et al.|[2612.01015](http://arxiv.org/abs/2612.01015)|[md](abstracts/2612.01015.md)|
@@ -148,15 +155,8 @@
 |**2026-11-22**|**CrysLDM: Latent Diffusion Model for Crystal Material Generation**|Subhojyoti Khastagir et al.|[2611.29675](http://arxiv.org/abs/2611.29675)|[md](abstracts/2611.29675.md)|
 |**2026-11-22**|**Towards Global Counterfactual-Based Self-Explainable Graph Neural Networks**|Wendy Zheng et al.|[2611.29681](http://arxiv.org/abs/2611.29681)|[md](abstracts/2611.29681.md)|
 |**2026-11-22**|**Selecting Stable Sampling Dynamics for Compositional Diffusion: A Feynman-Kac Weight Reduction**|Sunjin Kim et al.|[2611.29764](http://arxiv.org/abs/2611.29764)|[md](abstracts/2611.29764.md)|
-|**2026-11-22**|**Constrained Diffusion from Binary Evaluations via Learned Doob h-Functions**|Ssaumya Kammal Jaiswal et al.|[2611.29779](http://arxiv.org/abs/2611.29779)|[md](abstracts/2611.29779.md)|
-|**2026-11-21**|**Learning free energy across a differentiable temperature range by deep generative modeling**|Yaowen Zhang et al.|[2611.28810](http://arxiv.org/abs/2611.28810)|[md](abstracts/2611.28810.md)|
-|**2026-11-20**|**Generating grain boundary structures at a specified energy with a symmetry-constrained diffusion model**|Kazuya Miyamoto et al.|[2611.27188](http://arxiv.org/abs/2611.27188)|[md](abstracts/2611.27188.md)|
-|**2026-11-20**|**Synthetic Surrogate Functional Regression (SSFR): A Robust Framework for Estimating Spatially Varying Covariate Effects in Surrogate-Augmented Neuroimaging**|Guannan Wang et al.|[2611.27791](http://arxiv.org/abs/2611.27791)|[md](abstracts/2611.27791.md)|
-|**2026-11-20**|**BioEmu2: Scalable Emulation of Biomolecular Dynamics**|Michael Gastegger et al.|[2611.27924](http://arxiv.org/abs/2611.27924)|[md](abstracts/2611.27924.md)|
-|**2026-11-19**|**Every Measurement, Every Direction, All at Once: Multimodal Flow Matching for Molecules and Spectra**|Thorben Prein et al.|[2611.22098](http://arxiv.org/abs/2611.22098)|[md](abstracts/2611.22098.md)|
-|**2026-11-19**|**VideoRNG: Relightable Neural Gaussians from Generative Video Models**|Bowen Xue et al.|[2611.25338](http://arxiv.org/abs/2611.25338)|[md](abstracts/2611.25338.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Property Prediction & ADMET
 
@@ -213,13 +213,17 @@
 |**2026-09-21**|**Adapting Boltz-2 with limited experimental activity data improves early enrichment in virtual screening**|Kairi Furui et al.|[2609.24302](http://arxiv.org/abs/2609.24302)|[md](abstracts/2609.24302.md)|
 |**2026-09-21**|**MolExplain: An Interactive Tool for Explainable Molecular Property Prediction**|Pirm Dhararag et al.|[2609.25355](http://arxiv.org/abs/2609.25355)|[md](abstracts/2609.25355.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Reaction, Synthesis & Catalysis
 
 |Publish Date|Title|Authors|arXiv|Abstract|
 |---|---|---|---|---|
+|**2026-12-03**|**Fluorine Abundances in J-, N-, and R-Type Carbon Stars**|K. E. Brady et al.|[2612.05003](http://arxiv.org/abs/2612.05003)|[md](abstracts/2612.05003.md)|
+|**2026-12-03**|**MechParser: A Vision-Language Framework for Parsing Chemical Reaction Mechanism Diagrams**|Yufan Chen et al.|[2612.05340](http://arxiv.org/abs/2612.05340)|[md](abstracts/2612.05340.md)|
+|**2026-12-03**|**Universality of Entanglement Purification**|Allen Zang et al.|[2612.06288](http://arxiv.org/abs/2612.06288)|[md](abstracts/2612.06288.md)|
 |**2026-12-02**|**RACE: Rule-evolving Agentic Context Engineering**|Zihao Chen et al.|[2612.03366](http://arxiv.org/abs/2612.03366)|[md](abstracts/2612.03366.md)|
+|**2026-12-02**|**Size and composition dependent structure of alloy nano-catalysts**|Lorenzo Russotto et al.|[2612.04710](http://arxiv.org/abs/2612.04710)|[md](abstracts/2612.04710.md)|
 |**2026-11-27**|**ChemTriage: Pre-Execution Feasibility and Safety Review of Chemical Synthesis Plans with Large Language Models**|Zongmin Zhang et al.|[2611.37553](http://arxiv.org/abs/2611.37553)|[md](abstracts/2611.37553.md)|
 |**2026-11-26**|**Okada Mochizuki buffering lattices and strain invasion in epidemic reaction networks**|Florin Avram|[2611.35346](http://arxiv.org/abs/2611.35346)|[md](abstracts/2611.35346.md)|
 |**2026-11-26**|**Learning Physically Meaningful and Actionable Key Geometries via Multimodal Information Bottlenecks for Molecule--Surface System Discovery**|Zhenzhong Wang et al.|[2611.35504](http://arxiv.org/abs/2611.35504)|[md](abstracts/2611.35504.md)|
@@ -265,12 +269,8 @@
 |**2026-10-29**|**Characterizing Reaction Types through Linear Free-Energy Relationships in Cavities**|Jillian G. Hoffstadt et al.|[2610.40402](http://arxiv.org/abs/2610.40402)|[md](abstracts/2610.40402.md)|
 |**2026-10-28**|**Verification-Guided Retrosynthesis: Reaction Feedback and Evidence Timing**|Hongxuan Shi et al.|[2610.38245](http://arxiv.org/abs/2610.38245)|[md](abstracts/2610.38245.md)|
 |**2026-10-28**|**Sample-Based Quantum Diagonalization for Variable Molecular Geometries**|Matthieu Fortin-Deschenes et al.|[2610.38701](http://arxiv.org/abs/2610.38701)|[md](abstracts/2610.38701.md)|
-|**2026-10-27**|**Magnetic crystal generation with site-resolved magnetic moments via Gaussian-mixture retargeting and finite-budget yield prediction**|Wen-Chuang Shang et al.|[2610.37222](http://arxiv.org/abs/2610.37222)|[md](abstracts/2610.37222.md)|
-|**2026-10-27**|**Water at the molecular frontier**|Mischa Bonn et al.|[2610.37581](http://arxiv.org/abs/2610.37581)|[md](abstracts/2610.37581.md)|
-|**2026-10-24**|**Polarized X-rays from table-top free-electron-driven van der Waals crystals**|Nikhil Pramanik et al.|[2610.33774](http://arxiv.org/abs/2610.33774)|[md](abstracts/2610.33774.md)|
-|**2026-10-23**|**RxnExBench: Benchmarking Vision-Language Models for Structured Chemical Reaction Extraction from Scientific Literature**|Jiaxing Sun et al.|[2610.32221](http://arxiv.org/abs/2610.32221)|[md](abstracts/2610.32221.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Quantum Chemistry & Force Fields
 
@@ -327,12 +327,18 @@
 |**2026-11-25**|**SCO-Hyper-Meta-Double-GroupNN: A Double-Group SU(2) Hyper-/Meta-Graph Neural Network for Cooperative Spin-Crossover Potential Energy Surfaces**|Rong Fu et al.|[2611.34547](http://arxiv.org/abs/2611.34547)|[md](abstracts/2611.34547.md)|
 |**2026-11-25**|**Origin of the anomalous shape of the $γ$-loop in paramagnetic Fe1-xCrx alloys from coupled Atomistic Spin Dynamics and ab initio Molecular Dynamics**|Joakim Stenborg et al.|[2611.34565](http://arxiv.org/abs/2611.34565)|[md](abstracts/2611.34565.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Protein & Biomolecules
 
 |Publish Date|Title|Authors|arXiv|Abstract|
 |---|---|---|---|---|
+|**2026-12-03**|**Nuclear pasta in neutron stars: 3D quantum simulations at large scale**|Nikolai N. Shchechilin et al.|[2612.04765](http://arxiv.org/abs/2612.04765)|[md](abstracts/2612.04765.md)|
+|**2026-12-03**|**GROVE: Rethinking Evaluation of Function-Conditioned Protein Design -- Target Specificity or Reference Overlap?**|Leandro Yu Jin Liang et al.|[2612.05134](http://arxiv.org/abs/2612.05134)|[md](abstracts/2612.05134.md)|
+|**2026-12-03**|**StapleBridge: Finite-Support Intervention Control for Stapled Peptide Optimization**|Jingjie Zhang et al.|[2612.05169](http://arxiv.org/abs/2612.05169)|[md](abstracts/2612.05169.md)|
+|**2026-12-03**|**Adaptive Synchronous Text Stream Refinement via Monotonic Latency-Aware Training**|Khanh Le et al.|[2612.05245](http://arxiv.org/abs/2612.05245)|[md](abstracts/2612.05245.md)|
+|**2026-12-03**|**Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?**|Tong Zheng et al.|[2612.05675](http://arxiv.org/abs/2612.05675)|[md](abstracts/2612.05675.md)|
+|**2026-12-03**|**Magnetic-octupole hyperfine structure along isoelectronic sequences: prospects for quantum logic spectroscopy**|Ruben de Groote et al.|[2612.05760](http://arxiv.org/abs/2612.05760)|[md](abstracts/2612.05760.md)|
 |**2026-12-02**|**EbX: Explanation-Guided Acquisition for Active Learning under Expensive Oracles**|Yannick Vogt et al.|[2612.03643](http://arxiv.org/abs/2612.03643)|[md](abstracts/2612.03643.md)|
 |**2026-12-02**|**Gaia Data Release 4: Star clusters: Detection, dynamics, and stellar variability**| Gaia Collaboration et al.|[2612.03738](http://arxiv.org/abs/2612.03738)|[md](abstracts/2612.03738.md)|
 |**2026-12-02**|**PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale**|Sebastian Dick et al.|[2612.04288](http://arxiv.org/abs/2612.04288)|[md](abstracts/2612.04288.md)|
@@ -377,14 +383,8 @@
 |**2026-11-19**|**ScenarioForge: Resource-Grounded Generation and Execution Validation of Cyber Exercises**|Jaime C. Acosta et al.|[2611.21579](http://arxiv.org/abs/2611.21579)|[md](abstracts/2611.21579.md)|
 |**2026-11-19**|**VideoRNG: Relightable Neural Gaussians from Generative Video Models**|Bowen Xue et al.|[2611.25338](http://arxiv.org/abs/2611.25338)|[md](abstracts/2611.25338.md)|
 |**2026-11-19**|**DRVEXO-4B-Unified: Design and Evaluation of a Modular Speech-Vision System**|Zeyuan Li|[2611.25521](http://arxiv.org/abs/2611.25521)|[md](abstracts/2611.25521.md)|
-|**2026-11-19**|**GRODE-RTL: Source-Mapped Dependency Views for LLM-Based RTL Repair**|Jingyi Zhou et al.|[2611.25661](http://arxiv.org/abs/2611.25661)|[md](abstracts/2611.25661.md)|
-|**2026-11-19**|**Chemical Cartography Across Time: The Age-Dependent Chemical Structure of the Milky Way with a Homogeneous Sample of 580,000 Giants from Five Surveys**|Jeff Shen et al.|[2611.26550](http://arxiv.org/abs/2611.26550)|[md](abstracts/2611.26550.md)|
-|**2026-11-19**|**Length and Sequence-Dependent Dipolar and Electronic Properties of $α$-helical Polypeptides**|Faezeh Shabani et al.|[2611.26892](http://arxiv.org/abs/2611.26892)|[md](abstracts/2611.26892.md)|
-|**2026-11-18**|**STORM: A Lightweight Structure-Free Model for Binding Affinity Prediction**|Ayush Pandit et al.|[2611.23777](http://arxiv.org/abs/2611.23777)|[md](abstracts/2611.23777.md)|
-|**2026-11-18**|**JCMT POL-2 observations of NGC 253: evidence for large-scale reordering of magnetic fields in giant molecular cloud complexes**|Kate Pattle et al.|[2611.24584](http://arxiv.org/abs/2611.24584)|[md](abstracts/2611.24584.md)|
-|**2026-11-17**|**DuoFlow: Towards Synchronized Speech and Motion Generation with Fine-Grained Control**|Jun Dong et al.|[2611.21530](http://arxiv.org/abs/2611.21530)|[md](abstracts/2611.21530.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Large Language Models & Materials
 
@@ -441,7 +441,7 @@
 |**2026-11-19**|**Perfumer: A Large Language Model-based Agentic Framework Accelerating Structural Relaxation and Electronic Band Prediction for First-Principle Calculation**|Zhiwei Li et al.|[2611.26349](http://arxiv.org/abs/2611.26349)|[md](abstracts/2611.26349.md)|
 |**2026-11-19**|**Coherence by Construction: Synthesizing CTI Knowledge Graphs and the Formal Limits of Coherence Validation**|Tanzimul Alam Fahim et al.|[2611.26717](http://arxiv.org/abs/2611.26717)|[md](abstracts/2611.26717.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:neural network potentials
 
@@ -460,7 +460,7 @@
 |**2024-11-28**|**Large language models surpass human experts in predicting neuroscience results**|Xiaoliang Luo et al.|[2403.03230](http://arxiv.org/abs/2403.03230)|[md](abstracts/2403.03230.md)|
 |**2024-11-01**|**Machine Learning Potentials for Heterogeneous Catalysis**|Amir Omranpour et al.|[2411.00720](http://arxiv.org/abs/2411.00720)|[md](abstracts/2411.00720.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:ML chemistry, QM datasets
 
@@ -478,7 +478,7 @@
 |**2024-12-07**|**Alchemical harmonic approximation based potential for iso-electronic diatomics: Foundational baseline for $Δ$-machine learning**|Simon León Krug et al.|[2409.18007](http://arxiv.org/abs/2409.18007)|[md](abstracts/2409.18007.md)|
 |**2024-11-07**|**High-Tc superconductor candidates proposed by machine learning**|Siwoo Lee et al.|[2406.14524](http://arxiv.org/abs/2406.14524)|[md](abstracts/2406.14524.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:retrosynthesis, ML chemistry
 
@@ -512,7 +512,7 @@
 |**2025-01-03**|**ASKCOS: an open source software suite for synthesis planning**|Zhengkai Tu et al.|[2501.01835](http://arxiv.org/abs/2501.01835)|[md](abstracts/2501.01835.md)|
 |**2024-11-01**|**Double-Ended Synthesis Planning with Goal-Constrained Bidirectional Search**|Kevin Yu et al.|[2407.06334](http://arxiv.org/abs/2407.06334)|[md](abstracts/2407.06334.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:DFT water, defects
 
@@ -542,7 +542,7 @@
 |**2024-12-02**|**Designing Optically Addressable Nitrogen-Vacancy Centers in Ultra-Small Nanodiamonds: Insights from First-Principles Calculations**|Arpan Kundu et al.|[2412.01976](http://arxiv.org/abs/2412.01976)|[md](abstracts/2412.01976.md)|
 |**2024-11-27**|**GPU-Accelerated Solution of the Bethe-Salpeter Equation for Large and Heterogeneous Systems**|Victor Wen-zhe Yu et al.|[2409.15116](http://arxiv.org/abs/2409.15116)|[md](abstracts/2409.15116.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:metadynamics, PLUMED
 
@@ -560,7 +560,7 @@
 |**2024-11-12**|**MDRefine: a Python package for refining Molecular Dynamics trajectories with experimental data**|Ivan Gilardoni et al.|[2411.07798](http://arxiv.org/abs/2411.07798)|[md](abstracts/2411.07798.md)|
 |**2024-11-07**|**Characterizing RNA oligomers using Stochastic Titration Constant-pH Metadynamics simulations**|Tomas F. D. Silva et al.|[2410.16064](http://arxiv.org/abs/2410.16064)|[md](abstracts/2410.16064.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:DFT, polarizable water
 
@@ -597,7 +597,7 @@
 |**2024-11-12**|**Real-time propagation of adaptive sampling selected configuration interaction wave function**|Avijit Shee et al.|[2411.07615](http://arxiv.org/abs/2411.07615)|[md](abstracts/2411.07615.md)|
 |**2024-11-03**|**The Role of Interfaces and Charge for Chemical Reactivity in Microdroplets**|R. Allen LaCour et al.|[2411.01587](http://arxiv.org/abs/2411.01587)|[md](abstracts/2411.01587.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:ACE potentials
 
@@ -616,7 +616,7 @@
 |**2024-11-06**|**Charge-constrained Atomic Cluster Expansion**|Matteo Rinaldi et al.|[2411.04062](http://arxiv.org/abs/2411.04062)|[md](abstracts/2411.04062.md)|
 |**2024-11-05**|**Adaptive-precision potentials for large-scale atomistic simulations**|David Immel et al.|[2411.03002](http://arxiv.org/abs/2411.03002)|[md](abstracts/2411.03002.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:SchNet, equivariant ML
 
@@ -628,7 +628,7 @@
 |**2025-08-21**|**The CP2K Program Package Made Simple**|Marcella Iannuzzi et al.|[2508.15559](http://arxiv.org/abs/2508.15559)|[md](abstracts/2508.15559.md)|
 |**2024-11-18**|**A Pre-Trained Graph-Based Model for Adaptive Sequencing of Educational Documents**|Jean Vassoyan et al.|[2411.11520](http://arxiv.org/abs/2411.11520)|[md](abstracts/2411.11520.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:AIMD, proton transfer
 
@@ -641,7 +641,7 @@
 |**2025-08-21**|**The CP2K Program Package Made Simple**|Marcella Iannuzzi et al.|[2508.15559](http://arxiv.org/abs/2508.15559)|[md](abstracts/2508.15559.md)|
 |**2024-11-20**|**When Theory Meets Experiment: What Does it Take to Accurately Predict $^1$H NMR Dipolar Relaxation Rates in Neat Liquid Water from Theory?**|Dietmar Paschek et al.|[2411.12545](http://arxiv.org/abs/2411.12545)|[md](abstracts/2411.12545.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:GNN benchmarking, materials ML
 
@@ -655,7 +655,7 @@
 |**2025-03-27**|**Volumetric Surfaces: Representing Fuzzy Geometries with Layered Meshes**|Stefano Esposito et al.|[2409.02482](http://arxiv.org/abs/2409.02482)|[md](abstracts/2409.02482.md)|
 |**2024-11-19**|**Non-unique water and contrast agent solutions in dual-energy CT**|JP Phillips et al.|[2411.12862](http://arxiv.org/abs/2411.12862)|[md](abstracts/2411.12862.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:DFT methodology, dispersion
 
@@ -684,7 +684,7 @@
 |**2025-01-24**|**Molecular inventory of a young eruptive star's environment -- Case study of the classical FU Orionis star V1057 Cyg**|Zs. M. Szabó et al.|[2501.14553](http://arxiv.org/abs/2501.14553)|[md](abstracts/2501.14553.md)|
 |**2024-11-25**|**Accurate and Efficient Prediction of Double Excitation Energies Using the Particle-Particle Random Phase Approximation**|Jincheng Yu et al.|[2411.16599](http://arxiv.org/abs/2411.16599)|[md](abstracts/2411.16599.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:PIMD, MLIPs, water
 
@@ -714,7 +714,7 @@
 |**2025-01-24**|**Adaptive energy reference for machine-learning models of the electronic density of states**|Wei Bin How et al.|[2407.01068](http://arxiv.org/abs/2407.01068)|[md](abstracts/2407.01068.md)|
 |**2024-11-29**|**PLUMED Tutorials: a collaborative, community-driven learning ecosystem**|Gareth A. Tribello et al.|[2412.03595](http://arxiv.org/abs/2412.03595)|[md](abstracts/2412.03595.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:metadynamics, Car-Parrinello
 
@@ -733,7 +733,7 @@
 |**2024-12-10**|**From Biased to Unbiased Dynamics: An Infinitesimal Generator Approach**|Timothée Devergne et al.|[2406.09028](http://arxiv.org/abs/2406.09028)|[md](abstracts/2406.09028.md)|
 |**2024-11-29**|**PLUMED Tutorials: a collaborative, community-driven learning ecosystem**|Gareth A. Tribello et al.|[2412.03595](http://arxiv.org/abs/2412.03595)|[md](abstracts/2412.03595.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:proton transport, MS-EVB, coarse-graining
 
@@ -747,7 +747,7 @@
 |**2025-02-14**|**Understanding Dynamics in Coarse-Grained Models: V. Extension of Coarse-Grained Dynamics Theory to Non-Hard Sphere Systems**|Jaehyeok Jin et al.|[2412.17186](http://arxiv.org/abs/2412.17186)|[md](abstracts/2412.17186.md)|
 |**2024-11-29**|**PLUMED Tutorials: a collaborative, community-driven learning ecosystem**|Gareth A. Tribello et al.|[2412.03595](http://arxiv.org/abs/2412.03595)|[md](abstracts/2412.03595.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:MLIPs, water, free energy
 
@@ -770,7 +770,7 @@
 |**2024-12-19**|**Latent Ewald summation for machine learning of long-range interactions**|Bingqing Cheng|[2408.15165](http://arxiv.org/abs/2408.15165)|[md](abstracts/2408.15165.md)|
 |**2024-12-19**|**Learning charges and long-range interactions from energies and forces**|Dongjin Kim et al.|[2412.15455](http://arxiv.org/abs/2412.15455)|[md](abstracts/2412.15455.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:ML chemistry, autonomous discovery
 
@@ -813,7 +813,7 @@
 |**2025-01-07**|**ORGANA: A Robotic Assistant for Automated Chemistry Experimentation and Characterization**|Kourosh Darvish et al.|[2401.06949](http://arxiv.org/abs/2401.06949)|[md](abstracts/2401.06949.md)|
 |**2024-12-10**|**Doob's Lagrangian: A Sample-Efficient Variational Approach to Transition Path Sampling**|Yuanqi Du et al.|[2410.07974](http://arxiv.org/abs/2410.07974)|[md](abstracts/2410.07974.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:metadynamics co-creator
 
@@ -824,7 +824,7 @@
 |**2025-02-26**|**Towards a robust approach to infer causality in molecular systems satisfying detailed balance**|Vittorio Del Tatto et al.|[2502.19384](http://arxiv.org/abs/2502.19384)|[md](abstracts/2502.19384.md)|
 |**2024-12-30**|**Automatic feature selection and weighting in molecular systems using Differentiable Information Imbalance**|Romina Wild et al.|[2411.00851](http://arxiv.org/abs/2411.00851)|[md](abstracts/2411.00851.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:vdW, ML force fields
 
@@ -848,7 +848,7 @@
 |**2025-07-16**|**Are Molecules Magical? Non-Stabilizerness in Molecular Bonding**|Matthieu Sarkis et al.|[2504.06673](http://arxiv.org/abs/2504.06673)|[md](abstracts/2504.06673.md)|
 |**2024-12-16**|**van der Waals Torque in 2D Materials Induced by Interaction between Many-Body Charge Density Fluctuations**|Zepu Kou et al.|[2412.11357](http://arxiv.org/abs/2412.11357)|[md](abstracts/2412.11357.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:MACE author
 
@@ -861,7 +861,7 @@
 |**2025-04-14**|**Optimizing Data Distribution and Kernel Performance for Efficient Training of Chemistry Foundation Models: A Case Study with MACE**|Jesun Firoz et al.|[2504.10700](http://arxiv.org/abs/2504.10700)|[md](abstracts/2504.10700.md)|
 |**2024-12-21**|**BoostMD: Accelerating molecular sampling by leveraging ML force field features from previous time-steps**|Lars L. Schaaf et al.|[2412.18633](http://arxiv.org/abs/2412.18633)|[md](abstracts/2412.18633.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:GAP, MACE, ACE
 
@@ -888,7 +888,7 @@
 |**2025-03-12**|**A practical guide to machine learning interatomic potentials -- Status and future**|Ryan Jacobs et al.|[2503.09814](http://arxiv.org/abs/2503.09814)|[md](abstracts/2503.09814.md)|
 |**2025-02-07**|**Many-Body Coarse-Grained Molecular Dynamics with the Atomic Cluster Expansion**|Yangshuai Wang et al.|[2502.04661](http://arxiv.org/abs/2502.04661)|[md](abstracts/2502.04661.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:free energy, biomolecular MD
 
@@ -899,7 +899,7 @@
 |**2025-04-03**|**The need to implement FAIR principles in biomolecular simulations**|Rommie Amaro et al.|[2407.16584](http://arxiv.org/abs/2407.16584)|[md](abstracts/2407.16584.md)|
 |**2025-02-17**|**AI-guided transition path sampling of lipid flip-flop and membrane nanoporation**|Matthias Post et al.|[2502.11894](http://arxiv.org/abs/2502.11894)|[md](abstracts/2502.11894.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:DFT methodology, ML for DFT
 
@@ -910,7 +910,7 @@
 |**2025-07-29**|**Ensemble Time-Dependent Density Functional Theory**|Kimberly J. Daas et al.|[2507.19464](http://arxiv.org/abs/2507.19464)|[md](abstracts/2507.19464.md)|
 |**2025-03-03**|**Can machines learn density functionals? Past, present, and future of ML in DFT**|Ryosuke Akashi et al.|[2503.01709](http://arxiv.org/abs/2503.01709)|[md](abstracts/2503.01709.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:M3GNet, CHGNet, materials data
 
@@ -925,7 +925,7 @@
 |**2025-03-06**|**A Foundational Potential Energy Surface Dataset for Materials**|Aaron D. Kaplan et al.|[2503.04070](http://arxiv.org/abs/2503.04070)|[md](abstracts/2503.04070.md)|
 |**2025-03-05**|**Materials Graph Library (MatGL), an open-source graph deep learning library for materials science and chemistry**|Tsz Wai Ko et al.|[2503.03837](http://arxiv.org/abs/2503.03837)|[md](abstracts/2503.03837.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:Grotthuss, AIMD
 
@@ -937,7 +937,7 @@
 |**2025-11-25**|**MXtalTools: A Toolkit for Machine Learning on Molecular Crystals**|Michael Kilgour et al.|[2511.20327](http://arxiv.org/abs/2511.20327)|[md](abstracts/2511.20327.md)|
 |**2025-05-26**|**Multi-Type Point Cloud Autoencoder: A Complete Equivariant Embedding for Molecule Conformation and Pose**|Michael Kilgour et al.|[2405.13791](http://arxiv.org/abs/2405.13791)|[md](abstracts/2405.13791.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:ML force fields, SchNet
 
@@ -952,7 +952,7 @@
 |**2025-09-29**|**Euclidean Fast Attention -- Machine Learning Global Atomic Representations at Linear Cost**|J. Thorben Frank et al.|[2412.08541](http://arxiv.org/abs/2412.08541)|[md](abstracts/2412.08541.md)|
 |**2025-06-02**|**Disentangling Total-Variance and Signal-to-Noise-Ratio Improves Diffusion Models**|Khaled Kahouli et al.|[2502.08598](http://arxiv.org/abs/2502.08598)|[md](abstracts/2502.08598.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:AIMD electrochemistry, redox levels
 
@@ -960,7 +960,7 @@
 |---|---|---|---|---|
 |**2025-08-19**|**Thermodynamics of a compressible lattice gas crystal: Generalized Gibbs-Duhem equation and adsorption**|Michiel Sprik|[2501.05117](http://arxiv.org/abs/2501.05117)|[md](abstracts/2501.05117.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## via:author-whitelist:DFT functionals, transition state
 
@@ -969,4 +969,4 @@
 |**2026-05-07**|**FunctionalAgent: Towards end-to-end on-top functional design**|Yuhao Chen et al.|[2605.06215](http://arxiv.org/abs/2605.06215)|[md](abstracts/2605.06215.md)|
 |**2025-08-21**|**MC-PDFT Nuclear Gradients and L-PDFT Energies with Meta and Hybrid Meta On-Top Functionals for Ground- and Excited-State Geometry Optimization and Vertical Excitation Energies**|Matthew R. Hennefarth et al.|[2506.03304](http://arxiv.org/abs/2506.03304)|[md](abstracts/2506.03304.md)|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>

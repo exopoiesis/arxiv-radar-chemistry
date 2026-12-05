@@ -16,6 +16,18 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05361.html">GPCRproc: Predicting ligand-dependent activation transition-state structures of G-Protein-Coupled-Receptors</a></div><div class="paper-tags"><a href="molecular-dynamics-7d.html">molecular-dynamics</a> · <a href="structure-prediction-7d.html">structure-prediction</a></div></td>
+<td>Jianyu Yang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05361">2612.05361</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06201.html">RealRecon: Learning 3D Reconstruction on Real-World Data</a></div></td>
+<td>Nicolas von Lützow et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06201">2612.06201</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.00609.html">Trivialized Generative Models on Lie Groups</a></div></td>
 <td>Neil He et al.</td>
@@ -26,17 +38,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01015.html">Inference-time noise as a control axis for frozen diffusion models</a></div><div class="paper-tags"><a href="diffusion-model-7d.html">diffusion-model</a></div></td>
 <td>Hamidreza Behjoo et al.</td>
 <td><a href="http://arxiv.org/abs/2612.01015">2612.01015</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37801.html">Generating Graphs for a Reason: Explanation-Conditioned Adapters for Discrete Flow Matching</a></div><div class="paper-tags"><a href="gnn-7d.html">gnn</a></div></td>
-<td>Jonas Teufel et al.</td>
-<td><a href="http://arxiv.org/abs/2611.37801">2611.37801</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37884.html">Exploring the Potential of Multi-objective Optimization for Single-task Model Learning</a></div><div class="paper-tags"><a href="drug-discovery-7d.html">drug-discovery</a> · <a href="reinforcement-learning-7d.html">reinforcement-learning</a></div></td>
-<td>Rasa Khosrowshahli et al.</td>
-<td><a href="http://arxiv.org/abs/2611.37884">2611.37884</a></td>
 </tr>
 </tbody></table>

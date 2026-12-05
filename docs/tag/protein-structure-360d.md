@@ -16,6 +16,18 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05134.html">GROVE: Rethinking Evaluation of Function-Conditioned Protein Design -- Target Specificity or Reference Overlap?</a></div><div class="paper-tags"><a href="protein-llm-360d.html">protein-llm</a></div></td>
+<td>Leandro Yu Jin Liang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05134">2612.05134</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05675.html">Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?</a></div><div class="paper-tags"><a href="mlip-360d.html">mlip</a></div></td>
+<td>Tong Zheng et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05675">2612.05675</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03643.html">EbX: Explanation-Guided Acquisition for Active Learning under Expensive Oracles</a></div><div class="paper-tags"><a href="active-learning-360d.html">active-learning</a></div></td>
 <td>Yannick Vogt et al.</td>
@@ -1328,17 +1340,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10066.html">Classifying Metamorphic versus Single-Fold Proteins with Statistical Learning and AlphaFold2</a></div><div class="paper-tags"><a href="structure-prediction-360d.html">structure-prediction</a></div></td>
 <td>Yongkai Chen et al.</td>
 <td><a href="http://arxiv.org/abs/2512.10066">2512.10066</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.18480.html">SimpleFold: Folding Proteins is Simpler than You Think</a></div><div class="paper-tags"><a href="generative-model-360d.html">generative-model</a></div></td>
-<td>Yuyang Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2509.18480">2509.18480</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09152.html">Understanding temperature tuning in energy-based models</a></div><div class="paper-tags"><a href="generative-model-360d.html">generative-model</a></div></td>
-<td>Peter W Fields et al.</td>
-<td><a href="http://arxiv.org/abs/2512.09152">2512.09152</a></td>
 </tr>
 </tbody></table>

@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05134.html">GROVE: Rethinking Evaluation of Function-Conditioned Protein Design -- Target Specificity or Reference Overlap?</a></div><div class="paper-tags"><a href="protein-structure-360d.html">protein-structure</a></div></td>
+<td>Leandro Yu Jin Liang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05134">2612.05134</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04304.html">Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction</a></div><div class="paper-tags"><a href="protein-structure-360d.html">protein-structure</a></div></td>
 <td>Saar Shoer et al.</td>
@@ -602,11 +608,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09329.html">Self Distillation Fine-Tuning of Protein Language Models Improves Versatility in Protein Design</a></div></td>
 <td>Amin Tavakoli et al.</td>
 <td><a href="http://arxiv.org/abs/2512.09329">2512.09329</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2505.20589.html">Prot2Token: A Unified Framework for Protein Modeling via Next-Token Prediction</a></div><div class="paper-tags"><a href="structure-prediction-360d.html">structure-prediction</a></div></td>
-<td>Mahdi Pourmirzaei et al.</td>
-<td><a href="http://arxiv.org/abs/2505.20589">2505.20589</a></td>
 </tr>
 </tbody></table>

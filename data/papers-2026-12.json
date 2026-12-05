@@ -2576,6 +2576,135 @@
   ],
   "updated": "2026-12-02"
  },
+ "2612.04622": {
+  "abstract": "Predicting the evolution of a physical system is difficult when the material and transport coefficients of the system are available only through sparse and noisy measurements. We propose Lego-Diffusion, which infers and assembles the operator blocks of discretized partial differential equations (PDEs) directly from coefficient measurements. In the offline stage, Lego-Diffusion trains a separate conditional diffusion model for each physical process, including diffusion, advection, reaction, drift, and forcing. Each conditional diffusion model maps sparse, noisy coefficient measurements to the corresponding operator block through a structure-preserving parameterization. The parameterization enforces the symmetry associated with dissipation or conservation. For linear systems, each generated sample then satisfies a discrete energy law under backward Euler or implicit midpoint time integration. In the online stage, the trained diffusion models generate operator blocks conditioned on new coefficient measurements and assemble the generated blocks into multiple systems with different combinations of physical processes, without additional training. As a result, the plug-and-play design enables Lego-Diffusion to analyze a variety of multiphysics systems. In numerical experiments, we compare Lego-Diffusion with DiffusionPDE on six two-dimensional problems, including porous-medium dynamics and forced Navier-Stokes flows. Relative to reference solutions computed with the exact coefficients, the final-time relative L2 errors range from 0.72% to 7.38% for Lego-Diffusion and from 1.60% to 75.90% for DiffusionPDE. On three three-dimensional problems, the corresponding ranges are 3.48% to 7.24% and 9.47% to 32.97%, respectively. Additionally, we derive an a priori error bound in terms of the predicted operator blocks for exemplary linear PDEs.",
+  "authors": [
+   "Bongseok Kim",
+   "Jiahao Zhang",
+   "Yueqi Wang",
+   "Guang Lin"
+  ],
+  "categories": [
+   "cs.LG",
+   "math.NA"
+  ],
+  "comment": null,
+  "first_author": "Bongseok Kim",
+  "pdf_url": "http://arxiv.org/pdf/2612.04622",
+  "primary_category": "cs.LG",
+  "published": "2026-12-02",
+  "tags": [
+   "diffusion-model"
+  ],
+  "title": "Lego-Diffusion: Compositional Structure-Preserving Generative Operators for Multiphysics PDEs from Sparse Observations",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.04710": {
+  "abstract": "Supported catalytically active liquid metal solutions (SCALMS) based on Ga-Pt achieve highly efficient single-site Pt catalysis in alkane dehydrogenation reactions, yet the relationship between the structure of Ga-Pt nanoparticles and their composition and size remains unresolved. Using molecular dynamics and a machine-learned force field trained on first-principles data, we map the phase and state of Ga-Pt nanoparticles of three sizes between 1.6-2.7 nm (129, 303, and 597 atoms, respectively) across the full composition range up to the 773 K operating temperature. All compositions and sizes analyzed adopt the same radial compositional distribution, a Pt-enriched core beneath a Ga-rich surface. We rationalize this profile through the interplay of surface energy, mixing enthalpy, configurational entropy, and the finite atomic reservoir of the particle. This segregation reshapes phase behavior: in Ga40Pt60, core enrichment stabilizes a GaPt2 domain at 2.7 nm rather than the bulk-predicted Ga3Pt5, with the core shifting back toward Ga3Pt5 at 3.8 nm (1936 atoms). In Ga-rich particles, the Ga-enriched outer shells become diffusive well before the Pt-rich core, and at temperatures far below the bulk liquidus. At the surface, Pt remains predominantly isolated within a liquid-like shell up to 30 at.% Pt. These results show that nanoscale Ga-Pt particles depart systematically from bulk phase behavior, and suggest that SCALMS-like single-site catalytic surfaces could be sustained at Pt contents well above those of conventional SCALMS, identifying particle size as a design variable for liquid-metal catalysts.",
+  "authors": [
+   "Lorenzo Russotto",
+   "Cameron J. Owen",
+   "Laura Zichi",
+   "Kevin Rossi",
+   "Anders Johansson",
+   "Boris Kozinsky"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "22 pages, 9 figures, 4 tables, including supplementary information",
+  "first_author": "Lorenzo Russotto",
+  "pdf_url": "http://arxiv.org/pdf/2612.04710",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-02",
+  "tags": [
+   "ab-initio",
+   "catalysis",
+   "mlip",
+   "molecular-dynamics"
+  ],
+  "title": "Size and composition dependent structure of alloy nano-catalysts",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.04765": {
+  "abstract": "A vast nuclear pasta mantle residing beneath a neutron star's crust has long been predicted but remains unconfirmed, as its abundance and emergence depend heavily on the theoretical framework used. To address this, we perform fully self-consistent quantum-mechanical simulations on three-dimensional periodic grids. Our key advance is scale: we probe particle numbers and simulation volumes previously accessible only to classical molecular-dynamics approaches. We show that a reliable determination of the pasta hierarchy requires both quantum effects and sufficiently large volumes containing multiple repetitions of each structure. The resulting sequence is dominated by a hexagonal lattice of spatially modulated spaghetti and nearly planar lasagna configurations. We find that the pasta mantle replaces approximately 25% of the crust by mass.",
+  "authors": [
+   "Nikolai N. Shchechilin",
+   "Wouter Ryssens",
+   "Nicolas Chamel",
+   "Stephane Goriely"
+  ],
+  "categories": [
+   "astro-ph.HE",
+   "nucl-th"
+  ],
+  "comment": "7 pages, 3 figures; submitted to PRL",
+  "first_author": "Nikolai N. Shchechilin",
+  "pdf_url": "http://arxiv.org/pdf/2612.04765",
+  "primary_category": "astro-ph.HE",
+  "published": "2026-12-03",
+  "tags": [],
+  "title": "Nuclear pasta in neutron stars: 3D quantum simulations at large scale",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05003": {
+  "abstract": "We determine the abundance of fluorine in ten Galactic carbon stars (two N-type, six R-type, and two J-type) with C/O ratios $\\geq$1.1 using spectra obtained with the high-resolution spectrograph iSHELL (R$\\sim$75,000) on the 3-meter NASA Infrared Telescope Facility (IRTF). Abundances are derived from the (1-0) R9 2.3358 $μ$m feature of the HF molecule. No significant [F/Fe] enhancement above 1 dex is observed, but moderate enhancements are detected in the R stars. We report the first determinations of fluorine abundances in R-type stars, and while these objects appear moderately enhanced in fluorine, their abundances are consistent within 1$σ$ of the Galactic distribution of fluorine traced by normal giants in the solar neighborhood. The observed J-type stars exhibit lower fluorine abundances relative to their C/O ratios compared to N-type carbon stars. Additionally, they display lower fluorine abundances than their potential precursors, the R-type stars. Finally, we derive the fluorine abundance for the low-metallicity (-2 < [Fe/H] < -1) carbon star HD 189711 ([Fe/H] = -1.15) of [F/Fe] = 0.89, which agrees with asymptotic giant branch (AGB) yield predictions at low metallicity.",
+  "authors": [
+   "K. E. Brady",
+   "C. A. Pilachowski",
+   "Z. G. Maas"
+  ],
+  "categories": [
+   "astro-ph.SR"
+  ],
+  "comment": null,
+  "first_author": "K. E. Brady",
+  "pdf_url": "http://arxiv.org/pdf/2612.05003",
+  "primary_category": "astro-ph.SR",
+  "published": "2026-12-03",
+  "tags": [],
+  "title": "Fluorine Abundances in J-, N-, and R-Type Carbon Stars",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05134": {
+  "abstract": "Function-conditioned protein design maps a functional specification to a protein sequence. Benchmarks report alignment and foldability alongside novelty and diversity. These measurements do not identify whether a high alignment score reflects target response, reference overlap, or compatibility with many specifications. On public PDFBench outputs, exact retrieval outscores the evaluated generators on alignment in both task settings. Conversely, unconditioned protein language models largely clear the reference gate while ranking their assigned specification near chance. We introduce GROVE, a candidate-level diagnostic vector with two complementary audits. Reference control tests target preference over a fixed control together with a declared-reference gate; same-task target ranking compares the assigned specification against the full task pool. Structural and annotation evidence remain separate supporting diagnostics. InterPro conditioning improves average target ranking across two scorers and a separate three-seed generation experiment. However, reference-control gains depend on the reference bank, search settings and control texts. GROVE distinguishes exact retrieval, reference-distant but specification-insensitive generation, and scorer-consistent evidence of functional conditioning without treating computational diagnostics as biological validation.",
+  "authors": [
+   "Leandro Yu Jin Liang",
+   "Bin Feng",
+   "Zi-Ang Ma",
+   "Jingyu Liu",
+   "Ming Zhang"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "27 pages, including 8 pages of main text and references and 19 pages of supplementary material",
+  "first_author": "Leandro Yu Jin Liang",
+  "pdf_url": "http://arxiv.org/pdf/2612.05134",
+  "primary_category": "cs.LG",
+  "published": "2026-12-03",
+  "tags": [
+   "protein-llm",
+   "protein-structure"
+  ],
+  "title": "GROVE: Rethinking Evaluation of Function-Conditioned Protein Design -- Target Specificity or Reference Overlap?",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-03"
+ },
  "2612.05139": {
   "abstract": "Transition metal oxides (TMOs) are attractive materials for mechanical energy harvesting because of their strong electromechanical properties, tunable surface chemistry, high dielectric permittivity and compatibility with flexible substrates. This review covers TMO-based piezoelectric (PENG) and triboelectric (TENG) nanogenerators, including TiO$_2$, ZnO, BaTiO$_3$, Fe$_2$O$_3$/Fe$_3$O$_4$, MnO$_2$, SnO$_2$, Zn$_3$V$_2$O$_8$, WO$_3$, CoFe$_2$O$_4$@BaTiO$_3$, SrTiO$_3$, BNT, CBTO, BiFeO$_3$, V$_2$O$_5$, NiO/NiO-CuO and double perovskites, among others. The review first sets out cross-cutting engineering strategies (nanostructure control, surface functionalization, polymer composites and domain engineering) that govern performance across all TMO systems, and then discusses individual materials. Working mechanisms, performance metrics and application demonstrations are covered, including wearable health monitoring, self-powered sensing, drug delivery, corrosion protection and luminescent devices. Comparative tables summarise materials parameters, device performance, synthesis routes, durability and figures of merit as a design reference. Challenges and future directions are assessed, including humidity stability, scalable manufacturing, biocompatibility and machine-learning-guided materials discovery.",
   "authors": [
@@ -2629,6 +2758,64 @@
   ],
   "updated": "2026-12-03"
  },
+ "2612.05169": {
+  "abstract": "Hydrocarbon stapling covalently links two peptide side chains to constrain peptide conformation and can improve proteolytic stability and cellular uptake. Recent computational cyclic-peptide design has largely focused on de novo generation, yet redesigning a functional peptide from scratch can perturb sequence and structural context important for its function. Constrained local editing requires a framework to select chemically and geometrically valid modifications despite scarce paired linear-to-stapled supervision. To address this, we introduce StapleBridge, a chemistry-aware discrete Schrödinger-control framework for optimizing existing peptides through hydrocarbon stapling. For each peptide, StapleBridge constructs a finite set of executable interventions and maps each to a canonical minimal-edit product, making the optimal intervention distribution exactly computable from terminal utility. Distilling this distribution into an amortized controller provides plan-level supervision without paired examples and enables efficient intervention selection on unseen peptides. On test leads supported by the fixed, property-independent intervention catalog, StapleBridge improves predicted permeability for 81.13% of leads, with a mean permeability gain of 0.169 compared with 0.140 for the strongest matched plan-level baseline. Cross-predictor permeability evaluation and an orthogonal, post-selection 3D evaluation support our observed predicted gains and structural compatibility, while computational experiments on N-methylation and disulfide cyclization support extension to additional chemistries. Overall, StapleBridge enables property-guided refinement of existing peptide leads by learning which feasible chemical edits to apply without paired linear-to-stapled supervision. Code is available at https://anonymous.4open.science/r/Staplebridge-A05A/.",
+  "authors": [
+   "Jingjie Zhang",
+   "Hanqun Cao",
+   "Yu Wang",
+   "Yinuo Zhang",
+   "Chunbin Gu",
+   "Pheng Ann Heng",
+   "Pranam Chatterjee"
+  ],
+  "categories": [
+   "cs.CE"
+  ],
+  "comment": "19 pages, 5 figures",
+  "first_author": "Jingjie Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.05169",
+  "primary_category": "cs.CE",
+  "published": "2026-12-03",
+  "tags": [
+   "drug-discovery"
+  ],
+  "title": "StapleBridge: Finite-Support Intervention Control for Stapled Peptide Optimization",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05245": {
+  "abstract": "Incremental text streams from real-time applications such as streaming automatic speech recognition (ASR), translation, and live writing assistants frequently suffer from compounding corruptions, including formatting omissions, casing errors, and diverse typographical or acoustic noise. Prior streaming post-processing methods remain fragmented, relying on rule-based tagger-transducer cascades that scale poorly and cannot execute complex, multi-word structural rewrites. Meanwhile, simultaneous sequence generation models are optimized for cross-lingual reordering. When applied to monotonic intra-lingual refinement, their fixed positional schedules (e.g., wait-$k$) suffer from tokenization asymmetry, resulting in severe decoder misalignment and hallucinations. In this work, we present an end-to-end seq2seq framework for synchronous text stream refinement, introducing (1) adaptive phrase-aligned mixup training with stochastic cross-attention masking to mitigate misalignment hallucinations; (2) a forced latency penalty loss regularizing the decoder toward monotonic alignment; and (3) a dynamic emission policy leveraging weak cross-attention to newly arrived frontier tokens. Evaluated on Vietnamese, our model narrows the gap to offline quality while dominating all simultaneous generation baselines across all latency budgets, achieving $1.58\\times$ inference throughput via fully cached, batched execution. Additional experiments with an alternative backbone and an English benchmark confirm this robust quality-latency behavior, while evaluation on real ASR transcripts yields a 12.1\\% relative reduction in word error rate. Our code is available at https://github.com/khanld/text-stream-refinement",
+  "authors": [
+   "Khanh Le",
+   "Kiet Anh Hoang",
+   "Bao Nguyen",
+   "Duy Vo",
+   "Dung Vo",
+   "Thai Tran",
+   "Edward Nguyen",
+   "Danh Vo",
+   "Vu Le",
+   "Mai Nguyen",
+   "Khoa D. Doan"
+  ],
+  "categories": [
+   "cs.CL"
+  ],
+  "comment": "EACL 2027",
+  "first_author": "Khanh Le",
+  "pdf_url": "http://arxiv.org/pdf/2612.05245",
+  "primary_category": "cs.CL",
+  "published": "2026-12-03",
+  "tags": [],
+  "title": "Adaptive Synchronous Text Stream Refinement via Monotonic Latency-Aware Training",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-03"
+ },
  "2612.05260": {
   "abstract": "Semantic query processing extends databases with semantic predicates evaluated by large language models (LLMs). Since LLM inference dominates the cost of semantic queries, existing systems employ various query optimization strategies to reduce this cost. Optimizing queries in isolation, however, overlooks redundant LLM calls across related queries that repeatedly access incrementally changing data. Exploiting this redundancy poses three challenges: determining which prior results can be reused, efficiently evaluating the rows those results leave undecided, and deciding when to refresh stored results as data change. In this paper, we present SemMV, a system that reduces semantic query processing cost by reusing prior results through materialized views. Specifically, SemMV comprises four components to address the aforementioned challenges. First, the validator conservatively judges relations between predicates to reduce the risk of incorrect reuse. Second, the query rewriter translates these relations into execution plans that reuse stored decisions to eliminate redundant LLM calls. Third, the two-sided scan algorithm reduces LLM calls on undecided rows, stopping when estimated precision and recall reach the specified target. Fourth, the maintenance manager proactively refreshes a view only when the expected savings from its reuse outweigh the refresh cost. Experiments on various real-world datasets and query workloads show that SemMV achieves a 57% reduction in total LLM calls and a 40% reduction in average query latency compared with re-executing every query, while keeping recall and precision against reference labels within 1% of the re-execution baseline.",
   "authors": [
@@ -2651,6 +2838,64 @@
   "title": "SemMV: Materialized Views for Semantic Query Processing over Evolving Data",
   "topics": [
    "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05340": {
+  "abstract": "Reaction mechanisms are central to understanding chemical reactivity, guiding reaction prediction, synthesis design, and selectivity rationalization. In chemistry literature, they are universally depicted as curved electron-pushing arrows that capture stepwise electron flow and bond changes. Yet, this vast knowledge remains trapped in unstructured diagrams, forcing data-driven modeling to rely on small or template-expanded datasets. We introduce MechParser, a vision-language framework that converts mechanism diagrams into SM-SMARTS (Sequential Mechanism-Aware SMARTS), a representation encoding electron flow and atom state changes as a cumulative string sequence. At its core, MechParser-VL applies a left-right visual prompt design (arrow diagram alongside an atom-indexed reference) to separate dynamic arrow reasoning from static atom identification, and is trained via a four-stage curriculum on over 300K samples from a geometry-aware synthetic data pipeline and an expert-annotated real-world dataset. On both synthetic and real-world benchmarks, MechParser-VL substantially outperforms zero-shot proprietary and open-source VLMs, and controlled comparisons with task-adapted baselines on the same backbone and data trace its margin to the visual prompt and staged curriculum. By standardizing visual mechanisms into machine-readable data, MechParser lays the groundwork for constructing large-scale mechanism databases from the chemical literature, which in turn can support the training of advanced mechanism-centric models on authentic mechanistic data. Code, model weights and data are available at https://github.com/CYF2000127/MechParser.",
+  "authors": [
+   "Yufan Chen",
+   "Shing Hin Lu",
+   "Yujian Yuan",
+   "Ching Ting Leung",
+   "Hanyu Gao"
+  ],
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Yufan Chen",
+  "pdf_url": "http://arxiv.org/pdf/2612.05340",
+  "primary_category": "cs.CV",
+  "published": "2026-12-03",
+  "tags": [
+   "retrosynthesis"
+  ],
+  "title": "MechParser: A Vision-Language Framework for Parsing Chemical Reaction Mechanism Diagrams",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05361": {
+  "abstract": "Biomolecular function depends on how rapidly they interconvert among the stable states during their interactions with other molecules, whose underlying mechanism is encoded in transition-state (TS) structures of the molecular complexes. Yet due to the intrinsic instability, scarce population and therefore little supply of TS structures for training, structure prediction has been forced to focus only on the stable states. Here we introduce GPCRproc, which combines small-scale transition-state references with pre-trained generative models to generate and prioritize candidate transition-state complexes for ligand-dependent activation of G-Protein-Coupled-Receptors - the largest drug target superfamily. Pre-trained models are first used to generate an ensemble of transition-state-like backbone conformation. These backbones are then classified by tens of reference transition-state structures obtained from automated path searching and atomistic molecular dynamics simulations. Based on the same reference training data, ligand-conditioned selection is further performed to identify transition-state candidates using a reference-defined pocket setting and all-atom reconstruction. We show that, for the S1PR1 receptor, the best among top 5 candidate from our ranker trained on a small set with 22 path simulation data reached reasonable agreement with reference data: heavy atom RMSD to ground truth transition-state structures are 3.985 $\\mathring{\\mathrm{A}}$ and 4.028 $\\mathring{\\mathrm{A}}$ respectively for the training set and an independent testing set. Given the steady advancements in hardware and algorithms that will keep boosting the supply throughput of kinetic simulation data, this proof-of-concept warrants a promising path towards accurate and efficient predictions of transition-state structures for industrial applications.",
+  "authors": [
+   "Jianyu Yang",
+   "Yuzhe Zhou",
+   "Rujuan Ti",
+   "Kun Xi",
+   "Chuhao Wu",
+   "Zhen Li",
+   "Hao Wu",
+   "Lizhe Zhu"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "19 pages, including 6 pages of supplementary information",
+  "first_author": "Jianyu Yang",
+  "pdf_url": "http://arxiv.org/pdf/2612.05361",
+  "primary_category": "cs.LG",
+  "published": "2026-12-03",
+  "tags": [
+   "generative-model",
+   "molecular-dynamics",
+   "structure-prediction"
+  ],
+  "title": "GPCRproc: Predicting ligand-dependent activation transition-state structures of G-Protein-Coupled-Receptors",
+  "topics": [
+   "Generative Design & Molecule Optimization"
   ],
   "updated": "2026-12-03"
  },
@@ -2685,6 +2930,30 @@
   ],
   "updated": "2026-12-03"
  },
+ "2612.05419": {
+  "abstract": "Image-to-video (I2V) models generate visually convincing videos, yet the physical interactions they produce often violate basic physics. Grounding generation in a physics simulator is a promising remedy, but existing simulation-grounded pipelines are rigid: they are tailored to specific scenarios, often require privileged inputs such as forces or material parameters, and can only depict phenomena that the simulator itself models. We present InterPlay, a training-free framework that bridges the gap between physical accuracy and generative flexibility by letting an agent balance the dynamics between a simulator and a video model. Rather than using the video model as a mere renderer, InterPlay lets it complete the dynamics: the simulator controls objects it models reliably, while the video model fills in everything else, from human motion to complex phenomena and optical effects. A vision-language model (VLM) agent connects the two: it decides which parts of the scene to simulate, supervising both the reconstruction and the scene dynamics with iterative refinements. Using our two-phase conditioning, the frozen video model is anchored to the simulated trajectories, while the rest of the scene remains free to evolve. This division of tasks extends simulation-grounded generation well beyond the simulator's scope. We evaluate it on the full Morpheus benchmark, and on InterBench, a new benchmark focused on the interaction between physics and complex phenomena. InterPlay consistently improves over its base video model on both benchmarks (MiniMax-H3: 0.750 -> 0.811 on Morpheus, 3.41 -> 3.81 on InterBench, 1-5 scale) and achieves state-of-the-art performance compared to recent video generation models and other simulation-grounded pipelines. Project page: https://genintel.github.io/InterPlay/.",
+  "authors": [
+   "León Begiristain",
+   "Adam Kortylewski"
+  ],
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "comment": "23 pages, 11 figures, 8 tables. Project page: https://genintel.github.io/InterPlay/",
+  "first_author": "León Begiristain",
+  "pdf_url": "http://arxiv.org/pdf/2612.05419",
+  "primary_category": "cs.CV",
+  "published": "2026-12-03",
+  "tags": [
+   "multimodal-llm"
+  ],
+  "title": "InterPlay: Bridging Physical Simulation and Flexible Video Generation",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-03"
+ },
  "2612.05672": {
   "abstract": "With the widespread deployment of large language models (LLMs) in long-sequence generation, the core optimization objective is shifting from solely improving model quality to balancing generation performance with autoregressive decoding efficiency. Existing self-speculative decoding methods address this challenge by reusing the target model as its own drafter; however, most designs rely on coarse-grained depth or module shortcuts, leaving substantial fine-grained computational redundancy on the draft side underutilized. To this end, we propose training-free bi-grained self-speculative decoding(Bi-SSD), a framework that achieves fine-grained optimization of draft-side computation by searching for verifier-aligned draft subnets within the unchanged target model. Specifically, we first perform analysis at both the block level and the MLP channel level to evaluate their impact on verifier acceptance rate and actual inference latency, based on which we construct draft subnets. Bi-SSD then jointly searches and materializes candidate draft subnets, determines whether to enable compensation based on validation set performance, and selects effective subnets according to the actual acceptance rate and inference speed observed during draft-verification processes. Finally, we introduce probe aware dynamic routing (PADR), which adaptively selects among candidate dynamic draft subnets, and integrates it with exact batched verification to improve inference throughput while preserving the output distribution of the target model. Experimental results demonstrate that Bi-SSD effectively reduces redundant computation on the draft side and improves practical inference throughput, achieving exact verification with the full target model without requiring additional training or introducing an independent draft model.",
   "authors": [
@@ -2705,6 +2974,230 @@
   "title": "Beyond the Drafting Boundary: Bi-Grained Self-Speculative Decoding via Verifier-Aligned Draft Subnets",
   "topics": [
    "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05675": {
+  "abstract": "Over the past week, frontier AI labs and independent researchers have reported a series of results suggesting that general-purpose AI agents can draw on knowledge of proteins to perform tasks ranging from sequence understanding to protein design. These demonstrations leave a basic question open: how reliably can coding agents predict three-dimensional protein structures from amino acid sequences across a standardized set of targets? To answer this question, we introduce \\textbf{Dream-Folding-Bench}, a benchmark that asks coding agents to predict all-atom structures under fixed time budgets without using auxiliary neural networks. We evaluate 12 frontier coding agents from Google, OpenAI, and Anthropic on CASP16 targets, with access to sequence and structure databases in the \\emph{open-book} setting and without access to those databases in the \\emph{closed-book} setting. The best agents, Fable 5.2, achieve a mean GDT\\_TS of 56.9 in the open-book setting and 24.1 in the closed-book setting. With database access, agents approach AlphaFold~3 on targets with close structural templates, while their mean GDT\\_TS falls below half of AlphaFold~3's on targets for which template search finds no match. We also find that the feedback from \\textit{Rosetta} and the traditional force field barely outperforms random guessing when selecting the better of two attempts by the same agent during a session. Together, these results show that we have totally underestimated the power of coding agents on protein folding.",
+  "authors": [
+   "Tong Zheng",
+   "Yanshuo Chen",
+   "Xidong Wu",
+   "Zheng Zhang",
+   "Ruoqiao Wei",
+   "Meiqi Guo",
+   "Huiwen Bao",
+   "Rui Liu",
+   "Yisi Liu",
+   "Hance Su",
+   "Kelin Yu",
+   "Mingtian Tan",
+   "Tianxin Wei",
+   "Guannan Qu",
+   "Xinwu Cheng",
+   "Heng Huang"
+  ],
+  "categories": [
+   "cs.AI",
+   "cs.CL"
+  ],
+  "comment": "14 pages",
+  "first_author": "Tong Zheng",
+  "pdf_url": "http://arxiv.org/pdf/2612.05675",
+  "primary_category": "cs.AI",
+  "published": "2026-12-03",
+  "tags": [
+   "mlip",
+   "protein-structure"
+  ],
+  "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05760": {
+  "abstract": "Nuclear magnetic-octupole moments have been measured for relatively few nuclei, in part because their extraction requires precision spectroscopy of suitable electronic states and control of higher-order hyperfine mixing. We propose extending these measurements to ions in higher charge states by combining quantum logic spectroscopy with radiofrequency or microwave interrogation of the hyperfine structure. Ions with a single $p$ electron or $p$ hole offer a common electronic structure in which a fine-structure transition provides the interface for quantum logic, and the $J=3/2$ level supports the octupole interaction. Using screened relativistic calculations across ten isoelectronic sequences, we find that the octupole electronic factor increases with charge while the magnetic-dipole--electric-quadrupole mixing contribution from the fine-structure partner decreases relative to that factor. Comparisons with correlated atomic calculations test the validity of the screened model. From the optical wavelengths and estimated radiative lifetimes, we find candidate ions in 43 elements. These results identify a common experimental strategy for extending magnetic-octupole-moment measurements to a substantially wider range of stable and radioactive nuclei.",
+  "authors": [
+   "Ruben de Groote",
+   "Deviprasath Palani"
+  ],
+  "categories": [
+   "physics.atom-ph"
+  ],
+  "comment": "14 pages, 5 figures, and 16 pages of Supplemental Material. Numerical data and calculation code are provided as ancillary files",
+  "first_author": "Ruben de Groote",
+  "pdf_url": "http://arxiv.org/pdf/2612.05760",
+  "primary_category": "physics.atom-ph",
+  "published": "2026-12-03",
+  "tags": [
+   "electronic-structure"
+  ],
+  "title": "Magnetic-octupole hyperfine structure along isoelectronic sequences: prospects for quantum logic spectroscopy",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05888": {
+  "abstract": "Predicting thermodynamic stability of molecular crystals requires accurate free energy calculations where both the energetic and entropic contributions are estimated from first-principles-derived anharmonic potential energy surfaces. Traditionally, thermodynamic integration-based approaches are used for free energy estimation, but the need for multiple intermediate states to achieve sufficient configurational overlap between consecutive states under free energy perturbation makes these approaches computationally expensive, even for simulations using (fine-tuned) foundation machine learning interatomic potentials. In this work, we apply normalizing flows in combination with fine-tuned machine learning interatomic potentials to estimate first-principles-quality anharmonic free energy in a computationally efficient single-shot manner. We use fine-tuned MACE-MP0-b3 foundation models at the vdW-DF2 level to sample potential energy surfaces via classical NVT simulations, thereby including anharmonic energetic contributions. Samples from molecular dynamics were then used to train normalizing-flow models to obtain anharmonic entropic contributions. Anharmonic lattice free energies calculated using this approach are compared with the harmonic approximation, which acts as a baseline reference here. Across X23, anharmonic lattice free-energy corrections have a mean absolute magnitude of 0.85 kJ/mol, exceed 1 kJ/mol for approximately 40% of the systems, and are predominantly associated with configurational entropic contributions (approximately 1.00 kJ/mol of mean absolute magnitude), rather than energetic contributions (approximately 0.27 kJ/mol). These corrections are comparable to the free-energy differences separating competing molecular crystal polymorphs, highlighting the importance of accounting for anharmonicity when predicting their relative thermodynamic stability.",
+  "authors": [
+   "Harveen Kaur",
+   "Edgar Olehnovics",
+   "Venkat Kapil",
+   "Matteo Salvalaglio"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.chem-ph"
+  ],
+  "comment": "21 pages, 6 figures (including Appendix), 46 Supplementary figures",
+  "first_author": "Harveen Kaur",
+  "pdf_url": "http://arxiv.org/pdf/2612.05888",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-03",
+  "tags": [
+   "ab-initio",
+   "free-energy",
+   "mlip",
+   "molecular-dynamics",
+   "thermodynamic-integration"
+  ],
+  "title": "Anharmonic Lattice Free Energies of Molecular Crystals from Normalizing Flows and Fine-Tuned Machine Learning Interatomic Potentials",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.06059": {
+  "abstract": "Fine-tuning pretrained diffusion models to optimize downstream utilities is central to their real-world deployment. Existing fine-tuning methods typically optimize average performance under the training distribution but can be vulnerable to test-time distribution shifts. We study shifts in group proportions, such as changes in the relative frequencies of text-prompt categories or protein-backbone classes. To address these shifts, we propose Group Distributionally Robust Generative Optimization (GDRGO), which maximizes worst-case expected reward over a prescribed uncertainty set of group mixtures. Unlike prior approaches that alternate between group-weight estimation and model update, we derive an exact reformulation that decomposes GDRGO into a lightweight group-weight optimization followed by a single fine-tuning run with a specific reward. This decomposition allows to bypass repeated model evaluation to update adversarial group weights during fine-tuning, substantially improving computational efficiency. Experiments on 2D illustrative settings, text-to-image generation with continuous diffusion models, and protein inverse folding with discrete diffusion models demonstrate the practical effectiveness of GDRGO.",
+  "authors": [
+   "Zifan Wang",
+   "Amir Mohammad Karimi Mamaghan",
+   "Riccardo De Santi",
+   "Ya-Ping Hsieh",
+   "Stefan Bauer",
+   "Michael M. Zavlanos",
+   "Andreas Krause",
+   "Karl H. Johansson"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Zifan Wang",
+  "pdf_url": "http://arxiv.org/pdf/2612.06059",
+  "primary_category": "cs.LG",
+  "published": "2026-12-03",
+  "tags": [
+   "diffusion-model"
+  ],
+  "title": "Diffusion Adaptation Under Distribution Shifts via Distributionally Robust Optimization",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.06177": {
+  "abstract": "Molecular biomarkers such as microsatellite instability (MSI) and somatic mutations in BRAF and KRAS guide treatment in colorectal cancer. Predicting them from routine H&E slides could offer a faster, low-cost alternative to molecular testing. State of the art approaches rely on high-dimensional visual embeddings, obscuring which cellular and spatial properties drive their decisions. We ask whether such embeddings are necessary at the prediction stage. We introduce ExCellRep, which predicts molecular status from explicit cellular micro environments. Each nucleus is described by named attributes: its type, size, local cellular composition, tissue compartment, and distance to the tumour boundary. Nuclei are connected by contour-aware edges encoding physical proximity, and a hierarchical graph neural network aggregates these local cell graphs into whole-slide predictions. We use pretrained vision models for upstream measurement tools such as cell and tissue detection; no latent image embedding enters the molecular biomarker predictor. ExCellRep achieves MSI AUROCs of 0.906, 0.824, and 0.850 on TCGA-COAD, CPTAC-COAD, and SurGen, performing on par with pathology foundation-model baselines and attaining the highest AUROC on CPTAC-COAD. The same representation remains competitive for BRAF V600E and KRAS mutation prediction. Explicit inputs enable targeted interrogation through graph edits. Matched cell-type deletion produces contrasting control-adjusted responses, while composition-preserving identity swaps demonstrate sensitivity to cellular arrangement. These findings support explicit cellular representations as a competitive basis for molecular prediction with directly testable input dependencies.",
+  "authors": [
+   "Bangxu Tian",
+   "Vinaya Gunasri",
+   "Delmiro Fernandez-Reyes",
+   "Petru Manescu"
+  ],
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": null,
+  "first_author": "Bangxu Tian",
+  "pdf_url": "http://arxiv.org/pdf/2612.06177",
+  "primary_category": "cs.CV",
+  "published": "2026-12-03",
+  "tags": [
+   "gnn"
+  ],
+  "title": "ExCellRep: Explicit Cellular Representations for Biologically Grounded Molecular Prediction from Histology",
+  "topics": [
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.06201": {
+  "abstract": "3D generative models reconstruct complete and detailed geometry from a handful of images, yet they learn almost exclusively from synthetic data, since real-world captures are incomplete and cannot trivially serve as targets for denoising-based training. We present RealRecon, which facilitates training a scene-level generative 3D reconstruction model on real-world data. A teacher trained on synthetic scenes with simulated scans completes real-world scans. A student is then trained on the completed scenes for 3D reconstruction from posed images, exposing it to real-world images and geometry. RealRecon outperforms state-of-the-art baselines for scene reconstruction on real-world datasets, and its teacher those for scan completion. For appearance, a single texture model generates physically based materials together with an RGB texture that bakes the lighting of the capture. Unlike materials, this texture can be supervised from real images, so that appearance is trained on real-world data too, and it matches the captures more closely than relit materials.",
+  "authors": [
+   "Nicolas von Lützow",
+   "Katharina Schmid",
+   "Matthias Nießner"
+  ],
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "Project page: https://nicolasvonluetzow.github.io/RealRecon/ - Project video: https://youtu.be/1VNctDxPT3s",
+  "first_author": "Nicolas von Lützow",
+  "pdf_url": "http://arxiv.org/pdf/2612.06201",
+  "primary_category": "cs.CV",
+  "published": "2026-12-03",
+  "tags": [
+   "generative-model"
+  ],
+  "title": "RealRecon: Learning 3D Reconstruction on Real-World Data",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.06242": {
+  "abstract": "First-principles calculations of defect dynamics in solids rely on accurate potential-energy surfaces (PESs) of defects away from equilibrium. Lattice displacements can change the relative energies of localized defect states and extended conduction-band (CB) states, making the electronic structure and PES sensitive to Brillouin-zone (BZ) sampling. Here, using a $k$-resolved two-state Hamiltonian, we identify two mechanisms underlying this sampling sensitivity. First, in the presence of finite coupling between the defect and CB states, lattice displacements that bring the defect level closer to the CB reduce the localization of the defect state and cause it to inherit the CB dispersion. This leads to substantial differences in the calculated PES even when the electronic occupations remain unchanged. In this regime, the widely used $Γ$-only sampling in regular defect calculations underestimates the gradient of the PES. We demonstrate this mechanism for electron capture at the selenium vacancy in Sb$_2$Se$_3$, where the underestimation of the PES by $Γ$-only sampling removes the intersection of the two PESs in the configuration-coordinate diagram, yielding a capture coefficient 3-4 orders of magnitude lower than that obtained using an off-center $k$-point. Second, in the weak-coupling regime, the defect level crosses the CB at different lattice configurations at different $k$ points. Different BZ samplings can thus lead to different electronic occupations despite the same nominal supercell charge. For the neutral nitrogen vacancy in GaN, we show that such occupation changes are accompanied by pronounced differences in the local lattice dynamics obtained from ab initio molecular dynamics simulations.",
+  "authors": [
+   "Shanshan Wang",
+   "Junjie Zhou",
+   "Menglin Huang",
+   "Shiyou Chen"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Shanshan Wang",
+  "pdf_url": "http://arxiv.org/pdf/2612.06242",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-03",
+  "tags": [
+   "ab-initio",
+   "electronic-structure",
+   "molecular-dynamics"
+  ],
+  "title": "Electronic origins of Brillouin-zone sampling effects on potential-energy surfaces of defects in solids",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.06288": {
+  "abstract": "Entanglement purification protocols (EPPs) transform multiple noisy entangled states into fewer less noisy ones. EPPs are thus an essential primitive for resource state preparation in fault-tolerant quantum information processing. Although commonly assumed, identical copies of noisy input state is almost never justified in reality. The potential heterogeneity among the multiple input states poses a natural and important question: can EPPs guarantee that the successful output state always has no lower fidelity than all input states, i.e. can EPPs be universal? Despite the importance, only partial no-go results were known for EPPs of 2-qubit Bell states. Here, we completely examine all pure entangled target states defined on an arbitrary number of qudits of arbitrary local dimension, under arbitrary noise but with fidelity above an arbitrarily high threshold. We rule out nontrivial separable (SEP) universal EPPs under multiple natural operational settings characterized by different levels of available information and catalysis. Exceptions exist only when the target state has a rank-deficient one-party reduced state and the best input is known, or when a mixed catalyst only needs marginal preservation on success. We further generalize to $n$-to-$k$ EPPs and the effective successful output fidelity is given by the $k$-th root of the joint fidelity of the $k$ outputs, and $k>1$ eliminates the nontrivial exceptions for one-output EPPs. In contrast, for arbitrary pure target state and $n\\ge 2,k\\ge 1$, there always exist completely positive partial transpose-preserving (PPT) universal EPPs, as long as the input states have sufficiently high fidelity.",
+  "authors": [
+   "Allen Zang",
+   "Xinan Chen",
+   "Eric Chitambar",
+   "Martin Suchara",
+   "Tian Zhong"
+  ],
+  "categories": [
+   "quant-ph"
+  ],
+  "comment": "37 pages, no figure",
+  "first_author": "Allen Zang",
+  "pdf_url": "http://arxiv.org/pdf/2612.06288",
+  "primary_category": "quant-ph",
+  "published": "2026-12-03",
+  "tags": [
+   "catalysis"
+  ],
+  "title": "Universality of Entanglement Purification",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
   ],
   "updated": "2026-12-03"
  }

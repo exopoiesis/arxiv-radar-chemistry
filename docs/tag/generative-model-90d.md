@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>generative-model — 90d</h1>
-  <span class="paper-count">123 papers</span>
+  <span class="paper-count">124 papers</span>
   <nav class="window-nav"><a href="generative-model-7d.html">7d</a> <a href="generative-model-30d.html">30d</a> <strong>90d</strong> <a href="generative-model-360d.html">360d</a> <a href="generative-model-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05361.html">GPCRproc: Predicting ligand-dependent activation transition-state structures of G-Protein-Coupled-Receptors</a></div><div class="paper-tags"><a href="molecular-dynamics-90d.html">molecular-dynamics</a> · <a href="structure-prediction-90d.html">structure-prediction</a></div></td>
+<td>Jianyu Yang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05361">2612.05361</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06201.html">RealRecon: Learning 3D Reconstruction on Real-World Data</a></div></td>
+<td>Nicolas von Lützow et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06201">2612.06201</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.00609.html">Trivialized Generative Models on Lie Groups</a></div></td>
@@ -746,11 +758,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.07414.html">RelightFormer: Feed-forward Generative Transformer for Multiview Object Relighting</a></div></td>
 <td>Hejun Wang et al.</td>
 <td><a href="http://arxiv.org/abs/2609.07414">2609.07414</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.05927.html">GIF: Agentic Generation of Interactive and Functional Object Compositions for Robot Learning</a></div></td>
-<td>Long Xu et al.</td>
-<td><a href="http://arxiv.org/abs/2609.05927">2609.05927</a></td>
 </tr>
 </tbody></table>

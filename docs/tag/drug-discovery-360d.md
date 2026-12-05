@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>drug-discovery — 360d</h1>
-  <span class="paper-count">460 papers</span>
+  <span class="paper-count">458 papers</span>
   <nav class="window-nav"><a href="drug-discovery-7d.html">7d</a> <a href="drug-discovery-30d.html">30d</a> <a href="drug-discovery-90d.html">90d</a> <strong>360d</strong> <a href="drug-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05169.html">StapleBridge: Finite-Support Intervention Control for Stapled Peptide Optimization</a></div></td>
+<td>Jingjie Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05169">2612.05169</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01907.html">Dual-Loop Active Learning for Low-Data De Novo Molecular Generation under CNS and Docking Constraints</a></div><div class="paper-tags"><a href="active-learning-360d.html">active-learning</a> · <a href="chemical-space-360d.html">chemical-space</a></div></td>
@@ -2756,23 +2762,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10034.html">DynaMate: An Autonomous Agent for Protein-Ligand Molecular Dynamics Simulations</a></div><div class="paper-tags"><a href="free-energy-360d.html">free-energy</a> · <a href="mlip-360d.html">mlip</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="protein-ligand-360d.html">protein-ligand</a></div></td>
 <td>Salomé Guilbert et al.</td>
 <td><a href="http://arxiv.org/abs/2512.10034">2512.10034</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.08508.html">Fused Gromov-Wasserstein Contrastive Learning for Effective Enzyme-Reaction Screening</a></div></td>
-<td>Gengmo Zhou et al.</td>
-<td><a href="http://arxiv.org/abs/2512.08508">2512.08508</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.08896.html">Open Polymer Challenge: Post-Competition Report</a></div><div class="paper-tags"><a href="materials-discovery-360d.html">materials-discovery</a> · <a href="property-prediction-360d.html">property-prediction</a> · <a href="thermal-properties-360d.html">thermal-properties</a></div></td>
-<td>Gang Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.08896">2512.08896</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10991.html">MolSculpt: Sculpting 3D Molecular Geometries from Chemical Syntax</a></div><div class="paper-tags"><a href="diffusion-model-360d.html">diffusion-model</a></div></td>
-<td>Zhanpeng Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2512.10991">2512.10991</a></td>
 </tr>
 </tbody></table>

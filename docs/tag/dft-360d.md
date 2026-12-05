@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dft — 360d</h1>
-  <span class="paper-count">2015 papers</span>
+  <span class="paper-count">2005 papers</span>
   <nav class="window-nav"><a href="dft-7d.html">7d</a> <a href="dft-30d.html">30d</a> <a href="dft-90d.html">90d</a> <strong>360d</strong> <a href="dft-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -12044,65 +12044,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09702.html">Molecular Dynamics Simulations of $γ$-Belite(010)-Water Interfaces with High-Dimensional Neural Network Potentials</a></div><div class="paper-tags"><a href="mlip-360d.html">mlip</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
 <td>Bernadeta Prus et al.</td>
 <td><a href="http://arxiv.org/abs/2512.09702">2512.09702</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.05323.html">Thermodynamics of proton insertion across the perovskite-brownmillerite transition in La0.5Sr0.5CoO3-δ</a></div><div class="paper-tags"><a href="crystal-structure-360d.html">crystal-structure</a> · <a href="mlip-360d.html">mlip</a></div></td>
-<td>Armand J. Lannerd et al.</td>
-<td><a href="http://arxiv.org/abs/2510.05323">2510.05323</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.22760.html">A Functional Field Theorem: An Explicit Proof of Axioms and Equations for Applying iSAFT in Polymer Field Theory</a></div><div class="paper-tags"><a href="free-energy-360d.html">free-energy</a></div></td>
-<td>Maximo T. Estrada</td>
-<td><a href="http://arxiv.org/abs/2511.22760">2511.22760</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06516.html">Interplay of Ferromagnetic and Antiferromagnetic Interactions in Epitaxial Co$_3$ZnN</a></div><div class="paper-tags"><a href="magnetic-properties-360d.html">magnetic-properties</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
-<td>Sita Dugu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.06516">2512.06516</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.08156.html">Anisotropic nonrelativistic charge-to-spin conversion in altermagnets</a></div></td>
-<td>Mingbo Dou et al.</td>
-<td><a href="http://arxiv.org/abs/2512.08156">2512.08156</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.08287.html">Ultrafast light-induced formation of a metastable hidden state in bismuth vanadate</a></div><div class="paper-tags"><a href="excited-states-360d.html">excited-states</a> · <a href="photocatalysis-360d.html">photocatalysis</a></div></td>
-<td>Viktoria F. Kunzelmann et al.</td>
-<td><a href="http://arxiv.org/abs/2512.08287">2512.08287</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.08514.html">YRu$_3$B$_2$ -- a kagome lattice superconductor</a></div></td>
-<td>Michał J. Winiarski et al.</td>
-<td><a href="http://arxiv.org/abs/2512.08514">2512.08514</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.08618.html">Nonequilibrium Photocarrier and Phonon Dynamics from First Principles: a Unified Treatment of Carrier-Carrier, Carrier-Phonon, and Phonon-Phonon Scattering</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="phase-transition-360d.html">phase-transition</a></div></td>
-<td>Stefano Mocatti et al.</td>
-<td><a href="http://arxiv.org/abs/2512.08618">2512.08618</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.08857.html">An accurate alternative to hybrid functionals for germanium: DFT+$α$</a></div></td>
-<td>Abdulgaffar Abdurrazaq et al.</td>
-<td><a href="http://arxiv.org/abs/2512.08857">2512.08857</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09053.html">First-Principles Investigation of Mechanical, Lattice Dynamical, and Thermodynamic Properties of BaTiO3 Polymorphs</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="crystal-structure-360d.html">crystal-structure</a></div></td>
-<td>Arpon Chakraborty et al.</td>
-<td><a href="http://arxiv.org/abs/2512.09053">2512.09053</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09169.html">AI-Driven Expansion and Application of the Alexandria Database</a></div><div class="paper-tags"><a href="generative-model-360d.html">generative-model</a> · <a href="gnn-360d.html">gnn</a> · <a href="materials-discovery-360d.html">materials-discovery</a> · <a href="mlip-360d.html">mlip</a></div></td>
-<td>Théo Cavignac et al.</td>
-<td><a href="http://arxiv.org/abs/2512.09169">2512.09169</a></td>
 </tr>
 </tbody></table>

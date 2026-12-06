@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>2d-materials — all</h1>
-  <span class="paper-count">1098 papers</span>
+  <span class="paper-count">1101 papers</span>
   <nav class="window-nav"><a href="2d-materials-7d.html">7d</a> <a href="2d-materials-30d.html">30d</a> <a href="2d-materials-90d.html">90d</a> <a href="2d-materials-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,24 @@ current_window: all
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04770.html">SpeedForce: Hardware-Aligned Message Passing for Neural Network Interatomic Potentials</a></div><div class="paper-tags"><a href="materials-science-all.html">materials-science</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
+<td>Matthew Raffel et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04770">2612.04770</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05795.html">Spin-orbit coupling from Gaussian pseudopotentials for bulk crystals, topological surfaces and moiré superlattices</a></div><div class="paper-tags"><a href="electronic-structure-all.html">electronic-structure</a> · <a href="magnetic-properties-all.html">magnetic-properties</a></div></td>
+<td>Bibek Samal et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05795">2612.05795</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06019.html">BerryCPT: A perturbation-theory code for the Berry curvature and orbital angular momentum of Bloch states in first-principles calculations</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="band-gap-all.html">band-gap</a> · <a href="dft-all.html">dft</a></div></td>
+<td>Andres F. Gomez-Bastidas et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06019">2612.06019</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02947.html">Chiral Interference Controls Spin Transport in Te-Encapsulated Carbon Nanotubes</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="dft-all.html">dft</a> · <a href="magnetic-properties-all.html">magnetic-properties</a></div></td>

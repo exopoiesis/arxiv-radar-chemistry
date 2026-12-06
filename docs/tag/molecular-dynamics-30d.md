@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 30d</h1>
-  <span class="paper-count">115 papers</span>
+  <span class="paper-count">117 papers</span>
   <nav class="window-nav"><a href="molecular-dynamics-7d.html">7d</a> <strong>30d</strong> <a href="molecular-dynamics-90d.html">90d</a> <a href="molecular-dynamics-360d.html">360d</a> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -17,9 +17,33 @@ current_window: 30d
 <tbody>
 <tr class="paper">
 <td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04770.html">SpeedForce: Hardware-Aligned Message Passing for Neural Network Interatomic Potentials</a></div><div class="paper-tags"><a href="2d-materials-30d.html">2d-materials</a> · <a href="materials-science-30d.html">materials-science</a></div></td>
+<td>Matthew Raffel et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04770">2612.04770</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04931.html">Superionic lithium-ion transport in the argyrodite Li6PS5Cl resembles a supercooled fluid</a></div></td>
+<td>Andrey D. Poletayev et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04931">2612.04931</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05361.html">GPCRproc: Predicting ligand-dependent activation transition-state structures of G-Protein-Coupled-Receptors</a></div><div class="paper-tags"><a href="generative-model-30d.html">generative-model</a> · <a href="structure-prediction-30d.html">structure-prediction</a></div></td>
 <td>Jianyu Yang et al.</td>
 <td><a href="http://arxiv.org/abs/2612.05361">2612.05361</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05543.html">ISSES: Real-Time Visualization of Solvent-Excluded Surfaces via Image-Space Construction</a></div><div class="paper-tags"><a href="vdw-correction-30d.html">vdw-correction</a></div></td>
+<td>Donggang Jia et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05543">2612.05543</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05777.html">Understanding the Logic Behind Observed Processes</a></div></td>
+<td>Marcus Weber et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05777">2612.05777</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-03</td>
@@ -68,6 +92,12 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04288.html">PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale</a></div><div class="paper-tags"><a href="dft-30d.html">dft</a> · <a href="protein-structure-30d.html">protein-structure</a></div></td>
 <td>Sebastian Dick et al.</td>
 <td><a href="http://arxiv.org/abs/2612.04288">2612.04288</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04620.html">Self-diffusion in CO$_2$ as a quality criterion for molecular dynamics trajectories</a></div></td>
+<td>E. Araujo-Gutiérrez et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04620">2612.04620</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-02</td>
@@ -686,23 +716,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.09850.html">Classical control of quantum-state relaxation in confined molecular hydrogen</a></div><div class="paper-tags"><a href="monte-carlo-30d.html">monte-carlo</a></div></td>
 <td>Nathan McLane et al.</td>
 <td><a href="http://arxiv.org/abs/2611.09850">2611.09850</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.07623.html">Reduced Glass Transition Temperature with Preserved Super-Arrhenius Dynamics in Nanoconfined Glass-Forming Nematic</a></div><div class="paper-tags"><a href="dft-30d.html">dft</a></div></td>
-<td>Aleksandra Deptuch et al.</td>
-<td><a href="http://arxiv.org/abs/2611.07623">2611.07623</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.07723.html">Static Recovery Is Not Dynamic Stability: Dynamics-Aware Benchmarking of Protein Motif Scaffolding</a></div><div class="paper-tags"><a href="generative-model-30d.html">generative-model</a> · <a href="protein-function-30d.html">protein-function</a></div></td>
-<td>Emile de Bruyn et al.</td>
-<td><a href="http://arxiv.org/abs/2611.07723">2611.07723</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.08024.html">Heat Transport Mechanisms in MOF-5</a></div><div class="paper-tags"><a href="mof-30d.html">mof</a></div></td>
-<td>Zezhu Zeng et al.</td>
-<td><a href="http://arxiv.org/abs/2611.08024">2611.08024</a></td>
 </tr>
 </tbody></table>

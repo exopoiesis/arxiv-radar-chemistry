@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>ab-initio — 360d</h1>
-  <span class="paper-count">1499 papers</span>
+  <span class="paper-count">1500 papers</span>
   <nav class="window-nav"><a href="ab-initio-7d.html">7d</a> <a href="ab-initio-30d.html">30d</a> <a href="ab-initio-90d.html">90d</a> <strong>360d</strong> <a href="ab-initio-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -17,9 +17,51 @@ current_window: 360d
 <tbody>
 <tr class="paper">
 <td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05566.html">Fine-tuning universal machine-learning interatomic potentials for adsorption isotherms</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="mlip-360d.html">mlip</a> · <a href="mof-360d.html">mof</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
+<td>Nancy Semwal et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05566">2612.05566</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05611.html">Magnetic and Electronic Properties of ferromagnetic C15 Laves phases SmX$_{2}$ (X = Rh, Ir) with a Pyrochlore Lattice</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="electronic-structure-360d.html">electronic-structure</a> · <a href="magnetic-properties-360d.html">magnetic-properties</a></div></td>
+<td>Pavan Kumar Meena et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05611">2612.05611</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05788.html">Multi-photon absorption and emission between continuum states</a></div></td>
+<td>Yijie Liao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05788">2612.05788</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05818.html">Point Defects in L10 FePt: Impact on Structure, Magnetic Moment and Magnetic Anisotropy</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="magnetic-properties-360d.html">magnetic-properties</a></div></td>
+<td>Olle Heinonen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05818">2612.05818</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05888.html">Anharmonic Lattice Free Energies of Molecular Crystals from Normalizing Flows and Fine-Tuned Machine Learning Interatomic Potentials</a></div><div class="paper-tags"><a href="free-energy-360d.html">free-energy</a> · <a href="mlip-360d.html">mlip</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="thermodynamic-integration-360d.html">thermodynamic-integration</a></div></td>
 <td>Harveen Kaur et al.</td>
 <td><a href="http://arxiv.org/abs/2612.05888">2612.05888</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06019.html">BerryCPT: A perturbation-theory code for the Berry curvature and orbital angular momentum of Bloch states in first-principles calculations</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="band-gap-360d.html">band-gap</a> · <a href="dft-360d.html">dft</a></div></td>
+<td>Andres F. Gomez-Bastidas et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06019">2612.06019</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06049.html">Ab initio electronic coupling for asymmetric $\ell$-type doubling in YbOH</a></div></td>
+<td>Leonid V. Skripnikov et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06049">2612.06049</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06216.html">Projectile-trajectory dependence of electronic-energy-loss fluctuations in solids</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="mlip-360d.html">mlip</a></div></td>
+<td>Hongrui Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06216">2612.06216</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-03</td>
@@ -68,6 +110,12 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03865.html">Electronic crossovers in configuration coordinate diagrams for nonradiative capture: four point defects in sp-bonded semiconductors</a></div><div class="paper-tags"><a href="free-energy-360d.html">free-energy</a></div></td>
 <td>Thi Ngoc Huyen Vu</td>
 <td><a href="http://arxiv.org/abs/2612.03865">2612.03865</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04528.html">Neutrinoless double beta decay: an Effective Field Theory perspective</a></div></td>
+<td>Luigi Coraggio et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04528">2612.04528</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-02</td>
@@ -8966,47 +9014,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10909.html">Electronic crystals and quasicrystals in semiconductor quantum wells: an AI-powered discovery</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="dft-360d.html">dft</a></div></td>
 <td>Filippo Gaggioli et al.</td>
 <td><a href="http://arxiv.org/abs/2512.10909">2512.10909</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2501.14382.html">Integrating Deep-Learning-Based Magnetic Model and Non-Collinear Spin-Constrained Method: Methodology, Implementation and Application</a></div><div class="paper-tags"><a href="active-learning-360d.html">active-learning</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Daye Zheng et al.</td>
-<td><a href="http://arxiv.org/abs/2501.14382">2501.14382</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2502.20809.html">Pre-training, fine-tuning, and distillation (PFD): Automatically generating machine learning force fields from universal models</a></div><div class="paper-tags"><a href="materials-science-360d.html">materials-science</a> · <a href="mlip-360d.html">mlip</a></div></td>
-<td>Ruoyu Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2502.20809">2502.20809</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.05646.html">Application-specific machine-learned interatomic potentials: exploring the trade-off between DFT convergence, MLIP expressivity, and computational cost</a></div><div class="paper-tags"><a href="materials-science-360d.html">materials-science</a> · <a href="mlip-360d.html">mlip</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Ilgar Baghishov et al.</td>
-<td><a href="http://arxiv.org/abs/2506.05646">2506.05646</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.15170.html">Development and Validation of Interatomic Potential for Sc and Al-Sc Alloys: Thermodynamics, Solidification, and Intermetallic Ordering</a></div></td>
-<td>Avik Mahata</td>
-<td><a href="http://arxiv.org/abs/2510.15170">2510.15170</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09602.html">Unconventional bright ground-state excitons in monolayer TiI$_2$ from first-principles calculations</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="tmd-360d.html">tmd</a></div></td>
-<td>Franz Fischer et al.</td>
-<td><a href="http://arxiv.org/abs/2512.09602">2512.09602</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09637.html">Dark-State-Mediated Efficient Energy Trapping in a Model GFP Chromophore</a></div><div class="paper-tags"><a href="excited-states-360d.html">excited-states</a></div></td>
-<td>Elisabeth Gruber et al.</td>
-<td><a href="http://arxiv.org/abs/2512.09637">2512.09637</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10157.html">Two-dimensional helical superconductivity and gapless superconducting edge modes in the 1T$^\prime$-WS$_2$/2H-WS$_2$ heterophase bilayer</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="band-gap-360d.html">band-gap</a> · <a href="magnetic-properties-360d.html">magnetic-properties</a> · <a href="phase-transition-360d.html">phase-transition</a> · <a href="tmd-360d.html">tmd</a> · <a href="vdw-correction-360d.html">vdw-correction</a></div></td>
-<td>Xuance Jiang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.10157">2512.10157</a></td>
 </tr>
 </tbody></table>

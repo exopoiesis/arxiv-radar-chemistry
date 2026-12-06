@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>magnetic-properties — all</h1>
-  <span class="paper-count">712 papers</span>
+  <span class="paper-count">716 papers</span>
   <nav class="window-nav"><a href="magnetic-properties-7d.html">7d</a> <a href="magnetic-properties-30d.html">30d</a> <a href="magnetic-properties-90d.html">90d</a> <a href="magnetic-properties-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,30 @@ current_window: all
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05313.html">Spin-orbit state interaction within spin-adapted time-dependent density functional theory including spin-conserving and spin-flip excitations</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="excited-states-all.html">excited-states</a></div></td>
+<td>Bohan Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05313">2612.05313</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05611.html">Magnetic and Electronic Properties of ferromagnetic C15 Laves phases SmX$_{2}$ (X = Rh, Ir) with a Pyrochlore Lattice</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="dft-all.html">dft</a> · <a href="electronic-structure-all.html">electronic-structure</a></div></td>
+<td>Pavan Kumar Meena et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05611">2612.05611</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05795.html">Spin-orbit coupling from Gaussian pseudopotentials for bulk crystals, topological surfaces and moiré superlattices</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="electronic-structure-all.html">electronic-structure</a></div></td>
+<td>Bibek Samal et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05795">2612.05795</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05818.html">Point Defects in L10 FePt: Impact on Structure, Magnetic Moment and Magnetic Anisotropy</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="dft-all.html">dft</a></div></td>
+<td>Olle Heinonen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05818">2612.05818</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02947.html">Chiral Interference Controls Spin Transport in Te-Encapsulated Carbon Nanotubes</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="ab-initio-all.html">ab-initio</a> · <a href="dft-all.html">dft</a></div></td>

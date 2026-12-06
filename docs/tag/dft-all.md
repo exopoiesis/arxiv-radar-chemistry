@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>dft — all</h1>
-  <span class="paper-count">3956 papers</span>
+  <span class="paper-count">3966 papers</span>
   <nav class="window-nav"><a href="dft-7d.html">7d</a> <a href="dft-30d.html">30d</a> <a href="dft-90d.html">90d</a> <a href="dft-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,60 @@ current_window: all
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04798.html">The Promise and Challenges of Quantum Computing Potential Energy Surfaces</a></div><div class="paper-tags"><a href="electronic-structure-all.html">electronic-structure</a> · <a href="mlip-all.html">mlip</a></div></td>
+<td>Bryan Clark et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04798">2612.04798</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05124.html">Electrostatic correlations in electrolytes: Models and approximations</a></div><div class="paper-tags"><a href="battery-materials-all.html">battery-materials</a></div></td>
+<td>David Fertig</td>
+<td><a href="http://arxiv.org/abs/2612.05124">2612.05124</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05313.html">Spin-orbit state interaction within spin-adapted time-dependent density functional theory including spin-conserving and spin-flip excitations</a></div><div class="paper-tags"><a href="excited-states-all.html">excited-states</a> · <a href="magnetic-properties-all.html">magnetic-properties</a></div></td>
+<td>Bohan Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05313">2612.05313</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05566.html">Fine-tuning universal machine-learning interatomic potentials for adsorption isotherms</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="mlip-all.html">mlip</a> · <a href="mof-all.html">mof</a> · <a href="monte-carlo-all.html">monte-carlo</a></div></td>
+<td>Nancy Semwal et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05566">2612.05566</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05611.html">Magnetic and Electronic Properties of ferromagnetic C15 Laves phases SmX$_{2}$ (X = Rh, Ir) with a Pyrochlore Lattice</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="electronic-structure-all.html">electronic-structure</a> · <a href="magnetic-properties-all.html">magnetic-properties</a></div></td>
+<td>Pavan Kumar Meena et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05611">2612.05611</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05615.html">Tunable Ferroelectric Properties in Ruddlesden-Popper BuA2FAn-1PbnBr3n+1 Halide Perovskite Thin Films for Next-Generation Piezoelectric Energy Harvesting Devices</a></div><div class="paper-tags"><a href="crystal-structure-all.html">crystal-structure</a></div></td>
+<td>Raja Sekhar Muddam et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05615">2612.05615</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05818.html">Point Defects in L10 FePt: Impact on Structure, Magnetic Moment and Magnetic Anisotropy</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="magnetic-properties-all.html">magnetic-properties</a></div></td>
+<td>Olle Heinonen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05818">2612.05818</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06019.html">BerryCPT: A perturbation-theory code for the Berry curvature and orbital angular momentum of Bloch states in first-principles calculations</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="ab-initio-all.html">ab-initio</a> · <a href="band-gap-all.html">band-gap</a></div></td>
+<td>Andres F. Gomez-Bastidas et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06019">2612.06019</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06216.html">Projectile-trajectory dependence of electronic-energy-loss fluctuations in solids</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="mlip-all.html">mlip</a></div></td>
+<td>Hongrui Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06216">2612.06216</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02947.html">Chiral Interference Controls Spin Transport in Te-Encapsulated Carbon Nanotubes</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="ab-initio-all.html">ab-initio</a> · <a href="magnetic-properties-all.html">magnetic-properties</a></div></td>
@@ -56,6 +110,12 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04288.html">PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale</a></div><div class="paper-tags"><a href="molecular-dynamics-all.html">molecular-dynamics</a> · <a href="protein-structure-all.html">protein-structure</a></div></td>
 <td>Sebastian Dick et al.</td>
 <td><a href="http://arxiv.org/abs/2612.04288">2612.04288</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04618.html">Trial by Hund&#x27;s Rule: Appraisal of the Skala Neural Exchange--Correlation Functional in Inverted Singlet--Triplet Systems</a></div><div class="paper-tags"><a href="excited-states-all.html">excited-states</a></div></td>
+<td>Atreyee Majumdar et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04618">2612.04618</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-01</td>

@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05566.html">Fine-tuning universal machine-learning interatomic potentials for adsorption isotherms</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="dft-360d.html">dft</a> · <a href="mlip-360d.html">mlip</a> · <a href="mof-360d.html">mof</a></div></td>
+<td>Nancy Semwal et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05566">2612.05566</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02848.html">Order-Marginalized Scoring for Any-Order Autoregressive Models</a></div></td>
 <td>Arthur Deng et al.</td>
@@ -1868,11 +1874,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12164.html">Random Combinatorial Libraries and Automated Nanoindentation for High-Throughput Structural Materials Discovery</a></div></td>
 <td>Vivek Chawla et al.</td>
 <td><a href="http://arxiv.org/abs/2512.12164">2512.12164</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2503.09171.html">Dislocation correlations in GaN epitaxial films revealed by EBSD and XRD</a></div></td>
-<td>Vladimir M. Kaganer et al.</td>
-<td><a href="http://arxiv.org/abs/2503.09171">2503.09171</a></td>
 </tr>
 </tbody></table>

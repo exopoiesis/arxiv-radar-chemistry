@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05567.html">Online Active Testing: Adaptive Importance Sampling for Unbiased Risk Estimation in Data Streams</a></div></td>
+<td>Hugo Schmutz et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05567">2612.05567</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03515.html">Large-scale Simulation of Fermionic Dynamics with Or-Represented Quantum Algebra</a></div></td>
 <td>Lukas Broers et al.</td>
@@ -2060,11 +2066,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11627.html">Physical properties of new delafossite triangular-lattice compounds TlErSe$_2$ and TlTmSe$_2$</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
 <td>Bastian Rubrecht et al.</td>
 <td><a href="http://arxiv.org/abs/2512.11627">2512.11627</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09469.html">LiePrune: Lie Group and Quantum Geometric Dual Representation for One-Shot Structured Pruning of Quantum Neural Networks</a></div><div class="paper-tags"><a href="quantum-computing-360d.html">quantum-computing</a></div></td>
-<td>Haijian Shao et al.</td>
-<td><a href="http://arxiv.org/abs/2512.09469">2512.09469</a></td>
 </tr>
 </tbody></table>

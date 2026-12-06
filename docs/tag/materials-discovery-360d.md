@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>materials-discovery — 360d</h1>
-  <span class="paper-count">252 papers</span>
+  <span class="paper-count">249 papers</span>
   <nav class="window-nav"><a href="materials-discovery-7d.html">7d</a> <a href="materials-discovery-30d.html">30d</a> <a href="materials-discovery-90d.html">90d</a> <strong>360d</strong> <a href="materials-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1508,23 +1508,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10323.html">Spin Orientation Driven Polarization in Collinear Magnets</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
 <td>Yixun Zhang et al.</td>
 <td><a href="http://arxiv.org/abs/2512.10323">2512.10323</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.01170.html">exa-AMD: An Exascale-Ready Framework for Accelerating the Discovery and Design of Functional Materials</a></div><div class="paper-tags"><a href="structure-prediction-360d.html">structure-prediction</a></div></td>
-<td>Weiyi Xia et al.</td>
-<td><a href="http://arxiv.org/abs/2510.01170">2510.01170</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09514.html">Transport Novelty Distance: A Distributional Metric for Evaluating Material Generative Models</a></div><div class="paper-tags"><a href="crystal-structure-360d.html">crystal-structure</a> · <a href="generative-model-360d.html">generative-model</a> · <a href="gnn-360d.html">gnn</a> · <a href="structure-prediction-360d.html">structure-prediction</a></div></td>
-<td>Paul Hagemann et al.</td>
-<td><a href="http://arxiv.org/abs/2512.09514">2512.09514</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10055.html">A Primer on Bayesian Parameter Estimation and Model Selection for Battery Simulators</a></div></td>
-<td>Yannick Kuhn et al.</td>
-<td><a href="http://arxiv.org/abs/2512.10055">2512.10055</a></td>
 </tr>
 </tbody></table>

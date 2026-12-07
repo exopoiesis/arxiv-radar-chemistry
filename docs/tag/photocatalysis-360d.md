@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>photocatalysis — 360d</h1>
-  <span class="paper-count">31 papers</span>
+  <span class="paper-count">30 papers</span>
   <nav class="window-nav"><a href="photocatalysis-7d.html">7d</a> <a href="photocatalysis-30d.html">30d</a> <a href="photocatalysis-90d.html">90d</a> <strong>360d</strong> <a href="photocatalysis-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -194,11 +194,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.20315.html">From Light Diffusion to Photocatalytic Rates: Compact Scaling Laws for Strongly Scattering Porous Slabs</a></div><div class="paper-tags"><a href="diffusion-model-360d.html">diffusion-model</a></div></td>
 <td>Renaud A. L. Vallée et al.</td>
 <td><a href="http://arxiv.org/abs/2510.20315">2510.20315</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.02376.html">Efficient Quantum Simulation of Non-Adiabatic Molecular Dynamics with Precise Electronic Structure</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="excited-states-360d.html">excited-states</a> · <a href="free-energy-360d.html">free-energy</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="quantum-computing-360d.html">quantum-computing</a></div></td>
-<td>Tianyi Li et al.</td>
-<td><a href="http://arxiv.org/abs/2512.02376">2512.02376</a></td>
 </tr>
 </tbody></table>

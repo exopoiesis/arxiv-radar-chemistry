@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>chemical-space — 30d</h1>
-  <span class="paper-count">6 papers</span>
+  <span class="paper-count">7 papers</span>
   <nav class="window-nav"><a href="chemical-space-7d.html">7d</a> <strong>30d</strong> <a href="chemical-space-90d.html">90d</a> <a href="chemical-space-360d.html">360d</a> <a href="chemical-space-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07781.html">Electron Density as an Inductive Bias for Molecular Representation Learning</a></div><div class="paper-tags"><a href="dft-30d.html">dft</a> · <a href="drug-discovery-30d.html">drug-discovery</a> · <a href="electronic-structure-30d.html">electronic-structure</a> · <a href="gnn-30d.html">gnn</a> · <a href="molecular-representation-30d.html">molecular-representation</a></div></td>
+<td>Ellis Baker et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07781">2612.07781</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01907.html">Dual-Loop Active Learning for Low-Data De Novo Molecular Generation under CNS and Docking Constraints</a></div><div class="paper-tags"><a href="active-learning-30d.html">active-learning</a> · <a href="drug-discovery-30d.html">drug-discovery</a></div></td>

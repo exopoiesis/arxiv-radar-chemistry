@@ -16,6 +16,18 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07165.html">SiliCatrix: Closed-Loop Structure Discovery and Agent-Guided Doping Design</a></div><div class="paper-tags"><a href="dft-90d.html">dft</a> · <a href="generative-model-90d.html">generative-model</a> · <a href="materials-discovery-90d.html">materials-discovery</a> · <a href="mlip-90d.html">mlip</a></div></td>
+<td>Yang Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07165">2612.07165</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07473.html">High-Pressure Structural Evolution, Thermodynamic Behavior, and Mechanical Properties of Be-Fe Intermetallics</a></div><div class="paper-tags"><a href="crystal-structure-90d.html">crystal-structure</a> · <a href="structure-prediction-90d.html">structure-prediction</a></div></td>
+<td>Qi-Dong Hao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07473">2612.07473</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05566.html">Fine-tuning universal machine-learning interatomic potentials for adsorption isotherms</a></div><div class="paper-tags"><a href="dft-90d.html">dft</a> · <a href="mlip-90d.html">mlip</a> · <a href="mof-90d.html">mof</a> · <a href="monte-carlo-90d.html">monte-carlo</a></div></td>
 <td>Nancy Semwal et al.</td>
@@ -2000,17 +2012,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.09280.html">Multipole splats for optimized and inverted effective potentials</a></div><div class="paper-tags"><a href="dft-90d.html">dft</a></div></td>
 <td>Matija Medvidović et al.</td>
 <td><a href="http://arxiv.org/abs/2609.09280">2609.09280</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.06943.html">Metastable polar order and phase competition in Carpy-Galy LaTaO4</a></div></td>
-<td>Yongjin Shin</td>
-<td><a href="http://arxiv.org/abs/2609.06943">2609.06943</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.07400.html">How to enhance the applicability of Murnaghan equation of state</a></div></td>
-<td>V. V. Bannikov</td>
-<td><a href="http://arxiv.org/abs/2609.07400">2609.07400</a></td>
 </tr>
 </tbody></table>

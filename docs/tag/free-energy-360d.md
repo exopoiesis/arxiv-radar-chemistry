@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06661.html">Literature-Grounded Bayesian Optimization for Sample-Efficient Molecular and Materials Discovery</a></div></td>
+<td>Onur Boyar et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06661">2612.06661</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05888.html">Anharmonic Lattice Free Energies of Molecular Crystals from Normalizing Flows and Fine-Tuned Machine Learning Interatomic Potentials</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="mlip-360d.html">mlip</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="thermodynamic-integration-360d.html">thermodynamic-integration</a></div></td>
 <td>Harveen Kaur et al.</td>
@@ -1976,11 +1982,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.23181.html">Introducing physics-informed generative models for targeting structural novelty in the exploration of chemical space</a></div><div class="paper-tags"><a href="chemical-space-360d.html">chemical-space</a> · <a href="crystal-structure-360d.html">crystal-structure</a> · <a href="diffusion-model-360d.html">diffusion-model</a> · <a href="structure-prediction-360d.html">structure-prediction</a></div></td>
 <td>Andrij Vasylenko et al.</td>
 <td><a href="http://arxiv.org/abs/2510.23181">2510.23181</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.02376.html">Efficient Quantum Simulation of Non-Adiabatic Molecular Dynamics with Precise Electronic Structure</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="excited-states-360d.html">excited-states</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="photocatalysis-360d.html">photocatalysis</a> · <a href="quantum-computing-360d.html">quantum-computing</a></div></td>
-<td>Tianyi Li et al.</td>
-<td><a href="http://arxiv.org/abs/2512.02376">2512.02376</a></td>
 </tr>
 </tbody></table>

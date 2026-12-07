@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>drug-discovery — 360d</h1>
-  <span class="paper-count">456 papers</span>
+  <span class="paper-count">457 papers</span>
   <nav class="window-nav"><a href="drug-discovery-7d.html">7d</a> <a href="drug-discovery-30d.html">30d</a> <a href="drug-discovery-90d.html">90d</a> <strong>360d</strong> <a href="drug-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,30 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06918.html">FrontierDrugBench: Benchmarking Intrinsic LLM Capabilities Across Drug Discovery and Development</a></div><div class="paper-tags"><a href="protein-structure-360d.html">protein-structure</a> · <a href="structure-prediction-360d.html">structure-prediction</a></div></td>
+<td>Duo An et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06918">2612.06918</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07421.html">InvDesTool: A Toolkit for Inverse Design of Inorganic Crystals</a></div><div class="paper-tags"><a href="crystal-structure-360d.html">crystal-structure</a> · <a href="structure-prediction-360d.html">structure-prediction</a> · <a href="thermodynamic-integration-360d.html">thermodynamic-integration</a></div></td>
+<td>Xin-De Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07421">2612.07421</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07781.html">Electron Density as an Inductive Bias for Molecular Representation Learning</a></div><div class="paper-tags"><a href="chemical-space-360d.html">chemical-space</a> · <a href="dft-360d.html">dft</a> · <a href="electronic-structure-360d.html">electronic-structure</a> · <a href="gnn-360d.html">gnn</a> · <a href="molecular-representation-360d.html">molecular-representation</a></div></td>
+<td>Ellis Baker et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07781">2612.07781</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07960.html">Shoal: Hundreds of docked ligands per second on a single GPU</a></div><div class="paper-tags"><a href="protein-ligand-360d.html">protein-ligand</a></div></td>
+<td>AkshatKumar Nigam et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07960">2612.07960</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05169.html">StapleBridge: Finite-Support Intervention Control for Stapled Peptide Optimization</a></div></td>
@@ -2732,23 +2756,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.12963.html">MedRule-KG: A Knowledge-Graph--Steered Scaffold for Reliable Mathematical and Biomedical Reasoning</a></div></td>
 <td>Crystal Su</td>
 <td><a href="http://arxiv.org/abs/2511.12963">2511.12963</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.01976.html">Consistent Synthetic Sequences Unlock Structural Diversity in Fully Atomistic De Novo Protein Design</a></div><div class="paper-tags"><a href="generative-model-360d.html">generative-model</a> · <a href="protein-structure-360d.html">protein-structure</a> · <a href="structure-prediction-360d.html">structure-prediction</a></div></td>
-<td>Danny Reidenbach et al.</td>
-<td><a href="http://arxiv.org/abs/2512.01976">2512.01976</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.08390.html">Practical protein-pocket hydration-site prediction for drug discovery on a quantum computer</a></div></td>
-<td>Daniele Loco et al.</td>
-<td><a href="http://arxiv.org/abs/2512.08390">2512.08390</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10515.html">UNAAGI: Atom-Level Diffusion for Generating Non-Canonical Amino Acid Substitutions</a></div><div class="paper-tags"><a href="generative-model-360d.html">generative-model</a></div></td>
-<td>Han Tang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.10515">2512.10515</a></td>
 </tr>
 </tbody></table>

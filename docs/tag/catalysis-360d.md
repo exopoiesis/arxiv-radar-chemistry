@@ -22,6 +22,12 @@ current_window: 360d
 <td><a href="http://arxiv.org/abs/2612.06288">2612.06288</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06549.html">Does Multi-Task Learning Work for Crystals? A Systematic Study and a Knowledge-Guided Mixture-of-Experts</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="materials-discovery-360d.html">materials-discovery</a> · <a href="property-prediction-360d.html">property-prediction</a></div></td>
+<td>Jianan Nie et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06549">2612.06549</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04710.html">Size and composition dependent structure of alloy nano-catalysts</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="mlip-360d.html">mlip</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
 <td>Lorenzo Russotto et al.</td>
@@ -1808,11 +1814,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.22938.html">AQCat25: Unlocking spin-aware, high-fidelity machine learning potentials for heterogeneous catalysis</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="mlip-360d.html">mlip</a></div></td>
 <td>Omar Allam et al.</td>
 <td><a href="http://arxiv.org/abs/2510.22938">2510.22938</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10225.html">Integrated Generation and Purification of Entangled Coherent States for Non-Gaussian Teleportation</a></div></td>
-<td>Ananga Mohan Datta et al.</td>
-<td><a href="http://arxiv.org/abs/2512.10225">2512.10225</a></td>
 </tr>
 </tbody></table>

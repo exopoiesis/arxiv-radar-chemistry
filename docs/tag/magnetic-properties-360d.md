@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>magnetic-properties — 360d</h1>
-  <span class="paper-count">325 papers</span>
+  <span class="paper-count">324 papers</span>
   <nav class="window-nav"><a href="magnetic-properties-7d.html">7d</a> <a href="magnetic-properties-30d.html">30d</a> <a href="magnetic-properties-90d.html">90d</a> <strong>360d</strong> <a href="magnetic-properties-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -38,6 +38,12 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05818.html">Point Defects in L10 FePt: Impact on Structure, Magnetic Moment and Magnetic Anisotropy</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="dft-360d.html">dft</a></div></td>
 <td>Olle Heinonen et al.</td>
 <td><a href="http://arxiv.org/abs/2612.05818">2612.05818</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06521.html">Fractionalized Low and High Energy Excitations in Trimerized Spin-1/2 Chains</a></div></td>
+<td>Snehasish Sen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06521">2612.06521</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-02</td>
@@ -1952,17 +1958,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11664.html">X-ray magnetic circular dichroism of altermagnet $α$-Fe$_2$O$_3$ based on multiplet ligand-field theory using Wannier orbitals</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="dft-360d.html">dft</a></div></td>
 <td>Ruiwen Xie et al.</td>
 <td><a href="http://arxiv.org/abs/2512.11664">2512.11664</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.17159.html">Altermagnetism and Weak Magnetism in the Insulating Distorted Perovskite Antiferromagnet NaOsO$_3$</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="band-gap-360d.html">band-gap</a> · <a href="crystal-structure-360d.html">crystal-structure</a></div></td>
-<td>Hong-Suk Choi et al.</td>
-<td><a href="http://arxiv.org/abs/2507.17159">2507.17159</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10219.html">Evaluating covalency using RIXS spectral weights: Silver fluorides vs. cuprates</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="electronic-structure-360d.html">electronic-structure</a></div></td>
-<td>Ilya Degtev et al.</td>
-<td><a href="http://arxiv.org/abs/2512.10219">2512.10219</a></td>
 </tr>
 </tbody></table>

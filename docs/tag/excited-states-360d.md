@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>excited-states — 360d</h1>
-  <span class="paper-count">217 papers</span>
+  <span class="paper-count">214 papers</span>
   <nav class="window-nav"><a href="excited-states-7d.html">7d</a> <a href="excited-states-30d.html">30d</a> <a href="excited-states-90d.html">90d</a> <strong>360d</strong> <a href="excited-states-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1298,23 +1298,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2508.12884.html">Gaussian basis sets for all-electron excited-state calculations of large molecules</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
 <td>Rémi Pasquier et al.</td>
 <td><a href="http://arxiv.org/abs/2508.12884">2508.12884</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.02376.html">Efficient Quantum Simulation of Non-Adiabatic Molecular Dynamics with Precise Electronic Structure</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="free-energy-360d.html">free-energy</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="photocatalysis-360d.html">photocatalysis</a> · <a href="quantum-computing-360d.html">quantum-computing</a></div></td>
-<td>Tianyi Li et al.</td>
-<td><a href="http://arxiv.org/abs/2512.02376">2512.02376</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10397.html">Excitation energies and UV-Vis absorption spectra from INDO/s+ML</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
-<td>Ezekiel Oyeniyi et al.</td>
-<td><a href="http://arxiv.org/abs/2512.10397">2512.10397</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10824.html">Computational Approach to Investigate Structure-Property Relationship of a series of Carbazole Containing Thermally Activated Delayed Fluorescent Molecules</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
-<td>Md. Asif et al.</td>
-<td><a href="http://arxiv.org/abs/2512.10824">2512.10824</a></td>
 </tr>
 </tbody></table>

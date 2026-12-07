@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>materials-science — 360d</h1>
-  <span class="paper-count">316 papers</span>
+  <span class="paper-count">313 papers</span>
   <nav class="window-nav"><a href="materials-science-7d.html">7d</a> <a href="materials-science-30d.html">30d</a> <a href="materials-science-90d.html">90d</a> <strong>360d</strong> <a href="materials-science-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1892,23 +1892,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.15438.html">Excitation Amplitude Sampling for Low Variance Electronic Structure on Quantum Computers</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
 <td>Connor Lenihan et al.</td>
 <td><a href="http://arxiv.org/abs/2506.15438">2506.15438</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2503.10901.html">Computing band gaps of periodic materials via sample-based quantum diagonalization</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="dft-360d.html">dft</a> · <a href="electronic-structure-360d.html">electronic-structure</a></div></td>
-<td>Alan Duriez et al.</td>
-<td><a href="http://arxiv.org/abs/2503.10901">2503.10901</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.03769.html">Efficient absolute interface energy calculations for heterostructures: Synergy between localized basis sets and surface passivation techniques</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="dft-360d.html">dft</a></div></td>
-<td>Sreejith Pallikkara Chandrasekharan et al.</td>
-<td><a href="http://arxiv.org/abs/2506.03769">2506.03769</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10847.html">Large Language Models for Superconductor Discovery</a></div><div class="paper-tags"><a href="property-prediction-360d.html">property-prediction</a></div></td>
-<td>Suman Itani et al.</td>
-<td><a href="http://arxiv.org/abs/2512.10847">2512.10847</a></td>
 </tr>
 </tbody></table>

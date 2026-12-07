@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>quantum-chemistry — 90d</h1>
-  <span class="paper-count">73 papers</span>
+  <span class="paper-count">71 papers</span>
   <nav class="window-nav"><a href="quantum-chemistry-7d.html">7d</a> <a href="quantum-chemistry-30d.html">30d</a> <strong>90d</strong> <a href="quantum-chemistry-360d.html">360d</a> <a href="quantum-chemistry-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -440,17 +440,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.09304.html">Multivariate quantum state preparation with optimized tensor networks</a></div></td>
 <td>Matthew L. Sims-Goh et al.</td>
 <td><a href="http://arxiv.org/abs/2609.09304">2609.09304</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.07452.html">Universal reduced order modelling for the nuclear finite amplitude method</a></div></td>
-<td>Emma Vancayseele et al.</td>
-<td><a href="http://arxiv.org/abs/2609.07452">2609.07452</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.07591.html">Topology Obstructs Pure Foundation Neural Quantum States</a></div><div class="paper-tags"><a href="monte-carlo-90d.html">monte-carlo</a></div></td>
-<td>Timothy Heightman et al.</td>
-<td><a href="http://arxiv.org/abs/2609.07591">2609.07591</a></td>
 </tr>
 </tbody></table>

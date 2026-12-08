@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>dft — 30d</h1>
-  <span class="paper-count">158 papers</span>
+  <span class="paper-count">155 papers</span>
   <nav class="window-nav"><a href="dft-7d.html">7d</a> <strong>30d</strong> <a href="dft-90d.html">90d</a> <a href="dft-360d.html">360d</a> <a href="dft-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -944,23 +944,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.11276.html">Strain Controlled Hydrogen Interstitial Site Preference and Hydride Phase Suppression in Epitaxial Vanadium</a></div></td>
 <td>Xin Xiao</td>
 <td><a href="http://arxiv.org/abs/2611.11276">2611.11276</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.10378.html">Can AI Agents Reliably Optimize Computational Chemistry Codes?</a></div><div class="paper-tags"><a href="excited-states-30d.html">excited-states</a> · <a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
-<td>Mathew Chow et al.</td>
-<td><a href="http://arxiv.org/abs/2611.10378">2611.10378</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.10629.html">DFT-Agent Bench: Scaffold Effects and Execution Provenance in Autonomous DFT</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="electronic-structure-30d.html">electronic-structure</a></div></td>
-<td>Shijie Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2611.10629">2611.10629</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.10889.html">A data-driven approach for systematic correction of electronic bandgaps</a></div><div class="paper-tags"><a href="electronic-structure-30d.html">electronic-structure</a></div></td>
-<td>Pamela C. Carvalho et al.</td>
-<td><a href="http://arxiv.org/abs/2611.10889">2611.10889</a></td>
 </tr>
 </tbody></table>

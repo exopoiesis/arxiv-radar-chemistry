@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>drug-discovery — 30d</h1>
-  <span class="paper-count">32 papers</span>
+  <span class="paper-count">33 papers</span>
   <nav class="window-nav"><a href="drug-discovery-7d.html">7d</a> <strong>30d</strong> <a href="drug-discovery-90d.html">90d</a> <a href="drug-discovery-360d.html">360d</a> <a href="drug-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10898.html">DiscoMol: A Novel Meta-Learning Framework for Discovering Training Rules of Molecular Property Predictors</a></div><div class="paper-tags"><a href="gnn-30d.html">gnn</a> · <a href="property-prediction-30d.html">property-prediction</a></div></td>
+<td>Zhengjie Nie et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10898">2612.10898</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11198.html">Sheaf-Based Geometric Transport for Structure-Based Drug Design</a></div><div class="paper-tags"><a href="generative-model-30d.html">generative-model</a> · <a href="gnn-30d.html">gnn</a> · <a href="molecular-generation-30d.html">molecular-generation</a> · <a href="molecular-representation-30d.html">molecular-representation</a></div></td>
+<td>Alessio Borgi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11198">2612.11198</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-04</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06918.html">FrontierDrugBench: Benchmarking Intrinsic LLM Capabilities Across Drug Discovery and Development</a></div><div class="paper-tags"><a href="protein-structure-30d.html">protein-structure</a> · <a href="structure-prediction-30d.html">structure-prediction</a></div></td>
@@ -200,11 +212,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.11997.html">HyInv Technical Report</a></div><div class="paper-tags"><a href="reinforcement-learning-30d.html">reinforcement-learning</a></div></td>
 <td>Haowei Lin et al.</td>
 <td><a href="http://arxiv.org/abs/2611.11997">2611.11997</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.10424.html">Efficient and Accurate Zero Shot Generation of Symmetric Protein Complexes</a></div><div class="paper-tags"><a href="generative-model-30d.html">generative-model</a> · <a href="materials-science-30d.html">materials-science</a> · <a href="protein-structure-30d.html">protein-structure</a></div></td>
-<td>Rory Gao et al.</td>
-<td><a href="http://arxiv.org/abs/2611.10424">2611.10424</a></td>
 </tr>
 </tbody></table>

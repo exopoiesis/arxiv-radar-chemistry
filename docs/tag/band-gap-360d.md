@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>band-gap — 360d</h1>
-  <span class="paper-count">403 papers</span>
+  <span class="paper-count">400 papers</span>
   <nav class="window-nav"><a href="band-gap-7d.html">7d</a> <a href="band-gap-30d.html">30d</a> <a href="band-gap-90d.html">90d</a> <strong>360d</strong> <a href="band-gap-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2414,23 +2414,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13843.html">CrSe_2 and CrTe_2 Monolayers as Efficient Air Pollutants Nanosensors</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
 <td>Hakkim Vovusha et al.</td>
 <td><a href="http://arxiv.org/abs/2512.13843">2512.13843</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.00513.html">Machine Learning Prediction of Charged Defect Formation Energies from Crystal Structures</a></div><div class="paper-tags"><a href="drug-discovery-360d.html">drug-discovery</a> · <a href="materials-discovery-360d.html">materials-discovery</a></div></td>
-<td>Shin Kiyohara et al.</td>
-<td><a href="http://arxiv.org/abs/2510.00513">2510.00513</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11347.html">Defect-Engineered Multifunctionality in Cu-Doped Bi2Te2: Interplay of Thermoelectric, Piezoelectric, and Optoelectronic Properties from First-Principles Insights</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
-<td>Muhammad Usman Javed et al.</td>
-<td><a href="http://arxiv.org/abs/2512.11347">2512.11347</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11664.html">X-ray magnetic circular dichroism of altermagnet $α$-Fe$_2$O$_3$ based on multiplet ligand-field theory using Wannier orbitals</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="magnetic-properties-360d.html">magnetic-properties</a></div></td>
-<td>Ruiwen Xie et al.</td>
-<td><a href="http://arxiv.org/abs/2512.11664">2512.11664</a></td>
 </tr>
 </tbody></table>

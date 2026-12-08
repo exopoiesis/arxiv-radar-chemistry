@@ -5,15 +5,63 @@ title: "Chemistry arxiv-radar"
 
 # Chemistry arxiv-radar
 
-_Updated 2026-12-07._
+_Updated 2026-12-08._
 
-**16610** chemistry-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**16618** chemistry-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.10283.html">MFL-HLS: Multi-Fidelity Learning for GNN-Based Quality-of-Result Prediction and Design Space Exploration in High-Level Synthesis</a></div><div class="paper-tags"><a href="tag/gnn-30d.html">gnn</a></div></td>
+<td>Pouya Taghipour et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10283">2612.10283</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.10485.html">MolREA: Reaction-Effect Augmented Molecular Representation Learning for Property Prediction</a></div><div class="paper-tags"><a href="tag/property-prediction-30d.html">property-prediction</a> · <a href="tag/retrosynthesis-30d.html">retrosynthesis</a></div></td>
+<td>Xiaobo Jin et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10485">2612.10485</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.10898.html">DiscoMol: A Novel Meta-Learning Framework for Discovering Training Rules of Molecular Property Predictors</a></div><div class="paper-tags"><a href="tag/drug-discovery-30d.html">drug-discovery</a> · <a href="tag/gnn-30d.html">gnn</a> · <a href="tag/property-prediction-30d.html">property-prediction</a></div></td>
+<td>Zhengjie Nie et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10898">2612.10898</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.11173.html">Semantic Decision Models Fused with Crystal Graphs for Materials Property Prediction</a></div><div class="paper-tags"><a href="tag/gnn-30d.html">gnn</a> · <a href="tag/materials-discovery-30d.html">materials-discovery</a></div></td>
+<td>Hiuyu Ting et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11173">2612.11173</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.11198.html">Sheaf-Based Geometric Transport for Structure-Based Drug Design</a></div><div class="paper-tags"><a href="tag/drug-discovery-30d.html">drug-discovery</a> · <a href="tag/generative-model-30d.html">generative-model</a> · <a href="tag/gnn-30d.html">gnn</a> · <a href="tag/molecular-generation-30d.html">molecular-generation</a> · <a href="tag/molecular-representation-30d.html">molecular-representation</a></div></td>
+<td>Alessio Borgi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11198">2612.11198</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.11247.html">Complete Basis Canonicalization of Laplacian Eigenspaces with Moment n-Tuples</a></div><div class="paper-tags"><a href="tag/gnn-30d.html">gnn</a></div></td>
+<td>Omar Tahri</td>
+<td><a href="http://arxiv.org/abs/2612.11247">2612.11247</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-06</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.09741.html">Tag Entropy: A Structure-Agnostic Curriculum Learning Framework for Graph Neural Networks</a></div><div class="paper-tags"><a href="tag/gnn-30d.html">gnn</a></div></td>
+<td>Dulara Madhusanka et al.</td>
+<td><a href="http://arxiv.org/abs/2612.09741">2612.09741</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-06</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.09803.html">Beyond Easy-to-Hard: Investigating Tag-Entropy-Based Training Order in Graph Neural Networks</a></div><div class="paper-tags"><a href="tag/gnn-30d.html">gnn</a></div></td>
+<td>Dulara Madhusanka et al.</td>
+<td><a href="http://arxiv.org/abs/2612.09803">2612.09803</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-04</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.06661.html">Literature-Grounded Bayesian Optimization for Sample-Efficient Molecular and Materials Discovery</a></div><div class="paper-tags"><a href="tag/free-energy-30d.html">free-energy</a></div></td>
@@ -145,53 +193,5 @@ _Updated 2026-12-07._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05134.html">GROVE: Rethinking Evaluation of Function-Conditioned Protein Design -- Target Specificity or Reference Overlap?</a></div><div class="paper-tags"><a href="tag/protein-llm-30d.html">protein-llm</a> · <a href="tag/protein-structure-30d.html">protein-structure</a></div></td>
 <td>Leandro Yu Jin Liang et al.</td>
 <td><a href="http://arxiv.org/abs/2612.05134">2612.05134</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05139.html">The Transition Metal Oxide Nanogenerator Landscape: Materials, Mechanisms, and Applications</a></div><div class="paper-tags"><a href="tag/materials-discovery-30d.html">materials-discovery</a> · <a href="tag/tmo-30d.html">tmo</a></div></td>
-<td>Smita Chaturvedi et al.</td>
-<td><a href="http://arxiv.org/abs/2612.05139">2612.05139</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05165.html">Lookahead Bias in Large Language Models: Measurement and Mitigation</a></div></td>
-<td>Joseph Engelberg et al.</td>
-<td><a href="http://arxiv.org/abs/2612.05165">2612.05165</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05169.html">StapleBridge: Finite-Support Intervention Control for Stapled Peptide Optimization</a></div><div class="paper-tags"><a href="tag/drug-discovery-30d.html">drug-discovery</a></div></td>
-<td>Jingjie Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.05169">2612.05169</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05245.html">Adaptive Synchronous Text Stream Refinement via Monotonic Latency-Aware Training</a></div></td>
-<td>Khanh Le et al.</td>
-<td><a href="http://arxiv.org/abs/2612.05245">2612.05245</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05260.html">SemMV: Materialized Views for Semantic Query Processing over Evolving Data</a></div></td>
-<td>Wanting Li et al.</td>
-<td><a href="http://arxiv.org/abs/2612.05260">2612.05260</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05313.html">Spin-orbit state interaction within spin-adapted time-dependent density functional theory including spin-conserving and spin-flip excitations</a></div><div class="paper-tags"><a href="tag/dft-30d.html">dft</a> · <a href="tag/excited-states-30d.html">excited-states</a> · <a href="tag/magnetic-properties-30d.html">magnetic-properties</a></div></td>
-<td>Bohan Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.05313">2612.05313</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05340.html">MechParser: A Vision-Language Framework for Parsing Chemical Reaction Mechanism Diagrams</a></div><div class="paper-tags"><a href="tag/retrosynthesis-30d.html">retrosynthesis</a></div></td>
-<td>Yufan Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2612.05340">2612.05340</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05361.html">GPCRproc: Predicting ligand-dependent activation transition-state structures of G-Protein-Coupled-Receptors</a></div><div class="paper-tags"><a href="tag/generative-model-30d.html">generative-model</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a> · <a href="tag/structure-prediction-30d.html">structure-prediction</a></div></td>
-<td>Jianyu Yang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.05361">2612.05361</a></td>
 </tr>
 </tbody></table>

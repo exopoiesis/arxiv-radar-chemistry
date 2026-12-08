@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>reinforcement-learning — 30d</h1>
-  <span class="paper-count">13 papers</span>
+  <span class="paper-count">11 papers</span>
   <nav class="window-nav"><a href="reinforcement-learning-7d.html">7d</a> <strong>30d</strong> <a href="reinforcement-learning-90d.html">90d</a> <a href="reinforcement-learning-360d.html">360d</a> <a href="reinforcement-learning-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -80,17 +80,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.11997.html">HyInv Technical Report</a></div><div class="paper-tags"><a href="drug-discovery-30d.html">drug-discovery</a></div></td>
 <td>Haowei Lin et al.</td>
 <td><a href="http://arxiv.org/abs/2611.11997">2611.11997</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.10768.html">BlenderFORGE: Framework for Optimizing Reactive 3D-Graphics Editing Ability of MLLMs</a></div><div class="paper-tags"><a href="multimodal-llm-30d.html">multimodal-llm</a></div></td>
-<td>Zilin Guo et al.</td>
-<td><a href="http://arxiv.org/abs/2611.10768">2611.10768</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.10965.html">Bayesian transfer for offline Q-learning with multi-task Gaussian processes</a></div></td>
-<td>Wenxing Guo</td>
-<td><a href="http://arxiv.org/abs/2611.10965">2611.10965</a></td>
 </tr>
 </tbody></table>

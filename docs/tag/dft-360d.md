@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dft — 360d</h1>
-  <span class="paper-count">2003 papers</span>
+  <span class="paper-count">1993 papers</span>
   <nav class="window-nav"><a href="dft-7d.html">7d</a> <a href="dft-30d.html">30d</a> <a href="dft-90d.html">90d</a> <strong>360d</strong> <a href="dft-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -11972,65 +11972,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12389.html">Diagrammatics in the Dual Space, or There and Back Again</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="materials-science-360d.html">materials-science</a></div></td>
 <td>Evgeny A. Stepanov</td>
 <td><a href="http://arxiv.org/abs/2512.12389">2512.12389</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2508.12884.html">Gaussian basis sets for all-electron excited-state calculations of large molecules</a></div><div class="paper-tags"><a href="excited-states-360d.html">excited-states</a></div></td>
-<td>Rémi Pasquier et al.</td>
-<td><a href="http://arxiv.org/abs/2508.12884">2508.12884</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.07915.html">UTe$_2$: a narrow band superconductor</a></div></td>
-<td>Martin Sundermann et al.</td>
-<td><a href="http://arxiv.org/abs/2509.07915">2509.07915</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.22938.html">AQCat25: Unlocking spin-aware, high-fidelity machine learning potentials for heterogeneous catalysis</a></div><div class="paper-tags"><a href="catalysis-360d.html">catalysis</a> · <a href="mlip-360d.html">mlip</a></div></td>
-<td>Omar Allam et al.</td>
-<td><a href="http://arxiv.org/abs/2510.22938">2510.22938</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.08782.html">Field theoretic atomistics: Learning thermodynamic and variational surrogate to density functional theory</a></div><div class="paper-tags"><a href="crystal-structure-360d.html">crystal-structure</a> · <a href="electronic-structure-360d.html">electronic-structure</a> · <a href="mlip-360d.html">mlip</a></div></td>
-<td>Sambit Das et al.</td>
-<td><a href="http://arxiv.org/abs/2511.08782">2511.08782</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11206.html">Machine learned potential for defected single layer hexagonal boron nitride</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="mlip-360d.html">mlip</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>John Janisch et al.</td>
-<td><a href="http://arxiv.org/abs/2512.11206">2512.11206</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11347.html">Defect-Engineered Multifunctionality in Cu-Doped Bi2Te2: Interplay of Thermoelectric, Piezoelectric, and Optoelectronic Properties from First-Principles Insights</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a></div></td>
-<td>Muhammad Usman Javed et al.</td>
-<td><a href="http://arxiv.org/abs/2512.11347">2512.11347</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11596.html">Transfer learning of GW-Bethe-Salpeter Equation excitation energies</a></div><div class="paper-tags"><a href="chemical-space-360d.html">chemical-space</a> · <a href="gnn-360d.html">gnn</a></div></td>
-<td>Dario Baum et al.</td>
-<td><a href="http://arxiv.org/abs/2512.11596">2512.11596</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11664.html">X-ray magnetic circular dichroism of altermagnet $α$-Fe$_2$O$_3$ based on multiplet ligand-field theory using Wannier orbitals</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="magnetic-properties-360d.html">magnetic-properties</a></div></td>
-<td>Ruiwen Xie et al.</td>
-<td><a href="http://arxiv.org/abs/2512.11664">2512.11664</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11770.html">Leptophilic Interactions in Nuclear Energy Density Functional Theory</a></div></td>
-<td>S. O. Kara</td>
-<td><a href="http://arxiv.org/abs/2512.11770">2512.11770</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11774.html">Towards Breath Based Diagnostics via Water-mediated Capture of Synthetic Breath Biomarkers in SERS-active Plasmonic Nanogaps</a></div></td>
-<td>Aditya Garg et al.</td>
-<td><a href="http://arxiv.org/abs/2512.11774">2512.11774</a></td>
 </tr>
 </tbody></table>

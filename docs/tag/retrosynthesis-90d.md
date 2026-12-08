@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10485.html">MolREA: Reaction-Effect Augmented Molecular Representation Learning for Property Prediction</a></div><div class="paper-tags"><a href="property-prediction-90d.html">property-prediction</a></div></td>
+<td>Xiaobo Jin et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10485">2612.10485</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05340.html">MechParser: A Vision-Language Framework for Parsing Chemical Reaction Mechanism Diagrams</a></div></td>
 <td>Yufan Chen et al.</td>
@@ -176,11 +182,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.15096.html">OpenAI4S: Code as Action, Science as Sessions</a></div><div class="paper-tags"><a href="catalysis-90d.html">catalysis</a> · <a href="molecular-dynamics-90d.html">molecular-dynamics</a></div></td>
 <td>Gongbo Zhang et al.</td>
 <td><a href="http://arxiv.org/abs/2609.15096">2609.15096</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.08503.html">TSBench: A physics-grounded benchmark for evaluating LLM understanding of chemical reaction mechanisms</a></div><div class="paper-tags"><a href="string-method-90d.html">string-method</a></div></td>
-<td>Xiaohu Xu et al.</td>
-<td><a href="http://arxiv.org/abs/2609.08503">2609.08503</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>materials-science — 360d</h1>
-  <span class="paper-count">313 papers</span>
+  <span class="paper-count">312 papers</span>
   <nav class="window-nav"><a href="materials-science-7d.html">7d</a> <a href="materials-science-30d.html">30d</a> <a href="materials-science-90d.html">90d</a> <strong>360d</strong> <a href="materials-science-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1886,11 +1886,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12489.html">GoMS: Graph of Molecule Substructure Network for Molecule Property Prediction</a></div><div class="paper-tags"><a href="gnn-360d.html">gnn</a> · <a href="property-prediction-360d.html">property-prediction</a></div></td>
 <td>Shuhui Qu et al.</td>
 <td><a href="http://arxiv.org/abs/2512.12489">2512.12489</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.15438.html">Excitation Amplitude Sampling for Low Variance Electronic Structure on Quantum Computers</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
-<td>Connor Lenihan et al.</td>
-<td><a href="http://arxiv.org/abs/2506.15438">2506.15438</a></td>
 </tr>
 </tbody></table>

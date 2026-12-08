@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11198.html">Sheaf-Based Geometric Transport for Structure-Based Drug Design</a></div><div class="paper-tags"><a href="drug-discovery-360d.html">drug-discovery</a> · <a href="generative-model-360d.html">generative-model</a> · <a href="gnn-360d.html">gnn</a> · <a href="molecular-representation-360d.html">molecular-representation</a></div></td>
+<td>Alessio Borgi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11198">2612.11198</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.00782.html">MolGPF: A Periodic-Table-Wide Generative Pre-trained Flow Model for 3D Molecules</a></div></td>
 <td>Shangqian Chen et al.</td>
@@ -854,11 +860,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12198.html">MolGuidance: Advanced Guidance Strategies for Conditional Molecular Generation with Flow Matching</a></div><div class="paper-tags"><a href="bayesian-optimization-360d.html">bayesian-optimization</a> · <a href="drug-discovery-360d.html">drug-discovery</a> · <a href="generative-model-360d.html">generative-model</a></div></td>
 <td>Jirui Jin et al.</td>
 <td><a href="http://arxiv.org/abs/2512.12198">2512.12198</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.02925.html">Large Language Model Agent for Modular Task Execution in Drug Discovery</a></div><div class="paper-tags"><a href="drug-discovery-360d.html">drug-discovery</a> · <a href="property-prediction-360d.html">property-prediction</a> · <a href="protein-ligand-360d.html">protein-ligand</a></div></td>
-<td>Janghoon Ock et al.</td>
-<td><a href="http://arxiv.org/abs/2507.02925">2507.02925</a></td>
 </tr>
 </tbody></table>

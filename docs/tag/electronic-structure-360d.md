@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>electronic-structure — 360d</h1>
-  <span class="paper-count">457 papers</span>
+  <span class="paper-count">456 papers</span>
   <nav class="window-nav"><a href="electronic-structure-7d.html">7d</a> <a href="electronic-structure-30d.html">30d</a> <a href="electronic-structure-90d.html">90d</a> <strong>360d</strong> <a href="electronic-structure-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2750,11 +2750,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12179.html">Anion correlation induced nonrelativistic spin splitting in rutile antiferromagnets</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
 <td>Siddhartha S. Nathan et al.</td>
 <td><a href="http://arxiv.org/abs/2512.12179">2512.12179</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.08782.html">Field theoretic atomistics: Learning thermodynamic and variational surrogate to density functional theory</a></div><div class="paper-tags"><a href="crystal-structure-360d.html">crystal-structure</a> · <a href="dft-360d.html">dft</a> · <a href="mlip-360d.html">mlip</a></div></td>
-<td>Sambit Das et al.</td>
-<td><a href="http://arxiv.org/abs/2511.08782">2511.08782</a></td>
 </tr>
 </tbody></table>

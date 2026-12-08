@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>free-energy — 360d</h1>
-  <span class="paper-count">328 papers</span>
+  <span class="paper-count">327 papers</span>
   <nav class="window-nav"><a href="free-energy-7d.html">7d</a> <a href="free-energy-30d.html">30d</a> <a href="free-energy-90d.html">90d</a> <strong>360d</strong> <a href="free-energy-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1976,11 +1976,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.21624.html">Shoot from the HIP: Hessian Interatomic Potentials without derivatives</a></div><div class="paper-tags"><a href="gnn-360d.html">gnn</a></div></td>
 <td>Andreas Burger et al.</td>
 <td><a href="http://arxiv.org/abs/2509.21624">2509.21624</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.23181.html">Introducing physics-informed generative models for targeting structural novelty in the exploration of chemical space</a></div><div class="paper-tags"><a href="chemical-space-360d.html">chemical-space</a> · <a href="crystal-structure-360d.html">crystal-structure</a> · <a href="diffusion-model-360d.html">diffusion-model</a> · <a href="structure-prediction-360d.html">structure-prediction</a></div></td>
-<td>Andrij Vasylenko et al.</td>
-<td><a href="http://arxiv.org/abs/2510.23181">2510.23181</a></td>
 </tr>
 </tbody></table>

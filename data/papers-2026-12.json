@@ -4234,5 +4234,219 @@
    "Protein & Biomolecules"
   ],
   "updated": "2026-12-04"
+ },
+ "2612.09741": {
+  "abstract": "Curriculum Learning (CL) orders training samples from easy to hard, but its application to graphs remains limited: existing methods rely on architecture-specific signals such as training loss, or on hand-crafted structural heuristics that do not transfer across datasets. Standard Graph Neural Network (GNN) training sidesteps this entirely, sampling at random and ignoring substantial informational variation across graphs. While pre-defined, generalizable difficulty scores are well established for text and images, no analogue exists for graphs. We propose Tag Entropy, a static, model-agnostic scoring function that measures graph difficulty as the normalized Shannon entropy of node attribute distributions. The same formulation applies to graphs with single discrete tags and to those with high-dimensional categorical features, with the latter handled through a lossless tuple-to-integer compression that preserves joint atom states. Combined with a root-pacing schedule that gradually introduces higher-entropy graphs, the framework requires no pretraining and no domain expertise. Across PROTEINS, MUTAG, NCI1, and OGBG-MOLHIV with GCN, GAT, and GIN backbones, Tag Entropy is competitive with or exceeds twelve baselines. The largest gains appear on architectures most sensitive to ordering: on PROTEINS, GIN improves from 74.11% to 77.86%, and on MUTAG, GAT improves from 69.47% to 73.68%.",
+  "authors": [
+   "Dulara Madhusanka",
+   "Sanka Mohottala",
+   "Asiri Gawesha Lindamulage",
+   "Savini Kommalage",
+   "Mahima Weerasinghe",
+   "Dharshana Kasthurirathna",
+   "Charith Abhayaratne"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "comment": "Accepted and published in Moratuwa Engineering Research Conference (MERCon) (2026), 6 pages, 5 figures",
+  "first_author": "Dulara Madhusanka",
+  "pdf_url": "http://arxiv.org/pdf/2612.09741",
+  "primary_category": "cs.LG",
+  "published": "2026-12-06",
+  "tags": [
+   "gnn"
+  ],
+  "title": "Tag Entropy: A Structure-Agnostic Curriculum Learning Framework for Graph Neural Networks",
+  "topics": [
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-06"
+ },
+ "2612.09803": {
+  "abstract": "Graph neural networks are conventionally trained using randomly sampled data, despite substantial differences in the informational complexity of individual graphs. Curriculum learning provides a structured alternative by controlling the order in which training samples are introduced. However, existing graph curricula often depend on model-derived signals or dataset-specific structural measures, limiting their efficiency and transferability. We introduce Tag Entropy, an architecture- and structure-agnostic graph difficulty measure derived from the normalized Shannon entropy of node attributes. It supports discrete node tags and high-dimensional categorical features through a lossless encoding that preserves joint attribute states. We evaluate easy-to-hard Tag Entropy CL against random training on MUTAG, PROTEINS, NCI1, and OGBG-MOLHIV, and conduct an additional hard-to-easy Anti-CL analysis on the three TU datasets. Easy-to-hard ordering improves GIN accuracy on PROTEINS from 74.11% to 77.86% and GAT accuracy on MUTAG from 69.47% to 73.68%. Conversely, hard-to-easy ordering achieves the best GCN result on MUTAG, reaching 76.84% compared with 73.68% under random training. These findings demonstrate the value of graph difficulty-based ordering while showing that easy-to-hard progression is not universally optimal.",
+  "authors": [
+   "Dulara Madhusanka",
+   "Sanka Mohottala",
+   "Asiri Gawesha Lindamulage",
+   "Savini Kommalage",
+   "Don Chanuka Udayanga Karawita",
+   "Mahima Weerasinghe",
+   "Dharshana Kasthurirathna",
+   "Charith Abhayaratne"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "comment": "Accepted as a workshop paper for IJCAI GlobalSouthAI (2026)",
+  "first_author": "Dulara Madhusanka",
+  "pdf_url": "http://arxiv.org/pdf/2612.09803",
+  "primary_category": "cs.LG",
+  "published": "2026-12-06",
+  "tags": [
+   "gnn"
+  ],
+  "title": "Beyond Easy-to-Hard: Investigating Tag-Entropy-Based Training Order in Graph Neural Networks",
+  "topics": [
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-06"
+ },
+ "2612.10283": {
+  "abstract": "Graph neural networks (GNNs) have been widely used for high-level synthesis (HLS) quality-of-results (QoR) prediction and design space exploration (DSE). Despite their effectiveness, GNNs alone are limited by message-passing issues like over-smoothing coupled with complexity of HLS graphs. This motivates more expressive learning frameworks that exploit HLS-specific characteristics and complementary information sources. Most state-of-the-art (SOTA) frameworks directly map graph representations to post\\nobreakdash-implementation (PIMP) QoR, overlooking valuable cross-stage relationships with lower-fidelity estimates available at the HLS and post-synthesis stages. This paper introduces MFL-HLS\\footnote{The code and dataset are available at: https://github.com/pouya-taghipour/MFL-HLS, a novel GNN\\nobreakdash-based multi\\nobreakdash-fidelity learning (MFL) framework that learns cross-stage and cross-metric relationships to improve PIMP QoR prediction and DSE quality. An open-source HLS graph dataset is also introduced, comprising $\\sim$29K configurations across 15 HLS designs, with two distinct graph representations and comprehensive QoR annotations across all fidelity stages. Experimental results demonstrate that our best-performing model reduces MAPE on transformed QoR targets by 38.25\\%, 26.98\\%, and 17.03\\% compared with the baseline (without MFL), the best-performing established GNN architecture, and the SOTA GNN\\nobreakdash-based HLS framework, respectively, averaged across four resource and three performance metrics. Compared with the HLS tool and the best-performing competing GNN\\nobreakdash-based methods, it improves Pareto-optimal configuration recall by 54.0\\% and 11.89\\%, precision by 8.78\\% and 21.60\\%, and reduces first-rank Pareto front approximation error by 98.63\\% and 57.60\\%, respectively.",
+  "authors": [
+   "Pouya Taghipour",
+   "Mahdi Alehdaghi",
+   "Nairouz Mrabah",
+   "Eric Granger",
+   "Yves Blaquiere"
+  ],
+  "categories": [
+   "cs.AR",
+   "cs.LG"
+  ],
+  "comment": "Includes supplementary material with additional experimental results, ablation studies, and methodological details",
+  "first_author": "Pouya Taghipour",
+  "pdf_url": "http://arxiv.org/pdf/2612.10283",
+  "primary_category": "cs.AR",
+  "published": "2026-12-07",
+  "tags": [
+   "gnn"
+  ],
+  "title": "MFL-HLS: Multi-Fidelity Learning for GNN-Based Quality-of-Result Prediction and Design Space Exploration in High-Level Synthesis",
+  "topics": [
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-07"
+ },
+ "2612.10485": {
+  "abstract": "Molecular property predictors typically encode the final structure of a molecule. MolREA adds reaction context to this representation at prediction time. During pretraining, its reaction branch learns to predict descriptor differences in recorded reactant-product pairs. For each target molecule, one-step retrosynthesis provides candidate precursors. The final predictor combines their features and task-adapted reaction signals with the product embedding. On QM9, MolREA reduces RMSE in 58 of 60 encoder-property pairs, with a mean relative reduction of 28.8%. It ranks first by mean performance among the compared models on four of seven MoleculeNet tasks. Across all five evaluated MoleculeACE datasets, MolREA yields lower RMSE on activity-cliff molecules than the three reaction-aware baselines.",
+  "authors": [
+   "Xiaobo Jin",
+   "Bach Hoai Nguyen",
+   "Binh P. Nguyen"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "Extended version of the paper accepted at AAAI-27. Includes technical appendices",
+  "first_author": "Xiaobo Jin",
+  "pdf_url": "http://arxiv.org/pdf/2612.10485",
+  "primary_category": "cs.LG",
+  "published": "2026-12-07",
+  "tags": [
+   "property-prediction",
+   "retrosynthesis"
+  ],
+  "title": "MolREA: Reaction-Effect Augmented Molecular Representation Learning for Property Prediction",
+  "topics": [
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-07"
+ },
+ "2612.10898": {
+  "abstract": "Molecular property prediction (MPP) is fundamental to drug discovery but is often constrained by sparse and imbalanced data. Current approaches usually rely on large-scale pretraining, domain-specific models, or large language models, whereas learning effective optimization strategies directly from limited downstream data remains underexplored. Although meta-learning paradigms excel at rapid adaptation under data scarcity, their direct application to MPP often triggers label memorization rather than molecular feature learning. To overcome these limitations, we propose DiscoMol, a meta-learning framework capable of discovering update rules for molecular property predictors. DiscoMol combines traditional molecular features with task-specific graph neural network (GNN) representations to construct a multimodal feature space for base multilayer perceptron learners. Furthermore, it redesigns task formulations, sampling strategies, and feedback mechanisms to transform the MPP task into a bilevel meta-learning problem. Here, the inner loop trains base learners via targets generated by a meta-network based on long short-term memory (LSTM), while the outer loop optimizes this meta-network as the learned update rule for the subsequent fast training of newly initialized predictors. We further replace the learner architecture with GNNs and investigate multi-task meta-training, in which task identifiers and task-balanced sampling allow one shared update rule to learn across multiple molecular property datasets. Experiments on the MoleculeNet benchmark show that DiscoMol achieves competitive performance without large-scale external datasets or massive pre-trained models. These results further indicate that the effectiveness of our framework depends on the learner architecture and task composition, supporting meta-learned optimization as a practical direction for MPP.",
+  "authors": [
+   "Zhengjie Nie",
+   "Xuhan Liu",
+   "Hui Wang"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "comment": "Accepted by AAAI2027",
+  "first_author": "Zhengjie Nie",
+  "pdf_url": "http://arxiv.org/pdf/2612.10898",
+  "primary_category": "cs.LG",
+  "published": "2026-12-07",
+  "tags": [
+   "drug-discovery",
+   "gnn",
+   "property-prediction"
+  ],
+  "title": "DiscoMol: A Novel Meta-Learning Framework for Discovering Training Rules of Molecular Property Predictors",
+  "topics": [
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-07"
+ },
+ "2612.11173": {
+  "abstract": "Accelerating materials discovery requires fast classifiers that combine broad chemical intuition with 3D structural awareness and trustworthy uncertainty estimates. Multimodal and generative large language models (LLMs) bring transferable chemical knowledge, yet they are costly to train, slow to decode, and unreliable when class probabilities must be extracted from free text. Here, we evaluate compact (0.6B-4B) decision models, which bypass text generation to output class probabilities directly, and fuse them with 3D crystal graph neural networks (GNNs). Standalone decision models rival specialized predictors and similarly sized generative LLMs across experimental and crystal benchmarks, while scaling from 2B down to 0.6B parameters cuts median inference latency by ~38% and single-GPU fine-tuning time by 27-38%. With 3D structures, lightweight fusion of frozen language and geometric representations surpasses both standalone baselines in accuracy and area under the receiver operating characteristic curve (AUROC) across all six task-model combinations. It also improves temperature-calibrated probability quality, lowering negative log-likelihood by up to 12% and Brier score by up to 13% over text alone. Prioritizing the 80% most confident band-gap candidates cuts misclassifications by 27-28% relative to standalone models. More broadly, these findings challenge the default reliance on generative LLMs for scientific screening, establishing compact, non-generative multimodal fusion as a fast, trustworthy blueprint for resource-efficient materials discovery.",
+  "authors": [
+   "Hiuyu Ting",
+   "Zhilong Song",
+   "Lixue Cheng"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "14 pages, 5 figures, 1 table. Supplemental Material (30 pages) is provided as an ancillary file",
+  "first_author": "Hiuyu Ting",
+  "pdf_url": "http://arxiv.org/pdf/2612.11173",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-07",
+  "tags": [
+   "gnn",
+   "materials-discovery"
+  ],
+  "title": "Semantic Decision Models Fused with Crystal Graphs for Materials Property Prediction",
+  "topics": [
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-07"
+ },
+ "2612.11198": {
+  "abstract": "Structure-based drug design (SBDD) requires generative models that produce chemically plausible molecules while capturing the geometric constraints imposed by a target protein pocket. While equivariance ensures that molecular representations transform consistently under rigid motions, it does not prescribe how geometric information is communicated between interacting atoms. Equivariant Graph Neural Networks (EGNNs) encode such interactions primarily through invariant messages and displacement-based coordinate updates, motivating a richer mechanism for directional information propagation. To this end, we introduce Gen-ESNN, a pocket-conditioned molecular generative framework that integrates Equivariant Sheaf Neural Networks into diffusion and flow matching. Our approach learns edge-dependent transport operators that act separately on radial and tangential vector components, enabling geometry-dependent propagation and aggregation of directional information while preserving equivariance. We establish sufficient conditions for conditional equivariance and isolate the contribution of learned transport through approximately parameter-matched comparisons with EGNNs and their identity-transport sheaf counterparts. Across four experimental settings spanning two generative formulations on full-atom and $C_α$-only resolutions, Gen-ESNN improves across all seven primary metrics, reducing intraligand steric clashes by 43--81\\%. Comparisons with identity transport further demonstrate improvements in steric validity, bond-angle distributions, protein--ligand interaction recovery and drug-likeness. These results suggest that the effectiveness of equivariant generative models depends not only on the symmetries they respect, but also on the mechanisms through which geometric information is exchanged, positioning learned geometric transport as a promising inductive bias for molecular generation.",
+  "authors": [
+   "Alessio Borgi",
+   "Mario Severino",
+   "Andrea Rubbi",
+   "Pietro Liò"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Alessio Borgi",
+  "pdf_url": "http://arxiv.org/pdf/2612.11198",
+  "primary_category": "cs.LG",
+  "published": "2026-12-07",
+  "tags": [
+   "drug-discovery",
+   "generative-model",
+   "gnn",
+   "molecular-generation",
+   "molecular-representation"
+  ],
+  "title": "Sheaf-Based Geometric Transport for Structure-Based Drug Design",
+  "topics": [
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-07"
+ },
+ "2612.11247": {
+  "abstract": "Laplacian eigenvectors are a standard positional encoding for graph neural networks, but an eigenspace of dimension d has no preferred basis: any rotation or reflection in O(d) gives another valid one. Canonicalization methods such as MAP and OAP fix a basis from hashed node projections; whether a permutation-equivariant method can canonicalize every canonicalizable eigenspace has been left open. We treat the rows of an eigenbasis as a point cloud in R^d and use moment n-tuples, functions of the row moments that transform exactly like a vector of R^d. We prove that the values of all moment n-tuples span exactly the subspace fixed by the symmetry group of the eigenspace. Their rank therefore equals d if and only if the eigenspace is canonicalizable, and for symmetric eigenspaces the rank certifies which part can be fixed. The proof is elementary and constructive, and shows that existing methods use node weights that are too coarse on strongly regular and distance-regular graphs. On 700 symmetric graphs with 605 eigenspaces of dimension 4 to 35, the original MAP, FA-lap and OAP algorithms canonicalize none of the 102 canonicalizable eigenspaces and report hundreds of invalid successes; local moment n-tuples canonicalize all 102 in milliseconds, and a certified variant recovers the exact symmetry in all 605 cases. On 9,831 molecules from MOLTOX21 and ZINC, the baselines return a canonical basis that provably cannot exist for 87-97% of degenerate eigenspaces; our method never does and is exact on all 9,682 of them. On CFI graphs the baselines claim a basis for 87-99% of eigenspaces, none of which is canonicalizable. As a positional encoding on ZINC and MOLTOX21, our method matches the accuracy of existing canonicalizations while adding exact invariance and a certificate.",
+  "authors": [
+   "Omar Tahri"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "15 pages, 5 tables",
+  "first_author": "Omar Tahri",
+  "pdf_url": "http://arxiv.org/pdf/2612.11247",
+  "primary_category": "cs.LG",
+  "published": "2026-12-07",
+  "tags": [
+   "gnn"
+  ],
+  "title": "Complete Basis Canonicalization of Laplacian Eigenspaces with Moment n-Tuples",
+  "topics": [
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-07"
  }
 }

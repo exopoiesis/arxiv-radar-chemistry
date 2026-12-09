@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>mlip — 360d</h1>
-  <span class="paper-count">583 papers</span>
+  <span class="paper-count">585 papers</span>
   <nav class="window-nav"><a href="mlip-7d.html">7d</a> <a href="mlip-30d.html">30d</a> <a href="mlip-90d.html">90d</a> <strong>360d</strong> <a href="mlip-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,42 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13326.html">cp2k-rs: Easy, idiomatic Rust and Python access to CP2K and its electronic-structure quantities</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
+<td>Nils Holle et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13326">2612.13326</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10273.html">Raman-Active Modes and Doping Effects in Boron Nitride Nanotubes</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="dft-360d.html">dft</a></div></td>
+<td>Masoud Ataei et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10273">2612.10273</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10416.html">Machine-learning-assisted simulated annealing for two-level systems in superconducting qubits</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="dft-360d.html">dft</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
+<td>Yosep Park et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10416">2612.10416</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11308.html">Configurational spread and machine-learning potential error in a defective calcium silicate hydrate</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
+<td>Seung Cho et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11308">2612.11308</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-06</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09914.html">Short-range multipolar resolution of London dispersion without empirical damping</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
+<td>Jiwon Huh</td>
+<td><a href="http://arxiv.org/abs/2612.09914">2612.09914</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06655.html">High-Throughput Elastic and Thermodynamic Property Prediction for Binary Alloys via Machine-Learned Moment Tensor Potentials Trained on the AFLOW Database</a></div><div class="paper-tags"><a href="active-learning-360d.html">active-learning</a> · <a href="dft-360d.html">dft</a> · <a href="property-prediction-360d.html">property-prediction</a></div></td>
+<td>Biswas Rijal et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06655">2612.06655</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-04</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07165.html">SiliCatrix: Closed-Loop Structure Discovery and Agent-Guided Doping Design</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="dft-360d.html">dft</a> · <a href="generative-model-360d.html">generative-model</a> · <a href="materials-discovery-360d.html">materials-discovery</a></div></td>
@@ -3488,29 +3524,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12843.html">To crack, or not to crack: How hydrogen favors crack propagation in iron at the atomic scale</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
 <td>Aleksei Egorov et al.</td>
 <td><a href="http://arxiv.org/abs/2512.12843">2512.12843</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12288.html">Quantum-Aware Generative AI for Materials Discovery: A Framework for Robust Exploration Beyond DFT Biases</a></div><div class="paper-tags"><a href="active-learning-360d.html">active-learning</a> · <a href="dft-360d.html">dft</a> · <a href="generative-model-360d.html">generative-model</a> · <a href="materials-discovery-360d.html">materials-discovery</a></div></td>
-<td>Mahule Roy et al.</td>
-<td><a href="http://arxiv.org/abs/2512.12288">2512.12288</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12331.html">Active learning potentials for first-principles phase diagrams using replica-exchange nested sampling</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="dft-360d.html">dft</a> · <a href="materials-science-360d.html">materials-science</a> · <a href="phase-transition-360d.html">phase-transition</a> · <a href="replica-exchange-360d.html">replica-exchange</a></div></td>
-<td>Nico Unglert et al.</td>
-<td><a href="http://arxiv.org/abs/2512.12331">2512.12331</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12433.html">A Software Package for Generating Robust and Accurate Potentials using the Moment Tensor Potential Framework</a></div><div class="paper-tags"><a href="active-learning-360d.html">active-learning</a> · <a href="crystal-structure-360d.html">crystal-structure</a> · <a href="structure-prediction-360d.html">structure-prediction</a></div></td>
-<td>Josiah Roberts et al.</td>
-<td><a href="http://arxiv.org/abs/2512.12433">2512.12433</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12478.html">Tuning molecular thermal conductance through endgroup modification and halogen substitution</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Jonathan J. Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.12478">2512.12478</a></td>
 </tr>
 </tbody></table>

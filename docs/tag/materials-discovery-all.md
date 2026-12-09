@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>materials-discovery — all</h1>
-  <span class="paper-count">450 papers</span>
+  <span class="paper-count">453 papers</span>
   <nav class="window-nav"><a href="materials-discovery-7d.html">7d</a> <a href="materials-discovery-30d.html">30d</a> <a href="materials-discovery-90d.html">90d</a> <a href="materials-discovery-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: all
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12507.html">PhaseGraph: Unlocking Materials Knowledge from Archival Phase Diagrams through Graph Extraction and Structural Comparison</a></div><div class="paper-tags"><a href="materials-science-all.html">materials-science</a></div></td>
+<td>Yuanhao Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12507">2612.12507</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12548.html">Large-Scale Screening of Perovskite Compositional Space through Generative Adversarial Networks and Machine Learning Property Prediction</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="band-gap-all.html">band-gap</a> · <a href="chemical-space-all.html">chemical-space</a> · <a href="crystal-structure-all.html">crystal-structure</a> · <a href="generative-model-all.html">generative-model</a> · <a href="property-prediction-all.html">property-prediction</a></div></td>
+<td>Masih Bagheri et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12548">2612.12548</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-07</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11173.html">Semantic Decision Models Fused with Crystal Graphs for Materials Property Prediction</a></div><div class="paper-tags"><a href="gnn-all.html">gnn</a></div></td>
@@ -26,6 +38,12 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07165.html">SiliCatrix: Closed-Loop Structure Discovery and Agent-Guided Doping Design</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="dft-all.html">dft</a> · <a href="generative-model-all.html">generative-model</a> · <a href="mlip-all.html">mlip</a></div></td>
 <td>Yang Zhang et al.</td>
 <td><a href="http://arxiv.org/abs/2612.07165">2612.07165</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07979.html">Transfer learning of superhard to flexible wide band gap inorganic materials</a></div><div class="paper-tags"><a href="band-gap-all.html">band-gap</a> · <a href="dft-all.html">dft</a></div></td>
+<td>Roopshree Banchode et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07979">2612.07979</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-03</td>

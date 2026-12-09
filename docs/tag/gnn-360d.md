@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>gnn — 360d</h1>
-  <span class="paper-count">351 papers</span>
+  <span class="paper-count">352 papers</span>
   <nav class="window-nav"><a href="gnn-7d.html">7d</a> <a href="gnn-30d.html">30d</a> <a href="gnn-90d.html">90d</a> <strong>360d</strong> <a href="gnn-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12701.html">Gannet: Accelerating Full-Batch GCN Training on Multi-SLR FPGAs</a></div><div class="paper-tags"><a href="property-prediction-360d.html">property-prediction</a></div></td>
+<td>Kevin Jude Concessao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12701">2612.12701</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13310.html">Chemical Knowledge Distilled from Language Models Improves Environmental Biodegradability Prediction of Small Molecules</a></div></td>
+<td>Maarten R. Dobbelaere et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13310">2612.13310</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-07</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10283.html">MFL-HLS: Multi-Fidelity Learning for GNN-Based Quality-of-Result Prediction and Design Space Exploration in High-Level Synthesis</a></div></td>
@@ -44,6 +56,12 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11247.html">Complete Basis Canonicalization of Laplacian Eigenspaces with Moment n-Tuples</a></div></td>
 <td>Omar Tahri</td>
 <td><a href="http://arxiv.org/abs/2612.11247">2612.11247</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12201.html">GNN-GVAE pipeline for DNA-gyrase inhibitor antibiotic discovery: a case study on ChEMBL data</a></div><div class="paper-tags"><a href="chemical-space-360d.html">chemical-space</a></div></td>
+<td>Mohamed Maharoof et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12201">2612.12201</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-06</td>
@@ -2108,17 +2126,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.21624.html">Shoot from the HIP: Hessian Interatomic Potentials without derivatives</a></div><div class="paper-tags"><a href="free-energy-360d.html">free-energy</a></div></td>
 <td>Andreas Burger et al.</td>
 <td><a href="http://arxiv.org/abs/2509.21624">2509.21624</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2404.03354.html">A Comprehensive Survey on Self-Supervised Learning for Recommendation</a></div></td>
-<td>Xubin Ren et al.</td>
-<td><a href="http://arxiv.org/abs/2404.03354">2404.03354</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12489.html">GoMS: Graph of Molecule Substructure Network for Molecule Property Prediction</a></div><div class="paper-tags"><a href="materials-science-360d.html">materials-science</a> · <a href="property-prediction-360d.html">property-prediction</a></div></td>
-<td>Shuhui Qu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.12489">2512.12489</a></td>
 </tr>
 </tbody></table>

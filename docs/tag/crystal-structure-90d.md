@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>crystal-structure — 90d</h1>
-  <span class="paper-count">65 papers</span>
+  <span class="paper-count">66 papers</span>
   <nav class="window-nav"><a href="crystal-structure-7d.html">7d</a> <a href="crystal-structure-30d.html">30d</a> <strong>90d</strong> <a href="crystal-structure-360d.html">360d</a> <a href="crystal-structure-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12548.html">Large-Scale Screening of Perovskite Compositional Space through Generative Adversarial Networks and Machine Learning Property Prediction</a></div><div class="paper-tags"><a href="ab-initio-90d.html">ab-initio</a> · <a href="band-gap-90d.html">band-gap</a> · <a href="chemical-space-90d.html">chemical-space</a> · <a href="generative-model-90d.html">generative-model</a> · <a href="materials-discovery-90d.html">materials-discovery</a> · <a href="property-prediction-90d.html">property-prediction</a></div></td>
+<td>Masih Bagheri et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12548">2612.12548</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13390.html">Machine-Learning-Accelerated Crystal Structure Prediction of the Chalcohalide CuBiSeCl$_2$: Competing Phases and Optoelectronic Properties</a></div><div class="paper-tags"><a href="dft-90d.html">dft</a> · <a href="structure-prediction-90d.html">structure-prediction</a></div></td>
+<td>Ibrahim Buba Garba et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13390">2612.13390</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-04</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07421.html">InvDesTool: A Toolkit for Inverse Design of Inorganic Crystals</a></div><div class="paper-tags"><a href="drug-discovery-90d.html">drug-discovery</a> · <a href="structure-prediction-90d.html">structure-prediction</a> · <a href="thermodynamic-integration-90d.html">thermodynamic-integration</a></div></td>
@@ -398,11 +410,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.13527.html">Incompatibility of iron in post-perovskite and the stability of basal magma oceans in super-Earths</a></div><div class="paper-tags"><a href="ab-initio-90d.html">ab-initio</a> · <a href="molecular-dynamics-90d.html">molecular-dynamics</a> · <a href="thermodynamic-integration-90d.html">thermodynamic-integration</a></div></td>
 <td>Francis Dragulet et al.</td>
 <td><a href="http://arxiv.org/abs/2609.13527">2609.13527</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.09799.html">uFlowCSP: Crystal Structure Prediction using Mean flow generative models</a></div><div class="paper-tags"><a href="generative-model-90d.html">generative-model</a> · <a href="materials-discovery-90d.html">materials-discovery</a> · <a href="structure-prediction-90d.html">structure-prediction</a></div></td>
-<td>Sourin Dey et al.</td>
-<td><a href="http://arxiv.org/abs/2609.09799">2609.09799</a></td>
 </tr>
 </tbody></table>

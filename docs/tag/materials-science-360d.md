@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>materials-science — 360d</h1>
-  <span class="paper-count">312 papers</span>
+  <span class="paper-count">313 papers</span>
   <nav class="window-nav"><a href="materials-science-7d.html">7d</a> <a href="materials-science-30d.html">30d</a> <a href="materials-science-90d.html">90d</a> <strong>360d</strong> <a href="materials-science-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,30 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12507.html">PhaseGraph: Unlocking Materials Knowledge from Archival Phase Diagrams through Graph Extraction and Structural Comparison</a></div><div class="paper-tags"><a href="materials-discovery-360d.html">materials-discovery</a></div></td>
+<td>Yuanhao Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12507">2612.12507</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10666.html">Schmid factor and temperature control of ε martensite evolution in a Co34Cr23Fe25Ni18 metastable compositionally complex alloy</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
+<td>Junhua Hou et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10666">2612.10666</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11138.html">Universal crystal structure determination from powder diffraction via deep learning and a closed-loop agentic framework</a></div><div class="paper-tags"><a href="replica-exchange-360d.html">replica-exchange</a></div></td>
+<td>Wendi Cai et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11138">2612.11138</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12021.html">Interpretable AI for Physics-Constrained Reduced Density Matrix Functional Discovery</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
+<td>Alexandre de Camargo et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12021">2612.12021</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04770.html">SpeedForce: Hardware-Aligned Message Passing for Neural Network Interatomic Potentials</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
@@ -1868,23 +1892,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13826.html">Reproducible container solutions for codes and workflows in materials science</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="mlip-360d.html">mlip</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
 <td>Dylan Bissuel et al.</td>
 <td><a href="http://arxiv.org/abs/2512.13826">2512.13826</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12331.html">Active learning potentials for first-principles phase diagrams using replica-exchange nested sampling</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="dft-360d.html">dft</a> · <a href="mlip-360d.html">mlip</a> · <a href="phase-transition-360d.html">phase-transition</a> · <a href="replica-exchange-360d.html">replica-exchange</a></div></td>
-<td>Nico Unglert et al.</td>
-<td><a href="http://arxiv.org/abs/2512.12331">2512.12331</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12389.html">Diagrammatics in the Dual Space, or There and Back Again</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="dft-360d.html">dft</a></div></td>
-<td>Evgeny A. Stepanov</td>
-<td><a href="http://arxiv.org/abs/2512.12389">2512.12389</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12489.html">GoMS: Graph of Molecule Substructure Network for Molecule Property Prediction</a></div><div class="paper-tags"><a href="gnn-360d.html">gnn</a> · <a href="property-prediction-360d.html">property-prediction</a></div></td>
-<td>Shuhui Qu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.12489">2512.12489</a></td>
 </tr>
 </tbody></table>

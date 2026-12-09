@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>ab-initio — 7d</h1>
-  <span class="paper-count">27 papers</span>
+  <span class="paper-count">41 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="ab-initio-30d.html">30d</a> <a href="ab-initio-90d.html">90d</a> <a href="ab-initio-360d.html">360d</a> <a href="ab-initio-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,6 +16,108 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10636.html">Study of the astrophysical S-factor and the rate of proton radiative capture by 20Ne reaction with the use of ab initio based approach</a></div></td>
+<td>D. M. Rodkin et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10636">2612.10636</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12548.html">Large-Scale Screening of Perovskite Compositional Space through Generative Adversarial Networks and Machine Learning Property Prediction</a></div><div class="paper-tags"><a href="band-gap-7d.html">band-gap</a> · <a href="chemical-space-7d.html">chemical-space</a> · <a href="crystal-structure-7d.html">crystal-structure</a> · <a href="generative-model-7d.html">generative-model</a> · <a href="materials-discovery-7d.html">materials-discovery</a> · <a href="property-prediction-7d.html">property-prediction</a></div></td>
+<td>Masih Bagheri et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12548">2612.12548</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12863.html">Structural, electronic and magnetic properties of iron carbonitrides $ {\rm FeC _{1-x}N_x} $ compounds from first principles</a></div><div class="paper-tags"><a href="dft-7d.html">dft</a> · <a href="magnetic-properties-7d.html">magnetic-properties</a></div></td>
+<td>Rebiha Moussouni et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12863">2612.12863</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12936.html">Altermagnetic Spin Splitting and Anomalous Hall Responses in Rare-Earth hexagonal antimonides</a></div><div class="paper-tags"><a href="electronic-structure-7d.html">electronic-structure</a> · <a href="magnetic-properties-7d.html">magnetic-properties</a></div></td>
+<td>Chanchal K. Barman et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12936">2612.12936</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13044.html">Probing Interlayer Spin Orders in 2D Magnets by Nonlinear Transport: A Two-Parameter Building Block Model</a></div><div class="paper-tags"><a href="band-gap-7d.html">band-gap</a></div></td>
+<td>Kamal Das et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13044">2612.13044</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13059.html">Real-space origin of the electron-phonon interaction landscape in a layered polar-covalent MBene: Doping-dependent polaron signatures and transport</a></div><div class="paper-tags"><a href="2d-materials-7d.html">2d-materials</a> · <a href="dft-7d.html">dft</a> · <a href="thermal-properties-7d.html">thermal-properties</a> · <a href="vdw-correction-7d.html">vdw-correction</a></div></td>
+<td>Chinmaya Datt et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13059">2612.13059</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13512.html">Radiative Neutron Capture on $^{16}$O from a Microscopic Self-Energy beyond the Mean Field</a></div></td>
+<td>T. Dieu Thuy et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13512">2612.13512</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13619.html">Ligand-Dependent Stability and ORR/OER Activity of Single-Layer Metal-Organic Frameworks</a></div><div class="paper-tags"><a href="electrocatalysis-7d.html">electrocatalysis</a> · <a href="mof-7d.html">mof</a></div></td>
+<td>Walter Orellana</td>
+<td><a href="http://arxiv.org/abs/2612.13619">2612.13619</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10273.html">Raman-Active Modes and Doping Effects in Boron Nitride Nanotubes</a></div><div class="paper-tags"><a href="dft-7d.html">dft</a> · <a href="mlip-7d.html">mlip</a></div></td>
+<td>Masoud Ataei et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10273">2612.10273</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10416.html">Machine-learning-assisted simulated annealing for two-level systems in superconducting qubits</a></div><div class="paper-tags"><a href="dft-7d.html">dft</a> · <a href="mlip-7d.html">mlip</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
+<td>Yosep Park et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10416">2612.10416</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10709.html">Glass Formation of Two-Dimensional Carbide</a></div><div class="paper-tags"><a href="2d-materials-7d.html">2d-materials</a> · <a href="electronic-structure-7d.html">electronic-structure</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a> · <a href="thermodynamic-integration-7d.html">thermodynamic-integration</a></div></td>
+<td>Zhongyong Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10709">2612.10709</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11562.html">Capturing many-body electronic correlations in the equations of state of iron at Earth&#x27;s mantle conditions</a></div><div class="paper-tags"><a href="dft-7d.html">dft</a></div></td>
+<td>Ina Park et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11562">2612.11562</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11984.html">Unified spin-fermion description of spiral magnetic order and altermagnetic splitting in the EuTX materials family</a></div><div class="paper-tags"><a href="dft-7d.html">dft</a> · <a href="electronic-structure-7d.html">electronic-structure</a> · <a href="magnetic-properties-7d.html">magnetic-properties</a> · <a href="thermal-properties-7d.html">thermal-properties</a></div></td>
+<td>Rishi Rao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11984">2612.11984</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-06</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09268.html">Machine-Learned Molecular Dynamics Reveals Temperature-Dependent Solid Electrolyte Interphase Chemistry on Lithium Metal</a></div><div class="paper-tags"><a href="battery-materials-7d.html">battery-materials</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
+<td>Abibat Adekoya-Olowofela et al.</td>
+<td><a href="http://arxiv.org/abs/2612.09268">2612.09268</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-06</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09919.html">Bright chiral high harmonics in molecular enantiomers driven by focused vector beams</a></div></td>
+<td>Nicola Mayer et al.</td>
+<td><a href="http://arxiv.org/abs/2612.09919">2612.09919</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-05</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.08795.html">Unveiling the Semiconducting Nature in [Fe,Co,Ni,Cu]-Triphenylenehexathiol Metal-Organic Frameworks</a></div><div class="paper-tags"><a href="2d-materials-7d.html">2d-materials</a> · <a href="band-gap-7d.html">band-gap</a> · <a href="dft-7d.html">dft</a> · <a href="mof-7d.html">mof</a> · <a href="thermal-properties-7d.html">thermal-properties</a></div></td>
+<td>Marco Ballabio et al.</td>
+<td><a href="http://arxiv.org/abs/2612.08795">2612.08795</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-05</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09191.html">Correlated electronic structure of K$_2$Cr$_3$As$_3$</a></div><div class="paper-tags"><a href="dft-7d.html">dft</a> · <a href="electronic-structure-7d.html">electronic-structure</a></div></td>
+<td>Changming Yue et al.</td>
+<td><a href="http://arxiv.org/abs/2612.09191">2612.09191</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-04</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07165.html">SiliCatrix: Closed-Loop Structure Discovery and Agent-Guided Doping Design</a></div><div class="paper-tags"><a href="dft-7d.html">dft</a> · <a href="generative-model-7d.html">generative-model</a> · <a href="materials-discovery-7d.html">materials-discovery</a> · <a href="mlip-7d.html">mlip</a></div></td>
 <td>Yang Zhang et al.</td>
@@ -23,9 +125,33 @@ current_window: 7d
 </tr>
 <tr class="paper">
 <td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07310.html">Ab initio sum rules in neutron-rich nuclei: Isospin dependence of the isoscalar monopole response</a></div></td>
+<td>Andrea Porro et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07310">2612.07310</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07473.html">High-Pressure Structural Evolution, Thermodynamic Behavior, and Mechanical Properties of Be-Fe Intermetallics</a></div><div class="paper-tags"><a href="crystal-structure-7d.html">crystal-structure</a> · <a href="structure-prediction-7d.html">structure-prediction</a></div></td>
 <td>Qi-Dong Hao et al.</td>
 <td><a href="http://arxiv.org/abs/2612.07473">2612.07473</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07675.html">Anisotropic magnetotransport and optical response of the multiband low-carrier antiferromagnet DyPtSb</a></div><div class="paper-tags"><a href="band-gap-7d.html">band-gap</a> · <a href="electronic-structure-7d.html">electronic-structure</a> · <a href="magnetic-properties-7d.html">magnetic-properties</a> · <a href="thermal-properties-7d.html">thermal-properties</a></div></td>
+<td>Snehashish Chatterjee et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07675">2612.07675</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07800.html">Symmetry-based $k\cdot p$ theory of Rashba spin splitting and its field tunability in monolayer BiTeI</a></div><div class="paper-tags"><a href="2d-materials-7d.html">2d-materials</a></div></td>
+<td>Josep Mas i Garcia et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07800">2612.07800</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07963.html">Structural Control of Altermagnetic Wave Symmetry in Two-Dimensional Perovskites</a></div><div class="paper-tags"><a href="2d-materials-7d.html">2d-materials</a> · <a href="phase-transition-7d.html">phase-transition</a></div></td>
+<td>Ke Ji et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07963">2612.07963</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-03</td>
@@ -134,47 +260,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04710.html">Size and composition dependent structure of alloy nano-catalysts</a></div><div class="paper-tags"><a href="catalysis-7d.html">catalysis</a> · <a href="mlip-7d.html">mlip</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
 <td>Lorenzo Russotto et al.</td>
 <td><a href="http://arxiv.org/abs/2612.04710">2612.04710</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01458.html">Off-Axis Circular Dichroism and Second-Harmonic Circular Dichroism in Molecular Solutions</a></div><div class="paper-tags"><a href="quantum-chemistry-7d.html">quantum-chemistry</a></div></td>
-<td>Mariia Poleva et al.</td>
-<td><a href="http://arxiv.org/abs/2612.01458">2612.01458</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01477.html">Origin of magnetoelectricity in a multiferroic oxide with spin liquid-like correlations</a></div><div class="paper-tags"><a href="dft-7d.html">dft</a></div></td>
-<td>David W. Tam et al.</td>
-<td><a href="http://arxiv.org/abs/2612.01477">2612.01477</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01867.html">Probing the $j$-Dependence of Angular Distributions and $N=20$ Shell Rigidity via the $^{36}$S($p,d$)$^{35}$S Reaction</a></div></td>
-<td>S. Jongile et al.</td>
-<td><a href="http://arxiv.org/abs/2612.01867">2612.01867</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02177.html">Interfacial water solvates electrons in narrow-band 2D materials</a></div><div class="paper-tags"><a href="2d-materials-7d.html">2d-materials</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a> · <a href="thermal-properties-7d.html">thermal-properties</a></div></td>
-<td>Hao Lu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.02177">2612.02177</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02278.html">Hydrodynamic diffusive correlations in the integrable Non-Linear Schrödinger equation</a></div></td>
-<td>Maciej Łebek et al.</td>
-<td><a href="http://arxiv.org/abs/2612.02278">2612.02278</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02598.html">Quantum Paraelectricity in SrTiO3 from the Electron-Phonon Functional Renormalization Group</a></div><div class="paper-tags"><a href="band-gap-7d.html">band-gap</a></div></td>
-<td>Lennart Klebl</td>
-<td><a href="http://arxiv.org/abs/2612.02598">2612.02598</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02709.html">All-electron GW and BSE methods with numeric atom-centered orbitals: A review</a></div><div class="paper-tags"><a href="excited-states-7d.html">excited-states</a></div></td>
-<td>Ruiyi Zhou et al.</td>
-<td><a href="http://arxiv.org/abs/2612.02709">2612.02709</a></td>
 </tr>
 </tbody></table>

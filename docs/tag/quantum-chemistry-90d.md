@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-06</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09689.html">On the electronic absorption spectra of specific aromatic molecules in space</a></div><div class="paper-tags"><a href="dft-90d.html">dft</a></div></td>
+<td>Qi Lin et al.</td>
+<td><a href="http://arxiv.org/abs/2612.09689">2612.09689</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05567.html">Online Active Testing: Adaptive Importance Sampling for Unbiased Risk Estimation in Data Streams</a></div></td>
 <td>Hugo Schmutz et al.</td>
@@ -422,11 +428,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.13018.html">First application of the transcorrelated method to noncovalent interactions: The A24 dataset</a></div></td>
 <td>Johannes Hauskrecht et al.</td>
 <td><a href="http://arxiv.org/abs/2609.13018">2609.13018</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.10006.html">Signature of Short-Range Order in Static Response of the Three-Dimensional Electron Gas</a></div><div class="paper-tags"><a href="ab-initio-90d.html">ab-initio</a> · <a href="monte-carlo-90d.html">monte-carlo</a></div></td>
-<td>Muhammed H. Güneş et al.</td>
-<td><a href="http://arxiv.org/abs/2609.10006">2609.10006</a></td>
 </tr>
 </tbody></table>

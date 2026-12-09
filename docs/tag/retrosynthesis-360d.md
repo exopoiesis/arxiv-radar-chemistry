@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12524.html">Blind spots and strengths of LLMs in predicting chemical reaction conditions and incompatibilities</a></div></td>
+<td>Théo A. Neukomm et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12524">2612.12524</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-07</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10485.html">MolREA: Reaction-Effect Augmented Molecular Representation Learning for Property Prediction</a></div><div class="paper-tags"><a href="property-prediction-360d.html">property-prediction</a></div></td>
 <td>Xiaobo Jin et al.</td>
@@ -578,11 +584,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13668.html">A Scientific Reasoning Model for Organic Synthesis Procedure Generation</a></div><div class="paper-tags"><a href="drug-discovery-360d.html">drug-discovery</a> · <a href="reinforcement-learning-360d.html">reinforcement-learning</a></div></td>
 <td>Guoqing Liu et al.</td>
 <td><a href="http://arxiv.org/abs/2512.13668">2512.13668</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12139.html">Layered Monoidal Theories</a></div></td>
-<td>Leo Lobski</td>
-<td><a href="http://arxiv.org/abs/2512.12139">2512.12139</a></td>
 </tr>
 </tbody></table>

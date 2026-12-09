@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10613.html">Downstream Transfer of Scaling in Molecular Language Models</a></div><div class="paper-tags"><a href="chemical-llm-90d.html">chemical-llm</a> · <a href="property-prediction-90d.html">property-prediction</a></div></td>
+<td>Gor Simonyan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10613">2612.10613</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-07</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10898.html">DiscoMol: A Novel Meta-Learning Framework for Discovering Training Rules of Molecular Property Predictors</a></div><div class="paper-tags"><a href="gnn-90d.html">gnn</a> · <a href="property-prediction-90d.html">property-prediction</a></div></td>
 <td>Zhengjie Nie et al.</td>
@@ -548,11 +554,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.16356.html">Exploring Optimal Parameters for Ligand-Based Virtual Screening in Early Drug Discovery</a></div><div class="paper-tags"><a href="chemical-space-90d.html">chemical-space</a></div></td>
 <td>Temitope Sobodu et al.</td>
 <td><a href="http://arxiv.org/abs/2609.16356">2609.16356</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.10099.html">A Systematic Evaluation of Molecule Generation Models for De Novo Drug Design: From Benchmarks to Practical Insights</a></div><div class="paper-tags"><a href="chemical-space-90d.html">chemical-space</a> · <a href="diffusion-model-90d.html">diffusion-model</a> · <a href="molecular-representation-90d.html">molecular-representation</a></div></td>
-<td>Xinrui Xu et al.</td>
-<td><a href="http://arxiv.org/abs/2609.10099">2609.10099</a></td>
 </tr>
 </tbody></table>

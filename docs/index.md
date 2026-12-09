@@ -5,9 +5,9 @@ title: "Chemistry arxiv-radar"
 
 # Chemistry arxiv-radar
 
-_Updated 2026-12-08._
+_Updated 2026-12-09._
 
-**16618** chemistry-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**16714** chemistry-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
@@ -15,183 +15,183 @@ _Updated 2026-12-08._
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.10283.html">MFL-HLS: Multi-Fidelity Learning for GNN-Based Quality-of-Result Prediction and Design Space Exploration in High-Level Synthesis</a></div><div class="paper-tags"><a href="tag/gnn-30d.html">gnn</a></div></td>
-<td>Pouya Taghipour et al.</td>
-<td><a href="http://arxiv.org/abs/2612.10283">2612.10283</a></td>
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.08789.html">Vanadium Shapes Crystal Morphology, Disorder, and Excitons in Layered MoS$_2$</a></div><div class="paper-tags"><a href="tag/dft-30d.html">dft</a> · <a href="tag/thermal-properties-30d.html">thermal-properties</a></div></td>
+<td>Diego Delfino et al.</td>
+<td><a href="http://arxiv.org/abs/2612.08789">2612.08789</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.10485.html">MolREA: Reaction-Effect Augmented Molecular Representation Learning for Property Prediction</a></div><div class="paper-tags"><a href="tag/property-prediction-30d.html">property-prediction</a> · <a href="tag/retrosynthesis-30d.html">retrosynthesis</a></div></td>
-<td>Xiaobo Jin et al.</td>
-<td><a href="http://arxiv.org/abs/2612.10485">2612.10485</a></td>
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.10613.html">Downstream Transfer of Scaling in Molecular Language Models</a></div><div class="paper-tags"><a href="tag/chemical-llm-30d.html">chemical-llm</a> · <a href="tag/drug-discovery-30d.html">drug-discovery</a> · <a href="tag/property-prediction-30d.html">property-prediction</a></div></td>
+<td>Gor Simonyan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10613">2612.10613</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.10898.html">DiscoMol: A Novel Meta-Learning Framework for Discovering Training Rules of Molecular Property Predictors</a></div><div class="paper-tags"><a href="tag/drug-discovery-30d.html">drug-discovery</a> · <a href="tag/gnn-30d.html">gnn</a> · <a href="tag/property-prediction-30d.html">property-prediction</a></div></td>
-<td>Zhengjie Nie et al.</td>
-<td><a href="http://arxiv.org/abs/2612.10898">2612.10898</a></td>
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.10636.html">Study of the astrophysical S-factor and the rate of proton radiative capture by 20Ne reaction with the use of ab initio based approach</a></div><div class="paper-tags"><a href="tag/ab-initio-30d.html">ab-initio</a></div></td>
+<td>D. M. Rodkin et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10636">2612.10636</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.11173.html">Semantic Decision Models Fused with Crystal Graphs for Materials Property Prediction</a></div><div class="paper-tags"><a href="tag/gnn-30d.html">gnn</a> · <a href="tag/materials-discovery-30d.html">materials-discovery</a></div></td>
-<td>Hiuyu Ting et al.</td>
-<td><a href="http://arxiv.org/abs/2612.11173">2612.11173</a></td>
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.12286.html">ChemVD: Constructing Open-world Reaction Variable Spaces via Hierarchical Contrastive Alignment</a></div></td>
+<td>Pengxinag Cai et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12286">2612.12286</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.11198.html">Sheaf-Based Geometric Transport for Structure-Based Drug Design</a></div><div class="paper-tags"><a href="tag/drug-discovery-30d.html">drug-discovery</a> · <a href="tag/generative-model-30d.html">generative-model</a> · <a href="tag/gnn-30d.html">gnn</a> · <a href="tag/molecular-generation-30d.html">molecular-generation</a> · <a href="tag/molecular-representation-30d.html">molecular-representation</a></div></td>
-<td>Alessio Borgi et al.</td>
-<td><a href="http://arxiv.org/abs/2612.11198">2612.11198</a></td>
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.12507.html">PhaseGraph: Unlocking Materials Knowledge from Archival Phase Diagrams through Graph Extraction and Structural Comparison</a></div><div class="paper-tags"><a href="tag/materials-discovery-30d.html">materials-discovery</a> · <a href="tag/materials-science-30d.html">materials-science</a></div></td>
+<td>Yuanhao Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12507">2612.12507</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.11247.html">Complete Basis Canonicalization of Laplacian Eigenspaces with Moment n-Tuples</a></div><div class="paper-tags"><a href="tag/gnn-30d.html">gnn</a></div></td>
-<td>Omar Tahri</td>
-<td><a href="http://arxiv.org/abs/2612.11247">2612.11247</a></td>
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.12509.html">VideoFS: Agentic Long-Form Video Understanding via File-System Workspaces</a></div><div class="paper-tags"><a href="tag/multimodal-llm-30d.html">multimodal-llm</a></div></td>
+<td>Zetong Zhao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12509">2612.12509</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.09741.html">Tag Entropy: A Structure-Agnostic Curriculum Learning Framework for Graph Neural Networks</a></div><div class="paper-tags"><a href="tag/gnn-30d.html">gnn</a></div></td>
-<td>Dulara Madhusanka et al.</td>
-<td><a href="http://arxiv.org/abs/2612.09741">2612.09741</a></td>
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.12524.html">Blind spots and strengths of LLMs in predicting chemical reaction conditions and incompatibilities</a></div><div class="paper-tags"><a href="tag/retrosynthesis-30d.html">retrosynthesis</a></div></td>
+<td>Théo A. Neukomm et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12524">2612.12524</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.09803.html">Beyond Easy-to-Hard: Investigating Tag-Entropy-Based Training Order in Graph Neural Networks</a></div><div class="paper-tags"><a href="tag/gnn-30d.html">gnn</a></div></td>
-<td>Dulara Madhusanka et al.</td>
-<td><a href="http://arxiv.org/abs/2612.09803">2612.09803</a></td>
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.12548.html">Large-Scale Screening of Perovskite Compositional Space through Generative Adversarial Networks and Machine Learning Property Prediction</a></div><div class="paper-tags"><a href="tag/ab-initio-30d.html">ab-initio</a> · <a href="tag/band-gap-30d.html">band-gap</a> · <a href="tag/chemical-space-30d.html">chemical-space</a> · <a href="tag/crystal-structure-30d.html">crystal-structure</a> · <a href="tag/generative-model-30d.html">generative-model</a> · <a href="tag/materials-discovery-30d.html">materials-discovery</a> · <a href="tag/property-prediction-30d.html">property-prediction</a></div></td>
+<td>Masih Bagheri et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12548">2612.12548</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.06661.html">Literature-Grounded Bayesian Optimization for Sample-Efficient Molecular and Materials Discovery</a></div><div class="paper-tags"><a href="tag/free-energy-30d.html">free-energy</a></div></td>
-<td>Onur Boyar et al.</td>
-<td><a href="http://arxiv.org/abs/2612.06661">2612.06661</a></td>
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.12678.html">Nothing to Attend To: Redundancy, Not Synergy, in Multimodal Molecular Property Prediction</a></div><div class="paper-tags"><a href="tag/property-prediction-30d.html">property-prediction</a></div></td>
+<td>Abrar Zahin Raihan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12678">2612.12678</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.06694.html">Making Generative Protein Language Models Faster and Less Repetitive with Post-Training</a></div><div class="paper-tags"><a href="tag/generative-model-30d.html">generative-model</a> · <a href="tag/protein-llm-30d.html">protein-llm</a></div></td>
-<td>Jake Silberg et al.</td>
-<td><a href="http://arxiv.org/abs/2612.06694">2612.06694</a></td>
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.12701.html">Gannet: Accelerating Full-Batch GCN Training on Multi-SLR FPGAs</a></div><div class="paper-tags"><a href="tag/gnn-30d.html">gnn</a> · <a href="tag/property-prediction-30d.html">property-prediction</a></div></td>
+<td>Kevin Jude Concessao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12701">2612.12701</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.06695.html">Conflict-Aware Neuro-Symbolic Fusion for Interpretable Multi-Omics Cancer Prognosis</a></div></td>
-<td>Ahmad Hussein et al.</td>
-<td><a href="http://arxiv.org/abs/2612.06695">2612.06695</a></td>
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.12816.html">Defect-Activated Strong Reverse Saturable Absorption in Nd3+ Doped ZnO-rGO: Role of Defect States and Excited State Absorption Processes</a></div><div class="paper-tags"><a href="tag/2d-materials-30d.html">2d-materials</a> · <a href="tag/band-gap-30d.html">band-gap</a> · <a href="tag/dft-30d.html">dft</a> · <a href="tag/electronic-structure-30d.html">electronic-structure</a></div></td>
+<td>Wasif Rahman et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12816">2612.12816</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.06780.html">Search, Edit, and Fold: LLM-Guided MSA Optimization for Protein Conformation Prediction</a></div></td>
-<td>Yu Pei et al.</td>
-<td><a href="http://arxiv.org/abs/2612.06780">2612.06780</a></td>
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.12839.html">Ultra-high-capacity and Stable Cathodes for Sodium-ion Batteries Discovered by Lifecycle-aware Active Learning</a></div><div class="paper-tags"><a href="tag/battery-materials-30d.html">battery-materials</a> · <a href="tag/dft-30d.html">dft</a> · <a href="tag/phase-transition-30d.html">phase-transition</a></div></td>
+<td>Xuyu Dong et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12839">2612.12839</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.06886.html">PTT-Lab: A Platform for Multi-Granularity Personalized Turing Tests</a></div></td>
-<td>Shuo Miao et al.</td>
-<td><a href="http://arxiv.org/abs/2612.06886">2612.06886</a></td>
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.12863.html">Structural, electronic and magnetic properties of iron carbonitrides $ {\rm FeC _{1-x}N_x} $ compounds from first principles</a></div><div class="paper-tags"><a href="tag/ab-initio-30d.html">ab-initio</a> · <a href="tag/dft-30d.html">dft</a> · <a href="tag/magnetic-properties-30d.html">magnetic-properties</a></div></td>
+<td>Rebiha Moussouni et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12863">2612.12863</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.06918.html">FrontierDrugBench: Benchmarking Intrinsic LLM Capabilities Across Drug Discovery and Development</a></div><div class="paper-tags"><a href="tag/drug-discovery-30d.html">drug-discovery</a> · <a href="tag/protein-structure-30d.html">protein-structure</a> · <a href="tag/structure-prediction-30d.html">structure-prediction</a></div></td>
-<td>Duo An et al.</td>
-<td><a href="http://arxiv.org/abs/2612.06918">2612.06918</a></td>
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.12892.html">When short-range order decouples partial dislocations</a></div><div class="paper-tags"><a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
+<td>Yong-Chao Wu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12892">2612.12892</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.06971.html">Natural in form, artificial in meaning: AI writing at book scale</a></div></td>
-<td>Sarin Nhek et al.</td>
-<td><a href="http://arxiv.org/abs/2612.06971">2612.06971</a></td>
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.12936.html">Altermagnetic Spin Splitting and Anomalous Hall Responses in Rare-Earth hexagonal antimonides</a></div><div class="paper-tags"><a href="tag/ab-initio-30d.html">ab-initio</a> · <a href="tag/electronic-structure-30d.html">electronic-structure</a> · <a href="tag/magnetic-properties-30d.html">magnetic-properties</a></div></td>
+<td>Chanchal K. Barman et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12936">2612.12936</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07165.html">SiliCatrix: Closed-Loop Structure Discovery and Agent-Guided Doping Design</a></div><div class="paper-tags"><a href="tag/ab-initio-30d.html">ab-initio</a> · <a href="tag/dft-30d.html">dft</a> · <a href="tag/generative-model-30d.html">generative-model</a> · <a href="tag/materials-discovery-30d.html">materials-discovery</a> · <a href="tag/mlip-30d.html">mlip</a></div></td>
-<td>Yang Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07165">2612.07165</a></td>
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.13044.html">Probing Interlayer Spin Orders in 2D Magnets by Nonlinear Transport: A Two-Parameter Building Block Model</a></div><div class="paper-tags"><a href="tag/ab-initio-30d.html">ab-initio</a> · <a href="tag/band-gap-30d.html">band-gap</a></div></td>
+<td>Kamal Das et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13044">2612.13044</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07285.html">Embedding LLM Agents in Computational Chemistry Algorithms--The Case of Agent-ADAPT-VQE</a></div></td>
-<td>Jianpeng Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07285">2612.07285</a></td>
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.13059.html">Real-space origin of the electron-phonon interaction landscape in a layered polar-covalent MBene: Doping-dependent polaron signatures and transport</a></div><div class="paper-tags"><a href="tag/2d-materials-30d.html">2d-materials</a> · <a href="tag/ab-initio-30d.html">ab-initio</a> · <a href="tag/dft-30d.html">dft</a> · <a href="tag/thermal-properties-30d.html">thermal-properties</a> · <a href="tag/vdw-correction-30d.html">vdw-correction</a></div></td>
+<td>Chinmaya Datt et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13059">2612.13059</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07421.html">InvDesTool: A Toolkit for Inverse Design of Inorganic Crystals</a></div><div class="paper-tags"><a href="tag/crystal-structure-30d.html">crystal-structure</a> · <a href="tag/drug-discovery-30d.html">drug-discovery</a> · <a href="tag/structure-prediction-30d.html">structure-prediction</a> · <a href="tag/thermodynamic-integration-30d.html">thermodynamic-integration</a></div></td>
-<td>Xin-De Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07421">2612.07421</a></td>
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.13226.html">Securing LLM-Based Resume Parsing Systems from Adversarial Document Threats</a></div><div class="paper-tags"><a href="tag/generative-model-30d.html">generative-model</a></div></td>
+<td>Sai Yashwant et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13226">2612.13226</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07473.html">High-Pressure Structural Evolution, Thermodynamic Behavior, and Mechanical Properties of Be-Fe Intermetallics</a></div><div class="paper-tags"><a href="tag/ab-initio-30d.html">ab-initio</a> · <a href="tag/crystal-structure-30d.html">crystal-structure</a> · <a href="tag/structure-prediction-30d.html">structure-prediction</a></div></td>
-<td>Qi-Dong Hao et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07473">2612.07473</a></td>
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.13234.html">Thermomechanical Density Functional Theory of Nanoconfined Electrolytes with Finite-Size Zwitterions</a></div><div class="paper-tags"><a href="tag/battery-materials-30d.html">battery-materials</a> · <a href="tag/dft-30d.html">dft</a> · <a href="tag/monte-carlo-30d.html">monte-carlo</a></div></td>
+<td>Yury A. Budkov et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13234">2612.13234</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07752.html">EasyNanoDuo: gradient consensus for dual-objective protein design</a></div><div class="paper-tags"><a href="tag/protein-structure-30d.html">protein-structure</a></div></td>
-<td>Yue Hu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07752">2612.07752</a></td>
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.13305.html">Classification of collision events in atomic gases: A microscopic view of gas-phase Xe and its nuclear spin interactions</a></div><div class="paper-tags"><a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a> · <a href="tag/vdw-correction-30d.html">vdw-correction</a></div></td>
+<td>Perttu Hilla et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13305">2612.13305</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07777.html">RNAcoder: Tokenizing RNA Structure with Local All-Atom Autoencoders</a></div><div class="paper-tags"><a href="tag/property-prediction-30d.html">property-prediction</a> · <a href="tag/protein-structure-30d.html">protein-structure</a></div></td>
-<td>Wissam Karroucha et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07777">2612.07777</a></td>
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.13310.html">Chemical Knowledge Distilled from Language Models Improves Environmental Biodegradability Prediction of Small Molecules</a></div><div class="paper-tags"><a href="tag/gnn-30d.html">gnn</a></div></td>
+<td>Maarten R. Dobbelaere et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13310">2612.13310</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07781.html">Electron Density as an Inductive Bias for Molecular Representation Learning</a></div><div class="paper-tags"><a href="tag/chemical-space-30d.html">chemical-space</a> · <a href="tag/dft-30d.html">dft</a> · <a href="tag/drug-discovery-30d.html">drug-discovery</a> · <a href="tag/electronic-structure-30d.html">electronic-structure</a> · <a href="tag/gnn-30d.html">gnn</a> · <a href="tag/molecular-representation-30d.html">molecular-representation</a></div></td>
-<td>Ellis Baker et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07781">2612.07781</a></td>
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.13326.html">cp2k-rs: Easy, idiomatic Rust and Python access to CP2K and its electronic-structure quantities</a></div><div class="paper-tags"><a href="tag/dft-30d.html">dft</a> · <a href="tag/mlip-30d.html">mlip</a></div></td>
+<td>Nils Holle et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13326">2612.13326</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.07960.html">Shoal: Hundreds of docked ligands per second on a single GPU</a></div><div class="paper-tags"><a href="tag/drug-discovery-30d.html">drug-discovery</a> · <a href="tag/protein-ligand-30d.html">protein-ligand</a></div></td>
-<td>AkshatKumar Nigam et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07960">2612.07960</a></td>
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.13328.html">Stochastic path integral study of electron-phonon coupling and superconductivity in Mg$_2$RhH$_6$</a></div><div class="paper-tags"><a href="tag/band-gap-30d.html">band-gap</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
+<td>Yucheng Ding et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13328">2612.13328</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.04765.html">Nuclear pasta in neutron stars: 3D quantum simulations at large scale</a></div></td>
-<td>Nikolai N. Shchechilin et al.</td>
-<td><a href="http://arxiv.org/abs/2612.04765">2612.04765</a></td>
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.13355.html">First-Principles Insights into the Optical Response of the MOF-5 Metal-Organic Framework for Gas Sensing Applications</a></div><div class="paper-tags"><a href="tag/dft-30d.html">dft</a> · <a href="tag/electronic-structure-30d.html">electronic-structure</a> · <a href="tag/mof-30d.html">mof</a></div></td>
+<td>Pedro H. Souza et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13355">2612.13355</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.04770.html">SpeedForce: Hardware-Aligned Message Passing for Neural Network Interatomic Potentials</a></div><div class="paper-tags"><a href="tag/2d-materials-30d.html">2d-materials</a> · <a href="tag/materials-science-30d.html">materials-science</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
-<td>Matthew Raffel et al.</td>
-<td><a href="http://arxiv.org/abs/2612.04770">2612.04770</a></td>
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.13363.html">How To Make Good AFM Tip Terminations?</a></div><div class="paper-tags"><a href="tag/dft-30d.html">dft</a></div></td>
+<td>Mithun Manikandan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13363">2612.13363</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.04798.html">The Promise and Challenges of Quantum Computing Potential Energy Surfaces</a></div><div class="paper-tags"><a href="tag/dft-30d.html">dft</a> · <a href="tag/electronic-structure-30d.html">electronic-structure</a> · <a href="tag/mlip-30d.html">mlip</a></div></td>
-<td>Bryan Clark et al.</td>
-<td><a href="http://arxiv.org/abs/2612.04798">2612.04798</a></td>
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.13390.html">Machine-Learning-Accelerated Crystal Structure Prediction of the Chalcohalide CuBiSeCl$_2$: Competing Phases and Optoelectronic Properties</a></div><div class="paper-tags"><a href="tag/crystal-structure-30d.html">crystal-structure</a> · <a href="tag/dft-30d.html">dft</a> · <a href="tag/structure-prediction-30d.html">structure-prediction</a></div></td>
+<td>Ibrahim Buba Garba et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13390">2612.13390</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.04931.html">Superionic lithium-ion transport in the argyrodite Li6PS5Cl resembles a supercooled fluid</a></div><div class="paper-tags"><a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
-<td>Andrey D. Poletayev et al.</td>
-<td><a href="http://arxiv.org/abs/2612.04931">2612.04931</a></td>
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.13461.html">Molecular-scale control of organic adsorption and mobility by clay basal-surface chemistry</a></div><div class="paper-tags"><a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
+<td>Rixin Zhao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13461">2612.13461</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05003.html">Fluorine Abundances in J-, N-, and R-Type Carbon Stars</a></div></td>
-<td>K. E. Brady et al.</td>
-<td><a href="http://arxiv.org/abs/2612.05003">2612.05003</a></td>
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.13512.html">Radiative Neutron Capture on $^{16}$O from a Microscopic Self-Energy beyond the Mean Field</a></div><div class="paper-tags"><a href="tag/ab-initio-30d.html">ab-initio</a></div></td>
+<td>T. Dieu Thuy et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13512">2612.13512</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05124.html">Electrostatic correlations in electrolytes: Models and approximations</a></div><div class="paper-tags"><a href="tag/battery-materials-30d.html">battery-materials</a> · <a href="tag/dft-30d.html">dft</a></div></td>
-<td>David Fertig</td>
-<td><a href="http://arxiv.org/abs/2612.05124">2612.05124</a></td>
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.13619.html">Ligand-Dependent Stability and ORR/OER Activity of Single-Layer Metal-Organic Frameworks</a></div><div class="paper-tags"><a href="tag/ab-initio-30d.html">ab-initio</a> · <a href="tag/electrocatalysis-30d.html">electrocatalysis</a> · <a href="tag/mof-30d.html">mof</a></div></td>
+<td>Walter Orellana</td>
+<td><a href="http://arxiv.org/abs/2612.13619">2612.13619</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.05134.html">GROVE: Rethinking Evaluation of Function-Conditioned Protein Design -- Target Specificity or Reference Overlap?</a></div><div class="paper-tags"><a href="tag/protein-llm-30d.html">protein-llm</a> · <a href="tag/protein-structure-30d.html">protein-structure</a></div></td>
-<td>Leandro Yu Jin Liang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.05134">2612.05134</a></td>
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.13681.html">Fermi surface topology of bilayer kagome metals AV6Sn6 (A = Sc, Y) revealed by high-field quantum oscillations up to 91 T</a></div><div class="paper-tags"><a href="tag/dft-30d.html">dft</a> · <a href="tag/electronic-structure-30d.html">electronic-structure</a> · <a href="tag/magnetic-properties-30d.html">magnetic-properties</a></div></td>
+<td>Ramakanta Chapai et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13681">2612.13681</a></td>
 </tr>
 </tbody></table>

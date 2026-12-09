@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11493.html">Non-Myopic Multi-Fidelity Bayesian Optimization via Direct Regret Optimization</a></div></td>
+<td>Yuru Cui et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11493">2612.11493</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-26</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36367.html">Agentic Inference of Adsorbate Configurations on Catalyst Surfaces from Vibrational Spectra</a></div><div class="paper-tags"><a href="catalysis-360d.html">catalysis</a> · <a href="electrocatalysis-360d.html">electrocatalysis</a> · <a href="mlip-360d.html">mlip</a></div></td>
 <td>Dong Hyeon Mok et al.</td>
@@ -746,11 +752,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13935.html">Informing Acquisition Functions via Foundation Models for Molecular Discovery</a></div><div class="paper-tags"><a href="chemical-llm-360d.html">chemical-llm</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
 <td>Qi Chen et al.</td>
 <td><a href="http://arxiv.org/abs/2512.13935">2512.13935</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12198.html">MolGuidance: Advanced Guidance Strategies for Conditional Molecular Generation with Flow Matching</a></div><div class="paper-tags"><a href="drug-discovery-360d.html">drug-discovery</a> · <a href="generative-model-360d.html">generative-model</a> · <a href="molecular-generation-360d.html">molecular-generation</a></div></td>
-<td>Jirui Jin et al.</td>
-<td><a href="http://arxiv.org/abs/2512.12198">2512.12198</a></td>
 </tr>
 </tbody></table>

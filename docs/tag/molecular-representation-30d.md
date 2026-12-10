@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15163.html">fpsketch: GPU-friendly min-max Tanimoto similarity for count fingerprints</a></div></td>
+<td>Austin Tripp</td>
+<td><a href="http://arxiv.org/abs/2612.15163">2612.15163</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-07</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11198.html">Sheaf-Based Geometric Transport for Structure-Based Drug Design</a></div><div class="paper-tags"><a href="drug-discovery-30d.html">drug-discovery</a> · <a href="generative-model-30d.html">generative-model</a> · <a href="gnn-30d.html">gnn</a> · <a href="molecular-generation-30d.html">molecular-generation</a></div></td>
 <td>Alessio Borgi et al.</td>
@@ -86,11 +92,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.14179.html">Quantum-Enhanced QSAR for DYRK1A: Evaluating Complementary and Utility QPU-Derived Molecular Representations</a></div><div class="paper-tags"><a href="drug-discovery-30d.html">drug-discovery</a></div></td>
 <td>Alejandro Giraldo et al.</td>
 <td><a href="http://arxiv.org/abs/2611.14179">2611.14179</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.12591.html">TRACE: Adaptive Trust-Region Bayesian Optimization for Open-Ended Molecular Design</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="bayesian-optimization-30d.html">bayesian-optimization</a> · <a href="chemical-space-30d.html">chemical-space</a> · <a href="dft-30d.html">dft</a> · <a href="electrocatalysis-30d.html">electrocatalysis</a> · <a href="molecular-generation-30d.html">molecular-generation</a></div></td>
-<td>Madhav R. Muthyala et al.</td>
-<td><a href="http://arxiv.org/abs/2611.12591">2611.12591</a></td>
 </tr>
 </tbody></table>

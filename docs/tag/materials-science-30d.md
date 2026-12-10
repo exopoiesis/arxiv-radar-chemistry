@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>materials-science — 30d</h1>
-  <span class="paper-count">24 papers</span>
+  <span class="paper-count">21 papers</span>
   <nav class="window-nav"><a href="materials-science-7d.html">7d</a> <strong>30d</strong> <a href="materials-science-90d.html">90d</a> <a href="materials-science-360d.html">360d</a> <a href="materials-science-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -140,23 +140,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.16016.html">Quantum Material Generation via Coherent Hamiltonian Search</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="generative-model-30d.html">generative-model</a> · <a href="materials-discovery-30d.html">materials-discovery</a></div></td>
 <td>Jiang Yuhan et al.</td>
 <td><a href="http://arxiv.org/abs/2611.16016">2611.16016</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.12010.html">Scalable Bayesian Optimization for Efficient Exploration of Moire Patterns</a></div><div class="paper-tags"><a href="bayesian-optimization-30d.html">bayesian-optimization</a></div></td>
-<td>Panagiotis Krokidas et al.</td>
-<td><a href="http://arxiv.org/abs/2611.12010">2611.12010</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.12762.html">Sage-Taiyi: A Metacognitive Architecture for Scientific Discovery</a></div><div class="paper-tags"><a href="photocatalysis-30d.html">photocatalysis</a></div></td>
-<td>Weida Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2611.12762">2611.12762</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.13344.html">PneuGen: Task-Driven Agentic Co-Design of Soft Pneumatic Robots</a></div></td>
-<td>Shaohong Zhong et al.</td>
-<td><a href="http://arxiv.org/abs/2611.13344">2611.13344</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>electronic-structure — 360d</h1>
-  <span class="paper-count">467 papers</span>
+  <span class="paper-count">466 papers</span>
   <nav class="window-nav"><a href="electronic-structure-7d.html">7d</a> <a href="electronic-structure-30d.html">30d</a> <a href="electronic-structure-90d.html">90d</a> <strong>360d</strong> <a href="electronic-structure-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14894.html">Molecules in Neutron-Star Magnetic Fields from a Magnetic Green&#x27;s Function in Multiresolution Analysis</a></div><div class="paper-tags"><a href="free-energy-360d.html">free-energy</a> · <a href="magnetic-properties-360d.html">magnetic-properties</a></div></td>
+<td>Armen Harutyunyan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14894">2612.14894</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12816.html">Defect-Activated Strong Reverse Saturable Absorption in Nd3+ Doped ZnO-rGO: Role of Defect States and Excited State Absorption Processes</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="band-gap-360d.html">band-gap</a> · <a href="dft-360d.html">dft</a></div></td>
@@ -2804,17 +2810,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14571.html">Ferrimagnetic Order in Tetragonal Antiperovskite Mn$_3$GeN</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="dft-360d.html">dft</a></div></td>
 <td>Shaun O&#x27;Donnell et al.</td>
 <td><a href="http://arxiv.org/abs/2512.14571">2512.14571</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12515.html">LibppRPA: An Open-Source Library for Particle-Particle Random Phase Approximation</a></div><div class="paper-tags"><a href="quantum-chemistry-360d.html">quantum-chemistry</a></div></td>
-<td>Jincheng Yu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.12515">2512.12515</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12626.html">Thermoelectric properties of SbXY (X = Se, Te; Y = Br, I) Janus layers</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="dft-360d.html">dft</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="phase-transition-360d.html">phase-transition</a> · <a href="thermal-properties-360d.html">thermal-properties</a></div></td>
-<td>M. Vallinayagam et al.</td>
-<td><a href="http://arxiv.org/abs/2512.12626">2512.12626</a></td>
 </tr>
 </tbody></table>

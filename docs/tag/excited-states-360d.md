@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>excited-states — 360d</h1>
-  <span class="paper-count">214 papers</span>
+  <span class="paper-count">213 papers</span>
   <nav class="window-nav"><a href="excited-states-7d.html">7d</a> <a href="excited-states-30d.html">30d</a> <a href="excited-states-90d.html">90d</a> <strong>360d</strong> <a href="excited-states-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1292,11 +1292,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13476.html">High Resolution Overtone Spectroscopy of HNC$^+$ and HCN$^+$</a></div></td>
 <td>Miguel Jiménez-Redondo et al.</td>
 <td><a href="http://arxiv.org/abs/2512.13476">2512.13476</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12866.html">Local Quantum Friction with Pairing: Unitary Dissipation in Large Fermi Systems</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
-<td>J. E. Alba-Arroyo et al.</td>
-<td><a href="http://arxiv.org/abs/2512.12866">2512.12866</a></td>
 </tr>
 </tbody></table>

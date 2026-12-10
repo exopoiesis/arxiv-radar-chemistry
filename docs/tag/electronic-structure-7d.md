@@ -16,6 +16,12 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14894.html">Molecules in Neutron-Star Magnetic Fields from a Magnetic Green&#x27;s Function in Multiresolution Analysis</a></div><div class="paper-tags"><a href="free-energy-7d.html">free-energy</a> · <a href="magnetic-properties-7d.html">magnetic-properties</a></div></td>
+<td>Armen Harutyunyan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14894">2612.14894</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12816.html">Defect-Activated Strong Reverse Saturable Absorption in Nd3+ Doped ZnO-rGO: Role of Defect States and Excited State Absorption Processes</a></div><div class="paper-tags"><a href="2d-materials-7d.html">2d-materials</a> · <a href="band-gap-7d.html">band-gap</a> · <a href="dft-7d.html">dft</a></div></td>
 <td>Wasif Rahman et al.</td>
@@ -122,11 +128,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06242.html">Electronic origins of Brillouin-zone sampling effects on potential-energy surfaces of defects in solids</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
 <td>Shanshan Wang et al.</td>
 <td><a href="http://arxiv.org/abs/2612.06242">2612.06242</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03934.html">Vacancy and trimer reconstructions on polar CuI (111): stability, surface states, and work function</a></div><div class="paper-tags"><a href="dft-7d.html">dft</a></div></td>
-<td>Preeti Sharma et al.</td>
-<td><a href="http://arxiv.org/abs/2612.03934">2612.03934</a></td>
 </tr>
 </tbody></table>

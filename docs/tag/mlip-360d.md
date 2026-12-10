@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14588.html">Finite-Temperature Potential Energy Surfaces for Universal Machine Learning Interatomic Potentials</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="generative-model-360d.html">generative-model</a> · <a href="materials-discovery-360d.html">materials-discovery</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
+<td>Abhishek Ojha et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14588">2612.14588</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13326.html">cp2k-rs: Easy, idiomatic Rust and Python access to CP2K and its electronic-structure quantities</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
 <td>Nils Holle et al.</td>
@@ -3518,11 +3524,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13826.html">Reproducible container solutions for codes and workflows in materials science</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="materials-science-360d.html">materials-science</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
 <td>Dylan Bissuel et al.</td>
 <td><a href="http://arxiv.org/abs/2512.13826">2512.13826</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12843.html">To crack, or not to crack: How hydrogen favors crack propagation in iron at the atomic scale</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Aleksei Egorov et al.</td>
-<td><a href="http://arxiv.org/abs/2512.12843">2512.12843</a></td>
 </tr>
 </tbody></table>

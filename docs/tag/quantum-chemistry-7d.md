@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>quantum-chemistry — 7d</h1>
-  <span class="paper-count">6 papers</span>
+  <span class="paper-count">2 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="quantum-chemistry-30d.html">30d</a> <a href="quantum-chemistry-90d.html">90d</a> <a href="quantum-chemistry-360d.html">360d</a> <a href="quantum-chemistry-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -26,29 +26,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05567.html">Online Active Testing: Adaptive Importance Sampling for Unbiased Risk Estimation in Data Streams</a></div></td>
 <td>Hugo Schmutz et al.</td>
 <td><a href="http://arxiv.org/abs/2612.05567">2612.05567</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03515.html">Large-scale Simulation of Fermionic Dynamics with Or-Represented Quantum Algebra</a></div></td>
-<td>Lukas Broers et al.</td>
-<td><a href="http://arxiv.org/abs/2612.03515">2612.03515</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03554.html">Exact and Efficient Quantum Circuits for Complex-Parameterized Fermionic Excitations</a></div><div class="paper-tags"><a href="magnetic-properties-7d.html">magnetic-properties</a></div></td>
-<td>Moeko Harada et al.</td>
-<td><a href="http://arxiv.org/abs/2612.03554">2612.03554</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03706.html">MS-SR1: Self-Consistent Field Optimization with Second-Order Robustness at First-Order Cost</a></div><div class="paper-tags"><a href="dft-7d.html">dft</a></div></td>
-<td>Jonas Greiner et al.</td>
-<td><a href="http://arxiv.org/abs/2612.03706">2612.03706</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03802.html">QSCI-Seeded DMRG: Initializing Density Matrix Renormalization Group Calculations with Quantum-Selected Configuration Interaction Wave Functions</a></div><div class="paper-tags"><a href="quantum-computing-7d.html">quantum-computing</a></div></td>
-<td>Yuya O. Nakagawa et al.</td>
-<td><a href="http://arxiv.org/abs/2612.03802">2612.03802</a></td>
 </tr>
 </tbody></table>

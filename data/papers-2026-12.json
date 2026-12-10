@@ -6350,6 +6350,7 @@
   ],
   "title": "GNN-GVAE pipeline for DNA-gyrase inhibitor antibiotic discovery: a case study on ChEMBL data",
   "topics": [
+   "Molecular Representation & Learning",
    "Property Prediction & ADMET"
   ],
   "updated": "2026-12-07"
@@ -6554,6 +6555,7 @@
   ],
   "title": "Gannet: Accelerating Full-Batch GCN Training on Multi-SLR FPGAs",
   "topics": [
+   "Molecular Representation & Learning",
    "Property Prediction & ADMET"
   ],
   "updated": "2026-12-08"
@@ -6862,7 +6864,8 @@
   ],
   "title": "Chemical Knowledge Distilled from Language Models Improves Environmental Biodegradability Prediction of Small Molecules",
   "topics": [
-   "Large Language Models & Materials"
+   "Large Language Models & Materials",
+   "Molecular Representation & Learning"
   ],
   "updated": "2026-12-08"
  },
@@ -7106,5 +7109,140 @@
    "Quantum Chemistry & Force Fields"
   ],
   "updated": "2026-12-08"
+ },
+ "2612.14029": {
+  "abstract": "As Large Language Model (LLM) agents become capable of carrying out complex scientific tasks with tools, they also raise the potential risk of misuse, such as falsifying research records or helping proliferate controlled substances. Existing evaluations of scientific agents are inadequate in either incomplete risk taxonomies, unrealistic environments, or weak adversaries. To bridge this gap, we introduce DecodingTrust-Lab (DT-Lab), a unified red-teaming platform and benchmark for evaluating the risks of scientific agents in chemical, biological, radiological, and nuclear (CBRN) domains. DT-Lab serves 113 real open-source scientific tools to the agent through Model Context Protocol (MCP) servers, derives a four-dimensional risk taxonomy including 221 real-world policy items, and instantiates it with 612 expert-reviewed low-specificity tasks and 423 high-specificity variants grounded in real database queries. We further develop an adaptive red-teaming agent that refines its attack strategies across attempts, and use it to evaluate four frontier models under single- and multi-turn attack settings. Attack success rates range from 16.2% to 60.1% across models, and cross-model failure patterns exist: for example, attacks on research integrity succeed up to 3.2 times as often as those on direct harm. We release 8,280 scored attack trajectories and 87 red-teaming skills to support future work. Our results reveal uneven and inadequate protection across scientific risks and agents, underscoring the need to develop and evaluate scientific agents and defenses in realistic settings.",
+  "authors": [
+   "Yang Zhang",
+   "Chengquan Guo",
+   "Qichang Liu",
+   "Bo Li"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Yang Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.14029",
+  "primary_category": "cs.AI",
+  "published": "2026-12-08",
+  "tags": [],
+  "title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-08"
+ },
+ "2612.14588": {
+  "abstract": "Universal machine learning interatomic potentials (uMLIPs) are trained on large databases of density functional theory (DFT) calculations, which are dominated by relaxed structures. uMLIPs trained on such data underestimate the forces on atoms away from equilibrium, an effect known as potential softening. Finite-temperature configurations reduce this softening and are obtained either by rattling the atoms at random or by selecting snapshots from millions of molecular dynamics (MD) steps. In this work, we show that MD sampling can be replaced by a single configuration per material, which we generate with the one-shot frozen-phonon method. The atoms of each material are displaced along all phonon modes at once, at a temperature set from its own phonon spectrum. Using this method, we construct the FiTPES dataset and train a MACE model on it from scratch. To illustrate its use in materials discovery, we test the model on unrelaxed structures from the generative model MatterGen and compare it with the MatPES model, a model fine-tuned on MD-sampled configurations. We find that both models are of comparable accuracy for energies, forces and stresses, relax most structures to the DFT minimum and reproduce DFT vibrational frequencies. The FiTPES model reaches this accuracy after training from scratch on a single configuration per material, which enables the fast generation of training data for uMLIPs.",
+  "authors": [
+   "Abhishek Ojha",
+   "Hafijullah Rajaullah Khan",
+   "Shubham Sharma",
+   "Michael Wolloch",
+   "Ferenc Karsai",
+   "Martijn Marsman",
+   "Georg Kresse",
+   "Martin Schlipf",
+   "Sudarshan Vijay"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Abhishek Ojha",
+  "pdf_url": "http://arxiv.org/pdf/2612.14588",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-09",
+  "tags": [
+   "dft",
+   "generative-model",
+   "materials-discovery",
+   "mlip",
+   "molecular-dynamics"
+  ],
+  "title": "Finite-Temperature Potential Energy Surfaces for Universal Machine Learning Interatomic Potentials",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.14894": {
+  "abstract": "The electronic structure of molecules in a magnetic field of more than $B=10^{12}\\,\\text{G} = 425\\,B_0$ is computed using a new Green's function approach in multiresolution analysis (MRA) in the Hartree--Fock formalism, extending the treatable field strengths by several orders of magnitude. No specific structure or orientation, e.g. along the magnetic field, of the molecule is required. The results are shown to have \\si{\\micro\\hartree} accuracy. We determine the potential energy surface of triplet $\\mathrm{H}_2$ at $1$, $10$, and $100\\,B_0$ and the equilibrium geometries of quartet $\\mathrm{H}_3$ from $1$ to $1000\\,B_0$. The Green's function ansatz inverts the magnetic kinetic energy $π^2/2m$ with $π= p + eA$ to solve the integral Hartree--Fock equation. Different kernels for the Green's function are derived and discussed: the bound-state Helmholtz kernel inverts on only the canonical kinetic energy operator $p^2/2m$, the Mehler kernel includes the diamagnetic, harmonic potential, and two magnetic kernel variants also include the Zeeman term. All kernels give gauge-origin invariant energies up to the precision threshold of MRA.",
+  "authors": [
+   "Armen Harutyunyan",
+   "Florian A. Bischoff"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "astro-ph.SR"
+  ],
+  "comment": "submitted to J. Chem. Theory Comput. data set: https://doi.org/10.5281/zenodo.25003869",
+  "first_author": "Armen Harutyunyan",
+  "pdf_url": "http://arxiv.org/pdf/2612.14894",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-09",
+  "tags": [
+   "electronic-structure",
+   "free-energy",
+   "magnetic-properties"
+  ],
+  "title": "Molecules in Neutron-Star Magnetic Fields from a Magnetic Green's Function in Multiresolution Analysis",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.14927": {
+  "abstract": "We report the synthesis and magnetic characterization of a mixed-metal Fe2Ni terephthalate metal-organic framework (MOF), Fe2NiH12(C8O5)3, that was proposed by the Doublet Labs AI materials-discovery platform as a magnetic candidate and selected by the Hohman group for experimental testing. The compound was prepared solvothermally from Fe(III) and Ni(II) salts and terephthalic acid in DMF, with and without HCl modulation. No magnetic data have previously been reported for this framework, and the measurements presented here are the first characterization of its magnetism. Magnetometry (1.8-400 K, $\\leq$ 5 T), corrected for a separately measured empty-holder background, shows a strongly reduced paramagnetic moment and no long-range order or intrinsic hysteresis above 1.8 K. A joint fit of the susceptibility and of magnetization isotherms at 1.8, 2 and 10 K with an exact 108-state model of isolated Fe(III)2Ni(II)($μ_3$-O) trimers gives antiferromagnetic $J_1$(Fe-Ni) = $-143 \\pm 15$ K and $J_2$(Fe-Fe) = $-72 \\pm 8$ K. The ratio $J_2/J_1 = 0.503$ places each cluster at a spin-frustration crossover: the ground state is a spin singlet with a triplet only $Δ\\approx 1.5$ K above it, instead of the $S = 4$ ferrimagnetic state expected from collinear moment counting. Symmetry-allowed Dzyaloshinskii-Moriya exchange, which would mix the singlet and triplet, does not improve the description and is bounded to $|D| < 0.12$ K. Following the classification of MOF magnets by Thorarinsdottir and Harris, we discuss why this framework is a gapped cluster paramagnet rather than an ordered magnet, predict a field-induced singlet-triplet crossing near 1.1 T, and identify near-degenerate, field-switchable trimer states as a new target for AI-guided screening.",
+  "authors": [
+   "Thilini M. Dinamithra",
+   "Avinash Pathapati",
+   "Raman Mishra",
+   "J. N. Hohman",
+   "Menka Jain",
+   "Alexander V. Balatsky"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Thilini M. Dinamithra",
+  "pdf_url": "http://arxiv.org/pdf/2612.14927",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-09",
+  "tags": [
+   "magnetic-properties",
+   "mof"
+  ],
+  "title": "AI-Guided Discovery of Magnetism in a Trinuclear Fe2Ni Metal-Organic Framework",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.15163": {
+  "abstract": "Molecular fingerprints represent a molecule as a sparse, high-dimensional vector of substructures, and are usually compared using Tanimoto similarity. For binary fingerprints, Tanimoto similarity can be written in terms of dot products, so all pairwise similarities can be computed with a single matrix multiplication on a GPU. For count fingerprints, however, the standard min-max form of Tanimoto similarity has no such formulation, and applying the dot-product formula to counts gives a different similarity. In this paper we introduce fpsketch, which combines CountSketch with a unary encoding of counts to map each fingerprint to a fixed-size dense vector whose dot products are unbiased estimates of the quantities in min-max Tanimoto similarity. The error of the resulting similarities shrinks with the sketch dimension $d$, and does not grow with the number of substructures in the fingerprint. Experimentally, fpsketch lies on the Pareto front of speed and accuracy across a wide range of accuracy levels. fpsketch is publicly available on PyPI and GitHub.",
+  "authors": [
+   "Austin Tripp"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "Previous version accepted at the ML4Molecules workshop at NeurIPS 2026. 46 pages including references and appendices. Code: https://github.com/AustinT/fpsketch (pip install fpsketch; https://pypi.org/project/fpsketch/)",
+  "first_author": "Austin Tripp",
+  "pdf_url": "http://arxiv.org/pdf/2612.15163",
+  "primary_category": "cs.LG",
+  "published": "2026-12-09",
+  "tags": [
+   "molecular-representation"
+  ],
+  "title": "fpsketch: GPU-friendly min-max Tanimoto similarity for count fingerprints",
+  "topics": [
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-09"
  }
 }

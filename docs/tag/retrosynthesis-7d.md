@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>retrosynthesis — 7d</h1>
-  <span class="paper-count">4 papers</span>
+  <span class="paper-count">3 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="retrosynthesis-30d.html">30d</a> <a href="retrosynthesis-90d.html">90d</a> <a href="retrosynthesis-360d.html">360d</a> <a href="retrosynthesis-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -32,11 +32,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05340.html">MechParser: A Vision-Language Framework for Parsing Chemical Reaction Mechanism Diagrams</a></div></td>
 <td>Yufan Chen et al.</td>
 <td><a href="http://arxiv.org/abs/2612.05340">2612.05340</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03366.html">RACE: Rule-evolving Agentic Context Engineering</a></div></td>
-<td>Zihao Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2612.03366">2612.03366</a></td>
 </tr>
 </tbody></table>

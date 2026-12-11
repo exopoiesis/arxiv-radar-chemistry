@@ -5,15 +5,21 @@ title: "Chemistry arxiv-radar"
 
 # Chemistry arxiv-radar
 
-_Updated 2026-12-10._
+_Updated 2026-12-11._
 
-**16719** chemistry-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**16722** chemistry-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.16251.html">Structure-preserving and controllable molecular editing with reward-trained diffusion bridges</a></div><div class="paper-tags"><a href="tag/drug-discovery-30d.html">drug-discovery</a></div></td>
+<td>Yuanxin Zhuang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16251">2612.16251</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.14588.html">Finite-Temperature Potential Energy Surfaces for Universal Machine Learning Interatomic Potentials</a></div><div class="paper-tags"><a href="tag/dft-30d.html">dft</a> · <a href="tag/generative-model-30d.html">generative-model</a> · <a href="tag/materials-discovery-30d.html">materials-discovery</a> · <a href="tag/mlip-30d.html">mlip</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
@@ -37,6 +43,18 @@ _Updated 2026-12-10._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.15163.html">fpsketch: GPU-friendly min-max Tanimoto similarity for count fingerprints</a></div><div class="paper-tags"><a href="tag/molecular-representation-30d.html">molecular-representation</a></div></td>
 <td>Austin Tripp</td>
 <td><a href="http://arxiv.org/abs/2612.15163">2612.15163</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.15846.html">A Systematic Evaluation of Fine-Tuning Strategies for Selected Graph Foundation Models in Molecular Property Prediction</a></div><div class="paper-tags"><a href="tag/property-prediction-30d.html">property-prediction</a></div></td>
+<td>Linda Ungerboeck et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15846">2612.15846</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.15914.html">Accelerating QSAR Modeling with Human-AI Collaboration: A Case Study from a Computational Blind Challenge</a></div><div class="paper-tags"><a href="tag/drug-discovery-30d.html">drug-discovery</a></div></td>
+<td>Thibaud Southiratn et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15914">2612.15914</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-08</td>
@@ -175,23 +193,5 @@ _Updated 2026-12-10._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.13328.html">Stochastic path integral study of electron-phonon coupling and superconductivity in Mg$_2$RhH$_6$</a></div><div class="paper-tags"><a href="tag/band-gap-30d.html">band-gap</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
 <td>Yucheng Ding et al.</td>
 <td><a href="http://arxiv.org/abs/2612.13328">2612.13328</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.13355.html">First-Principles Insights into the Optical Response of the MOF-5 Metal-Organic Framework for Gas Sensing Applications</a></div><div class="paper-tags"><a href="tag/dft-30d.html">dft</a> · <a href="tag/electronic-structure-30d.html">electronic-structure</a> · <a href="tag/mof-30d.html">mof</a></div></td>
-<td>Pedro H. Souza et al.</td>
-<td><a href="http://arxiv.org/abs/2612.13355">2612.13355</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.13363.html">How To Make Good AFM Tip Terminations?</a></div><div class="paper-tags"><a href="tag/dft-30d.html">dft</a></div></td>
-<td>Mithun Manikandan et al.</td>
-<td><a href="http://arxiv.org/abs/2612.13363">2612.13363</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.13390.html">Machine-Learning-Accelerated Crystal Structure Prediction of the Chalcohalide CuBiSeCl$_2$: Competing Phases and Optoelectronic Properties</a></div><div class="paper-tags"><a href="tag/crystal-structure-30d.html">crystal-structure</a> · <a href="tag/dft-30d.html">dft</a> · <a href="tag/structure-prediction-30d.html">structure-prediction</a></div></td>
-<td>Ibrahim Buba Garba et al.</td>
-<td><a href="http://arxiv.org/abs/2612.13390">2612.13390</a></td>
 </tr>
 </tbody></table>

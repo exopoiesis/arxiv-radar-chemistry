@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>dft — 30d</h1>
-  <span class="paper-count">183 papers</span>
+  <span class="paper-count">180 papers</span>
   <nav class="window-nav"><a href="dft-7d.html">7d</a> <strong>30d</strong> <a href="dft-90d.html">90d</a> <a href="dft-360d.html">360d</a> <a href="dft-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1094,23 +1094,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.16085.html">Tunable Long-Range Magnetic Exchange in Adatom-Decorated Transition Metal Dichalcogenide Monolayers: An ab initio Embedding Model Study</a></div><div class="paper-tags"><a href="2d-materials-30d.html">2d-materials</a> · <a href="ab-initio-30d.html">ab-initio</a> · <a href="tmd-30d.html">tmd</a></div></td>
 <td>Xiaohang Jia et al.</td>
 <td><a href="http://arxiv.org/abs/2611.16085">2611.16085</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.10368.html">Discovery of Kondo-Kramers Nodal Line Topological State in strongly correlated material CeAuAl$_3$</a></div></td>
-<td>Hari Bhandari et al.</td>
-<td><a href="http://arxiv.org/abs/2611.10368">2611.10368</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.13736.html">An infrared divacancy color center in bulk hexagonal diamond for quantum communication</a></div><div class="paper-tags"><a href="excited-states-30d.html">excited-states</a></div></td>
-<td>Xuanxuan Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2611.13736">2611.13736</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.14687.html">High-Fidelity In Silico Dataset of Ordered Binary and Ternary MXenes with Predictive Synthesis Guidance</a></div><div class="paper-tags"><a href="2d-materials-30d.html">2d-materials</a> · <a href="chemical-space-30d.html">chemical-space</a></div></td>
-<td>Ahmed H. Biby et al.</td>
-<td><a href="http://arxiv.org/abs/2611.14687">2611.14687</a></td>
 </tr>
 </tbody></table>

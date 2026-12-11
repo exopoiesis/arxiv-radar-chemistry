@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>2d-materials — 360d</h1>
-  <span class="paper-count">511 papers</span>
+  <span class="paper-count">508 papers</span>
   <nav class="window-nav"><a href="2d-materials-7d.html">7d</a> <a href="2d-materials-30d.html">30d</a> <a href="2d-materials-90d.html">90d</a> <strong>360d</strong> <a href="2d-materials-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3062,23 +3062,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14850.html">Kagome Topology in Two-Dimensional Noble-Metal Monolayers</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="dft-360d.html">dft</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="thermal-properties-360d.html">thermal-properties</a></div></td>
 <td>Carlos M. O. Bastos et al.</td>
 <td><a href="http://arxiv.org/abs/2512.14850">2512.14850</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13364.html">Developing a valence force field model for wurtzite semiconductors by exploiting similarities with [111]-oriented zinc blende systems: The case of wurtzite boron nitride, III-N materials and (B,In,Ga)N alloys</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="materials-science-360d.html">materials-science</a> · <a href="mlip-360d.html">mlip</a></div></td>
-<td>Aisling Power et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13364">2512.13364</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13808.html">Chiral topological superconductivity in hole-doped Sn/Si(111)</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
-<td>Matthew Bunney et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13808">2512.13808</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13918.html">Carbon Capture from wet vapors</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Silvina Gatica</td>
-<td><a href="http://arxiv.org/abs/2512.13918">2512.13918</a></td>
 </tr>
 </tbody></table>

@@ -7244,5 +7244,82 @@
    "Molecular Representation & Learning"
   ],
   "updated": "2026-12-09"
+ },
+ "2612.15846": {
+  "abstract": "We present a systematic analysis of fine-tuning strategies for selected graph foundation models (GFMs) in molecular property prediction. Using HydraGNN GFM2024 as the primary controlled model, we compare four adaptation strategies--full fine-tuning, training from scratch, and two frozen-parameter variants--across diverse molecular domains and data regimes. We further conduct targeted validation experiments using the PaiNN-based HydraGNN GFM2026 and MACE-MP-0, including fresh-head adaptation, pretrained-decoder reuse, full fine-tuning, and LoRA. Our experiments reveal that transfer effectiveness depends strongly on the alignment between pretraining and downstream data distributions, as well as the downstream property, model architecture, adaptation strategy, and available training data. Within GFM2024, full fine-tuning generally provides the strongest performance and data-efficiency gains in well-aligned regimes, including optimized molecular structures and molecular-dynamics configurations, while providing more limited benefits for transition-state structures. However, the cross-model results show that these trends are not universal. GFM2024 performs best on the selected QM9 properties and atomization energy, whereas GFM2026 and MACE-MP-0 perform substantially better on MD17, and MACE-MP-0 performs best on Transition1x. These findings provide task-dependent guidance for selecting pretrained models and fine-tuning strategies for molecular property prediction.",
+  "authors": [
+   "Linda Ungerboeck",
+   "Arindam Chowdhury",
+   "Massimiliano Lupo Pasini",
+   "Prasanna Balaprakash"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cs.LG"
+  ],
+  "comment": "41 pages, including appendix",
+  "first_author": "Linda Ungerboeck",
+  "pdf_url": "http://arxiv.org/pdf/2612.15846",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-09",
+  "tags": [
+   "property-prediction"
+  ],
+  "title": "A Systematic Evaluation of Fine-Tuning Strategies for Selected Graph Foundation Models in Molecular Property Prediction",
+  "topics": [
+   "Property Prediction & ADMET"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.15914": {
+  "abstract": "Large language models (LLMs) enable agents that can accelerate research in formally verifiable domains, but their utility in empirical or noisy settings such as drug discovery remains less well characterized. We examine this question through our participation in the activity track of the OpenADMET Pregnane X Receptor (PXR) Blind Challenge, which required predicting PXR induction potency ($pEC_{50}$) from given molecular structures. Over an approximately 12-day campaign, our approach coupled an LLM-powered agent with human strategic guidance. Our submission ranked 13th among 100 evaluated entries and was placed in Tier 1, the highest-performing statistical group, with a reported MAE of $0.4221 \\pm 0.0285$ on the 260-compound AS2 set, whose structures were visible but labels remained hidden through submission. In this work, we study the discovery process by illustrating our modeling strategy, highlighting our lessons learned during the challenge and providing post-competition analysis of human-agent interactions. The human authors framed the problem, seeded and prioritized modeling hypotheses, revised evaluation policies, and authorized the final submission, while the agent implemented, orchestrated, and debugged experiments. This case study demonstrates the potential of mixed-initiative human-agent workflows to produce competitive solutions in scientific machine learning while retaining human oversight.",
+  "authors": [
+   "Thibaud Southiratn",
+   "Philippe Schwaller",
+   "Samuel Genheden"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "comment": "Accepted at the NeurIPS 2026 ML4Molecules Workshop",
+  "first_author": "Thibaud Southiratn",
+  "pdf_url": "http://arxiv.org/pdf/2612.15914",
+  "primary_category": "cs.LG",
+  "published": "2026-12-09",
+  "tags": [
+   "drug-discovery"
+  ],
+  "title": "Accelerating QSAR Modeling with Human-AI Collaboration: A Case Study from a Computational Blind Challenge",
+  "topics": [
+   "Property Prediction & ADMET"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.16251": {
+  "abstract": "Chemists modify bioactive molecules to improve physicochemical properties or synthetic accessibility while retaining structural features required by the task. We introduce BridgeRL, an instruction-guided editor that progressively modifies source graphs through a discrete diffusion bridge. Source restoration allows proposed edits to be revised. Candidate rewards directly supervise only atom and bond changes, while retained structure provides context. Within a trained preference model, adjusting objective weights balances property improvement and structural retention, supporting close-analogue optimization or broader structural exploration without retraining for each preference. On single-property MolEdit-Instruct tasks, BridgeRL achieved 67.05\\% success under joint property and structural requirements, compared with 44.67\\% for the strongest baseline. For onvansertib scaffold replacement, BridgeRL generated nearly twice as many distinct qualifying scaffolds as TransPharmer. In lead optimization, BridgeRL produced analogues with lower mean predicted AMES mutagenicity scores than DeepBioisostere. BridgeRL supports prioritizing substituent changes and replacement cores for synthesis and testing as property needs evolve.",
+  "authors": [
+   "Yuanxin Zhuang",
+   "Dazhong Shen",
+   "Yang Ji",
+   "Ying Sun",
+   "Hui Xiong"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Yuanxin Zhuang",
+  "pdf_url": "http://arxiv.org/pdf/2612.16251",
+  "primary_category": "cs.LG",
+  "published": "2026-12-10",
+  "tags": [
+   "drug-discovery"
+  ],
+  "title": "Structure-preserving and controllable molecular editing with reward-trained diffusion bridges",
+  "topics": [
+   "Property Prediction & ADMET"
+  ],
+  "updated": "2026-12-10"
  }
 }

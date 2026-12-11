@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>active-learning — 360d</h1>
-  <span class="paper-count">113 papers</span>
+  <span class="paper-count">112 papers</span>
   <nav class="window-nav"><a href="active-learning-7d.html">7d</a> <a href="active-learning-30d.html">30d</a> <a href="active-learning-90d.html">90d</a> <strong>360d</strong> <a href="active-learning-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -686,11 +686,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15958.html">Active Learning Discovery of High Temperature Oxidation Resistant Refractory Complex Concentrated Alloys</a></div><div class="paper-tags"><a href="thermodynamic-integration-360d.html">thermodynamic-integration</a></div></td>
 <td>Akhil Bejjipurapu et al.</td>
 <td><a href="http://arxiv.org/abs/2512.15958">2512.15958</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13930.html">Hierarchical Multi-agent Large Language Model Reasoning for Autonomous Functional Materials Discovery</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="materials-discovery-360d.html">materials-discovery</a></div></td>
-<td>Samuel Rothfarb et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13930">2512.13930</a></td>
 </tr>
 </tbody></table>

@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15846.html">A Systematic Evaluation of Fine-Tuning Strategies for Selected Graph Foundation Models in Molecular Property Prediction</a></div></td>
+<td>Linda Ungerboeck et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15846">2612.15846</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10613.html">Downstream Transfer of Scaling in Molecular Language Models</a></div><div class="paper-tags"><a href="chemical-llm-30d.html">chemical-llm</a> · <a href="drug-discovery-30d.html">drug-discovery</a></div></td>
 <td>Gor Simonyan et al.</td>
@@ -134,11 +140,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.13651.html">DrugCoding: A Scientific Programming Agent for Drug Discovery</a></div><div class="paper-tags"><a href="drug-discovery-30d.html">drug-discovery</a></div></td>
 <td>Junwei Hu et al.</td>
 <td><a href="http://arxiv.org/abs/2611.13651">2611.13651</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.13945.html">Chem World: A Large-Scale Benchmark and Physics-Aware Framework for Trustworthy Molecular Property Prediction</a></div><div class="paper-tags"><a href="molecular-llm-30d.html">molecular-llm</a> · <a href="molecular-representation-30d.html">molecular-representation</a></div></td>
-<td>Tianyou Bai et al.</td>
-<td><a href="http://arxiv.org/abs/2611.13945">2611.13945</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>quantum-chemistry — 360d</h1>
-  <span class="paper-count">340 papers</span>
+  <span class="paper-count">339 papers</span>
   <nav class="window-nav"><a href="quantum-chemistry-7d.html">7d</a> <a href="quantum-chemistry-30d.html">30d</a> <a href="quantum-chemistry-90d.html">90d</a> <strong>360d</strong> <a href="quantum-chemistry-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2048,11 +2048,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14449.html">Adiabatic-Inspired Hybrid Quantum-Classical Methods for Molecular Ground State Preparation</a></div><div class="paper-tags"><a href="electronic-structure-360d.html">electronic-structure</a> · <a href="quantum-computing-360d.html">quantum-computing</a></div></td>
 <td>Sean Thrasher et al.</td>
 <td><a href="http://arxiv.org/abs/2512.14449">2512.14449</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13138.html">A Joint Quantum Computing, Neural Network and Embedding Theory Approach for the Derivation of the Universal Functional</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="quantum-computing-360d.html">quantum-computing</a></div></td>
-<td>Martin J. Uttendorfer et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13138">2512.13138</a></td>
 </tr>
 </tbody></table>

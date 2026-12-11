@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>quantum-computing — 30d</h1>
-  <span class="paper-count">6 papers</span>
+  <span class="paper-count">5 papers</span>
   <nav class="window-nav"><a href="quantum-computing-7d.html">7d</a> <strong>30d</strong> <a href="quantum-computing-90d.html">90d</a> <a href="quantum-computing-360d.html">360d</a> <a href="quantum-computing-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -44,11 +44,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.25448.html">Atlas: Accelerating Quantum FTQC Compilation with Optimized Algebraic Rotation Synthesis</a></div><div class="paper-tags"><a href="quantum-chemistry-30d.html">quantum-chemistry</a></div></td>
 <td>Anbang Wu et al.</td>
 <td><a href="http://arxiv.org/abs/2611.25448">2611.25448</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.14081.html">Dynamical GKP codes</a></div></td>
-<td>Jonathan Pelletier et al.</td>
-<td><a href="http://arxiv.org/abs/2611.14081">2611.14081</a></td>
 </tr>
 </tbody></table>

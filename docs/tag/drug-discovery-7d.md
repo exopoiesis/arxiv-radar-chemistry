@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>drug-discovery — 7d</h1>
-  <span class="paper-count">8 papers</span>
+  <span class="paper-count">9 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="drug-discovery-30d.html">30d</a> <a href="drug-discovery-90d.html">90d</a> <a href="drug-discovery-360d.html">360d</a> <a href="drug-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16251.html">Structure-preserving and controllable molecular editing with reward-trained diffusion bridges</a></div></td>
+<td>Yuanxin Zhuang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16251">2612.16251</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15914.html">Accelerating QSAR Modeling with Human-AI Collaboration: A Case Study from a Computational Blind Challenge</a></div></td>
+<td>Thibaud Southiratn et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15914">2612.15914</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10613.html">Downstream Transfer of Scaling in Molecular Language Models</a></div><div class="paper-tags"><a href="chemical-llm-7d.html">chemical-llm</a> · <a href="property-prediction-7d.html">property-prediction</a></div></td>
@@ -56,11 +68,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07960.html">Shoal: Hundreds of docked ligands per second on a single GPU</a></div><div class="paper-tags"><a href="protein-ligand-7d.html">protein-ligand</a></div></td>
 <td>AkshatKumar Nigam et al.</td>
 <td><a href="http://arxiv.org/abs/2612.07960">2612.07960</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05169.html">StapleBridge: Finite-Support Intervention Control for Stapled Peptide Optimization</a></div></td>
-<td>Jingjie Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.05169">2612.05169</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>catalysis — 360d</h1>
-  <span class="paper-count">300 papers</span>
+  <span class="paper-count">299 papers</span>
   <nav class="window-nav"><a href="catalysis-7d.html">7d</a> <a href="catalysis-30d.html">30d</a> <a href="catalysis-90d.html">90d</a> <strong>360d</strong> <a href="catalysis-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1808,11 +1808,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15240.html">Ab initio insights into plasmonic and strong-field contributions to H$_2$ dissociation on silver nanoshells</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="excited-states-360d.html">excited-states</a></div></td>
 <td>Natalia E. Koval et al.</td>
 <td><a href="http://arxiv.org/abs/2512.15240">2512.15240</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13606.html">Thermoplasmonics under optically coupled regime: A Numerical Study of Dimers, Nanolenses, and Switchable Clusters</a></div></td>
-<td>José Luis Montaño Priede et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13606">2512.13606</a></td>
 </tr>
 </tbody></table>

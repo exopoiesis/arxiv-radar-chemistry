@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>generative-model — 360d</h1>
-  <span class="paper-count">465 papers</span>
+  <span class="paper-count">462 papers</span>
   <nav class="window-nav"><a href="generative-model-7d.html">7d</a> <a href="generative-model-30d.html">30d</a> <a href="generative-model-90d.html">90d</a> <strong>360d</strong> <a href="generative-model-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2786,23 +2786,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14284.html">SS4D: Native 4D Generative Model via Structured Spacetime Latents</a></div></td>
 <td>Zhibing Li et al.</td>
 <td><a href="http://arxiv.org/abs/2512.14284">2512.14284</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.23800.html">Defining latent spaces by example: optimisation over the outputs of generative models</a></div></td>
-<td>Samuel Willis et al.</td>
-<td><a href="http://arxiv.org/abs/2509.23800">2509.23800</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.08772.html">De novo generation of functional terpene synthases using TpsGPT</a></div><div class="paper-tags"><a href="drug-discovery-360d.html">drug-discovery</a> · <a href="protein-llm-360d.html">protein-llm</a> · <a href="protein-structure-360d.html">protein-structure</a></div></td>
-<td>Hamsini Ramanathan et al.</td>
-<td><a href="http://arxiv.org/abs/2512.08772">2512.08772</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13950.html">An evaluation of SVBRDF Prediction from Generative Image Models for Appearance Modeling of 3D Scenes</a></div></td>
-<td>Alban Gauthier et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13950">2512.13950</a></td>
 </tr>
 </tbody></table>

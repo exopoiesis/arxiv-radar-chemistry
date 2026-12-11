@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15846.html">A Systematic Evaluation of Fine-Tuning Strategies for Selected Graph Foundation Models in Molecular Property Prediction</a></div></td>
+<td>Linda Ungerboeck et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15846">2612.15846</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10613.html">Downstream Transfer of Scaling in Molecular Language Models</a></div><div class="paper-tags"><a href="chemical-llm-90d.html">chemical-llm</a> · <a href="drug-discovery-90d.html">drug-discovery</a></div></td>
 <td>Gor Simonyan et al.</td>
@@ -314,11 +320,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.15611.html">Multi-View Molecular Representation Learning with Hierarchical Graphs and Contextualized Fingerprints</a></div></td>
 <td>Gwang-Hyeon Yun et al.</td>
 <td><a href="http://arxiv.org/abs/2609.15611">2609.15611</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.12386.html">Split Conformal Prediction with Label-Shift-Adjusted Bayesian Scores</a></div></td>
-<td>Hyeonsu Lee et al.</td>
-<td><a href="http://arxiv.org/abs/2609.12386">2609.12386</a></td>
 </tr>
 </tbody></table>

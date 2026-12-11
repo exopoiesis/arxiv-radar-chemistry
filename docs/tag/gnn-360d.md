@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>gnn — 360d</h1>
-  <span class="paper-count">351 papers</span>
+  <span class="paper-count">349 papers</span>
   <nav class="window-nav"><a href="gnn-7d.html">7d</a> <a href="gnn-30d.html">30d</a> <a href="gnn-90d.html">90d</a> <strong>360d</strong> <a href="gnn-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2108,17 +2108,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14855.html">A Roadmap for Applying Graph Neural Networks to Numerical Data: Insights from Cementitious Materials</a></div></td>
 <td>Mahmuda Sharmin et al.</td>
 <td><a href="http://arxiv.org/abs/2512.14855">2512.14855</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13617.html">LightTopoGAT: Enhancing Graph Attention Networks with Topological Features for Efficient Graph Classification</a></div></td>
-<td>Ankit Sharma et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13617">2512.13617</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13927.html">A Complete Guide to Spherical Equivariant Graph Transformers</a></div><div class="paper-tags"><a href="property-prediction-360d.html">property-prediction</a> · <a href="protein-structure-360d.html">protein-structure</a></div></td>
-<td>Sophia Tang</td>
-<td><a href="http://arxiv.org/abs/2512.13927">2512.13927</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>drug-discovery — 360d</h1>
-  <span class="paper-count">454 papers</span>
+  <span class="paper-count">453 papers</span>
   <nav class="window-nav"><a href="drug-discovery-7d.html">7d</a> <a href="drug-discovery-30d.html">30d</a> <a href="drug-discovery-90d.html">90d</a> <strong>360d</strong> <a href="drug-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16251.html">Structure-preserving and controllable molecular editing with reward-trained diffusion bridges</a></div></td>
+<td>Yuanxin Zhuang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16251">2612.16251</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15914.html">Accelerating QSAR Modeling with Human-AI Collaboration: A Case Study from a Computational Blind Challenge</a></div></td>
+<td>Thibaud Southiratn et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15914">2612.15914</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10613.html">Downstream Transfer of Scaling in Molecular Language Models</a></div><div class="paper-tags"><a href="chemical-llm-360d.html">chemical-llm</a> · <a href="property-prediction-360d.html">property-prediction</a></div></td>
@@ -2720,23 +2732,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19724.html">Composition-agnostic prediction of self-assembly in multicomponent amphiphile mixtures from molecular structure</a></div></td>
 <td>Yuuki Ishiwatari et al.</td>
 <td><a href="http://arxiv.org/abs/2512.19724">2512.19724</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.14920.html">Q2SAR: A Quantum Multiple Kernel Learning Approach for Drug Discovery</a></div><div class="paper-tags"><a href="molecular-representation-360d.html">molecular-representation</a></div></td>
-<td>Alejandro Giraldo et al.</td>
-<td><a href="http://arxiv.org/abs/2506.14920">2506.14920</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.08772.html">De novo generation of functional terpene synthases using TpsGPT</a></div><div class="paper-tags"><a href="generative-model-360d.html">generative-model</a> · <a href="protein-llm-360d.html">protein-llm</a> · <a href="protein-structure-360d.html">protein-structure</a></div></td>
-<td>Hamsini Ramanathan et al.</td>
-<td><a href="http://arxiv.org/abs/2512.08772">2512.08772</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13668.html">A Scientific Reasoning Model for Organic Synthesis Procedure Generation</a></div><div class="paper-tags"><a href="reinforcement-learning-360d.html">reinforcement-learning</a> · <a href="retrosynthesis-360d.html">retrosynthesis</a></div></td>
-<td>Guoqing Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13668">2512.13668</a></td>
 </tr>
 </tbody></table>

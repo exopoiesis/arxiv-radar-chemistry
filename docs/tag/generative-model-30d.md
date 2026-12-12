@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>generative-model — 30d</h1>
-  <span class="paper-count">39 papers</span>
+  <span class="paper-count">37 papers</span>
   <nav class="window-nav"><a href="generative-model-7d.html">7d</a> <strong>30d</strong> <a href="generative-model-90d.html">90d</a> <a href="generative-model-360d.html">360d</a> <a href="generative-model-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -236,17 +236,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.17462.html">Diffusion Tree Sampling for Inference Time Adaptation of Crystal Generative Models</a></div><div class="paper-tags"><a href="band-gap-30d.html">band-gap</a> · <a href="drug-discovery-30d.html">drug-discovery</a> · <a href="monte-carlo-30d.html">monte-carlo</a></div></td>
 <td>Daniel T. Levy et al.</td>
 <td><a href="http://arxiv.org/abs/2611.17462">2611.17462</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.15451.html">Materials research with a general-purpose agent</a></div><div class="paper-tags"><a href="gnn-30d.html">gnn</a></div></td>
-<td>Paulo R. Pires et al.</td>
-<td><a href="http://arxiv.org/abs/2611.15451">2611.15451</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.16016.html">Quantum Material Generation via Coherent Hamiltonian Search</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="materials-discovery-30d.html">materials-discovery</a> · <a href="materials-science-30d.html">materials-science</a></div></td>
-<td>Jiang Yuhan et al.</td>
-<td><a href="http://arxiv.org/abs/2611.16016">2611.16016</a></td>
 </tr>
 </tbody></table>

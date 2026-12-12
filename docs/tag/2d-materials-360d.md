@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>2d-materials — 360d</h1>
-  <span class="paper-count">508 papers</span>
+  <span class="paper-count">504 papers</span>
   <nav class="window-nav"><a href="2d-materials-7d.html">7d</a> <a href="2d-materials-30d.html">30d</a> <a href="2d-materials-90d.html">90d</a> <strong>360d</strong> <a href="2d-materials-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3038,29 +3038,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15851.html">High-throughput discovery of moiré homobilayers guided by topology and energetics</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="tmd-360d.html">tmd</a> · <a href="vdw-correction-360d.html">vdw-correction</a></div></td>
 <td>Naoto Nakatsuji et al.</td>
 <td><a href="http://arxiv.org/abs/2512.15851">2512.15851</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.03800.html">Observation of a Novel Charge Density Wave Superstructure in Monolayer 1T-$VS_{2}$ at Room Temperature and its Evolution in Multilayers</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="thermal-properties-360d.html">thermal-properties</a></div></td>
-<td>Samanta Pal et al.</td>
-<td><a href="http://arxiv.org/abs/2510.03800">2510.03800</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13988.html">Thermal response functions and second sound in graphene</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a></div></td>
-<td>Antonio Martinez Margolles et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13988">2512.13988</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14392.html">Exceptional Excitons</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
-<td>Enrico Perfetto et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14392">2512.14392</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14850.html">Kagome Topology in Two-Dimensional Noble-Metal Monolayers</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="dft-360d.html">dft</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="thermal-properties-360d.html">thermal-properties</a></div></td>
-<td>Carlos M. O. Bastos et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14850">2512.14850</a></td>
 </tr>
 </tbody></table>

@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14460.html">Composition and Size Control of Magnetic Ordering in Ni-Co-Cu Alloys and Nanoparticles</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="catalysis-30d.html">catalysis</a> · <a href="magnetic-properties-30d.html">magnetic-properties</a></div></td>
+<td>Zhi-Hao Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14460">2612.14460</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13234.html">Thermomechanical Density Functional Theory of Nanoconfined Electrolytes with Finite-Size Zwitterions</a></div><div class="paper-tags"><a href="battery-materials-30d.html">battery-materials</a> · <a href="dft-30d.html">dft</a></div></td>
 <td>Yury A. Budkov et al.</td>
@@ -146,11 +152,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.17462.html">Diffusion Tree Sampling for Inference Time Adaptation of Crystal Generative Models</a></div><div class="paper-tags"><a href="band-gap-30d.html">band-gap</a> · <a href="drug-discovery-30d.html">drug-discovery</a> · <a href="generative-model-30d.html">generative-model</a></div></td>
 <td>Daniel T. Levy et al.</td>
 <td><a href="http://arxiv.org/abs/2611.17462">2611.17462</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.15786.html">Evidential Deep Regression for Universal Density Functional Theory Hamiltonian Models</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="dft-30d.html">dft</a></div></td>
-<td>Jiaxuan Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2611.15786">2611.15786</a></td>
 </tr>
 </tbody></table>

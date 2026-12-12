@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 7d</h1>
-  <span class="paper-count">23 papers</span>
+  <span class="paper-count">17 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="molecular-dynamics-30d.html">30d</a> <a href="molecular-dynamics-90d.html">90d</a> <a href="molecular-dynamics-360d.html">360d</a> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -116,41 +116,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.08844.html">TIDE: Trajectory-Informed Distillation with Hierarchical Multi-Scale Alignment for Electrolyte Property Prediction</a></div><div class="paper-tags"><a href="battery-materials-7d.html">battery-materials</a></div></td>
 <td>Shuwen Qi et al.</td>
 <td><a href="http://arxiv.org/abs/2612.08844">2612.08844</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06817.html">Temperature relaxation in binary Coulomb mixtures: dependence on mass ratio and coupling from molecular dynamics</a></div><div class="paper-tags"><a href="free-energy-7d.html">free-energy</a> · <a href="monte-carlo-7d.html">monte-carlo</a></div></td>
-<td>Jawon Jo et al.</td>
-<td><a href="http://arxiv.org/abs/2612.06817">2612.06817</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07433.html">Cooperative Guest Ordering Drives Phase Selection in Flexible Metal-Organic Frameworks</a></div><div class="paper-tags"><a href="dft-7d.html">dft</a> · <a href="mof-7d.html">mof</a></div></td>
-<td>Sumea Klokic et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07433">2612.07433</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07616.html">HyFF: Atomic Foundation Models on the Speed-Accuracy Frontier</a></div></td>
-<td>Zihan Wang</td>
-<td><a href="http://arxiv.org/abs/2612.07616">2612.07616</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07846.html">Lithium-induced layer sliding and vibrational contributions to the intercalation voltage of graphite</a></div><div class="paper-tags"><a href="battery-materials-7d.html">battery-materials</a> · <a href="dft-7d.html">dft</a></div></td>
-<td>Hossein Vahid et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07846">2612.07846</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.08313.html">Ensemble-IF: Ensemble-IF: Towards Protein Design for Target Conformational Populations</a></div></td>
-<td>Patrick Soga et al.</td>
-<td><a href="http://arxiv.org/abs/2612.08313">2612.08313</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10759.html">Ballistic energy transport in lattice model with NP symmetric cubic and quartic nonlinearities</a></div><div class="paper-tags"><a href="thermal-properties-7d.html">thermal-properties</a></div></td>
-<td>Hiroki Ono et al.</td>
-<td><a href="http://arxiv.org/abs/2612.10759">2612.10759</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>dft — 7d</h1>
-  <span class="paper-count">43 papers</span>
+  <span class="paper-count">30 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="dft-30d.html">30d</a> <a href="dft-90d.html">90d</a> <a href="dft-360d.html">360d</a> <a href="dft-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17205.html">Parameter identifiability in inverse microkinetic modeling: a synthetic multimodal benchmark</a></div><div class="paper-tags"><a href="catalysis-7d.html">catalysis</a></div></td>
+<td>Gabriel S. Gusmão et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17205">2612.17205</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14588.html">Finite-Temperature Potential Energy Surfaces for Universal Machine Learning Interatomic Potentials</a></div><div class="paper-tags"><a href="generative-model-7d.html">generative-model</a> · <a href="materials-discovery-7d.html">materials-discovery</a> · <a href="mlip-7d.html">mlip</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
@@ -188,89 +194,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09191.html">Correlated electronic structure of K$_2$Cr$_3$As$_3$</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="electronic-structure-7d.html">electronic-structure</a></div></td>
 <td>Changming Yue et al.</td>
 <td><a href="http://arxiv.org/abs/2612.09191">2612.09191</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06655.html">High-Throughput Elastic and Thermodynamic Property Prediction for Binary Alloys via Machine-Learned Moment Tensor Potentials Trained on the AFLOW Database</a></div><div class="paper-tags"><a href="active-learning-7d.html">active-learning</a> · <a href="mlip-7d.html">mlip</a> · <a href="property-prediction-7d.html">property-prediction</a></div></td>
-<td>Biswas Rijal et al.</td>
-<td><a href="http://arxiv.org/abs/2612.06655">2612.06655</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06686.html">A Tour of Nuclear Density Functional Theory: Foundations and Frontiers</a></div></td>
-<td>Matthew Kafker et al.</td>
-<td><a href="http://arxiv.org/abs/2612.06686">2612.06686</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06738.html">Unveiling the strain-spin dual-glass state in all-d-metal Heusler alloy Ni$_2$MnTi: A SCAN meta-GGA perspective</a></div></td>
-<td>Vladimir V. Sokolovskiy et al.</td>
-<td><a href="http://arxiv.org/abs/2612.06738">2612.06738</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06902.html">Quasiparticle Electronic Structure in Large Complex Solids from Learned Real-Space Dynamical $GW$ Self-Energies</a></div><div class="paper-tags"><a href="2d-materials-7d.html">2d-materials</a></div></td>
-<td>Si-Yu Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.06902">2612.06902</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06965.html">Systematic construction of numerical basis sets from radial moments of confined atoms</a></div></td>
-<td>Zheng Pan et al.</td>
-<td><a href="http://arxiv.org/abs/2612.06965">2612.06965</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07165.html">SiliCatrix: Closed-Loop Structure Discovery and Agent-Guided Doping Design</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="generative-model-7d.html">generative-model</a> · <a href="materials-discovery-7d.html">materials-discovery</a> · <a href="mlip-7d.html">mlip</a></div></td>
-<td>Yang Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07165">2612.07165</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07267.html">Well-posedness of the geometric time-dependent Kohn-Sham equations on the torus</a></div><div class="paper-tags"><a href="excited-states-7d.html">excited-states</a></div></td>
-<td>Asbjørn Bækgaard Lauritsen et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07267">2612.07267</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07433.html">Cooperative Guest Ordering Drives Phase Selection in Flexible Metal-Organic Frameworks</a></div><div class="paper-tags"><a href="mof-7d.html">mof</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
-<td>Sumea Klokic et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07433">2612.07433</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07447.html">Gradient expansion of the kinetic energy functional on the torus</a></div></td>
-<td>Mihály A. Csirik</td>
-<td><a href="http://arxiv.org/abs/2612.07447">2612.07447</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07705.html">Magnetic and electrical transport properties of single-crystalline half-Heusler antimonide HoNiSb</a></div><div class="paper-tags"><a href="electronic-structure-7d.html">electronic-structure</a> · <a href="magnetic-properties-7d.html">magnetic-properties</a></div></td>
-<td>Abhinav Agarwal et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07705">2612.07705</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07781.html">Electron Density as an Inductive Bias for Molecular Representation Learning</a></div><div class="paper-tags"><a href="chemical-space-7d.html">chemical-space</a> · <a href="drug-discovery-7d.html">drug-discovery</a> · <a href="electronic-structure-7d.html">electronic-structure</a> · <a href="gnn-7d.html">gnn</a> · <a href="molecular-representation-7d.html">molecular-representation</a></div></td>
-<td>Ellis Baker et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07781">2612.07781</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07846.html">Lithium-induced layer sliding and vibrational contributions to the intercalation voltage of graphite</a></div><div class="paper-tags"><a href="battery-materials-7d.html">battery-materials</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
-<td>Hossein Vahid et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07846">2612.07846</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07942.html">Composition-pressure topological phase diagram of TlBi(S$_{1-x}$Se$_x$)$_2$ calibrated against photoemission: Band inversions at $Γ$ and $F$ and the origin of the Raman anomalies</a></div></td>
-<td>Zahra Raeisdanaei et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07942">2612.07942</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07979.html">Transfer learning of superhard to flexible wide band gap inorganic materials</a></div><div class="paper-tags"><a href="band-gap-7d.html">band-gap</a> · <a href="materials-discovery-7d.html">materials-discovery</a></div></td>
-<td>Roopshree Banchode et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07979">2612.07979</a></td>
 </tr>
 </tbody></table>

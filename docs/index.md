@@ -5,9 +5,9 @@ title: "Chemistry arxiv-radar"
 
 # Chemistry arxiv-radar
 
-_Updated 2026-12-11._
+_Updated 2026-12-12._
 
-**16722** chemistry-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**16725** chemistry-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
@@ -19,6 +19,18 @@ _Updated 2026-12-11._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.16251.html">Structure-preserving and controllable molecular editing with reward-trained diffusion bridges</a></div><div class="paper-tags"><a href="tag/drug-discovery-30d.html">drug-discovery</a></div></td>
 <td>Yuanxin Zhuang et al.</td>
 <td><a href="http://arxiv.org/abs/2612.16251">2612.16251</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.17205.html">Parameter identifiability in inverse microkinetic modeling: a synthetic multimodal benchmark</a></div><div class="paper-tags"><a href="tag/catalysis-30d.html">catalysis</a> · <a href="tag/dft-30d.html">dft</a></div></td>
+<td>Gabriel S. Gusmão et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17205">2612.17205</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.14460.html">Composition and Size Control of Magnetic Ordering in Ni-Co-Cu Alloys and Nanoparticles</a></div><div class="paper-tags"><a href="tag/ab-initio-30d.html">ab-initio</a> · <a href="tag/catalysis-30d.html">catalysis</a> · <a href="tag/magnetic-properties-30d.html">magnetic-properties</a> · <a href="tag/monte-carlo-30d.html">monte-carlo</a></div></td>
+<td>Zhi-Hao Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14460">2612.14460</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-09</td>
@@ -181,17 +193,5 @@ _Updated 2026-12-11._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.13310.html">Chemical Knowledge Distilled from Language Models Improves Environmental Biodegradability Prediction of Small Molecules</a></div><div class="paper-tags"><a href="tag/gnn-30d.html">gnn</a></div></td>
 <td>Maarten R. Dobbelaere et al.</td>
 <td><a href="http://arxiv.org/abs/2612.13310">2612.13310</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.13326.html">cp2k-rs: Easy, idiomatic Rust and Python access to CP2K and its electronic-structure quantities</a></div><div class="paper-tags"><a href="tag/dft-30d.html">dft</a> · <a href="tag/mlip-30d.html">mlip</a></div></td>
-<td>Nils Holle et al.</td>
-<td><a href="http://arxiv.org/abs/2612.13326">2612.13326</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.13328.html">Stochastic path integral study of electron-phonon coupling and superconductivity in Mg$_2$RhH$_6$</a></div><div class="paper-tags"><a href="tag/band-gap-30d.html">band-gap</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
-<td>Yucheng Ding et al.</td>
-<td><a href="http://arxiv.org/abs/2612.13328">2612.13328</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>magnetic-properties — 7d</h1>
-  <span class="paper-count">8 papers</span>
+  <span class="paper-count">7 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="magnetic-properties-30d.html">30d</a> <a href="magnetic-properties-90d.html">90d</a> <a href="magnetic-properties-360d.html">360d</a> <a href="magnetic-properties-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14460.html">Composition and Size Control of Magnetic Ordering in Ni-Co-Cu Alloys and Nanoparticles</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="catalysis-7d.html">catalysis</a> · <a href="monte-carlo-7d.html">monte-carlo</a></div></td>
+<td>Zhi-Hao Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14460">2612.14460</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14894.html">Molecules in Neutron-Star Magnetic Fields from a Magnetic Green&#x27;s Function in Multiresolution Analysis</a></div><div class="paper-tags"><a href="electronic-structure-7d.html">electronic-structure</a> · <a href="free-energy-7d.html">free-energy</a></div></td>
@@ -50,17 +56,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11984.html">Unified spin-fermion description of spiral magnetic order and altermagnetic splitting in the EuTX materials family</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="dft-7d.html">dft</a> · <a href="electronic-structure-7d.html">electronic-structure</a> · <a href="thermal-properties-7d.html">thermal-properties</a></div></td>
 <td>Rishi Rao et al.</td>
 <td><a href="http://arxiv.org/abs/2612.11984">2612.11984</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07675.html">Anisotropic magnetotransport and optical response of the multiband low-carrier antiferromagnet DyPtSb</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="band-gap-7d.html">band-gap</a> · <a href="electronic-structure-7d.html">electronic-structure</a> · <a href="thermal-properties-7d.html">thermal-properties</a></div></td>
-<td>Snehashish Chatterjee et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07675">2612.07675</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07705.html">Magnetic and electrical transport properties of single-crystalline half-Heusler antimonide HoNiSb</a></div><div class="paper-tags"><a href="dft-7d.html">dft</a> · <a href="electronic-structure-7d.html">electronic-structure</a></div></td>
-<td>Abhinav Agarwal et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07705">2612.07705</a></td>
 </tr>
 </tbody></table>

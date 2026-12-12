@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>drug-discovery — 360d</h1>
-  <span class="paper-count">453 papers</span>
+  <span class="paper-count">451 papers</span>
   <nav class="window-nav"><a href="drug-discovery-7d.html">7d</a> <a href="drug-discovery-30d.html">30d</a> <a href="drug-discovery-90d.html">90d</a> <strong>360d</strong> <a href="drug-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2720,17 +2720,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15930.html">Scalable Agentic Reasoning for Designing Biologics Targeting Intrinsically Disordered Proteins</a></div><div class="paper-tags"><a href="diffusion-model-360d.html">diffusion-model</a> · <a href="free-energy-360d.html">free-energy</a> · <a href="structure-prediction-360d.html">structure-prediction</a></div></td>
 <td>Matthew Sinclair et al.</td>
 <td><a href="http://arxiv.org/abs/2512.15930">2512.15930</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.13597.html">Text-guided multi-property molecular optimization with a diffusion language model</a></div><div class="paper-tags"><a href="chemical-space-360d.html">chemical-space</a> · <a href="molecular-generation-360d.html">molecular-generation</a> · <a href="molecular-representation-360d.html">molecular-representation</a> · <a href="property-prediction-360d.html">property-prediction</a></div></td>
-<td>Yida Xiong et al.</td>
-<td><a href="http://arxiv.org/abs/2410.13597">2410.13597</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19724.html">Composition-agnostic prediction of self-assembly in multicomponent amphiphile mixtures from molecular structure</a></div></td>
-<td>Yuuki Ishiwatari et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19724">2512.19724</a></td>
 </tr>
 </tbody></table>

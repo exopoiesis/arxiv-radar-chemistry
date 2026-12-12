@@ -16,6 +16,12 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14460.html">Composition and Size Control of Magnetic Ordering in Ni-Co-Cu Alloys and Nanoparticles</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="catalysis-7d.html">catalysis</a> · <a href="magnetic-properties-7d.html">magnetic-properties</a></div></td>
+<td>Zhi-Hao Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14460">2612.14460</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13234.html">Thermomechanical Density Functional Theory of Nanoconfined Electrolytes with Finite-Size Zwitterions</a></div><div class="paper-tags"><a href="battery-materials-7d.html">battery-materials</a> · <a href="dft-7d.html">dft</a></div></td>
 <td>Yury A. Budkov et al.</td>
@@ -32,11 +38,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12157.html">Correlations, magnetism, and lattice distortion in CrN from DFT+DMFT</a></div><div class="paper-tags"><a href="dft-7d.html">dft</a></div></td>
 <td>Tomás Rojas Solorzano et al.</td>
 <td><a href="http://arxiv.org/abs/2612.12157">2612.12157</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06817.html">Temperature relaxation in binary Coulomb mixtures: dependence on mass ratio and coupling from molecular dynamics</a></div><div class="paper-tags"><a href="free-energy-7d.html">free-energy</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
-<td>Jawon Jo et al.</td>
-<td><a href="http://arxiv.org/abs/2612.06817">2612.06817</a></td>
 </tr>
 </tbody></table>

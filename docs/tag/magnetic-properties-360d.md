@@ -17,6 +17,12 @@ current_window: 360d
 <tbody>
 <tr class="paper">
 <td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14460.html">Composition and Size Control of Magnetic Ordering in Ni-Co-Cu Alloys and Nanoparticles</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="catalysis-360d.html">catalysis</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
+<td>Zhi-Hao Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14460">2612.14460</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14894.html">Molecules in Neutron-Star Magnetic Fields from a Magnetic Green&#x27;s Function in Multiresolution Analysis</a></div><div class="paper-tags"><a href="electronic-structure-360d.html">electronic-structure</a> · <a href="free-energy-360d.html">free-energy</a></div></td>
 <td>Armen Harutyunyan et al.</td>
 <td><a href="http://arxiv.org/abs/2612.14894">2612.14894</a></td>
@@ -1994,11 +2000,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15667.html">Pressure-Induced Changes in Structure, Magnetic Order and Development of Superconductivity in the Ferromagnetic Topological Insulator MnBi8Te13</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
 <td>S. Huyan et al.</td>
 <td><a href="http://arxiv.org/abs/2512.15667">2512.15667</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14623.html">Chemical Engineering of Altermagnetism in Two-Dimensional Metal-Organic Frameworks</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="mof-360d.html">mof</a></div></td>
-<td>Diego López-Alcalá et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14623">2512.14623</a></td>
 </tr>
 </tbody></table>

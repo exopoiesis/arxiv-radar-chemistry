@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>ab-initio — 360d</h1>
-  <span class="paper-count">1502 papers</span>
+  <span class="paper-count">1496 papers</span>
   <nav class="window-nav"><a href="ab-initio-7d.html">7d</a> <a href="ab-initio-30d.html">30d</a> <a href="ab-initio-90d.html">90d</a> <strong>360d</strong> <a href="ab-initio-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14460.html">Composition and Size Control of Magnetic Ordering in Ni-Co-Cu Alloys and Nanoparticles</a></div><div class="paper-tags"><a href="catalysis-360d.html">catalysis</a> · <a href="magnetic-properties-360d.html">magnetic-properties</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
+<td>Zhi-Hao Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14460">2612.14460</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10636.html">Study of the astrophysical S-factor and the rate of proton radiative capture by 20Ne reaction with the use of ab initio based approach</a></div></td>
@@ -8984,47 +8990,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15458.html">Benchmarking Atomic Ionization Driven by Strong Quantum Light</a></div></td>
 <td>Yi-Jia Mao et al.</td>
 <td><a href="http://arxiv.org/abs/2512.15458">2512.15458</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2504.21245.html">Database and deep-learning scalability of anharmonic phonon properties by automated brute-force first-principles calculations</a></div><div class="paper-tags"><a href="gnn-360d.html">gnn</a> · <a href="thermal-properties-360d.html">thermal-properties</a></div></td>
-<td>Masato Ohnishi et al.</td>
-<td><a href="http://arxiv.org/abs/2504.21245">2504.21245</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05704.html">Exe.py: Ab initio fine structure parameters for trigonal defect qubits within the E$\otimes$e Jahn-Teller case</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="excited-states-360d.html">excited-states</a></div></td>
-<td>Balazs Toth et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05704">2512.05704</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14392.html">Exceptional Excitons</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a></div></td>
-<td>Enrico Perfetto et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14392">2512.14392</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14571.html">Ferrimagnetic Order in Tetragonal Antiperovskite Mn$_3$GeN</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="electronic-structure-360d.html">electronic-structure</a></div></td>
-<td>Shaun O&#x27;Donnell et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14571">2512.14571</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14633.html">On the origin of the unusual strain morphologies and polar Moiré patterns in twisted ferroelectrics</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
-<td>Sergey Prosandeev et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14633">2512.14633</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14850.html">Kagome Topology in Two-Dimensional Noble-Metal Monolayers</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="dft-360d.html">dft</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="thermal-properties-360d.html">thermal-properties</a></div></td>
-<td>Carlos M. O. Bastos et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14850">2512.14850</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14911.html">Quadrene: A Novel Quasi-2D Carbon Allotrope with High Carrier Mobility</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="thermal-properties-360d.html">thermal-properties</a></div></td>
-<td>Kleuton A. L. Lima et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14911">2512.14911</a></td>
 </tr>
 </tbody></table>

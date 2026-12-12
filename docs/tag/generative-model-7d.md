@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>generative-model — 7d</h1>
-  <span class="paper-count">7 papers</span>
+  <span class="paper-count">5 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="generative-model-30d.html">30d</a> <a href="generative-model-90d.html">90d</a> <a href="generative-model-360d.html">360d</a> <a href="generative-model-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -44,17 +44,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09422.html">EduRAG: A Retrieval-Augmented Chatbot for Open Educational Resource Discovery</a></div></td>
 <td>Tayyab Ali et al.</td>
 <td><a href="http://arxiv.org/abs/2612.09422">2612.09422</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06694.html">Making Generative Protein Language Models Faster and Less Repetitive with Post-Training</a></div><div class="paper-tags"><a href="protein-llm-7d.html">protein-llm</a></div></td>
-<td>Jake Silberg et al.</td>
-<td><a href="http://arxiv.org/abs/2612.06694">2612.06694</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07165.html">SiliCatrix: Closed-Loop Structure Discovery and Agent-Guided Doping Design</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="dft-7d.html">dft</a> · <a href="materials-discovery-7d.html">materials-discovery</a> · <a href="mlip-7d.html">mlip</a></div></td>
-<td>Yang Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.07165">2612.07165</a></td>
 </tr>
 </tbody></table>

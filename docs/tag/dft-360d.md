@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dft — 360d</h1>
-  <span class="paper-count">2020 papers</span>
+  <span class="paper-count">2003 papers</span>
   <nav class="window-nav"><a href="dft-7d.html">7d</a> <a href="dft-30d.html">30d</a> <a href="dft-90d.html">90d</a> <strong>360d</strong> <a href="dft-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17205.html">Parameter identifiability in inverse microkinetic modeling: a synthetic multimodal benchmark</a></div><div class="paper-tags"><a href="catalysis-360d.html">catalysis</a></div></td>
+<td>Gabriel S. Gusmão et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17205">2612.17205</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14588.html">Finite-Temperature Potential Energy Surfaces for Universal Machine Learning Interatomic Potentials</a></div><div class="paper-tags"><a href="generative-model-360d.html">generative-model</a> · <a href="materials-discovery-360d.html">materials-discovery</a> · <a href="mlip-360d.html">mlip</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
@@ -12026,113 +12032,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15851.html">High-throughput discovery of moiré homobilayers guided by topology and energetics</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="tmd-360d.html">tmd</a> · <a href="vdw-correction-360d.html">vdw-correction</a></div></td>
 <td>Naoto Nakatsuji et al.</td>
 <td><a href="http://arxiv.org/abs/2512.15851">2512.15851</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.20872.html">Optical switching of ferro-rotational charge-density wave states</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a></div></td>
-<td>Wayne Cheng-Wei Huang et al.</td>
-<td><a href="http://arxiv.org/abs/2405.20872">2405.20872</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.18283.html">Sulfur and sulfur-oxide compounds as potential optically active defects on SWCNTs</a></div><div class="paper-tags"><a href="electronic-structure-360d.html">electronic-structure</a></div></td>
-<td>Tina N. Mihm et al.</td>
-<td><a href="http://arxiv.org/abs/2409.18283">2409.18283</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.09791.html">Quantum Coulomb Blockade in Orbital Resolved Phosphorus Triple-Donor Molecule</a></div></td>
-<td>Soumya Chakraborty et al.</td>
-<td><a href="http://arxiv.org/abs/2507.09791">2507.09791</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.03800.html">Observation of a Novel Charge Density Wave Superstructure in Monolayer 1T-$VS_{2}$ at Room Temperature and its Evolution in Multilayers</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="thermal-properties-360d.html">thermal-properties</a></div></td>
-<td>Samanta Pal et al.</td>
-<td><a href="http://arxiv.org/abs/2510.03800">2510.03800</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05704.html">Exe.py: Ab initio fine structure parameters for trigonal defect qubits within the E$\otimes$e Jahn-Teller case</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="excited-states-360d.html">excited-states</a></div></td>
-<td>Balazs Toth et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05704">2512.05704</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.12520.html">Probing Topological Surface States and Conduction via Extended Defects in (Bi$_{1-x}$Sb$_x$)$_2$Te$_3$ Films</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="thermodynamic-integration-360d.html">thermodynamic-integration</a></div></td>
-<td>Abby Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.12520">2512.12520</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14229.html">Complete Wetting and Drying at Sinusoidal Walls</a></div><div class="paper-tags"><a href="vdw-correction-360d.html">vdw-correction</a></div></td>
-<td>Alexandr Malijevský et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14229">2512.14229</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14380.html">Interactions between droplets in immiscible liquid suspensions and the influence of surfactants</a></div></td>
-<td>A. J. Archer et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14380">2512.14380</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14438.html">Low-temperature behavior of density-functional theory for metals based on density-functional perturbation theory and Sommerfeld expansion</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="free-energy-360d.html">free-energy</a></div></td>
-<td>Xavier Gonze et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14438">2512.14438</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14526.html">On the Boroxol Ring Fraction in Melt-Quenched B$_2$O$_3$ Glass</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Debendra Meher et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14526">2512.14526</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14548.html">Accurate bandgaps of photovoltaic kesterites from first-principles DFT+U</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a></div></td>
-<td>Andrew C. Burgess et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14548">2512.14548</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14571.html">Ferrimagnetic Order in Tetragonal Antiperovskite Mn$_3$GeN</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="electronic-structure-360d.html">electronic-structure</a></div></td>
-<td>Shaun O&#x27;Donnell et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14571">2512.14571</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14603.html">Structure, Bonding and Stability of Boron Substituted Tungsten Clusters</a></div></td>
-<td>Akshata M. Waghmare et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14603">2512.14603</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14623.html">Chemical Engineering of Altermagnetism in Two-Dimensional Metal-Organic Frameworks</a></div><div class="paper-tags"><a href="magnetic-properties-360d.html">magnetic-properties</a> · <a href="mof-360d.html">mof</a></div></td>
-<td>Diego López-Alcalá et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14623">2512.14623</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14633.html">On the origin of the unusual strain morphologies and polar Moiré patterns in twisted ferroelectrics</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
-<td>Sergey Prosandeev et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14633">2512.14633</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14655.html">Testing electron-photon exchange-correlation functional performance for many-electron systems under weak and strong light-matter coupling</a></div></td>
-<td>Iman Ahmadabadi et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14655">2512.14655</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14850.html">Kagome Topology in Two-Dimensional Noble-Metal Monolayers</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="ab-initio-360d.html">ab-initio</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="thermal-properties-360d.html">thermal-properties</a></div></td>
-<td>Carlos M. O. Bastos et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14850">2512.14850</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14924.html">Multiply charged uranium monoxide as a versatile probe of fundamental physics</a></div></td>
-<td>Jonas Stricker et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14924">2512.14924</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>quantum-chemistry — 360d</h1>
-  <span class="paper-count">339 papers</span>
+  <span class="paper-count">335 papers</span>
   <nav class="window-nav"><a href="quantum-chemistry-7d.html">7d</a> <a href="quantum-chemistry-30d.html">30d</a> <a href="quantum-chemistry-90d.html">90d</a> <strong>360d</strong> <a href="quantum-chemistry-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2024,29 +2024,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2503.20728.html">Improving Variational Quantum Circuit Optimization via Hybrid Algorithms and Random Axis Initialization</a></div><div class="paper-tags"><a href="quantum-computing-360d.html">quantum-computing</a></div></td>
 <td>Joona V. Pankkonen et al.</td>
 <td><a href="http://arxiv.org/abs/2503.20728">2503.20728</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2503.18939.html">Simulation of Fermionic circuits using Majorana Propagation</a></div></td>
-<td>Aaron Miller et al.</td>
-<td><a href="http://arxiv.org/abs/2503.18939">2503.18939</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.19977.html">Robust Variational Ground-State Solvers via Dissipative Quantum Feedback Models</a></div></td>
-<td>Yunyan Lee et al.</td>
-<td><a href="http://arxiv.org/abs/2507.19977">2507.19977</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14091.html">Group Theory and Representation Theory for Identical Particles</a></div><div class="paper-tags"><a href="quantum-computing-360d.html">quantum-computing</a></div></td>
-<td>James Daniel Whitfield</td>
-<td><a href="http://arxiv.org/abs/2512.14091">2512.14091</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14449.html">Adiabatic-Inspired Hybrid Quantum-Classical Methods for Molecular Ground State Preparation</a></div><div class="paper-tags"><a href="electronic-structure-360d.html">electronic-structure</a> · <a href="quantum-computing-360d.html">quantum-computing</a></div></td>
-<td>Sean Thrasher et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14449">2512.14449</a></td>
 </tr>
 </tbody></table>

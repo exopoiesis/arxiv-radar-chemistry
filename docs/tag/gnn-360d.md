@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>gnn — 360d</h1>
-  <span class="paper-count">349 papers</span>
+  <span class="paper-count">345 papers</span>
   <nav class="window-nav"><a href="gnn-7d.html">7d</a> <a href="gnn-30d.html">30d</a> <a href="gnn-90d.html">90d</a> <strong>360d</strong> <a href="gnn-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2084,29 +2084,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15228.html">Accelerating High-Throughput Catalyst Screening by Direct Generation of Equilibrium Adsorption Structures</a></div><div class="paper-tags"><a href="catalysis-360d.html">catalysis</a> · <a href="dft-360d.html">dft</a> · <a href="generative-model-360d.html">generative-model</a> · <a href="mlip-360d.html">mlip</a></div></td>
 <td>Songze Huo et al.</td>
 <td><a href="http://arxiv.org/abs/2512.15228">2512.15228</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2504.21245.html">Database and deep-learning scalability of anharmonic phonon properties by automated brute-force first-principles calculations</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="thermal-properties-360d.html">thermal-properties</a></div></td>
-<td>Masato Ohnishi et al.</td>
-<td><a href="http://arxiv.org/abs/2504.21245">2504.21245</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.14287.html">Property-Isometric Variational Autoencoders for Sequence Modeling and Design</a></div><div class="paper-tags"><a href="materials-science-360d.html">materials-science</a></div></td>
-<td>Elham Sadeghi et al.</td>
-<td><a href="http://arxiv.org/abs/2509.14287">2509.14287</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14619.html">ParaFormer: A Generalized PageRank Graph Transformer for Graph Representation Learning</a></div></td>
-<td>Chaohao Yuan et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14619">2512.14619</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14855.html">A Roadmap for Applying Graph Neural Networks to Numerical Data: Insights from Cementitious Materials</a></div></td>
-<td>Mahmuda Sharmin et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14855">2512.14855</a></td>
 </tr>
 </tbody></table>

@@ -7133,6 +7133,36 @@
   ],
   "updated": "2026-12-08"
  },
+ "2612.14460": {
+  "abstract": "Magnetism affects catalysis through spin-dependent surface chemistry and hysteresis heating, the latter favoring a Curie temperature ($T_{\\mathrm C}$) slightly above the reaction temperature. Using first-principles calculations, the renormalized random-phase approximation (rRPA), and Monte Carlo simulations, we examine how composition and size control magnetic ordering of random fcc Ni-Co-Cu alloys. Cu reduces the Ni moment by filling Ni minority-spin $d$ states and lowers $T_{\\mathrm C}$ mainly by weakening Ni-Ni exchange, whereas Co raises $T_{\\mathrm C}$ by adding strongly coupled Co-Co pairs. The rRPA improves agreement with measured bulk $T_{\\mathrm C}$ values of Ni, Ni-Co and Ni-Cu alloys, while magnetization measurements on supported alloy nanoparticles provide an experimental verification. Finite size lowers the ordering temperature by up to 16% at 3 nm. Targeting a bulk $T_{\\mathrm C}$ of about 720 K, we identify Ni$_{0.75}$Co$_{0.20}$Cu$_{0.05}$ and predict an ordering temperature above 650 K for particles larger than about 4.5 nm.",
+  "authors": [
+   "Zhi-Hao Wang",
+   "Govinda Kharal",
+   "Musbau A. Gbadamosi",
+   "John Meynard M. Tengco",
+   "Rongying Jin",
+   "Sai Mu"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "3 figures. Supporting Information is available as an ancillary file",
+  "first_author": "Zhi-Hao Wang",
+  "pdf_url": "http://arxiv.org/pdf/2612.14460",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-09",
+  "tags": [
+   "ab-initio",
+   "catalysis",
+   "magnetic-properties",
+   "monte-carlo"
+  ],
+  "title": "Composition and Size Control of Magnetic Ordering in Ni-Co-Cu Alloys and Nanoparticles",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-09"
+ },
  "2612.14588": {
   "abstract": "Universal machine learning interatomic potentials (uMLIPs) are trained on large databases of density functional theory (DFT) calculations, which are dominated by relaxed structures. uMLIPs trained on such data underestimate the forces on atoms away from equilibrium, an effect known as potential softening. Finite-temperature configurations reduce this softening and are obtained either by rattling the atoms at random or by selecting snapshots from millions of molecular dynamics (MD) steps. In this work, we show that MD sampling can be replaced by a single configuration per material, which we generate with the one-shot frozen-phonon method. The atoms of each material are displaced along all phonon modes at once, at a temperature set from its own phonon spectrum. Using this method, we construct the FiTPES dataset and train a MACE model on it from scratch. To illustrate its use in materials discovery, we test the model on unrelaxed structures from the generative model MatterGen and compare it with the MatPES model, a model fine-tuned on MD-sampled configurations. We find that both models are of comparable accuracy for energies, forces and stresses, relax most structures to the DFT minimum and reproduce DFT vibrational frequencies. The FiTPES model reaches this accuracy after training from scratch on a single configuration per material, which enables the fast generation of training data for uMLIPs.",
   "authors": [
@@ -7245,6 +7275,49 @@
   ],
   "updated": "2026-12-09"
  },
+ "2612.15588": {
+  "abstract": "We present GraniteChem, a chemistry assistant covering a wide task range across the chemistry discovery cycle, including general chemistry reasoning, molecular design, forward reaction prediction, retrosynthesis and spectroscopic structure elucidation. Built on Granite-3.3-8B, GraniteChem is trained on over 85B tokens via supervised fine-tuning (SFT) followed by Group Relative Policy Optimisation (GRPO) with shaped chemistry rewards. GraniteChem matches and often outperforms specialist models on their own tasks, while sustaining strong performance across all domains. In an experimental case study, GraniteChem designed two compounds against metabolic dysfunction-associated steatotic liver disease under selectivity and synthesisability constraints. One compound is a phenotypic hit, exhibiting strong dose-dependent anti-necroptotic activity in both mouse (EC$_{50}$ = 11.6 $μ$M) and human (EC$_{50}$ = 12.7 $μ$M) cells, with follow-up biochemical profiling consistent with allosteric RIPK3 modulation.",
+  "authors": [
+   "Laura Mismetti",
+   "Mariana Alves",
+   "Carlo Baldassari",
+   "Rhyan Barrett",
+   "Sarah de Ruiter",
+   "Serafina Di Gioia",
+   "Mara Graziani",
+   "Flavia Iovane",
+   "Anna Kelmanson",
+   "Rémi Schlama",
+   "Federico Zipoli",
+   "Uros Zivanovic",
+   "Joana D. Amaral",
+   "Marta B. Afonso",
+   "Andreas Krause",
+   "Rui Moreira",
+   "Cecília M. P. Rodrigues",
+   "Philippe Schwaller",
+   "Tiago Rodrigues",
+   "Teodoro Laino",
+   "Jannis Born",
+   "Marvin Alberts"
+  ],
+  "categories": [
+   "physics.chem-ph"
+  ],
+  "comment": null,
+  "first_author": "Laura Mismetti",
+  "pdf_url": "http://arxiv.org/pdf/2612.15588",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-04",
+  "tags": [
+   "retrosynthesis"
+  ],
+  "title": "A General-Purpose Model for the Chemistry Discovery Cycle",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-04"
+ },
  "2612.15846": {
   "abstract": "We present a systematic analysis of fine-tuning strategies for selected graph foundation models (GFMs) in molecular property prediction. Using HydraGNN GFM2024 as the primary controlled model, we compare four adaptation strategies--full fine-tuning, training from scratch, and two frozen-parameter variants--across diverse molecular domains and data regimes. We further conduct targeted validation experiments using the PaiNN-based HydraGNN GFM2026 and MACE-MP-0, including fresh-head adaptation, pretrained-decoder reuse, full fine-tuning, and LoRA. Our experiments reveal that transfer effectiveness depends strongly on the alignment between pretraining and downstream data distributions, as well as the downstream property, model architecture, adaptation strategy, and available training data. Within GFM2024, full fine-tuning generally provides the strongest performance and data-efficiency gains in well-aligned regimes, including optimized molecular structures and molecular-dynamics configurations, while providing more limited benefits for transition-state structures. However, the cross-model results show that these trends are not universal. GFM2024 performs best on the selected QM9 properties and atomization energy, whereas GFM2026 and MACE-MP-0 perform substantially better on MD17, and MACE-MP-0 performs best on Transition1x. These findings provide task-dependent guidance for selecting pretrained models and fine-tuning strategies for molecular property prediction.",
   "authors": [
@@ -7319,6 +7392,32 @@
   "title": "Structure-preserving and controllable molecular editing with reward-trained diffusion bridges",
   "topics": [
    "Property Prediction & ADMET"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.17205": {
+  "abstract": "Kinetic models are central to understanding mechanisms in heterogeneous catalysis, but a model that fits measured data well can still return the wrong barriers. With a real catalyst this cannot be checked, because the true values are unknown. Here, we generate noisy synthetic data typical of kinetic experiments (outlet gas composition, infrared bands and isotope-switch transients) from two mechanisms with known kinetics and DFT-derived energetics: three-step CO oxidation on Pt and seven-step reverse water-gas shift (RWGS) on Rh(211). A traceable pipeline regenerates every result from public notebooks and can create new synthetic experiments. Comparing fits with the truth shows which barriers each setup recovers. Steady-state gas composition determines only the barrier of the rate-controlling step: the RWGS CO$_2^*$ dissociation barrier is recovered to within 0.003 eV, while the water and hydroxyl dissociation barriers end up to 0.6 eV below their true values at an equally good fit. Where the data are collected matters: catalyst loadings concentrated near the CO depletion front carry 3.48-6.77 times more information about the O$_2$ dissociation barrier than the same number spread over the bed. Infrared bands help only where coverage is not saturated. An isotope switch reports surface kinetics only if the labeled surface pool is large and exchanges slowly relative to gas washout; otherwise it measures the residence time of the cell. When the switch does report the kinetics, moving four spectra from the plateau to the rise of the label reduces the error in the desorption rate constant by 43-53%. From these results we derive a checklist for choosing conditions and sampling times and a simple test of whether a reported barrier is determined by the data. The results illustrate that synthetic experiments and identifiability analysis can show what a measurement will reveal before it is made.",
+  "authors": [
+   "Gabriel S. Gusmão",
+   "Neung-Kyung Yu",
+   "Andrew J. Medford"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "physics.data-an"
+  ],
+  "comment": "33 pages, 7 figures, 9 tables; Supporting Information (14 pages) appended. Code, data and the notebooks that regenerate every number and figure: https://github.com/TransientCatalysis/tcat-campaign-identifiability (doi:10.5281/zenodo.25062512)",
+  "first_author": "Gabriel S. Gusmão",
+  "pdf_url": "http://arxiv.org/pdf/2612.17205",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-10",
+  "tags": [
+   "catalysis",
+   "dft"
+  ],
+  "title": "Parameter identifiability in inverse microkinetic modeling: a synthetic multimodal benchmark",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
   ],
   "updated": "2026-12-10"
  }

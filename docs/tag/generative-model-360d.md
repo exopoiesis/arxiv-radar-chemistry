@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>generative-model — 360d</h1>
-  <span class="paper-count">462 papers</span>
+  <span class="paper-count">461 papers</span>
   <nav class="window-nav"><a href="generative-model-7d.html">7d</a> <a href="generative-model-30d.html">30d</a> <a href="generative-model-90d.html">90d</a> <strong>360d</strong> <a href="generative-model-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2780,11 +2780,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15512.html">VAAS: Vision-Attention Anomaly Scoring for Image Manipulation Detection in Digital Forensics</a></div></td>
 <td>Opeyemi Bamigbade et al.</td>
 <td><a href="http://arxiv.org/abs/2512.15512">2512.15512</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14284.html">SS4D: Native 4D Generative Model via Structured Spacetime Latents</a></div></td>
-<td>Zhibing Li et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14284">2512.14284</a></td>
 </tr>
 </tbody></table>

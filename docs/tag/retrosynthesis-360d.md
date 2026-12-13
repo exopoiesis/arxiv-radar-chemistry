@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>retrosynthesis — 360d</h1>
-  <span class="paper-count">94 papers</span>
+  <span class="paper-count">93 papers</span>
   <nav class="window-nav"><a href="retrosynthesis-7d.html">7d</a> <a href="retrosynthesis-30d.html">30d</a> <a href="retrosynthesis-90d.html">90d</a> <strong>360d</strong> <a href="retrosynthesis-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -572,11 +572,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16424.html">Synthelite: Chemist-aligned and feasibility-aware synthesis planning with LLMs</a></div></td>
 <td>Nguyen Xuan-Vu et al.</td>
 <td><a href="http://arxiv.org/abs/2512.16424">2512.16424</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2504.02191.html">A User-Tunable Machine Learning Framework for Step-Wise Synthesis Planning</a></div></td>
-<td>Shivesh Prakash et al.</td>
-<td><a href="http://arxiv.org/abs/2504.02191">2504.02191</a></td>
 </tr>
 </tbody></table>

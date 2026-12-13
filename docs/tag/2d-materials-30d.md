@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17105.html">Quasi-one-dimensional adsorbate-induced refaceting and plasmon evolution mediated by gold atomic wires on Si(775)</a></div></td>
+<td>Zamin Mamiyev et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17105">2612.17105</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12816.html">Defect-Activated Strong Reverse Saturable Absorption in Nd3+ Doped ZnO-rGO: Role of Defect States and Excited State Absorption Processes</a></div><div class="paper-tags"><a href="band-gap-30d.html">band-gap</a> · <a href="dft-30d.html">dft</a> · <a href="electronic-structure-30d.html">electronic-structure</a></div></td>
 <td>Wasif Rahman et al.</td>
@@ -26,6 +32,12 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13059.html">Real-space origin of the electron-phonon interaction landscape in a layered polar-covalent MBene: Doping-dependent polaron signatures and transport</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="dft-30d.html">dft</a> · <a href="thermal-properties-30d.html">thermal-properties</a> · <a href="vdw-correction-30d.html">vdw-correction</a></div></td>
 <td>Chinmaya Datt et al.</td>
 <td><a href="http://arxiv.org/abs/2612.13059">2612.13059</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13789.html">Interpretable Machine Learning and First-Principles Design of Single-Atom MXene Electrocatalysts for Selective Methane-to-Methanol Conversion</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="band-gap-30d.html">band-gap</a> · <a href="catalysis-30d.html">catalysis</a> · <a href="dft-30d.html">dft</a></div></td>
+<td>Swetarekha Ram et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13789">2612.13789</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-07</td>
@@ -206,17 +218,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.18961.html">Accelerating Atomistic-Continuum Simulations of Multilayer 2D Materials with Functional Principal Component Analysis-Based Machine Learning</a></div></td>
 <td>Jonathan Oleson et al.</td>
 <td><a href="http://arxiv.org/abs/2611.18961">2611.18961</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.16475.html">Ferroelectric control of exciton photoluminescence in rhombohedrally stacked bilayer WSe$_2$</a></div><div class="paper-tags"><a href="electronic-structure-30d.html">electronic-structure</a></div></td>
-<td>Wenlong Zhong et al.</td>
-<td><a href="http://arxiv.org/abs/2611.16475">2611.16475</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.16528.html">Edge-scaling softening of a universal machine-learned potential: point-defect formation energies in a coronene graphene quantum dot</a></div><div class="paper-tags"><a href="dft-30d.html">dft</a> · <a href="materials-science-30d.html">materials-science</a> · <a href="mlip-30d.html">mlip</a></div></td>
-<td>Andrii Tuzhykov et al.</td>
-<td><a href="http://arxiv.org/abs/2611.16528">2611.16528</a></td>
 </tr>
 </tbody></table>

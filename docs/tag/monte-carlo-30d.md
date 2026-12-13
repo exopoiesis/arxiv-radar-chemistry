@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>monte-carlo — 30d</h1>
-  <span class="paper-count">23 papers</span>
+  <span class="paper-count">26 papers</span>
   <nav class="window-nav"><a href="monte-carlo-7d.html">7d</a> <strong>30d</strong> <a href="monte-carlo-90d.html">90d</a> <a href="monte-carlo-360d.html">360d</a> <a href="monte-carlo-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16201.html">Sampling correlated nucleons in $^{16}$O with flow matching generative model</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="diffusion-model-30d.html">diffusion-model</a> · <a href="generative-model-30d.html">generative-model</a></div></td>
+<td>Jia-Nan Lu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16201">2612.16201</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16789.html">FragMCTS: Fragment-Constrained LLM Sampling Guided by MCTS for Multi-Objective Molecule Generation</a></div></td>
+<td>Hao Tuo et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16789">2612.16789</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14460.html">Composition and Size Control of Magnetic Ordering in Ni-Co-Cu Alloys and Nanoparticles</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="catalysis-30d.html">catalysis</a> · <a href="magnetic-properties-30d.html">magnetic-properties</a></div></td>
@@ -46,10 +58,22 @@ current_window: 30d
 <td><a href="http://arxiv.org/abs/2612.06817">2612.06817</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07884.html">A new actor for ultrafast optical Monte Carlo simulations in GATE10</a></div><div class="paper-tags"><a href="generative-model-30d.html">generative-model</a></div></td>
+<td>Stephan Naunheim et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07884">2612.07884</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05566.html">Fine-tuning universal machine-learning interatomic potentials for adsorption isotherms</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="dft-30d.html">dft</a> · <a href="mlip-30d.html">mlip</a> · <a href="mof-30d.html">mof</a></div></td>
 <td>Nancy Semwal et al.</td>
 <td><a href="http://arxiv.org/abs/2612.05566">2612.05566</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06524.html">Phonon Monte Carlo Study of Thermal Transport between a Nanoscale Tip and a Substrate</a></div><div class="paper-tags"><a href="thermal-properties-30d.html">thermal-properties</a></div></td>
+<td>Masoud Aghaamini et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06524">2612.06524</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-01</td>
@@ -146,11 +170,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.18843.html">Ab initio calculations of ${\barδ_\text{NS}}$ and extraction of ${V_{ud}}$ using effective field theory</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a></div></td>
 <td>Samuel Novario et al.</td>
 <td><a href="http://arxiv.org/abs/2611.18843">2611.18843</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.17462.html">Diffusion Tree Sampling for Inference Time Adaptation of Crystal Generative Models</a></div><div class="paper-tags"><a href="band-gap-30d.html">band-gap</a> · <a href="drug-discovery-30d.html">drug-discovery</a> · <a href="generative-model-30d.html">generative-model</a></div></td>
-<td>Daniel T. Levy et al.</td>
-<td><a href="http://arxiv.org/abs/2611.17462">2611.17462</a></td>
 </tr>
 </tbody></table>

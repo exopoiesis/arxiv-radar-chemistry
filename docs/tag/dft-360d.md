@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dft — 360d</h1>
-  <span class="paper-count">2003 papers</span>
+  <span class="paper-count">2008 papers</span>
   <nav class="window-nav"><a href="dft-7d.html">7d</a> <a href="dft-30d.html">30d</a> <a href="dft-90d.html">90d</a> <strong>360d</strong> <a href="dft-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -17,15 +17,69 @@ current_window: 360d
 <tbody>
 <tr class="paper">
 <td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15932.html">TurboMACE: Fast and Memory-Efficient Inference for MACE Interatomic Potentials</a></div><div class="paper-tags"><a href="mlip-360d.html">mlip</a></div></td>
+<td>Oskar G. Soulas et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15932">2612.15932</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16379.html">Quantum Effects in Plasmas II: Nonequilibrium</a></div><div class="paper-tags"><a href="excited-states-360d.html">excited-states</a></div></td>
+<td>Michael Bonitz et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16379">2612.16379</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16840.html">Glutathione Reactivity of Covalent Warheads: Laying the Groundwork for Fault-Tolerant Quantum Computing in Drug Discovery</a></div><div class="paper-tags"><a href="drug-discovery-360d.html">drug-discovery</a> · <a href="quantum-computing-360d.html">quantum-computing</a></div></td>
+<td>Borna Zandkarimi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16840">2612.16840</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16848.html">The geometry of Kohn-Sham convergence: An exact Hubbard triangle case study</a></div></td>
+<td>Janne Nevalaita et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16848">2612.16848</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17205.html">Parameter identifiability in inverse microkinetic modeling: a synthetic multimodal benchmark</a></div><div class="paper-tags"><a href="catalysis-360d.html">catalysis</a></div></td>
 <td>Gabriel S. Gusmão et al.</td>
 <td><a href="http://arxiv.org/abs/2612.17205">2612.17205</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14339.html">Theory of STM-Induced Hydrogen Desorption from Diamond</a></div></td>
+<td>Lachlan Oberg et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14339">2612.14339</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14588.html">Finite-Temperature Potential Energy Surfaces for Universal Machine Learning Interatomic Potentials</a></div><div class="paper-tags"><a href="generative-model-360d.html">generative-model</a> · <a href="materials-discovery-360d.html">materials-discovery</a> · <a href="mlip-360d.html">mlip</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
 <td>Abhishek Ojha et al.</td>
 <td><a href="http://arxiv.org/abs/2612.14588">2612.14588</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14814.html">VQViP: An Integrated Platform for Structure Visualization, Analysis, and Plotting of VASP and Quantum ESPRESSO Calculations</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="electronic-structure-360d.html">electronic-structure</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
+<td>Rajkamal Anand</td>
+<td><a href="http://arxiv.org/abs/2612.14814">2612.14814</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15028.html">Orbital localization dependence in full-cell dynamical mean-field theory of an infinite-layer nickelate</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
+<td>Linqing Peng et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15028">2612.15028</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15039.html">Fluence-Controlled Reversal of Coherent Interlayer Sliding in a Polar Weyl Semimetal</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
+<td>Huimin Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15039">2612.15039</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15403.html">Thermal collapse and dynamical narrowing of a Th-229 nuclear clock transition in Calcium Fluoride</a></div></td>
+<td>Martin Pimon et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15403">2612.15403</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-08</td>
@@ -92,6 +146,12 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13681.html">Fermi surface topology of bilayer kagome metals AV6Sn6 (A = Sc, Y) revealed by high-field quantum oscillations up to 91 T</a></div><div class="paper-tags"><a href="electronic-structure-360d.html">electronic-structure</a> · <a href="magnetic-properties-360d.html">magnetic-properties</a></div></td>
 <td>Ramakanta Chapai et al.</td>
 <td><a href="http://arxiv.org/abs/2612.13681">2612.13681</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13789.html">Interpretable Machine Learning and First-Principles Design of Single-Atom MXene Electrocatalysts for Selective Methane-to-Methanol Conversion</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="ab-initio-360d.html">ab-initio</a> · <a href="band-gap-360d.html">band-gap</a> · <a href="catalysis-360d.html">catalysis</a></div></td>
+<td>Swetarekha Ram et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13789">2612.13789</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-07</td>
@@ -344,6 +404,12 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06648.html">Conducting electrodes in neural classical density functional theory</a></div></td>
 <td>Dominic P. W. Thomas et al.</td>
 <td><a href="http://arxiv.org/abs/2612.06648">2612.06648</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15586.html">Learning Transition States and Reaction Barriers Efficiently through Uncertainty-Driven Dynamics with Machine Learning Interatomic Potentials</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="active-learning-360d.html">active-learning</a> · <a href="battery-materials-360d.html">battery-materials</a> · <a href="free-energy-360d.html">free-energy</a> · <a href="mlip-360d.html">mlip</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
+<td>Moin Uddin Maruf et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15586">2612.15586</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-02</td>
@@ -11996,41 +12062,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16877.html">Multimer Embedding for Molecular Crystals Utilizing up to Tetramer Interactions</a></div></td>
 <td>Alexander List et al.</td>
 <td><a href="http://arxiv.org/abs/2512.16877">2512.16877</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.08422.html">Trajectory-Dependent Electronic Energy Losses in Ion Range Simulations</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="excited-states-360d.html">excited-states</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Glen P. Kiely et al.</td>
-<td><a href="http://arxiv.org/abs/2510.08422">2510.08422</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15147.html">Sub-10 nm helices stabilized by single-ion anisotropy in the chiral Mott insulator Co$_5$TeO$_8$</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
-<td>Priya R. Baral et al.</td>
-<td><a href="http://arxiv.org/abs/2512.15147">2512.15147</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15228.html">Accelerating High-Throughput Catalyst Screening by Direct Generation of Equilibrium Adsorption Structures</a></div><div class="paper-tags"><a href="catalysis-360d.html">catalysis</a> · <a href="generative-model-360d.html">generative-model</a> · <a href="gnn-360d.html">gnn</a> · <a href="mlip-360d.html">mlip</a></div></td>
-<td>Songze Huo et al.</td>
-<td><a href="http://arxiv.org/abs/2512.15228">2512.15228</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15240.html">Ab initio insights into plasmonic and strong-field contributions to H$_2$ dissociation on silver nanoshells</a></div><div class="paper-tags"><a href="catalysis-360d.html">catalysis</a> · <a href="excited-states-360d.html">excited-states</a></div></td>
-<td>Natalia E. Koval et al.</td>
-<td><a href="http://arxiv.org/abs/2512.15240">2512.15240</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15303.html">Automatic generation of input files with optimised k-point meshes for Quantum Espresso self-consistent field single point total energy calculations</a></div></td>
-<td>Elena Patyukova et al.</td>
-<td><a href="http://arxiv.org/abs/2512.15303">2512.15303</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15851.html">High-throughput discovery of moiré homobilayers guided by topology and energetics</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="tmd-360d.html">tmd</a> · <a href="vdw-correction-360d.html">vdw-correction</a></div></td>
-<td>Naoto Nakatsuji et al.</td>
-<td><a href="http://arxiv.org/abs/2512.15851">2512.15851</a></td>
 </tr>
 </tbody></table>

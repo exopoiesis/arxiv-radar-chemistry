@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>drug-discovery — 30d</h1>
-  <span class="paper-count">28 papers</span>
+  <span class="paper-count">36 papers</span>
   <nav class="window-nav"><a href="drug-discovery-7d.html">7d</a> <strong>30d</strong> <a href="drug-discovery-90d.html">90d</a> <a href="drug-discovery-360d.html">360d</a> <a href="drug-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -22,6 +22,36 @@ current_window: 30d
 <td><a href="http://arxiv.org/abs/2612.16251">2612.16251</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16840.html">Glutathione Reactivity of Covalent Warheads: Laying the Groundwork for Fault-Tolerant Quantum Computing in Drug Discovery</a></div><div class="paper-tags"><a href="dft-30d.html">dft</a> · <a href="quantum-computing-30d.html">quantum-computing</a></div></td>
+<td>Borna Zandkarimi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16840">2612.16840</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11813.html">Plausible Biomolecular Structure Prediction via Physics-informed Reinforcement Learning</a></div><div class="paper-tags"><a href="diffusion-model-30d.html">diffusion-model</a> · <a href="protein-ligand-30d.html">protein-ligand</a> · <a href="reinforcement-learning-30d.html">reinforcement-learning</a> · <a href="structure-prediction-30d.html">structure-prediction</a></div></td>
+<td>Tai Dang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11813">2612.11813</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14272.html">Beyond Shared Metrics: Learning Target-Aware Metrics for Protein-Ligand Affinity Ranking</a></div><div class="paper-tags"><a href="protein-ligand-30d.html">protein-ligand</a></div></td>
+<td>Kelin Wu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14272">2612.14272</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14519.html">LoopChem: Addressing Representation Alignment and Derivation-State Decay across Loops in Molecular String Generation</a></div><div class="paper-tags"><a href="molecular-generation-30d.html">molecular-generation</a></div></td>
+<td>Farshad Noravesh et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14519">2612.14519</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15018.html">Aligning Denoising Generative Models with Reinforcement Learning for Structure-based Drug Design</a></div><div class="paper-tags"><a href="generative-model-30d.html">generative-model</a> · <a href="protein-ligand-30d.html">protein-ligand</a> · <a href="reinforcement-learning-30d.html">reinforcement-learning</a></div></td>
+<td>Yizhen Luo et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15018">2612.15018</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15914.html">Accelerating QSAR Modeling with Human-AI Collaboration: A Case Study from a Computational Blind Challenge</a></div></td>
 <td>Thibaud Southiratn et al.</td>
@@ -32,6 +62,30 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10613.html">Downstream Transfer of Scaling in Molecular Language Models</a></div><div class="paper-tags"><a href="chemical-llm-30d.html">chemical-llm</a> · <a href="property-prediction-30d.html">property-prediction</a></div></td>
 <td>Gor Simonyan et al.</td>
 <td><a href="http://arxiv.org/abs/2612.10613">2612.10613</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12434.html">RiboLoop: A parameter-efficient and interpretable RNA foundation Model</a></div><div class="paper-tags"><a href="property-prediction-30d.html">property-prediction</a></div></td>
+<td>Jiahao Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12434">2612.12434</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13014.html">Auto-Evolved Kits for Nucleic Acid Design</a></div></td>
+<td>Amit Kohli et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13014">2612.13014</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15597.html">CodeSpec: Interpretable Spectrum-to-Molecular-Graph Translation via Dual Codebooks</a></div><div class="paper-tags"><a href="molecular-generation-30d.html">molecular-generation</a></div></td>
+<td>Yixin Song et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15597">2612.15597</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10870.html">BDRL: Budget-Aware Dual-Fidelity Reinforcement Learning for De Novo Drug Design</a></div><div class="paper-tags"><a href="molecular-generation-30d.html">molecular-generation</a> · <a href="protein-ligand-30d.html">protein-ligand</a> · <a href="reinforcement-learning-30d.html">reinforcement-learning</a></div></td>
+<td>Guozheng Sun et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10870">2612.10870</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-07</td>
@@ -176,11 +230,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.18846.html">Multi-Assay Antibody Developability Prediction with Shared Structure-Language Representations</a></div><div class="paper-tags"><a href="protein-llm-30d.html">protein-llm</a></div></td>
 <td>Daria B. Kokh</td>
 <td><a href="http://arxiv.org/abs/2611.18846">2611.18846</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.17462.html">Diffusion Tree Sampling for Inference Time Adaptation of Crystal Generative Models</a></div><div class="paper-tags"><a href="band-gap-30d.html">band-gap</a> · <a href="generative-model-30d.html">generative-model</a> · <a href="monte-carlo-30d.html">monte-carlo</a></div></td>
-<td>Daniel T. Levy et al.</td>
-<td><a href="http://arxiv.org/abs/2611.17462">2611.17462</a></td>
 </tr>
 </tbody></table>

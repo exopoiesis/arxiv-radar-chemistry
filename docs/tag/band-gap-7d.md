@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>band-gap — 7d</h1>
-  <span class="paper-count">5 papers</span>
+  <span class="paper-count">6 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="band-gap-30d.html">30d</a> <a href="band-gap-90d.html">90d</a> <a href="band-gap-360d.html">360d</a> <a href="band-gap-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17224.html">MatterGen2: Inverse design of inorganic materials with up to 100 atoms</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="diffusion-model-7d.html">diffusion-model</a> · <a href="generative-model-7d.html">generative-model</a> · <a href="materials-discovery-7d.html">materials-discovery</a></div></td>
+<td>Daniel Zügner et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17224">2612.17224</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12548.html">Large-Scale Screening of Perovskite Compositional Space through Generative Adversarial Networks and Machine Learning Property Prediction</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="chemical-space-7d.html">chemical-space</a> · <a href="crystal-structure-7d.html">crystal-structure</a> · <a href="generative-model-7d.html">generative-model</a> · <a href="materials-discovery-7d.html">materials-discovery</a> · <a href="property-prediction-7d.html">property-prediction</a></div></td>
@@ -40,9 +46,9 @@ current_window: 7d
 <td><a href="http://arxiv.org/abs/2612.13328">2612.13328</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.08795.html">Unveiling the Semiconducting Nature in [Fe,Co,Ni,Cu]-Triphenylenehexathiol Metal-Organic Frameworks</a></div><div class="paper-tags"><a href="2d-materials-7d.html">2d-materials</a> · <a href="ab-initio-7d.html">ab-initio</a> · <a href="dft-7d.html">dft</a> · <a href="mof-7d.html">mof</a> · <a href="thermal-properties-7d.html">thermal-properties</a></div></td>
-<td>Marco Ballabio et al.</td>
-<td><a href="http://arxiv.org/abs/2612.08795">2612.08795</a></td>
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13789.html">Interpretable Machine Learning and First-Principles Design of Single-Atom MXene Electrocatalysts for Selective Methane-to-Methanol Conversion</a></div><div class="paper-tags"><a href="2d-materials-7d.html">2d-materials</a> · <a href="ab-initio-7d.html">ab-initio</a> · <a href="catalysis-7d.html">catalysis</a> · <a href="dft-7d.html">dft</a></div></td>
+<td>Swetarekha Ram et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13789">2612.13789</a></td>
 </tr>
 </tbody></table>

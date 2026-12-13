@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>gnn — 360d</h1>
-  <span class="paper-count">345 papers</span>
+  <span class="paper-count">343 papers</span>
   <nav class="window-nav"><a href="gnn-7d.html">7d</a> <a href="gnn-30d.html">30d</a> <a href="gnn-90d.html">90d</a> <strong>360d</strong> <a href="gnn-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16752.html">Force-Field-Aligned Equivariant Path Complex Neural Networks for Learning Interatomic Potentials</a></div><div class="paper-tags"><a href="mlip-360d.html">mlip</a></div></td>
+<td>Long Nguyen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16752">2612.16752</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15849.html">ChemWind-GNN: A Physics-Informed Graph Neural Network for Joint PM2.5 and O3 Forecasting</a></div></td>
+<td>Douaa Elagrari et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15849">2612.15849</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12701.html">Gannet: Accelerating Full-Batch GCN Training on Multi-SLR FPGAs</a></div><div class="paper-tags"><a href="property-prediction-360d.html">property-prediction</a></div></td>
@@ -2060,29 +2072,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16607.html">Riemannian Stochastic Interpolants for Amorphous Particle Systems</a></div><div class="paper-tags"><a href="generative-model-360d.html">generative-model</a></div></td>
 <td>Louis Grenioux et al.</td>
 <td><a href="http://arxiv.org/abs/2512.16607">2512.16607</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2505.16896.html">Structure-Aligned Protein Language Model</a></div><div class="paper-tags"><a href="protein-llm-360d.html">protein-llm</a></div></td>
-<td>Can Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2505.16896">2505.16896</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2508.09320.html">Exact Verification of Graph Neural Networks with Incremental Constraint Solving</a></div></td>
-<td>Minghao Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2508.09320">2508.09320</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14418.html">Dual-Axis RCCL: Representation-Complete Convergent Learning for Organic Chemical Space</a></div><div class="paper-tags"><a href="chemical-space-360d.html">chemical-space</a> · <a href="molecular-representation-360d.html">molecular-representation</a></div></td>
-<td>Dejun Hu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14418">2512.14418</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15228.html">Accelerating High-Throughput Catalyst Screening by Direct Generation of Equilibrium Adsorption Structures</a></div><div class="paper-tags"><a href="catalysis-360d.html">catalysis</a> · <a href="dft-360d.html">dft</a> · <a href="generative-model-360d.html">generative-model</a> · <a href="mlip-360d.html">mlip</a></div></td>
-<td>Songze Huo et al.</td>
-<td><a href="http://arxiv.org/abs/2512.15228">2512.15228</a></td>
 </tr>
 </tbody></table>

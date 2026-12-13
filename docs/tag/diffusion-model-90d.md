@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>diffusion-model — 90d</h1>
-  <span class="paper-count">97 papers</span>
+  <span class="paper-count">107 papers</span>
   <nav class="window-nav"><a href="diffusion-model-7d.html">7d</a> <a href="diffusion-model-30d.html">30d</a> <strong>90d</strong> <a href="diffusion-model-360d.html">360d</a> <a href="diffusion-model-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,66 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16201.html">Sampling correlated nucleons in $^{16}$O with flow matching generative model</a></div><div class="paper-tags"><a href="ab-initio-90d.html">ab-initio</a> · <a href="generative-model-90d.html">generative-model</a> · <a href="monte-carlo-90d.html">monte-carlo</a></div></td>
+<td>Jia-Nan Lu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16201">2612.16201</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17203.html">Iterative Value-Guided Tilting for Fine-Tuning Discrete Diffusion Models</a></div><div class="paper-tags"><a href="generative-model-90d.html">generative-model</a> · <a href="property-prediction-90d.html">property-prediction</a> · <a href="protein-ligand-90d.html">protein-ligand</a></div></td>
+<td>Jawad Chemaou et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17203">2612.17203</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17224.html">MatterGen2: Inverse design of inorganic materials with up to 100 atoms</a></div><div class="paper-tags"><a href="ab-initio-90d.html">ab-initio</a> · <a href="band-gap-90d.html">band-gap</a> · <a href="generative-model-90d.html">generative-model</a> · <a href="materials-discovery-90d.html">materials-discovery</a></div></td>
+<td>Daniel Zügner et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17224">2612.17224</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11813.html">Plausible Biomolecular Structure Prediction via Physics-informed Reinforcement Learning</a></div><div class="paper-tags"><a href="drug-discovery-90d.html">drug-discovery</a> · <a href="protein-ligand-90d.html">protein-ligand</a> · <a href="reinforcement-learning-90d.html">reinforcement-learning</a> · <a href="structure-prediction-90d.html">structure-prediction</a></div></td>
+<td>Tai Dang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11813">2612.11813</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-05</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09069.html">HeteroPhys: Heterogeneous Physical Property Identification from Videos</a></div><div class="paper-tags"><a href="materials-science-90d.html">materials-science</a></div></td>
+<td>Guhan Zhou et al.</td>
+<td><a href="http://arxiv.org/abs/2612.09069">2612.09069</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06663.html">On Panorama Generation with Pose-Conditioned Diffusion Models</a></div></td>
+<td>Simon Coessens et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06663">2612.06663</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06822.html">LoopMOF: Looped Diffusion for All-Atom Generation of Metal-Organic Frameworks</a></div><div class="paper-tags"><a href="generative-model-90d.html">generative-model</a> · <a href="mof-90d.html">mof</a></div></td>
+<td>Fengxu Yang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06822">2612.06822</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07252.html">Likelihood Is Not Sample Quality: Correcting Generative Model Scores for Local Entropy across Text, Images, and Proteins</a></div><div class="paper-tags"><a href="generative-model-90d.html">generative-model</a></div></td>
+<td>Francesco Calvanese et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07252">2612.07252</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07613.html">From droplets to capsules: a dimensionless number to characterize diffusion across particle-coated interfaces</a></div></td>
+<td>Matteo Camagna et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07613">2612.07613</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.08180.html">Generative AI Synthesizes Pathology-Preserving Cerebral Angiography Sequences for Downstream Clinical Applications</a></div></td>
+<td>Qiwen Xu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.08180">2612.08180</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06059.html">Diffusion Adaptation Under Distribution Shifts via Distributionally Robust Optimization</a></div></td>

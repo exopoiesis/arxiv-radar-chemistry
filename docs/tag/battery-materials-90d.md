@@ -58,6 +58,12 @@ current_window: 90d
 <td><a href="http://arxiv.org/abs/2612.05124">2612.05124</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15586.html">Learning Transition States and Reaction Barriers Efficiently through Uncertainty-Driven Dynamics with Machine Learning Interatomic Potentials</a></div><div class="paper-tags"><a href="ab-initio-90d.html">ab-initio</a> · <a href="active-learning-90d.html">active-learning</a> · <a href="dft-90d.html">dft</a> · <a href="free-energy-90d.html">free-energy</a> · <a href="mlip-90d.html">mlip</a> · <a href="molecular-dynamics-90d.html">molecular-dynamics</a></div></td>
+<td>Moin Uddin Maruf et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15586">2612.15586</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-26</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35542.html">Uncertainty-quantified Hubbard $U$ and energy corrections for r$^2$SCAN+$U$ oxide thermochemistry</a></div><div class="paper-tags"><a href="dft-90d.html">dft</a> · <a href="materials-discovery-90d.html">materials-discovery</a></div></td>
 <td>Chikashi Shinagawa et al.</td>
@@ -350,11 +356,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.17791.html">Electric field effects on electrolytes near rough dielectric surfaces by GPU-accelerated code</a></div><div class="paper-tags"><a href="molecular-dynamics-90d.html">molecular-dynamics</a></div></td>
 <td>Isaac Smith et al.</td>
 <td><a href="http://arxiv.org/abs/2609.17791">2609.17791</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.14348.html">Multi4D: an end-to-end neural network for structural determination at complex material interfaces</a></div><div class="paper-tags"><a href="2d-materials-90d.html">2d-materials</a></div></td>
-<td>Haoran Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2609.14348">2609.14348</a></td>
 </tr>
 </tbody></table>

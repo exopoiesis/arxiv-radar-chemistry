@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>protein-ligand — 30d</h1>
-  <span class="paper-count">7 papers</span>
+  <span class="paper-count">12 papers</span>
   <nav class="window-nav"><a href="protein-ligand-7d.html">7d</a> <strong>30d</strong> <a href="protein-ligand-90d.html">90d</a> <a href="protein-ligand-360d.html">360d</a> <a href="protein-ligand-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,10 +16,46 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17203.html">Iterative Value-Guided Tilting for Fine-Tuning Discrete Diffusion Models</a></div><div class="paper-tags"><a href="diffusion-model-30d.html">diffusion-model</a> · <a href="generative-model-30d.html">generative-model</a> · <a href="property-prediction-30d.html">property-prediction</a></div></td>
+<td>Jawad Chemaou et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17203">2612.17203</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11813.html">Plausible Biomolecular Structure Prediction via Physics-informed Reinforcement Learning</a></div><div class="paper-tags"><a href="diffusion-model-30d.html">diffusion-model</a> · <a href="drug-discovery-30d.html">drug-discovery</a> · <a href="reinforcement-learning-30d.html">reinforcement-learning</a> · <a href="structure-prediction-30d.html">structure-prediction</a></div></td>
+<td>Tai Dang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11813">2612.11813</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14272.html">Beyond Shared Metrics: Learning Target-Aware Metrics for Protein-Ligand Affinity Ranking</a></div><div class="paper-tags"><a href="drug-discovery-30d.html">drug-discovery</a></div></td>
+<td>Kelin Wu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14272">2612.14272</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15018.html">Aligning Denoising Generative Models with Reinforcement Learning for Structure-based Drug Design</a></div><div class="paper-tags"><a href="drug-discovery-30d.html">drug-discovery</a> · <a href="generative-model-30d.html">generative-model</a> · <a href="reinforcement-learning-30d.html">reinforcement-learning</a></div></td>
+<td>Yizhen Luo et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15018">2612.15018</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10870.html">BDRL: Budget-Aware Dual-Fidelity Reinforcement Learning for De Novo Drug Design</a></div><div class="paper-tags"><a href="drug-discovery-30d.html">drug-discovery</a> · <a href="molecular-generation-30d.html">molecular-generation</a> · <a href="reinforcement-learning-30d.html">reinforcement-learning</a></div></td>
+<td>Guozheng Sun et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10870">2612.10870</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-04</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07960.html">Shoal: Hundreds of docked ligands per second on a single GPU</a></div><div class="paper-tags"><a href="drug-discovery-30d.html">drug-discovery</a></div></td>
 <td>AkshatKumar Nigam et al.</td>
 <td><a href="http://arxiv.org/abs/2612.07960">2612.07960</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.08387.html">Bridging Scoring and Generation: Trajectory-Balance Learning for Antibody Affinity Maturation</a></div><div class="paper-tags"><a href="protein-llm-30d.html">protein-llm</a></div></td>
+<td>Xinyan Zhao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.08387">2612.08387</a></td>
 </tr>
 <tr class="paper">
 <td>2026-11-25</td>
@@ -50,11 +86,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.31275.html">Agentic Optimization: LLM Agents Select and Configure Algorithms for Engineering Design</a></div></td>
 <td>Dominic Mashak et al.</td>
 <td><a href="http://arxiv.org/abs/2611.31275">2611.31275</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.17391.html">Confident and Wrong: Structure Confidence Is a Poor Selection Filter for Protein Function</a></div><div class="paper-tags"><a href="protein-structure-30d.html">protein-structure</a></div></td>
-<td>Eric LoPrete et al.</td>
-<td><a href="http://arxiv.org/abs/2611.17391">2611.17391</a></td>
 </tr>
 </tbody></table>

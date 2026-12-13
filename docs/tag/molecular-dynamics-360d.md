@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 360d</h1>
-  <span class="paper-count">1540 papers</span>
+  <span class="paper-count">1550 papers</span>
   <nav class="window-nav"><a href="molecular-dynamics-7d.html">7d</a> <a href="molecular-dynamics-30d.html">30d</a> <a href="molecular-dynamics-90d.html">90d</a> <strong>360d</strong> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,10 +16,82 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16718.html">Co-designing interatomic potentials with molecular dynamics shifts the accuracy-speed Pareto frontier</a></div><div class="paper-tags"><a href="materials-discovery-360d.html">materials-discovery</a> · <a href="mlip-360d.html">mlip</a></div></td>
+<td>Yongchao Wu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16718">2612.16718</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17267.html">Massively Parallel Simulation of Peptide Interactions</a></div><div class="paper-tags"><a href="mlip-360d.html">mlip</a> · <a href="replica-exchange-360d.html">replica-exchange</a></div></td>
+<td>Charlie B. Tan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17267">2612.17267</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14128.html">Controlling the room-temperature diffusion of water confined to carbon nanotubes: electric field-induced crystallization versus deformation-induced melting</a></div></td>
+<td>Bruno H. S. Mendonça et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14128">2612.14128</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14467.html">Training on sampled conformations brings learned Poisson-Boltzmann solvation to molecular dynamics</a></div></td>
+<td>Yongxian Wu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14467">2612.14467</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14588.html">Finite-Temperature Potential Energy Surfaces for Universal Machine Learning Interatomic Potentials</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="generative-model-360d.html">generative-model</a> · <a href="materials-discovery-360d.html">materials-discovery</a> · <a href="mlip-360d.html">mlip</a></div></td>
 <td>Abhishek Ojha et al.</td>
 <td><a href="http://arxiv.org/abs/2612.14588">2612.14588</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14783.html">Conditions for the growth of high-quality Ti-Al-N films by atom-by-atom growth simulations</a></div><div class="paper-tags"><a href="crystal-structure-360d.html">crystal-structure</a> · <a href="thermodynamic-integration-360d.html">thermodynamic-integration</a></div></td>
+<td>Hassan Ataalite et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14783">2612.14783</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14814.html">VQViP: An Integrated Platform for Structure Visualization, Analysis, and Plotting of VASP and Quantum ESPRESSO Calculations</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="dft-360d.html">dft</a> · <a href="electronic-structure-360d.html">electronic-structure</a></div></td>
+<td>Rajkamal Anand</td>
+<td><a href="http://arxiv.org/abs/2612.14814">2612.14814</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15024.html">How much of a simulated obstacle strength is the simulation? Setup bias in molecular dynamics of dislocation defect interactions in tungsten</a></div><div class="paper-tags"><a href="mlip-360d.html">mlip</a></div></td>
+<td>Suchandrima Das</td>
+<td><a href="http://arxiv.org/abs/2612.15024">2612.15024</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15039.html">Fluence-Controlled Reversal of Coherent Interlayer Sliding in a Polar Weyl Semimetal</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
+<td>Huimin Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15039">2612.15039</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15054.html">Hindered Translation Dominates Entropy Changes in Laser-Induced Temperature-Jump Measurements at Pt(111) Electrodes</a></div></td>
+<td>Antonia Gerstenberg et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15054">2612.15054</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15071.html">Origin of Negative Thermal Expansion in Metal-Organic Framework 5 beyond the Quasi-Harmonic Approximation</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="mof-360d.html">mof</a></div></td>
+<td>Julia Santana-Andreo et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15071">2612.15071</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15283.html">AI agents write the fastest GPU molecular dynamics engine</a></div></td>
+<td>Gianni De Fabritiis et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15283">2612.15283</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15825.html">Crosstalk Accelerated Self-Limiting Assembly</a></div></td>
+<td>Andrew Bo Xiong Lasher et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15825">2612.15825</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-08</td>
@@ -194,6 +266,12 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06242.html">Electronic origins of Brillouin-zone sampling effects on potential-energy surfaces of defects in solids</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="electronic-structure-360d.html">electronic-structure</a></div></td>
 <td>Shanshan Wang et al.</td>
 <td><a href="http://arxiv.org/abs/2612.06242">2612.06242</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15586.html">Learning Transition States and Reaction Barriers Efficiently through Uncertainty-Driven Dynamics with Machine Learning Interatomic Potentials</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="active-learning-360d.html">active-learning</a> · <a href="battery-materials-360d.html">battery-materials</a> · <a href="dft-360d.html">dft</a> · <a href="free-energy-360d.html">free-energy</a> · <a href="mlip-360d.html">mlip</a></div></td>
+<td>Moin Uddin Maruf et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15586">2612.15586</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-02</td>
@@ -9236,23 +9314,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19752.html">Ab initio Simulations of EMI-BF4 Neutral-Surface Interactions in Electrospray Thrusters</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
 <td>Nicholas Laws et al.</td>
 <td><a href="http://arxiv.org/abs/2512.19752">2512.19752</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.15608.html">Determining the chemical potential via universal density functional learning</a></div><div class="paper-tags"><a href="monte-carlo-360d.html">monte-carlo</a></div></td>
-<td>Florian Sammüller et al.</td>
-<td><a href="http://arxiv.org/abs/2506.15608">2506.15608</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2508.05263.html">Best practices for nonadiabatic molecular dynamics simulations</a></div></td>
-<td>Antonio Prlj et al.</td>
-<td><a href="http://arxiv.org/abs/2508.05263">2508.05263</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.08422.html">Trajectory-Dependent Electronic Energy Losses in Ion Range Simulations</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="dft-360d.html">dft</a> · <a href="excited-states-360d.html">excited-states</a></div></td>
-<td>Glen P. Kiely et al.</td>
-<td><a href="http://arxiv.org/abs/2510.08422">2510.08422</a></td>
 </tr>
 </tbody></table>

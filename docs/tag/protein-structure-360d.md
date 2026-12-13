@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>protein-structure — 360d</h1>
-  <span class="paper-count">218 papers</span>
+  <span class="paper-count">219 papers</span>
   <nav class="window-nav"><a href="protein-structure-7d.html">7d</a> <a href="protein-structure-30d.html">30d</a> <a href="protein-structure-90d.html">90d</a> <strong>360d</strong> <a href="protein-structure-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.08478.html">SimpleFold2: Efficient Biomolecular Co-folding with Transformers</a></div><div class="paper-tags"><a href="generative-model-360d.html">generative-model</a> · <a href="protein-llm-360d.html">protein-llm</a></div></td>
+<td>Yuyang Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.08478">2612.08478</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-06</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09436.html">NanoFold: Designing Reproducible Protein Structure Benchmarks through Principled Sampling</a></div><div class="paper-tags"><a href="structure-prediction-360d.html">structure-prediction</a></div></td>
+<td>Chris Hayduk et al.</td>
+<td><a href="http://arxiv.org/abs/2612.09436">2612.09436</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-04</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06918.html">FrontierDrugBench: Benchmarking Intrinsic LLM Capabilities Across Drug Discovery and Development</a></div><div class="paper-tags"><a href="drug-discovery-360d.html">drug-discovery</a> · <a href="structure-prediction-360d.html">structure-prediction</a></div></td>
@@ -32,6 +44,12 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07777.html">RNAcoder: Tokenizing RNA Structure with Local All-Atom Autoencoders</a></div><div class="paper-tags"><a href="property-prediction-360d.html">property-prediction</a></div></td>
 <td>Wissam Karroucha et al.</td>
 <td><a href="http://arxiv.org/abs/2612.07777">2612.07777</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.08281.html">GuideDock: Geometry-Guided Diffusion for Rigid Protein-Protein Docking</a></div></td>
+<td>Patrick Soga et al.</td>
+<td><a href="http://arxiv.org/abs/2612.08281">2612.08281</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-03</td>
@@ -1310,17 +1328,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2505.21236.html">Breaking the Performance Ceiling in Reinforcement Learning requires Inference Strategies</a></div><div class="paper-tags"><a href="reinforcement-learning-360d.html">reinforcement-learning</a></div></td>
 <td>Felix Chalumeau et al.</td>
 <td><a href="http://arxiv.org/abs/2505.21236">2505.21236</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.21052.html">Amortized Active Generation of Pareto Sets</a></div><div class="paper-tags"><a href="generative-model-360d.html">generative-model</a></div></td>
-<td>Daniel M. Steinberg et al.</td>
-<td><a href="http://arxiv.org/abs/2510.21052">2510.21052</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15133.html">HD-Prot: A Protein Language Model for Joint Sequence-Structure Modeling with Continuous Structure Tokens</a></div><div class="paper-tags"><a href="protein-llm-360d.html">protein-llm</a> · <a href="structure-prediction-360d.html">structure-prediction</a></div></td>
-<td>Yi Zhou et al.</td>
-<td><a href="http://arxiv.org/abs/2512.15133">2512.15133</a></td>
 </tr>
 </tbody></table>

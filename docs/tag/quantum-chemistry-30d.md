@@ -22,6 +22,12 @@ current_window: 30d
 <td><a href="http://arxiv.org/abs/2612.09689">2612.09689</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-06</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15591.html">When the Code Writes Itself: AI Agents Are Reshaping the Development of Complex Software in Quantum Chemistry</a></div></td>
+<td>Kalman Szenes et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15591">2612.15591</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05567.html">Online Active Testing: Adaptive Importance Sampling for Unbiased Risk Estimation in Data Streams</a></div></td>
 <td>Hugo Schmutz et al.</td>
@@ -170,11 +176,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.18881.html">Double-Randomized Quantum Singular Value Transformations For Early Fault-Tolerant Quantum Computers</a></div></td>
 <td>Joel Bierman et al.</td>
 <td><a href="http://arxiv.org/abs/2611.18881">2611.18881</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.16420.html">Compensated Grid-Based Hybrid Exchange - A Simple, Accurate, Efficient, and Differentiable Recipe for Large-Scale Molecular Systems</a></div></td>
-<td>Edward G. Hohenstein et al.</td>
-<td><a href="http://arxiv.org/abs/2611.16420">2611.16420</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>protein-structure — all</h1>
-  <span class="paper-count">500 papers</span>
+  <span class="paper-count">503 papers</span>
   <nav class="window-nav"><a href="protein-structure-7d.html">7d</a> <a href="protein-structure-30d.html">30d</a> <a href="protein-structure-90d.html">90d</a> <a href="protein-structure-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: all
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.08478.html">SimpleFold2: Efficient Biomolecular Co-folding with Transformers</a></div><div class="paper-tags"><a href="generative-model-all.html">generative-model</a> · <a href="protein-llm-all.html">protein-llm</a></div></td>
+<td>Yuyang Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.08478">2612.08478</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-06</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09436.html">NanoFold: Designing Reproducible Protein Structure Benchmarks through Principled Sampling</a></div><div class="paper-tags"><a href="structure-prediction-all.html">structure-prediction</a></div></td>
+<td>Chris Hayduk et al.</td>
+<td><a href="http://arxiv.org/abs/2612.09436">2612.09436</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-04</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06918.html">FrontierDrugBench: Benchmarking Intrinsic LLM Capabilities Across Drug Discovery and Development</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="structure-prediction-all.html">structure-prediction</a></div></td>
@@ -32,6 +44,12 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07777.html">RNAcoder: Tokenizing RNA Structure with Local All-Atom Autoencoders</a></div><div class="paper-tags"><a href="property-prediction-all.html">property-prediction</a></div></td>
 <td>Wissam Karroucha et al.</td>
 <td><a href="http://arxiv.org/abs/2612.07777">2612.07777</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.08281.html">GuideDock: Geometry-Guided Diffusion for Rigid Protein-Protein Docking</a></div></td>
+<td>Patrick Soga et al.</td>
+<td><a href="http://arxiv.org/abs/2612.08281">2612.08281</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-03</td>

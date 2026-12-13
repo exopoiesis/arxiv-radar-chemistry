@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16170.html">Topological altermagnetism in K$_3$Fe$_2$Se$_4$</a></div><div class="paper-tags"><a href="ab-initio-90d.html">ab-initio</a></div></td>
+<td>Takahiro Misawa et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16170">2612.16170</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14460.html">Composition and Size Control of Magnetic Ordering in Ni-Co-Cu Alloys and Nanoparticles</a></div><div class="paper-tags"><a href="ab-initio-90d.html">ab-initio</a> · <a href="catalysis-90d.html">catalysis</a> · <a href="monte-carlo-90d.html">monte-carlo</a></div></td>
 <td>Zhi-Hao Wang et al.</td>
@@ -32,6 +38,12 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14927.html">AI-Guided Discovery of Magnetism in a Trinuclear Fe2Ni Metal-Organic Framework</a></div><div class="paper-tags"><a href="mof-90d.html">mof</a></div></td>
 <td>Thilini M. Dinamithra et al.</td>
 <td><a href="http://arxiv.org/abs/2612.14927">2612.14927</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12384.html">Realization and Investigation of Kagome spin ice state in the frustrated intermetallic compound HoAgGe</a></div><div class="paper-tags"><a href="phase-transition-90d.html">phase-transition</a></div></td>
+<td>Xueling Cui et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12384">2612.12384</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-08</td>
@@ -476,17 +488,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.16143.html">Mode-selective phonon effects on magnetism and superconductivity in trilayer nickelates</a></div><div class="paper-tags"><a href="ab-initio-90d.html">ab-initio</a></div></td>
 <td>C. Alexander Baum et al.</td>
 <td><a href="http://arxiv.org/abs/2609.16143">2609.16143</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.14294.html">Time- and Frequency-Resolved Observation of Inverse Orbital Hall Effect in Gallium Nitride via Terahertz Polarimetry</a></div><div class="paper-tags"><a href="2d-materials-90d.html">2d-materials</a></div></td>
-<td>Kota Aikyo et al.</td>
-<td><a href="http://arxiv.org/abs/2609.14294">2609.14294</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.14371.html">Accelerating ab initio spin-phonon relaxation simulation of single-ion magnets by quantum embedding and spatial truncation</a></div><div class="paper-tags"><a href="quantum-computing-90d.html">quantum-computing</a></div></td>
-<td>Yifan Deng et al.</td>
-<td><a href="http://arxiv.org/abs/2609.14371">2609.14371</a></td>
 </tr>
 </tbody></table>

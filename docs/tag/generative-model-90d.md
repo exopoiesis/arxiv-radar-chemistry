@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>generative-model — 90d</h1>
-  <span class="paper-count">126 papers</span>
+  <span class="paper-count">139 papers</span>
   <nav class="window-nav"><a href="generative-model-7d.html">7d</a> <a href="generative-model-30d.html">30d</a> <strong>90d</strong> <a href="generative-model-360d.html">360d</a> <a href="generative-model-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,10 +16,40 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16201.html">Sampling correlated nucleons in $^{16}$O with flow matching generative model</a></div><div class="paper-tags"><a href="ab-initio-90d.html">ab-initio</a> · <a href="diffusion-model-90d.html">diffusion-model</a> · <a href="monte-carlo-90d.html">monte-carlo</a></div></td>
+<td>Jia-Nan Lu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16201">2612.16201</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17203.html">Iterative Value-Guided Tilting for Fine-Tuning Discrete Diffusion Models</a></div><div class="paper-tags"><a href="diffusion-model-90d.html">diffusion-model</a> · <a href="property-prediction-90d.html">property-prediction</a> · <a href="protein-ligand-90d.html">protein-ligand</a></div></td>
+<td>Jawad Chemaou et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17203">2612.17203</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17224.html">MatterGen2: Inverse design of inorganic materials with up to 100 atoms</a></div><div class="paper-tags"><a href="ab-initio-90d.html">ab-initio</a> · <a href="band-gap-90d.html">band-gap</a> · <a href="diffusion-model-90d.html">diffusion-model</a> · <a href="materials-discovery-90d.html">materials-discovery</a></div></td>
+<td>Daniel Zügner et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17224">2612.17224</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14588.html">Finite-Temperature Potential Energy Surfaces for Universal Machine Learning Interatomic Potentials</a></div><div class="paper-tags"><a href="dft-90d.html">dft</a> · <a href="materials-discovery-90d.html">materials-discovery</a> · <a href="mlip-90d.html">mlip</a> · <a href="molecular-dynamics-90d.html">molecular-dynamics</a></div></td>
 <td>Abhishek Ojha et al.</td>
 <td><a href="http://arxiv.org/abs/2612.14588">2612.14588</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15018.html">Aligning Denoising Generative Models with Reinforcement Learning for Structure-based Drug Design</a></div><div class="paper-tags"><a href="drug-discovery-90d.html">drug-discovery</a> · <a href="protein-ligand-90d.html">protein-ligand</a> · <a href="reinforcement-learning-90d.html">reinforcement-learning</a></div></td>
+<td>Yizhen Luo et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15018">2612.15018</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.08478.html">SimpleFold2: Efficient Biomolecular Co-folding with Transformers</a></div><div class="paper-tags"><a href="protein-llm-90d.html">protein-llm</a> · <a href="protein-structure-90d.html">protein-structure</a></div></td>
+<td>Yuyang Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.08478">2612.08478</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-08</td>
@@ -34,10 +64,34 @@ current_window: 90d
 <td><a href="http://arxiv.org/abs/2612.13226">2612.13226</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14084.html">Dr.Agent: Agentic Scene Reconstruction Using Differentiable Rendering</a></div></td>
+<td>Peiyu Xu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14084">2612.14084</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10350.html">Depicting Proteins in Cells: Sequence-Conditioned Generation of Subcellular Localization Images</a></div><div class="paper-tags"><a href="protein-function-90d.html">protein-function</a></div></td>
+<td>Yuhang Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10350">2612.10350</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10833.html">HRFlowNet: Hierarchical Reaction-Driven GFlowNet for Million-Scale Building-Block Libraries</a></div><div class="paper-tags"><a href="molecular-generation-90d.html">molecular-generation</a></div></td>
+<td>Kai Zhao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10833">2612.10833</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-07</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11198.html">Sheaf-Based Geometric Transport for Structure-Based Drug Design</a></div><div class="paper-tags"><a href="drug-discovery-90d.html">drug-discovery</a> · <a href="gnn-90d.html">gnn</a> · <a href="molecular-generation-90d.html">molecular-generation</a> · <a href="molecular-representation-90d.html">molecular-representation</a></div></td>
 <td>Alessio Borgi et al.</td>
 <td><a href="http://arxiv.org/abs/2612.11198">2612.11198</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11317.html">LQ-Molecule: Modeling all-atom biomolecular dynamics</a></div><div class="paper-tags"><a href="enhanced-sampling-90d.html">enhanced-sampling</a> · <a href="structure-prediction-90d.html">structure-prediction</a></div></td>
+<td>Yi Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.11317">2612.11317</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-06</td>
@@ -53,9 +107,39 @@ current_window: 90d
 </tr>
 <tr class="paper">
 <td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06801.html">SEE: Size-Extrapolative Efficient Geometric Model for Structure Prediction of Amorphous Materials</a></div><div class="paper-tags"><a href="crystal-structure-90d.html">crystal-structure</a> · <a href="structure-prediction-90d.html">structure-prediction</a></div></td>
+<td>Anyi Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06801">2612.06801</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06822.html">LoopMOF: Looped Diffusion for All-Atom Generation of Metal-Organic Frameworks</a></div><div class="paper-tags"><a href="diffusion-model-90d.html">diffusion-model</a> · <a href="mof-90d.html">mof</a></div></td>
+<td>Fengxu Yang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06822">2612.06822</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07165.html">SiliCatrix: Closed-Loop Structure Discovery and Agent-Guided Doping Design</a></div><div class="paper-tags"><a href="ab-initio-90d.html">ab-initio</a> · <a href="dft-90d.html">dft</a> · <a href="materials-discovery-90d.html">materials-discovery</a> · <a href="mlip-90d.html">mlip</a></div></td>
 <td>Yang Zhang et al.</td>
 <td><a href="http://arxiv.org/abs/2612.07165">2612.07165</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07252.html">Likelihood Is Not Sample Quality: Correcting Generative Model Scores for Local Entropy across Text, Images, and Proteins</a></div><div class="paper-tags"><a href="diffusion-model-90d.html">diffusion-model</a></div></td>
+<td>Francesco Calvanese et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07252">2612.07252</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07744.html">Steering Flexible-Size Molecular Generation via RL on Trans-Dimensional Flows</a></div><div class="paper-tags"><a href="reinforcement-learning-90d.html">reinforcement-learning</a></div></td>
+<td>Adrien Goldszal et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07744">2612.07744</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07884.html">A new actor for ultrafast optical Monte Carlo simulations in GATE10</a></div><div class="paper-tags"><a href="monte-carlo-90d.html">monte-carlo</a></div></td>
+<td>Stephan Naunheim et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07884">2612.07884</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-03</td>
@@ -764,11 +848,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.15077.html">Ensemble-Conditioned Molecular Design</a></div><div class="paper-tags"><a href="drug-discovery-90d.html">drug-discovery</a></div></td>
 <td>Ross Irwin et al.</td>
 <td><a href="http://arxiv.org/abs/2609.15077">2609.15077</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.14741.html">A property-registry contract for retrieve-or-refuse thermal-mechanical lattice search</a></div></td>
-<td>Shaoliang Yang et al.</td>
-<td><a href="http://arxiv.org/abs/2609.14741">2609.14741</a></td>
 </tr>
 </tbody></table>

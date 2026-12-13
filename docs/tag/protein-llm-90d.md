@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>protein-llm — 90d</h1>
-  <span class="paper-count">17 papers</span>
+  <span class="paper-count">21 papers</span>
   <nav class="window-nav"><a href="protein-llm-7d.html">7d</a> <a href="protein-llm-30d.html">30d</a> <strong>90d</strong> <a href="protein-llm-360d.html">360d</a> <a href="protein-llm-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,10 +16,34 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16089.html">Diagnosing and Correcting Structural Deficiencies in Protein Language Model-Based Mutation Stability Predictions</a></div></td>
+<td>Krish Gopalan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.16089">2612.16089</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.08478.html">SimpleFold2: Efficient Biomolecular Co-folding with Transformers</a></div><div class="paper-tags"><a href="generative-model-90d.html">generative-model</a> · <a href="protein-structure-90d.html">protein-structure</a></div></td>
+<td>Yuyang Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.08478">2612.08478</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12705.html">Combining Sequence Alignments and Protein Embeddings Before Clustering: a Species-Aware Graph Reweighting</a></div></td>
+<td>Defne Ozguven et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12705">2612.12705</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-04</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06694.html">Making Generative Protein Language Models Faster and Less Repetitive with Post-Training</a></div><div class="paper-tags"><a href="generative-model-90d.html">generative-model</a></div></td>
 <td>Jake Silberg et al.</td>
 <td><a href="http://arxiv.org/abs/2612.06694">2612.06694</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.08387.html">Bridging Scoring and Generation: Trajectory-Balance Learning for Antibody Affinity Maturation</a></div><div class="paper-tags"><a href="protein-ligand-90d.html">protein-ligand</a></div></td>
+<td>Xinyan Zhao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.08387">2612.08387</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-03</td>

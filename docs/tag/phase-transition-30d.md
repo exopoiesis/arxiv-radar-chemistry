@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>phase-transition — 30d</h1>
-  <span class="paper-count">8 papers</span>
+  <span class="paper-count">9 papers</span>
   <nav class="window-nav"><a href="phase-transition-7d.html">7d</a> <strong>30d</strong> <a href="phase-transition-90d.html">90d</a> <a href="phase-transition-360d.html">360d</a> <a href="phase-transition-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -17,9 +17,21 @@ current_window: 30d
 <tbody>
 <tr class="paper">
 <td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12384.html">Realization and Investigation of Kagome spin ice state in the frustrated intermetallic compound HoAgGe</a></div><div class="paper-tags"><a href="magnetic-properties-30d.html">magnetic-properties</a></div></td>
+<td>Xueling Cui et al.</td>
+<td><a href="http://arxiv.org/abs/2612.12384">2612.12384</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12839.html">Ultra-high-capacity and Stable Cathodes for Sodium-ion Batteries Discovered by Lifecycle-aware Active Learning</a></div><div class="paper-tags"><a href="battery-materials-30d.html">battery-materials</a> · <a href="dft-30d.html">dft</a></div></td>
 <td>Xuyu Dong et al.</td>
 <td><a href="http://arxiv.org/abs/2612.12839">2612.12839</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10209.html">Quasi-Static Approach to Solid-Solid Nucleation</a></div><div class="paper-tags"><a href="metadynamics-30d.html">metadynamics</a></div></td>
+<td>Weijian Jiang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10209">2612.10209</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-04</td>
@@ -56,11 +68,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.25178.html">The phase diagram of fluid hydrogen near melting from machine-learned interatomic potentials trained on quantum Monte Carlo</a></div><div class="paper-tags"><a href="mlip-30d.html">mlip</a> · <a href="molecular-dynamics-30d.html">molecular-dynamics</a> · <a href="monte-carlo-30d.html">monte-carlo</a></div></td>
 <td>Shubhang Goswami et al.</td>
 <td><a href="http://arxiv.org/abs/2611.25178">2611.25178</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.16147.html">Humidity-modulated Ostwald Step Rule in $\rm FAPbI_3$ Martensitic Transitions</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="crystal-structure-30d.html">crystal-structure</a></div></td>
-<td>Ping Tuo et al.</td>
-<td><a href="http://arxiv.org/abs/2611.16147">2611.16147</a></td>
 </tr>
 </tbody></table>

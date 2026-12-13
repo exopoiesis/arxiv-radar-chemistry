@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>quantum-chemistry — all</h1>
-  <span class="paper-count">685 papers</span>
+  <span class="paper-count">686 papers</span>
   <nav class="window-nav"><a href="quantum-chemistry-7d.html">7d</a> <a href="quantum-chemistry-30d.html">30d</a> <a href="quantum-chemistry-90d.html">90d</a> <a href="quantum-chemistry-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -20,6 +20,12 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09689.html">On the electronic absorption spectra of specific aromatic molecules in space</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
 <td>Qi Lin et al.</td>
 <td><a href="http://arxiv.org/abs/2612.09689">2612.09689</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-06</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15591.html">When the Code Writes Itself: AI Agents Are Reshaping the Development of Complex Software in Quantum Chemistry</a></div></td>
+<td>Kalman Szenes et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15591">2612.15591</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-03</td>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>drug-discovery — 360d</h1>
-  <span class="paper-count">458 papers</span>
+  <span class="paper-count">459 papers</span>
   <nav class="window-nav"><a href="drug-discovery-7d.html">7d</a> <a href="drug-discovery-30d.html">30d</a> <a href="drug-discovery-90d.html">90d</a> <strong>360d</strong> <a href="drug-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -26,6 +26,18 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16840.html">Glutathione Reactivity of Covalent Warheads: Laying the Groundwork for Fault-Tolerant Quantum Computing in Drug Discovery</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="quantum-computing-360d.html">quantum-computing</a></div></td>
 <td>Borna Zandkarimi et al.</td>
 <td><a href="http://arxiv.org/abs/2612.16840">2612.16840</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17576.html">Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures</a></div><div class="paper-tags"><a href="diffusion-model-360d.html">diffusion-model</a> · <a href="gnn-360d.html">gnn</a> · <a href="molecular-generation-360d.html">molecular-generation</a> · <a href="molecular-representation-360d.html">molecular-representation</a></div></td>
+<td>Alex Souza Carvalho et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17576">2612.17576</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17675.html">From Performance to Decision: Evaluation, Not Architecture, Drives Virtual-Screening Conclusions</a></div><div class="paper-tags"><a href="gnn-360d.html">gnn</a> · <a href="molecular-representation-360d.html">molecular-representation</a></div></td>
+<td>Marvellous O. Ajala</td>
+<td><a href="http://arxiv.org/abs/2612.17675">2612.17675</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-09</td>
@@ -2756,11 +2768,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17659.html">Generative Multi-Objective Bayesian Optimization with Scalable Batch Evaluations for Sample-Efficient De Novo Molecular Design</a></div><div class="paper-tags"><a href="battery-materials-360d.html">battery-materials</a> · <a href="bayesian-optimization-360d.html">bayesian-optimization</a> · <a href="chemical-space-360d.html">chemical-space</a> · <a href="generative-model-360d.html">generative-model</a> · <a href="molecular-generation-360d.html">molecular-generation</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
 <td>Madhav R. Muthyala et al.</td>
 <td><a href="http://arxiv.org/abs/2512.17659">2512.17659</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16177.html">Optimizing Quantum Data Embeddings for Ligand-Based Virtual Screening</a></div><div class="paper-tags"><a href="molecular-representation-360d.html">molecular-representation</a></div></td>
-<td>Junggu Choi et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16177">2512.16177</a></td>
 </tr>
 </tbody></table>

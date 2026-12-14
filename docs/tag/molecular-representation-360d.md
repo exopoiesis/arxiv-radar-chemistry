@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>molecular-representation — 360d</h1>
-  <span class="paper-count">153 papers</span>
+  <span class="paper-count">154 papers</span>
   <nav class="window-nav"><a href="molecular-representation-7d.html">7d</a> <a href="molecular-representation-30d.html">30d</a> <a href="molecular-representation-90d.html">90d</a> <strong>360d</strong> <a href="molecular-representation-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17576.html">Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures</a></div><div class="paper-tags"><a href="diffusion-model-360d.html">diffusion-model</a> · <a href="drug-discovery-360d.html">drug-discovery</a> · <a href="gnn-360d.html">gnn</a> · <a href="molecular-generation-360d.html">molecular-generation</a></div></td>
+<td>Alex Souza Carvalho et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17576">2612.17576</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17675.html">From Performance to Decision: Evaluation, Not Architecture, Drives Virtual-Screening Conclusions</a></div><div class="paper-tags"><a href="drug-discovery-360d.html">drug-discovery</a> · <a href="gnn-360d.html">gnn</a></div></td>
+<td>Marvellous O. Ajala</td>
+<td><a href="http://arxiv.org/abs/2612.17675">2612.17675</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15163.html">fpsketch: GPU-friendly min-max Tanimoto similarity for count fingerprints</a></div></td>
@@ -926,11 +938,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2505.01912.html">BOOM: Benchmarking Out-Of-distribution Molecular Property Predictions of Machine Learning Models</a></div><div class="paper-tags"><a href="property-prediction-360d.html">property-prediction</a></div></td>
 <td>Evan R. Antoniuk et al.</td>
 <td><a href="http://arxiv.org/abs/2505.01912">2505.01912</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16177.html">Optimizing Quantum Data Embeddings for Ligand-Based Virtual Screening</a></div><div class="paper-tags"><a href="drug-discovery-360d.html">drug-discovery</a></div></td>
-<td>Junggu Choi et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16177">2512.16177</a></td>
 </tr>
 </tbody></table>

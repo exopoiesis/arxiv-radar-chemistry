@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>monte-carlo — 30d</h1>
-  <span class="paper-count">26 papers</span>
+  <span class="paper-count">25 papers</span>
   <nav class="window-nav"><a href="monte-carlo-7d.html">7d</a> <strong>30d</strong> <a href="monte-carlo-90d.html">90d</a> <a href="monte-carlo-360d.html">360d</a> <a href="monte-carlo-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18402.html">Polydispersity manifestation on conformational properties of star polymers</a></div><div class="paper-tags"><a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
+<td>Ostap Kalyuzhnyi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18402">2612.18402</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16201.html">Sampling correlated nucleons in $^{16}$O with flow matching generative model</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="diffusion-model-30d.html">diffusion-model</a> · <a href="generative-model-30d.html">generative-model</a></div></td>
@@ -158,17 +164,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.19553.html">A Neural Density Functional for Spatial Structure and Orientational Ordering in Two-Dimensional Lattice Hard Rods</a></div><div class="paper-tags"><a href="dft-30d.html">dft</a> · <a href="free-energy-30d.html">free-energy</a></div></td>
 <td>Paul Bitzer et al.</td>
 <td><a href="http://arxiv.org/abs/2611.19553">2611.19553</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.18830.html">Determination of $V_{ud}$ from superallowed $β$ decays using effective field theory</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a></div></td>
-<td>Samuel Novario et al.</td>
-<td><a href="http://arxiv.org/abs/2611.18830">2611.18830</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.18843.html">Ab initio calculations of ${\barδ_\text{NS}}$ and extraction of ${V_{ud}}$ using effective field theory</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a></div></td>
-<td>Samuel Novario et al.</td>
-<td><a href="http://arxiv.org/abs/2611.18843">2611.18843</a></td>
 </tr>
 </tbody></table>

@@ -28,6 +28,18 @@ current_window: 30d
 <td><a href="http://arxiv.org/abs/2612.16840">2612.16840</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17576.html">Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures</a></div><div class="paper-tags"><a href="diffusion-model-30d.html">diffusion-model</a> · <a href="gnn-30d.html">gnn</a> · <a href="molecular-generation-30d.html">molecular-generation</a> · <a href="molecular-representation-30d.html">molecular-representation</a></div></td>
+<td>Alex Souza Carvalho et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17576">2612.17576</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17675.html">From Performance to Decision: Evaluation, Not Architecture, Drives Virtual-Screening Conclusions</a></div><div class="paper-tags"><a href="gnn-30d.html">gnn</a> · <a href="molecular-representation-30d.html">molecular-representation</a></div></td>
+<td>Marvellous O. Ajala</td>
+<td><a href="http://arxiv.org/abs/2612.17675">2612.17675</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11813.html">Plausible Biomolecular Structure Prediction via Physics-informed Reinforcement Learning</a></div><div class="paper-tags"><a href="diffusion-model-30d.html">diffusion-model</a> · <a href="protein-ligand-30d.html">protein-ligand</a> · <a href="reinforcement-learning-30d.html">reinforcement-learning</a> · <a href="structure-prediction-30d.html">structure-prediction</a></div></td>
 <td>Tai Dang et al.</td>
@@ -218,17 +230,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.19158.html">Simulated Annealing with Topological Spatial Chunking for De Novo Protein Sequence Design</a></div><div class="paper-tags"><a href="protein-structure-30d.html">protein-structure</a></div></td>
 <td>Kandula Eswara Sai Kumar</td>
 <td><a href="http://arxiv.org/abs/2611.19158">2611.19158</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.18043.html">Enrichment-Oriented Virtual Screening of Perovskite Solar Cells through Reinforcement Learning</a></div><div class="paper-tags"><a href="crystal-structure-30d.html">crystal-structure</a></div></td>
-<td>Yezeyuan Zheng et al.</td>
-<td><a href="http://arxiv.org/abs/2611.18043">2611.18043</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.18846.html">Multi-Assay Antibody Developability Prediction with Shared Structure-Language Representations</a></div><div class="paper-tags"><a href="protein-llm-30d.html">protein-llm</a></div></td>
-<td>Daria B. Kokh</td>
-<td><a href="http://arxiv.org/abs/2611.18846">2611.18846</a></td>
 </tr>
 </tbody></table>

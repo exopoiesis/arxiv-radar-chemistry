@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>materials-science — 30d</h1>
-  <span class="paper-count">18 papers</span>
+  <span class="paper-count">15 papers</span>
   <nav class="window-nav"><a href="materials-science-7d.html">7d</a> <strong>30d</strong> <a href="materials-science-90d.html">90d</a> <a href="materials-science-360d.html">360d</a> <a href="materials-science-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18520.html">Robust kagome superlattice self-assembly via geometric selection</a></div><div class="paper-tags"><a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
+<td>Ruijian Zhu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18520">2612.18520</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12507.html">PhaseGraph: Unlocking Materials Knowledge from Archival Phase Diagrams through Graph Extraction and Structural Comparison</a></div><div class="paper-tags"><a href="materials-discovery-30d.html">materials-discovery</a></div></td>
@@ -98,29 +104,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.25779.html">Intelligent Imaging of Thermal Transport in Nanostructures</a></div><div class="paper-tags"><a href="materials-discovery-30d.html">materials-discovery</a> · <a href="thermal-properties-30d.html">thermal-properties</a></div></td>
 <td>Xin Qian et al.</td>
 <td><a href="http://arxiv.org/abs/2611.25779">2611.25779</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.18121.html">Optimizing Drilling Trajectories in Multi-Material Structures Using Quantum Annealers</a></div></td>
-<td>Eneko Osaba et al.</td>
-<td><a href="http://arxiv.org/abs/2611.18121">2611.18121</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.18122.html">Quantum phase estimation on a Rydberg quantum simulator</a></div><div class="paper-tags"><a href="excited-states-30d.html">excited-states</a> · <a href="quantum-chemistry-30d.html">quantum-chemistry</a></div></td>
-<td>Hendrik Timme et al.</td>
-<td><a href="http://arxiv.org/abs/2611.18122">2611.18122</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.18420.html">Graph diffusion transformer for interpretable generation and inverse design of disordered atomic structures</a></div><div class="paper-tags"><a href="generative-model-30d.html">generative-model</a></div></td>
-<td>Jiani Hu et al.</td>
-<td><a href="http://arxiv.org/abs/2611.18420">2611.18420</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.18797.html">A Practitioner&#x27;s Guide to Materials Theory and Computation in the Age of Big Data and Artificial Intelligence</a></div><div class="paper-tags"><a href="dft-30d.html">dft</a> · <a href="generative-model-30d.html">generative-model</a> · <a href="gnn-30d.html">gnn</a> · <a href="magnetic-properties-30d.html">magnetic-properties</a> · <a href="materials-discovery-30d.html">materials-discovery</a> · <a href="mlip-30d.html">mlip</a> · <a href="property-prediction-30d.html">property-prediction</a></div></td>
-<td>Jack Yang</td>
-<td><a href="http://arxiv.org/abs/2611.18797">2611.18797</a></td>
 </tr>
 </tbody></table>

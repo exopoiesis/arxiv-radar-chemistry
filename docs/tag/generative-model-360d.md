@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>generative-model — 360d</h1>
-  <span class="paper-count">472 papers</span>
+  <span class="paper-count">471 papers</span>
   <nav class="window-nav"><a href="generative-model-7d.html">7d</a> <a href="generative-model-30d.html">30d</a> <a href="generative-model-90d.html">90d</a> <strong>360d</strong> <a href="generative-model-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18355.html">Not How Much, but Where: A Jump-Process Theory of Probability Redistribution and Convergence in Generative Models</a></div></td>
+<td>Nagesh B. E. et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18355">2612.18355</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16201.html">Sampling correlated nucleons in $^{16}$O with flow matching generative model</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="diffusion-model-360d.html">diffusion-model</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
@@ -2834,17 +2840,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17659.html">Generative Multi-Objective Bayesian Optimization with Scalable Batch Evaluations for Sample-Efficient De Novo Molecular Design</a></div><div class="paper-tags"><a href="battery-materials-360d.html">battery-materials</a> · <a href="bayesian-optimization-360d.html">bayesian-optimization</a> · <a href="chemical-space-360d.html">chemical-space</a> · <a href="drug-discovery-360d.html">drug-discovery</a> · <a href="molecular-generation-360d.html">molecular-generation</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
 <td>Madhav R. Muthyala et al.</td>
 <td><a href="http://arxiv.org/abs/2512.17659">2512.17659</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.00774.html">GeoGraph: Geometric and Graph-based Ensemble Descriptors for Intrinsically Disordered Proteins</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="protein-llm-360d.html">protein-llm</a></div></td>
-<td>Eoin Quinn et al.</td>
-<td><a href="http://arxiv.org/abs/2510.00774">2510.00774</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16607.html">Riemannian Stochastic Interpolants for Amorphous Particle Systems</a></div><div class="paper-tags"><a href="gnn-360d.html">gnn</a></div></td>
-<td>Louis Grenioux et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16607">2512.16607</a></td>
 </tr>
 </tbody></table>

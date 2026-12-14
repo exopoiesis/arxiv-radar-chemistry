@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>mlip — all</h1>
-  <span class="paper-count">1073 papers</span>
+  <span class="paper-count">1078 papers</span>
   <nav class="window-nav"><a href="mlip-7d.html">7d</a> <a href="mlip-30d.html">30d</a> <a href="mlip-90d.html">90d</a> <a href="mlip-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,36 @@ current_window: all
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17999.html">Pretrained Machine Learning Potential Descriptors Improve NMR Shielding Predictions for Large Molecules</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="gnn-all.html">gnn</a></div></td>
+<td>Ryoichi Uchiyama et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17999">2612.17999</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18175.html">Hidden Freedom in Machine-Learned Charges: Subsystem Chemical Potential Fixes Charge Transfer</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
+<td>Zhenzhu Li</td>
+<td><a href="http://arxiv.org/abs/2612.18175">2612.18175</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18623.html">Sparse Mixture of Experts for Accelerating Machine-Learned Interatomic Potentials</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="electronic-structure-all.html">electronic-structure</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
+<td>Nicholas Casetti et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18623">2612.18623</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18783.html">Machine-learned molecular dynamics on a photonic processor</a></div><div class="paper-tags"><a href="battery-materials-all.html">battery-materials</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
+<td>Pascal Friederich</td>
+<td><a href="http://arxiv.org/abs/2612.18783">2612.18783</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18790.html">Molly.jl: flexible, fast and differentiable molecular simulation</a></div><div class="paper-tags"><a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
+<td>Joe G Greener et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18790">2612.18790</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15932.html">TurboMACE: Fast and Memory-Efficient Inference for MACE Interatomic Potentials</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>

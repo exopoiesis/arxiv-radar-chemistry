@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>gnn — 30d</h1>
-  <span class="paper-count">33 papers</span>
+  <span class="paper-count">34 papers</span>
   <nav class="window-nav"><a href="gnn-7d.html">7d</a> <strong>30d</strong> <a href="gnn-90d.html">90d</a> <a href="gnn-360d.html">360d</a> <a href="gnn-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,10 +16,34 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17999.html">Pretrained Machine Learning Potential Descriptors Improve NMR Shielding Predictions for Large Molecules</a></div><div class="paper-tags"><a href="dft-30d.html">dft</a> · <a href="mlip-30d.html">mlip</a></div></td>
+<td>Ryoichi Uchiyama et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17999">2612.17999</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19022.html">PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics</a></div><div class="paper-tags"><a href="chemical-space-30d.html">chemical-space</a> · <a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
+<td>Guoyue Xu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19022">2612.19022</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16752.html">Force-Field-Aligned Equivariant Path Complex Neural Networks for Learning Interatomic Potentials</a></div><div class="paper-tags"><a href="mlip-30d.html">mlip</a></div></td>
 <td>Long Nguyen et al.</td>
 <td><a href="http://arxiv.org/abs/2612.16752">2612.16752</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17576.html">Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures</a></div><div class="paper-tags"><a href="diffusion-model-30d.html">diffusion-model</a> · <a href="drug-discovery-30d.html">drug-discovery</a> · <a href="molecular-generation-30d.html">molecular-generation</a> · <a href="molecular-representation-30d.html">molecular-representation</a></div></td>
+<td>Alex Souza Carvalho et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17576">2612.17576</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17675.html">From Performance to Decision: Evaluation, Not Architecture, Drives Virtual-Screening Conclusions</a></div><div class="paper-tags"><a href="drug-discovery-30d.html">drug-discovery</a> · <a href="molecular-representation-30d.html">molecular-representation</a></div></td>
+<td>Marvellous O. Ajala</td>
+<td><a href="http://arxiv.org/abs/2612.17675">2612.17675</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-09</td>
@@ -194,23 +218,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.19793.html">IANN: A Unified Framework for Equivariant InterAtomic Neural Networks with User-Friendly Implementation</a></div><div class="paper-tags"><a href="dft-30d.html">dft</a> · <a href="mlip-30d.html">mlip</a></div></td>
 <td>Changzhi Ai et al.</td>
 <td><a href="http://arxiv.org/abs/2611.19793">2611.19793</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.17886.html">Quantum Graph Neural Networks: Architectures, Trainability, and Applications</a></div></td>
-<td>Zeinab Sharifi et al.</td>
-<td><a href="http://arxiv.org/abs/2611.17886">2611.17886</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.18430.html">Validating Graph Neural Network Feature Attribution Through Local Perturbations: A Study on CoMoFeNiCu Decomposition Enthalpy</a></div><div class="paper-tags"><a href="dft-30d.html">dft</a></div></td>
-<td>Miguel Tenorio et al.</td>
-<td><a href="http://arxiv.org/abs/2611.18430">2611.18430</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.18797.html">A Practitioner&#x27;s Guide to Materials Theory and Computation in the Age of Big Data and Artificial Intelligence</a></div><div class="paper-tags"><a href="dft-30d.html">dft</a> · <a href="generative-model-30d.html">generative-model</a> · <a href="magnetic-properties-30d.html">magnetic-properties</a> · <a href="materials-discovery-30d.html">materials-discovery</a> · <a href="materials-science-30d.html">materials-science</a> · <a href="mlip-30d.html">mlip</a> · <a href="property-prediction-30d.html">property-prediction</a></div></td>
-<td>Jack Yang</td>
-<td><a href="http://arxiv.org/abs/2611.18797">2611.18797</a></td>
 </tr>
 </tbody></table>

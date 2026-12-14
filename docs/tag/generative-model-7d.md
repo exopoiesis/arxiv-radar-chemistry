@@ -16,6 +16,12 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18355.html">Not How Much, but Where: A Jump-Process Theory of Probability Redistribution and Convergence in Generative Models</a></div></td>
+<td>Nagesh B. E. et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18355">2612.18355</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16201.html">Sampling correlated nucleons in $^{16}$O with flow matching generative model</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="diffusion-model-7d.html">diffusion-model</a> · <a href="monte-carlo-7d.html">monte-carlo</a></div></td>
 <td>Jia-Nan Lu et al.</td>
@@ -92,11 +98,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11317.html">LQ-Molecule: Modeling all-atom biomolecular dynamics</a></div><div class="paper-tags"><a href="enhanced-sampling-7d.html">enhanced-sampling</a> · <a href="structure-prediction-7d.html">structure-prediction</a></div></td>
 <td>Yi Wang et al.</td>
 <td><a href="http://arxiv.org/abs/2612.11317">2612.11317</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09422.html">EduRAG: A Retrieval-Augmented Chatbot for Open Educational Resource Discovery</a></div></td>
-<td>Tayyab Ali et al.</td>
-<td><a href="http://arxiv.org/abs/2612.09422">2612.09422</a></td>
 </tr>
 </tbody></table>

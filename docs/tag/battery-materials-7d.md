@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>battery-materials — 7d</h1>
-  <span class="paper-count">3 papers</span>
+  <span class="paper-count">5 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="battery-materials-30d.html">30d</a> <a href="battery-materials-90d.html">90d</a> <a href="battery-materials-360d.html">360d</a> <a href="battery-materials-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,24 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17995.html">ICE-CP2K: Variational Coupling and Dual-Window Potential Referencing for Implicit Continuum Electrolytes in Gaussian and Plane Wave DFT</a></div><div class="paper-tags"><a href="dft-7d.html">dft</a></div></td>
+<td>Yichen Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17995">2612.17995</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18783.html">Machine-learned molecular dynamics on a photonic processor</a></div><div class="paper-tags"><a href="mlip-7d.html">mlip</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
+<td>Pascal Friederich</td>
+<td><a href="http://arxiv.org/abs/2612.18783">2612.18783</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17575.html">Bayesian phase-property maps for molten salt design: Application to LiF-NaF-KF</a></div><div class="paper-tags"><a href="dft-7d.html">dft</a></div></td>
+<td>Danil Bortok et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17575">2612.17575</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12839.html">Ultra-high-capacity and Stable Cathodes for Sodium-ion Batteries Discovered by Lifecycle-aware Active Learning</a></div><div class="paper-tags"><a href="dft-7d.html">dft</a> · <a href="phase-transition-7d.html">phase-transition</a></div></td>
@@ -26,11 +44,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13234.html">Thermomechanical Density Functional Theory of Nanoconfined Electrolytes with Finite-Size Zwitterions</a></div><div class="paper-tags"><a href="dft-7d.html">dft</a> · <a href="monte-carlo-7d.html">monte-carlo</a></div></td>
 <td>Yury A. Budkov et al.</td>
 <td><a href="http://arxiv.org/abs/2612.13234">2612.13234</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09268.html">Machine-Learned Molecular Dynamics Reveals Temperature-Dependent Solid Electrolyte Interphase Chemistry on Lithium Metal</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
-<td>Abibat Adekoya-Olowofela et al.</td>
-<td><a href="http://arxiv.org/abs/2612.09268">2612.09268</a></td>
 </tr>
 </tbody></table>

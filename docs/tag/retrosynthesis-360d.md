@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17986.html">RetroGraft: Verifier-Guided Multi-Scale Repair for LLM-Based Retrosynthesis Planning</a></div></td>
+<td>Chang Liao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17986">2612.17986</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12524.html">Blind spots and strengths of LLMs in predicting chemical reaction conditions and incompatibilities</a></div></td>
 <td>Théo A. Neukomm et al.</td>
@@ -566,11 +572,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.04628.html">Projecting Molecules into Synthesizable Chemical Spaces</a></div><div class="paper-tags"><a href="chemical-space-360d.html">chemical-space</a> · <a href="drug-discovery-360d.html">drug-discovery</a> · <a href="generative-model-360d.html">generative-model</a></div></td>
 <td>Shitong Luo et al.</td>
 <td><a href="http://arxiv.org/abs/2406.04628">2406.04628</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16424.html">Synthelite: Chemist-aligned and feasibility-aware synthesis planning with LLMs</a></div></td>
-<td>Nguyen Xuan-Vu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16424">2512.16424</a></td>
 </tr>
 </tbody></table>

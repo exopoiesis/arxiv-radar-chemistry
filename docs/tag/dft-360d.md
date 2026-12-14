@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dft — 360d</h1>
-  <span class="paper-count">2008 papers</span>
+  <span class="paper-count">2009 papers</span>
   <nav class="window-nav"><a href="dft-7d.html">7d</a> <a href="dft-30d.html">30d</a> <a href="dft-90d.html">90d</a> <strong>360d</strong> <a href="dft-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,54 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17995.html">ICE-CP2K: Variational Coupling and Dual-Window Potential Referencing for Implicit Continuum Electrolytes in Gaussian and Plane Wave DFT</a></div><div class="paper-tags"><a href="battery-materials-360d.html">battery-materials</a></div></td>
+<td>Yichen Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17995">2612.17995</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17999.html">Pretrained Machine Learning Potential Descriptors Improve NMR Shielding Predictions for Large Molecules</a></div><div class="paper-tags"><a href="gnn-360d.html">gnn</a> · <a href="mlip-360d.html">mlip</a></div></td>
+<td>Ryoichi Uchiyama et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17999">2612.17999</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18044.html">GOAT: Learning Geometry-Guided Mapping via Optimal Transport for Fast Adsorption Configuration Identification</a></div><div class="paper-tags"><a href="catalysis-360d.html">catalysis</a></div></td>
+<td>Yipeng Su et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18044">2612.18044</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18173.html">Dielectric Screening and Nonlocal Recombination in High-Harmonic Generation from Silicon Nanoclusters</a></div></td>
+<td>Siyuan Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18173">2612.18173</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18175.html">Hidden Freedom in Machine-Learned Charges: Subsystem Chemical Potential Fixes Charge Transfer</a></div><div class="paper-tags"><a href="mlip-360d.html">mlip</a></div></td>
+<td>Zhenzhu Li</td>
+<td><a href="http://arxiv.org/abs/2612.18175">2612.18175</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18380.html">Complex Structural Evolution and Compressibility of $β$-Cu$_2$V$_2$O$_7$ under Pressure</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
+<td>Benedito Donizeti Botan-Neto et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18380">2612.18380</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18610.html">The Signatures of Nuclear Motion in Electronic Excited State Dynamics of Water Complexes</a></div><div class="paper-tags"><a href="excited-states-360d.html">excited-states</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
+<td>Hannah Bertschi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18610">2612.18610</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18623.html">Sparse Mixture of Experts for Accelerating Machine-Learned Interatomic Potentials</a></div><div class="paper-tags"><a href="electronic-structure-360d.html">electronic-structure</a> · <a href="mlip-360d.html">mlip</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
+<td>Nicholas Casetti et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18623">2612.18623</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15932.html">TurboMACE: Fast and Memory-Efficient Inference for MACE Interatomic Potentials</a></div><div class="paper-tags"><a href="mlip-360d.html">mlip</a></div></td>
@@ -44,6 +92,12 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17205.html">Parameter identifiability in inverse microkinetic modeling: a synthetic multimodal benchmark</a></div><div class="paper-tags"><a href="catalysis-360d.html">catalysis</a></div></td>
 <td>Gabriel S. Gusmão et al.</td>
 <td><a href="http://arxiv.org/abs/2612.17205">2612.17205</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17575.html">Bayesian phase-property maps for molten salt design: Application to LiF-NaF-KF</a></div><div class="paper-tags"><a href="battery-materials-360d.html">battery-materials</a></div></td>
+<td>Danil Bortok et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17575">2612.17575</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-09</td>
@@ -12014,53 +12068,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19753.html">QMBench: A Research Level Benchmark for Quantum Materials Research</a></div><div class="paper-tags"><a href="materials-science-360d.html">materials-science</a></div></td>
 <td>Yanzhen Wang et al.</td>
 <td><a href="http://arxiv.org/abs/2512.19753">2512.19753</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15667.html">Pressure-Induced Changes in Structure, Magnetic Order and Development of Superconductivity in the Ferromagnetic Topological Insulator MnBi8Te13</a></div><div class="paper-tags"><a href="magnetic-properties-360d.html">magnetic-properties</a></div></td>
-<td>S. Huyan et al.</td>
-<td><a href="http://arxiv.org/abs/2512.15667">2512.15667</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16173.html">Tunable Topological Phases in an Organic One-Dimensional Mott Chain: Odd-Haldane (S = 1/2) and Haldane (S = 1)</a></div></td>
-<td>Khalid N. Anindya et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16173">2512.16173</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16677.html">QMCkl: A Kernel Library for Quantum Monte Carlo Applications</a></div><div class="paper-tags"><a href="electronic-structure-360d.html">electronic-structure</a> · <a href="monte-carlo-360d.html">monte-carlo</a> · <a href="quantum-chemistry-360d.html">quantum-chemistry</a></div></td>
-<td>Emiel Slootman et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16677">2512.16677</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16721.html">Exfoliation and Cleavage of Crystals from a Universal Potential</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="vdw-correction-360d.html">vdw-correction</a></div></td>
-<td>Tom Barnowsky et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16721">2512.16721</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16744.html">Spin-Dependent Nonorthogonal Generalized Wannier Functions and their Integration with PAW and Hubbard Corrections in Linear-Scaling DFT</a></div><div class="paper-tags"><a href="vdw-correction-360d.html">vdw-correction</a></div></td>
-<td>Miguel Escobar Azor et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16744">2512.16744</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16765.html">Strain-Controlled Magnetic Phase Transitions through Anisotropic Exchange Interactions: A Combined DFT and Monte Carlo Study</a></div><div class="paper-tags"><a href="monte-carlo-360d.html">monte-carlo</a> · <a href="phase-transition-360d.html">phase-transition</a></div></td>
-<td>Sudip Mandal et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16765">2512.16765</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16819.html">Thermodynamical study of N$_2$ clathrate hydrate from DFT calculations</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
-<td>L. Martin-Gondre et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16819">2512.16819</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16877.html">Multimer Embedding for Molecular Crystals Utilizing up to Tetramer Interactions</a></div></td>
-<td>Alexander List et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16877">2512.16877</a></td>
 </tr>
 </tbody></table>

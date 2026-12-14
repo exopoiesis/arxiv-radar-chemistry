@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 30d</h1>
-  <span class="paper-count">120 papers</span>
+  <span class="paper-count">127 papers</span>
   <nav class="window-nav"><a href="molecular-dynamics-7d.html">7d</a> <strong>30d</strong> <a href="molecular-dynamics-90d.html">90d</a> <a href="molecular-dynamics-360d.html">360d</a> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,72 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18259.html">ProtWorld: An Action-Conditioned World Model of Protein Molecular Dynamics</a></div><div class="paper-tags"><a href="protein-function-30d.html">protein-function</a></div></td>
+<td>Jeongchan Kim et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18259">2612.18259</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18260.html">Influence of Pore-Size Distribution on Mechanical Properties of Porous NiTi Alloys</a></div></td>
+<td>B. N. Galimzyanov et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18260">2612.18260</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18402.html">Polydispersity manifestation on conformational properties of star polymers</a></div><div class="paper-tags"><a href="monte-carlo-30d.html">monte-carlo</a></div></td>
+<td>Ostap Kalyuzhnyi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18402">2612.18402</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18520.html">Robust kagome superlattice self-assembly via geometric selection</a></div><div class="paper-tags"><a href="materials-science-30d.html">materials-science</a></div></td>
+<td>Ruijian Zhu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18520">2612.18520</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18523.html">Comparative study of high-temperature He irradiation effects in WTaCrV refractory high entropy alloy and tungsten</a></div></td>
+<td>D. Kalita et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18523">2612.18523</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18610.html">The Signatures of Nuclear Motion in Electronic Excited State Dynamics of Water Complexes</a></div><div class="paper-tags"><a href="dft-30d.html">dft</a> · <a href="excited-states-30d.html">excited-states</a></div></td>
+<td>Hannah Bertschi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18610">2612.18610</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18623.html">Sparse Mixture of Experts for Accelerating Machine-Learned Interatomic Potentials</a></div><div class="paper-tags"><a href="dft-30d.html">dft</a> · <a href="electronic-structure-30d.html">electronic-structure</a> · <a href="mlip-30d.html">mlip</a></div></td>
+<td>Nicholas Casetti et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18623">2612.18623</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18783.html">Machine-learned molecular dynamics on a photonic processor</a></div><div class="paper-tags"><a href="battery-materials-30d.html">battery-materials</a> · <a href="mlip-30d.html">mlip</a></div></td>
+<td>Pascal Friederich</td>
+<td><a href="http://arxiv.org/abs/2612.18783">2612.18783</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18790.html">Molly.jl: flexible, fast and differentiable molecular simulation</a></div><div class="paper-tags"><a href="mlip-30d.html">mlip</a></div></td>
+<td>Joe G Greener et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18790">2612.18790</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18995.html">Isotope-selective ultrafast vibrational excitation of the uranyl ion using quantum optimal control</a></div><div class="paper-tags"><a href="electronic-structure-30d.html">electronic-structure</a></div></td>
+<td>Juan E. Arias-Martinez et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18995">2612.18995</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19022.html">PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics</a></div><div class="paper-tags"><a href="chemical-space-30d.html">chemical-space</a> · <a href="gnn-30d.html">gnn</a></div></td>
+<td>Guoyue Xu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19022">2612.19022</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16718.html">Co-designing interatomic potentials with molecular dynamics shifts the accuracy-speed Pareto frontier</a></div><div class="paper-tags"><a href="materials-discovery-30d.html">materials-discovery</a> · <a href="mlip-30d.html">mlip</a></div></td>
@@ -710,29 +776,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.19658.html">Mesoscale Neural Operators: Learning Nonlinear Constitutive Laws from Molecular Dynamics for Scalable Fracture Predictions</a></div></td>
 <td>Yue Yu et al.</td>
 <td><a href="http://arxiv.org/abs/2611.19658">2611.19658</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.17679.html">Electric Fields Turn Vacancy-trapping Grain Boundaries into Li-Ion Pathways in Li2O</a></div><div class="paper-tags"><a href="mlip-30d.html">mlip</a></div></td>
-<td>Youjeong Choi et al.</td>
-<td><a href="http://arxiv.org/abs/2611.17679">2611.17679</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.18236.html">Deciphering multiple binding modes in large protein complexes via Enhanced Sampling and beta-VAE: the CYFIP1-eIF4E case</a></div><div class="paper-tags"><a href="enhanced-sampling-30d.html">enhanced-sampling</a></div></td>
-<td>Francesco Pignotti et al.</td>
-<td><a href="http://arxiv.org/abs/2611.18236">2611.18236</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.18332.html">Radiation in relativistic plasmas via particle simulations</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a></div></td>
-<td>Efstratios M. Kritikos et al.</td>
-<td><a href="http://arxiv.org/abs/2611.18332">2611.18332</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.18795.html">Lower Bound of Thermal Conductivity in Graphene</a></div><div class="paper-tags"><a href="2d-materials-30d.html">2d-materials</a> · <a href="thermal-properties-30d.html">thermal-properties</a></div></td>
-<td>Yan Gao et al.</td>
-<td><a href="http://arxiv.org/abs/2611.18795">2611.18795</a></td>
 </tr>
 </tbody></table>

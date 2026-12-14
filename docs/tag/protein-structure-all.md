@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>protein-structure — all</h1>
-  <span class="paper-count">503 papers</span>
+  <span class="paper-count">505 papers</span>
   <nav class="window-nav"><a href="protein-structure-7d.html">7d</a> <a href="protein-structure-30d.html">30d</a> <a href="protein-structure-90d.html">90d</a> <a href="protein-structure-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: all
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18048.html">Benchmarking Agentic Protein Design across Model Development and Candidate Screening</a></div></td>
+<td>Junde Xu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18048">2612.18048</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17689.html">Autonomous LLM-Guided Search Translates 2D Chemical Probing into Accurate 3D RNA Tertiary Ensembles</a></div><div class="paper-tags"><a href="structure-prediction-all.html">structure-prediction</a></div></td>
+<td>Tristan Melfi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17689">2612.17689</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.08478.html">SimpleFold2: Efficient Biomolecular Co-folding with Transformers</a></div><div class="paper-tags"><a href="generative-model-all.html">generative-model</a> · <a href="protein-llm-all.html">protein-llm</a></div></td>

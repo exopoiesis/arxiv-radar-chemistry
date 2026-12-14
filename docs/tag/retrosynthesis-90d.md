@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17986.html">RetroGraft: Verifier-Guided Multi-Scale Repair for LLM-Based Retrosynthesis Planning</a></div></td>
+<td>Chang Liao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17986">2612.17986</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12524.html">Blind spots and strengths of LLMs in predicting chemical reaction conditions and incompatibilities</a></div></td>
 <td>Théo A. Neukomm et al.</td>
@@ -188,11 +194,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.33603.html">ViCoR: Reliable Molecular Structure Extraction via Spatially Aligned Verification and Executable Revision</a></div></td>
 <td>Yujian Yuan et al.</td>
 <td><a href="http://arxiv.org/abs/2609.33603">2609.33603</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.15096.html">OpenAI4S: Code as Action, Science as Sessions</a></div><div class="paper-tags"><a href="catalysis-90d.html">catalysis</a> · <a href="molecular-dynamics-90d.html">molecular-dynamics</a></div></td>
-<td>Gongbo Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2609.15096">2609.15096</a></td>
 </tr>
 </tbody></table>

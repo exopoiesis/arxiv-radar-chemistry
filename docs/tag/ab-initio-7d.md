@@ -16,6 +16,18 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18380.html">Complex Structural Evolution and Compressibility of $β$-Cu$_2$V$_2$O$_7$ under Pressure</a></div><div class="paper-tags"><a href="dft-7d.html">dft</a></div></td>
+<td>Benedito Donizeti Botan-Neto et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18380">2612.18380</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18753.html">Probing the $N=40$ Shell Closure Near $^{60}$Ca with $g_{9/2}$ Particle-Hole Excitations</a></div></td>
+<td>T. J. Gray et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18753">2612.18753</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16170.html">Topological altermagnetism in K$_3$Fe$_2$Se$_4$</a></div><div class="paper-tags"><a href="magnetic-properties-7d.html">magnetic-properties</a></div></td>
 <td>Takahiro Misawa et al.</td>
@@ -164,17 +176,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11984.html">Unified spin-fermion description of spiral magnetic order and altermagnetic splitting in the EuTX materials family</a></div><div class="paper-tags"><a href="dft-7d.html">dft</a> · <a href="electronic-structure-7d.html">electronic-structure</a> · <a href="magnetic-properties-7d.html">magnetic-properties</a> · <a href="thermal-properties-7d.html">thermal-properties</a></div></td>
 <td>Rishi Rao et al.</td>
 <td><a href="http://arxiv.org/abs/2612.11984">2612.11984</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09268.html">Machine-Learned Molecular Dynamics Reveals Temperature-Dependent Solid Electrolyte Interphase Chemistry on Lithium Metal</a></div><div class="paper-tags"><a href="battery-materials-7d.html">battery-materials</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
-<td>Abibat Adekoya-Olowofela et al.</td>
-<td><a href="http://arxiv.org/abs/2612.09268">2612.09268</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09919.html">Bright chiral high harmonics in molecular enantiomers driven by focused vector beams</a></div></td>
-<td>Nicola Mayer et al.</td>
-<td><a href="http://arxiv.org/abs/2612.09919">2612.09919</a></td>
 </tr>
 </tbody></table>

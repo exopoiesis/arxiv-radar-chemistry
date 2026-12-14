@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>materials-science — 360d</h1>
-  <span class="paper-count">310 papers</span>
+  <span class="paper-count">309 papers</span>
   <nav class="window-nav"><a href="materials-science-7d.html">7d</a> <a href="materials-science-30d.html">30d</a> <a href="materials-science-90d.html">90d</a> <strong>360d</strong> <a href="materials-science-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18520.html">Robust kagome superlattice self-assembly via geometric selection</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
+<td>Ruijian Zhu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18520">2612.18520</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12507.html">PhaseGraph: Unlocking Materials Knowledge from Archival Phase Diagrams through Graph Extraction and Structural Comparison</a></div><div class="paper-tags"><a href="materials-discovery-360d.html">materials-discovery</a></div></td>
@@ -1862,17 +1868,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19753.html">QMBench: A Research Level Benchmark for Quantum Materials Research</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
 <td>Yanzhen Wang et al.</td>
 <td><a href="http://arxiv.org/abs/2512.19753">2512.19753</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16670.html">FrameDiffuser: G-Buffer-Conditioned Diffusion for Neural Forward Frame Rendering</a></div></td>
-<td>Ole Beisswenger et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16670">2512.16670</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22173.html">AiiDAlab: on the route to accelerate science</a></div><div class="paper-tags"><a href="quantum-chemistry-360d.html">quantum-chemistry</a></div></td>
-<td>Aliaksandr V. Yakutovich et al.</td>
-<td><a href="http://arxiv.org/abs/2512.22173">2512.22173</a></td>
 </tr>
 </tbody></table>

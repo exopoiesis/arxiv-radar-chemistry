@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>ab-initio — 360d</h1>
-  <span class="paper-count">1503 papers</span>
+  <span class="paper-count">1497 papers</span>
   <nav class="window-nav"><a href="ab-initio-7d.html">7d</a> <a href="ab-initio-30d.html">30d</a> <a href="ab-initio-90d.html">90d</a> <strong>360d</strong> <a href="ab-initio-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18380.html">Complex Structural Evolution and Compressibility of $β$-Cu$_2$V$_2$O$_7$ under Pressure</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
+<td>Benedito Donizeti Botan-Neto et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18380">2612.18380</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18753.html">Probing the $N=40$ Shell Closure Near $^{60}$Ca with $g_{9/2}$ Particle-Hole Excitations</a></div></td>
+<td>T. J. Gray et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18753">2612.18753</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16170.html">Topological altermagnetism in K$_3$Fe$_2$Se$_4$</a></div><div class="paper-tags"><a href="magnetic-properties-360d.html">magnetic-properties</a></div></td>
@@ -8984,53 +8996,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18063.html">Fast-Recovery Epitaxial NbN Superconducting Nanowire Single-Photon Detectors with Saturated Efficiency at 1550 nm in Liquid Helium</a></div></td>
 <td>Francesca Incalza et al.</td>
 <td><a href="http://arxiv.org/abs/2512.18063">2512.18063</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2503.15215.html">Electrically switchable non-relativistic Zeeman spin splittings in collinear antiferromagnets</a></div><div class="paper-tags"><a href="materials-discovery-360d.html">materials-discovery</a></div></td>
-<td>Longju Yu et al.</td>
-<td><a href="http://arxiv.org/abs/2503.15215">2503.15215</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2504.18030.html">Tunable topological phase in 2D ScV$_6$Sn$_6$ kagome material</a></div><div class="paper-tags"><a href="magnetic-properties-360d.html">magnetic-properties</a> · <a href="quantum-computing-360d.html">quantum-computing</a></div></td>
-<td>Chidiebere I. Nwaogbo et al.</td>
-<td><a href="http://arxiv.org/abs/2504.18030">2504.18030</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16137.html">Power-Law Suppression of Phonon Thermal Transport by Magnetic Excitations in a Molecular Quantum Spin Liquid</a></div><div class="paper-tags"><a href="thermal-properties-360d.html">thermal-properties</a></div></td>
-<td>S. Fujiyama et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16137">2512.16137</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16207.html">On-demand phase-field modeling: Three-dimensional Landau energy for HfO2 through machine learning</a></div><div class="paper-tags"><a href="mlip-360d.html">mlip</a></div></td>
-<td>Yusuke Tamura et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16207">2512.16207</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16702.html">How accurate are foundational machine learning interatomic potentials for heterogeneous catalysis?</a></div><div class="paper-tags"><a href="catalysis-360d.html">catalysis</a> · <a href="crystal-structure-360d.html">crystal-structure</a> · <a href="mlip-360d.html">mlip</a></div></td>
-<td>Luuk H. E. Kempen et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16702">2512.16702</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16819.html">Thermodynamical study of N$_2$ clathrate hydrate from DFT calculations</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
-<td>L. Martin-Gondre et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16819">2512.16819</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17105.html">A Three-Dimensional Dodecaphenylyne-Derived Carbon Allotrope with Anisotropic and Auxetic-Like Mechanical Behavior</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="electronic-structure-360d.html">electronic-structure</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Kleuton A. L. Lima et al.</td>
-<td><a href="http://arxiv.org/abs/2512.17105">2512.17105</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19752.html">Ab initio Simulations of EMI-BF4 Neutral-Surface Interactions in Electrospray Thrusters</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Nicholas Laws et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19752">2512.19752</a></td>
 </tr>
 </tbody></table>

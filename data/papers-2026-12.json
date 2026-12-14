@@ -9953,5 +9953,1102 @@
    "Quantum Chemistry & Force Fields"
   ],
   "updated": "2026-12-10"
+ },
+ "2612.17532": {
+  "abstract": "We resolve a long-standing tension between two theoretical descriptions of background-induced forces: scattering theory predicts non-reciprocal forces that appear to violate Newton's third law, whereas finite-density field theory yields reciprocal pair potentials consistent with Newton's third law. We prove that background-induced forces are non-reciprocal. The two bodies form an open system, and the force emerges from the causal response of the background, so Newton's third law need not hold within the pair. The imbalance between the forces the two bodies exert on each other equals the rate of momentum transfer from the background to the pair through coherent scattering, after subtracting the scattering force on each body in isolation. In the real-time formalism, for both quadratically coupled scalar and neutrino backgrounds, the time-ordered pair potential is the source--target symmetrization of this response: it retains the equal-and-opposite part of the two forces but discards the component responsible for a nonzero net force on the pair. For scalars, the exact two-sphere solution and real-time lattice simulations establish non-reciprocity in the non-perturbative regime.",
+  "authors": [
+   "Xucheng Gan",
+   "Hailin Xu"
+  ],
+  "categories": [
+   "hep-ph",
+   "hep-th"
+  ],
+  "comment": "8 pages + 16 pages of Supplemental Material, 3 + 5 figures",
+  "first_author": "Xucheng Gan",
+  "pdf_url": "http://arxiv.org/pdf/2612.17532",
+  "primary_category": "hep-ph",
+  "published": "2026-12-10",
+  "tags": [],
+  "title": "Background-Induced Forces Are Non-Reciprocal",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.17575": {
+  "abstract": "Materials design requires balancing target properties with phase stability under operating conditions. For molten-salt electrolytes, this means combining high ionic conductivity and low viscosity with a low liquidus temperature. We construct phase-property maps across the full LiF-NaF-KF composition range using moment tensor potentials trained on density functional theory data, Bayesian free-energy reconstruction, and Gaussian process models of density, viscosity, and ionic conductivity. The reconstruction resolves asymmetric solid solutions and equilibria involving up to four phases. The maps quantify statistical uncertainty and support composition selection under liquidus-temperature constraints. For the liquidus limits considered, the highest predicted conductivity within the liquid region occurs on the LiF-NaF cotectic, a valley in the liquidus surface. With a liquidus-temperature limit of 823 K, the selected mixture is predicted to have approximately 33% higher conductivity and only 0.6% higher viscosity than the calculated ternary eutectic composition, both evaluated at 823 K. Without fitting to experiment, liquidus boundaries agree with measurements and density is reproduced within a few percent on average. Conductivity agrees well for measured ternary mixtures except eutectic FLiNaK, where deviations are larger. These maps connect phase stability and competing properties to guide the selection of compositions and operating temperatures.",
+  "authors": [
+   "Danil Bortok",
+   "Irina Yarysheva",
+   "Timofei Miryashkin",
+   "Mikhail Polovinkin",
+   "Nikita Rybin",
+   "Alexander Shapeev"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "17 pages, 12 figures; 39 pages of supplementary information appended",
+  "first_author": "Danil Bortok",
+  "pdf_url": "http://arxiv.org/pdf/2612.17575",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-10",
+  "tags": [
+   "battery-materials",
+   "dft"
+  ],
+  "title": "Bayesian phase-property maps for molten salt design: Application to LiF-NaF-KF",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.17576": {
+  "abstract": "Diffusion models have emerged as central pillars in structural biology and computational chemistry, underpinning state-of-the-art pipelines for \\emph{de novo} 3D molecular design and structure-based generative modeling. While many generative systems rely on $SE(3)$-equivariant graph neural networks for molecular generation, recent Latent Diffusion Model (LDM) architectures have demonstrated that unconstrained, Transformer-based networks operating over continuous latent spaces can achieve competitive generative performance. Such two-stage frameworks typically pair a high-capacity Variational Autoencoder (VAE) with an accompanying Diffusion Transformer (DiT). Drawing inspiration from the paradigm of Small Language Models (SLMs), rooted in targeted parameter reduction to yield competitive representational capability at lower computational cost, we investigate the parameter and dimensional ablation of the open LDM molecular generator All-atom Diffusion Transformer (ADiT). We construct a controlled hierarchy of ablated VAE configurations, reducing model depth, hidden dimensions, and continuous latent channel bottlenecks down to compact variants of 6.5M and 1.65M parameters. When evaluated on QM9 small molecules and MP20 crystals, our results reveal that an $8\\times$ parameter reduction in the VAE backbone (6.5M parameters) preserves near-perfect reconstruction and achieves downstream crystal generation validity virtually identical to that of the 51M-parameter baseline. In conclusion, we show that even shallow transformer-based VAE models are highly efficient at three-dimensional molecular representation, enabling fast and lightweight molecular generative pipelines.",
+  "authors": [
+   "Alex Souza Carvalho",
+   "Alessandro S. Nascimento"
+  ],
+  "categories": [
+   "cs.LG",
+   "q-bio.BM"
+  ],
+  "comment": null,
+  "first_author": "Alex Souza Carvalho",
+  "pdf_url": "http://arxiv.org/pdf/2612.17576",
+  "primary_category": "cs.LG",
+  "published": "2026-12-10",
+  "tags": [
+   "diffusion-model",
+   "drug-discovery",
+   "gnn",
+   "molecular-generation",
+   "molecular-representation"
+  ],
+  "title": "Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures",
+  "topics": [
+   "Generative Design & Molecule Optimization",
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.17580": {
+  "abstract": "This paper presents a passive tangible authentication approach that uses hidden conductive structures in 3D-printed objects to enable input on unmodified commodity touchscreens (CapTokens). Internal conductive paths, algorithmically generated using A* routing, connect touch points on the object's surface to contact points on its underside, translating user interactions into a sequence of touchscreen events. Rather than relying on a static identifier, the approach combines a physical conductive structure with knowledge of an input sequence. Its security rationale is that observing the interaction alone should be insufficient to reproduce the required input without access to the corresponding tangible or a functional replica. Technical testing demonstrates the feasibility of generating sequential touch events with single-object designs while concealing the internal routing within an opaque body. A user study with 15 participants examined whether users could operate the tangibles through an exemplary PIN-like task involving four-digit codes. Across 540 digit entries and 135 codes, participants achieved accuracy rates of 99.44% and 98.52%, respectively. These findings support the usability of the input mechanism after instruction and practice. Qualitative feedback identified opportunities to improve grip, interface presentation, and input layout. Fabrication constraints, capacitive bridging, and the need for systematic security evaluation remain limitations. CapTokens provide a foundation for low-cost, battery-free tangible authentication that embeds input mappings directly into physical objects.",
+  "authors": [
+   "Fabian Mai",
+   "Timo Götzelmann"
+  ],
+  "categories": [
+   "cs.CR",
+   "cs.HC"
+  ],
+  "comment": "24 pages, 8 figures, 4 tables",
+  "first_author": "Fabian Mai",
+  "pdf_url": "http://arxiv.org/pdf/2612.17580",
+  "primary_category": "cs.CR",
+  "published": "2026-12-10",
+  "tags": [],
+  "title": "Secure Spatiotemporal Authentication Through 3D-Printed Tangibles",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.17675": {
+  "abstract": "Machine-learning virtual screening is routinely judged by accuracy and ROC-AUC on randomly split data, producing two recurring narratives: that deep learning outperforms simple baselines, and that severe class imbalance makes screening models useless. We investigate both narratives rigorously for antimalarial activity prediction on the ChEMBL dataset under a strict structural split. We compare seven classical classifiers over two molecular representations with a pretrained chemical transformer (ChemBERTa-2) and three graph neural networks (GCN, GAT, MPNN), using multi-seed repeats, bootstrap confidence intervals, class-weighted training, enrichment metrics (EF, BEDROC, recall@k), simulated screening campaigns, imbalance sweeps, learning curves, and a random-vs-structural split comparison. Three findings emerge. First, by ROC-AUC neither simple nor deep-learning models dominate: descriptor-based Random Forest, MLP, and XGBoost (AUC $\\approx 0.68$) and the pretrained transformer ChemBERTa (0.683) form a statistically indistinguishable top cluster. This AUC-level tie, however, does not extend to the screening metrics (EF@1\\%, BEDROC and top-1k purity). Second, class weighting raises recall $1.2$--$60\\times$ among models with non-zero unweighted recall with $|Δ\\mathrm{ROC\\text{-} AUC}|$ $\\le 0.02$ loss in every model family, showing that the apparent ``catastrophic recall'' reflects default-threshold, unweighted evaluation rather than model failure. Third, ranking translates into usable screening value: top-1\\% enrichment reaches $5.5\\times$, and a simulated screen recovers 5\\% of all actives by testing $\\sim$1,000 compounds at $\\sim$96\\% top-1k purity. Accuracy is uninformative (all models sit at the 0.827 majority floor) and random-split over-optimism is modest up to +0.054 AUC (and slightly negative, $\\text{-}0.014$ for XGB-desc). The failure mode is the evaluation, not the models.",
+  "authors": [
+   "Marvellous O. Ajala"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "comment": "Accepted as a poster ICBINB Workshop: Failure Modes in Biology, NeurIPS 2026, https://openreview.net/forum?id=T295CFsD05",
+  "first_author": "Marvellous O. Ajala",
+  "pdf_url": "http://arxiv.org/pdf/2612.17675",
+  "primary_category": "cs.LG",
+  "published": "2026-12-10",
+  "tags": [
+   "drug-discovery",
+   "gnn",
+   "molecular-representation"
+  ],
+  "title": "From Performance to Decision: Evaluation, Not Architecture, Drives Virtual-Screening Conclusions",
+  "topics": [
+   "Molecular Representation & Learning",
+   "Property Prediction & ADMET"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.17689": {
+  "abstract": "Accurate 3D RNA structural models are vital for understanding biological function and designing RNA-targeting therapeutics. However, traditional biophysical approaches such as X-ray crystallography, NMR, and cryo-EM remain technically challenging and time-consuming, leaving the Protein Data Bank (PDB) with ~2,000 RNA structures compared to nearly 200,000 proteins. This severe data scarcity renders direct, end-to-end deep learning models (such as AlphaFold) ineffective for RNA. While high-throughput 2D chemical probing experiments offer an accessible alternative by measuring local nucleotide flexibility, their use has traditionally been restricted to informing 2D secondary structure prediction. Given the hierarchical nature of RNA, with primary sequence determining 2D structure and 2D structure governing 3D folds, it seems plausible that RNA 3D structures could be modeled from 2D chemical probing data. Here, we demonstrate that an autonomous AI agent, powered by a frozen Large Language Model (LLM), can bridge this gap by directly translating 2D chemical reactivity profiles into 3D distance restraints for tertiary structure reconstruction. Equipped with domain-specific tools for quantifying base flexibility, deriving distance restraints, and iteratively validating structures, our agent autonomously orchestrates the multi-step reasoning required to fold an RNA in 3D space. On a dataset of 148 RNAs, the agent generated structures as close as 3.18Å to a target PDB structure by heavy-atom RMSD, validating 2D probing as a robust proxy for 3D modeling while compressing nearly three years of manual heuristic engineering into three months of autonomous development. These results establish a novel paradigm for RNA structure determination and demonstrate that reframing biophysical modeling as an LLM-guided constrained search can unlock entirely new methods from accessible experimental data.",
+  "authors": [
+   "Tristan Melfi",
+   "Irina Espejo Morales",
+   "Alan Chen",
+   "Alisha N. Jones"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Tristan Melfi",
+  "pdf_url": "http://arxiv.org/pdf/2612.17689",
+  "primary_category": "cs.AI",
+  "published": "2026-12-10",
+  "tags": [
+   "protein-structure",
+   "structure-prediction"
+  ],
+  "title": "Autonomous LLM-Guided Search Translates 2D Chemical Probing into Accurate 3D RNA Tertiary Ensembles",
+  "topics": [
+   "Large Language Models & Materials",
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.17841": {
+  "abstract": "Moving variational quantum algorithms from noisy intermediate-scale quantum (NISQ) hardware to early fault-tolerant devices changes both how a circuit executes and how its parameters are optimized. We separate these two effects for the variational quantum eigensolver (VQE) on H$_2$ in a minimal basis, an exact two-qubit problem, protected by the [[5, 1, 3]] code using paired training and frozen-parameter evaluation. Under ideal syndrome extraction and single-fault recovery, protected Clifford errors in the energy and exact gradient fall from first to second order in the physical Clifford noise strength $λ_C$, while pre-encoding noise on injected rotation states stays first order. In an exact logical-level simulation of the 19-qubit encoded protocol, encoding lowers the final energy error up to $λ_C = 0.15$, cutting it by 195 mHa at $λ_C = 0.05$ (176 mHa from execution bias and 19 mHa from a better learned state that proves sensitive to optimizer tuning), before reversing near the decoder fixed point $λ_C \\simeq 0.19$. At a fixed qubit-shot budget, a second concatenation level helps only above a break-even shot count, located within a factor of two to four by a two-parameter semi-empirical rule. With hardware-rate molecular noise, full protection under ideal recovery leaves a second-order bias (0.24 mHa at $20\\times$ nominal rates) roughly four times below the 800-sample standard error of probabilistic error cancellation (PEC) despite a squared one-norm overhead of 1.002, showing that estimator variance, not one-norm overhead, decides whether mitigation after correction is worthwhile. Conversely, pre-encoding rotation noise or first-order recovery faults restore a first-order residual where PEC pays off at 103-104 accepted samples.",
+  "authors": [
+   "Yu Gan",
+   "Yuqing Li",
+   "Yue Yu",
+   "Jinglei Cheng",
+   "Guangyi Li",
+   "Zeguan Wu",
+   "Zoltán Zimborás",
+   "Victor S. Batista",
+   "Junyu Liu"
+  ],
+  "categories": [
+   "quant-ph",
+   "cs.AI",
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Yu Gan",
+  "pdf_url": "http://arxiv.org/pdf/2612.17841",
+  "primary_category": "quant-ph",
+  "published": "2026-12-11",
+  "tags": [],
+  "title": "Logical Encoding, Error Mitigation, and Optimization in Variational Eigensolvers: A Two-Qubit H$_2$ Case Study of the NISQ-to-Early-Fault-Tolerant Transition",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.17919": {
+  "abstract": "We demonstrate a low-temperature ($\\leq$300$^\\circ$C), back-end-of-line (BEOL)-compatible deuterated silicon nitride and oxide (SiN$_x$:D-SiO$_y$:D) platform for dense, low-loss photonic routing across the visible band ($λ$ = 400-500 nm). Deuterating the plasma-enhanced chemical vapor deposition (PECVD) precursors shifts the residual N-H, O-H, and Si-H vibrational overtones out of the visible, reducing material absorption by orders of magnitude relative to conventional PECVD nitride while reducing the thermal budget by 425$^\\circ$C relative to high-temperature low-pressure chemical vapor deposition (LPCVD). Because the low-temperature chemistry yields a lower core index than high-temperature stoichiometric nitride, the bend geometry rather than the material sets the achievable routing density. To enable compact routing, we compare circular, Euler, and inverse-designed bends in high-confinement ($Γ_{\\rm SiN} \\approx$ 0.87), 200-nm-thick cores, drawn over a range of radii, clothoid fractions, and widths on a common mask and characterized by cutback measurements on arrays of cascaded 90$^\\circ$ turns at 405, 450, and 505 nm, and demonstrate a fabrication-aware topology-optimized 90$^\\circ$ bend with a measured loss of 0.0034 dB/90$^\\circ$ at a 1.5-$μ$m radius, a $\\sim$45$\\times$ footprint reduction over conventional bends of comparable loss. We further demonstrate a library of advanced passive components (interferometers, arrayed waveguide gratings, couplers, and splitters) at 450 nm, establishing a manufacturable route to dense visible-$λ$ PICs compatible with heterogeneous GaN integration.",
+  "authors": [
+   "Eunso Shin",
+   "A. Abdur Rahman Akib",
+   "Sam Turkington",
+   "Mohammad Rabbani",
+   "Jonathan Hu",
+   "Keith Markham",
+   "Dakota Gray-Boneker",
+   "Greg Allion",
+   "Jonathan Wierer",
+   "Fred Kish",
+   "Stanley Cheung"
+  ],
+  "categories": [
+   "physics.optics"
+  ],
+  "comment": null,
+  "first_author": "Eunso Shin",
+  "pdf_url": "http://arxiv.org/pdf/2612.17919",
+  "primary_category": "physics.optics",
+  "published": "2026-12-11",
+  "tags": [],
+  "title": "Ultracompact Bends for Dense Visible Photonics on a Deuterated Silicon Nitride and Oxide (SiNx:D-SiOy:D) Platform",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.17958": {
+  "abstract": "Chemical language models for molecular generation have largely relied on atom-level string representations, while fragment-aware models remain comparatively limited. Here we introduce FragBART, to our knowledge the first encoder-decoder molecular generator pretrained on Sequential Attachment-based Fragment Embedding (SAFE) strings using whole chemical fragments as the masking unit of a denoising objective. Across 75 models spanning 25 corruption settings, we show that unconditional generation depends critically on exposing the model to fully masked encoder inputs during training: without this exposure, raw Frechet ChemNet Distance (FCD) is 15- to 84-fold worse. Under a shared evaluation protocol, FragBART reproduces 61% fewer training molecules and yields 21% more genuinely novel molecules than a SAFE decoder-only model trained on identical data, with no detectable difference in raw FCD after correction for multiple comparisons. However, direct reconstruction experiments reveal that the fragment-level objective does not produce strong fragment-level competence. Withheld fragments are recovered only 5-19% of the time, approximately twice a cross-molecule permutation baseline, while complete molecules are almost never reconstructed and validity increases as more of the input is masked. These results indicate that fragment-masked denoising primarily learns a prior over whole molecules rather than a reliable fragment-infilling capability. More broadly, they show that a chemically meaningful denoising objective does not necessarily produce the chemically meaningful capability it appears to train.",
+  "authors": [
+   "Ajay MNV Penmatsa",
+   "Neerav Kaushal"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.CE",
+   "cs.CL",
+   "q-bio.BM",
+   "q-bio.QM"
+  ],
+  "comment": "21 pages, 7 figures, 6 tables",
+  "first_author": "Ajay MNV Penmatsa",
+  "pdf_url": "http://arxiv.org/pdf/2612.17958",
+  "primary_category": "cs.LG",
+  "published": "2026-12-11",
+  "tags": [
+   "chemical-llm",
+   "molecular-generation"
+  ],
+  "title": "FragBART: fragment-masked denoising for molecular generation with SAFE",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.17986": {
+  "abstract": "Multistep retrosynthesis planning aims to identify feasible synthesis routes from target molecules to commercially available starting materials. Despite recent progress in planning with large language models (LLMs), direct route generation with general-purpose LLMs remains challenging because limited chemical grounding can yield impractical reactions or unresolved non-stock leaves. Executable verification separates reaction failures from stock-completion failures: repairing an ungrounded reaction can change downstream intermediates, whereas each non-stock leaf in a reaction-grounded route defines a localized completion target. RetroGraft operationalizes this distinction as a budgeted, verifier-gated multi-scale repair policy over one current route. The policy first uses verifier feedback for bounded complete-route revision, allowing reactions and intermediates to change jointly. At budget expiry, routes with reaction failures stop; otherwise, RetroGraft recursively completes non-stock leaves, grafts only verified subroutes, and rechecks the full route. Across four benchmarks, a single RetroGraft attempt is competitive with the strongest included single-attempt planners, while bounded test-time scaling achieves state-of-the-art success rates of 94.2% on Hard190 and 99.0% on Pistachio-hard. Beyond success rate, complementary evaluations favor RetroGraft routes over those from the evaluated LLM planners. On matched targets, ChemCensor assigns higher scores to RetroGraft than to two LLM-planner baselines, and in a blinded three-way comparison among RetroGraft, literature, and Retro* routes, an LLM judge prefers RetroGraft in 57.4% of decisive cases.",
+  "authors": [
+   "Chang Liao",
+   "Yiping Ke",
+   "Ying Wei"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": "AAAI 2027",
+  "first_author": "Chang Liao",
+  "pdf_url": "http://arxiv.org/pdf/2612.17986",
+  "primary_category": "cs.AI",
+  "published": "2026-12-11",
+  "tags": [
+   "retrosynthesis"
+  ],
+  "title": "RetroGraft: Verifier-Guided Multi-Scale Repair for LLM-Based Retrosynthesis Planning",
+  "topics": [
+   "Large Language Models & Materials",
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.17995": {
+  "abstract": "Electrochemical interfaces are governed by the coupled response of electrode electrons, solvent polarization, and mobile ionic screening. In periodic density functional theory, capturing this coupling requires self-consistent electronic-electrolyte convergence, smooth energy derivatives for forces, and a well-defined liquid-phase electrode-potential reference. To this end, we present ICE-CP2K, a variational continuum-electrolyte implementation in the Gaussian and plane wave (GPW) framework of CP2K. When reaction fields are reused, we re-solve the Poisson-Boltzmann (PB) equation at the current density to check the first orbital gradient and PB residual, falling back to strict solves if a trial fails. Piecewise $C^2$ smoothing regularizes cavity-area derivatives near zero gradient, while a dual-window electrolyte reference supports constant-potential calculations with analytic reference-response forces. For clean and water-covered MgO(100), endpoint energies agree to within $4.17\\times 10^{-9}$ and $5.15\\times 10^{-10}$ Ha, respectively, with reference calculations employing strict PB solves at every evaluation. In a complementary test, cavity-area smoothing eliminates a period-two self-consistent-field oscillation in mirror-symmetric Li. For constant-potential calculations on Al(100), both electrolyte windows satisfy the flatness, agreement, and ion-accessibility criteria, and the window-corrected surface-normal force agrees with Richardson-extrapolated finite differences to within $1.8\\times 10^{-8}$ Ha/bohr. The full analytic forces also yield a converged fixed-cell BFGS relaxation of the Al(100) slab.",
+  "authors": [
+   "Yichen Zhang",
+   "Jiawen Li",
+   "Hantao Zeng",
+   "Heng Qu",
+   "Zhiao Yu"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cond-mat.mtrl-sci",
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Yichen Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.17995",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-11",
+  "tags": [
+   "battery-materials",
+   "dft"
+  ],
+  "title": "ICE-CP2K: Variational Coupling and Dual-Window Potential Referencing for Implicit Continuum Electrolytes in Gaussian and Plane Wave DFT",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.17999": {
+  "abstract": "To predict isotropic $^{13}$C and $^{1}$H nuclear magnetic resonance (NMR) shielding constants in larger molecules, we trained an E(n)-equivariant graph neural network (EGNN) on small molecules from QM9NMR, using atomic descriptors from pretrained machine learning interatomic potentials as node features and pairwise descriptor similarities and distances as edge features. With descriptors from the equivariant Smooth Energy Network (eSEN), the model gave a lower mean absolute error (MAE) than the EGNN without descriptors for both nuclei on the QM9NMR test set and all four external data sets, reducing the $^{13}$C MAE from 16.33 to 1.69 ppm for 12 drug molecules. Against density functional theory reference values calculated here for 17 molecules with 25-136 heavy atoms, EGNN-eSEN gave smaller errors for both nuclei in every molecule (per-molecule $^{13}$C MAEs averaged over two training runs, 1.7-20.4 ppm versus 34.5-327 ppm for the EGNN without descriptors). EGNN-eSEN gave $^{13}$C MAEs below 6 ppm for 14 molecules, including gramicidin A (136 heavy atoms), and lower $^{13}$C MAEs than a baseline with local edges and local geometric features for all 17 molecules, whereas the local baseline gave lower $^{1}$H MAEs for 11.",
+  "authors": [
+   "Ryoichi Uchiyama",
+   "Yuya Nakajima",
+   "Yuta Tanaka",
+   "Junji Seino"
+  ],
+  "categories": [
+   "physics.chem-ph"
+  ],
+  "comment": "Supporting Information is included at the end of the PDF",
+  "first_author": "Ryoichi Uchiyama",
+  "pdf_url": "http://arxiv.org/pdf/2612.17999",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-11",
+  "tags": [
+   "dft",
+   "gnn",
+   "mlip"
+  ],
+  "title": "Pretrained Machine Learning Potential Descriptors Improve NMR Shielding Predictions for Large Molecules",
+  "topics": [
+   "Molecular Representation & Learning",
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18044": {
+  "abstract": "Identifying the most stable configuration for a given adsorbate-catalyst system is crucial for catalyst design. Traditional methods rely on computationally expensive density functional theory computations. Although geometric deep learning has emerged as an efficient alternative, its high computational cost for processing complex 3D structures limits scalability in high-throughput screening. This work proposes an optimal transport-based framework that learns a mapping from textual descriptors to geometric structures, enabling geometry-free inference at test time for high-throughput screening. Specifically, we formulate the mapping between textual descriptor distributions and geometry distributions as an optimal transport problem. We propose a refined optimal transport approach that operates at both the group level and the sample level, enabling high-precision one-to-one mapping from textual descriptors to geometries. Once trained, our model predicts relaxed adsorption energies of configurations directly from textual descriptors alone, allowing rapid energy prediction across numerous candidate configurations and identifying the optimal one. On the initial structure-to-relaxed-energy task, the proposed method achieves comparable accuracy while being more than 12x faster than geometric models.",
+  "authors": [
+   "Yipeng Su",
+   "Yujie Yang",
+   "Yujiao Yang",
+   "Xiaojing Liu",
+   "Shihua Huang",
+   "Zhenzhong Wang"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": "Accepted at the AAAI Conference on Artificial Intelligence (AAAI-27). This is the extended version including the technical appendix",
+  "first_author": "Yipeng Su",
+  "pdf_url": "http://arxiv.org/pdf/2612.18044",
+  "primary_category": "cs.AI",
+  "published": "2026-12-11",
+  "tags": [
+   "catalysis",
+   "dft"
+  ],
+  "title": "GOAT: Learning Geometry-Guided Mapping via Optimal Transport for Fast Adsorption Configuration Identification",
+  "topics": [
+   "Molecular Representation & Learning",
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18048": {
+  "abstract": "Building a specialized protein design model and deciding which candidates to test are distinct capabilities. We introduce the Protein Design Benchmark (PDBench) to evaluate them separately. In the model development track, nine agent configurations curated their own training data and adapted a shared ProteinMPNN checkpoint across eight design tasks, subject to task-specific data-source restrictions and mandatory sequence deduplication. All 72 runs produced evaluable models. One configuration exceeded the aggregate reference score set by published specialist models (54.55 versus 50.00) and outperformed the corresponding specialist on the primary metric in five of eight tasks. In a separate retrospective evaluation, agents ranked candidates within 24 pools comprising 12,970 designs experimentally tested by the original studies, with assay outcomes withheld. Across all 24 pools, all nine configurations beat random ranking on average, achieving Ranking Scores of 13.36--23.04\\% of the available improvement over chance, yet five pools accounted for 66\\% of the net gain. These results show that agents can build reusable models that compete with published specialists on computational benchmarks, while their gains in retrospective candidate ranking remain modest and uneven.",
+  "authors": [
+   "Junde Xu",
+   "Yuansheng Huang",
+   "Haodong Li",
+   "Gang Du",
+   "Jinghao Wang",
+   "Yuhan Chen",
+   "Fang Zhen",
+   "Yu Kang",
+   "Yuzhi XU",
+   "Weihao Xuan",
+   "Hanqun Cao",
+   "Pheng Ann Heng"
+  ],
+  "categories": [
+   "cs.CE",
+   "cs.AI"
+  ],
+  "comment": "preprint",
+  "first_author": "Junde Xu",
+  "pdf_url": "http://arxiv.org/pdf/2612.18048",
+  "primary_category": "cs.CE",
+  "published": "2026-12-11",
+  "tags": [
+   "protein-structure"
+  ],
+  "title": "Benchmarking Agentic Protein Design across Model Development and Candidate Screening",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18173": {
+  "abstract": "High-harmonic generation (HHG) from nanoclusters lies between the local recollision physics of atoms and molecules and the electron--hole dynamics of extended solids. In this intermediate regime, physical surfaces and collective polarization can reshape strong-field electron motion, but their microscopic role remains unclear. Here we use real-time time-dependent density-functional theory to study HHG from hydrogen-passivated silicon nanoclusters. We find that the harmonic cutoff extends beyond the prediction of the conventional on-site three-step model. By separating the time-dependent Hartree and exchange--correlation contributions, we show that the time-dependent Hartree field generated by dielectric polarization accounts for most of the spectral difference between frozen and self-consistent propagation. This field forms a self-consistent near-field environment that reduces the laser-driven current relative to the frozen-Hamiltonian approximation and modifies the recollision dynamics. We further develop a spatially nonlocal classical trajectory model that predicts the cutoff trends over different cluster sizes, wavelengths, and intensities. These results identify dielectric nanoclusters as an intermediate strong-field regime between molecular and solid-state HHG.",
+  "authors": [
+   "Siyuan Li",
+   "Arqum Hashmi",
+   "Kazuhiro Yabana",
+   "Mitsuharu Uemoto",
+   "Shunsuke Yamada",
+   "Tomohito Otobe",
+   "Anatoli Kheifets",
+   "Kenichi L. Ishikawa"
+  ],
+  "categories": [
+   "cond-mat.mes-hall",
+   "physics.optics"
+  ],
+  "comment": "13 pages, 12 figures, 2 tables",
+  "first_author": "Siyuan Li",
+  "pdf_url": "http://arxiv.org/pdf/2612.18173",
+  "primary_category": "cond-mat.mes-hall",
+  "published": "2026-12-11",
+  "tags": [
+   "dft"
+  ],
+  "title": "Dielectric Screening and Nonlocal Recombination in High-Harmonic Generation from Silicon Nanoclusters",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18175": {
+  "abstract": "Machine-learning interatomic potentials now describe long-range electrostatics in two settings: charges fixed by the local chemical environment, and electrodes coupled to an electron reservoir. Crystals built from metallic subsystems, such as the layers of the superconductors LaFeAsO and CaFeAsF, belong to neither: the subsystems exchange charge with each other at fixed total charge until their electronic chemical potentials align. We show that energies and forces of neutral cells fix the capacitance between the subsystems but leave the charge transfer undetermined in both magnitude and direction, while including atomic partial charges as training targets repairs only the direction. We find that the electronic chemical potential of each subsystem provides the essential supervision for this charge transfer. Our training scheme reproduces the charge transfer of density-functional theory to within 5% and the chemical-potential difference to within 2%, with unchanged accuracy in energies and forces. Because the labels belong to single subsystems, they transfer to combinations never seen in training. From a pool of twelve labelled layers, a model trained on eight pairings predicts the direction of charge transfer in all thirteen unseen pairings with a sizeable driving force, and its magnitude within 10% of density-functional theory in nine of them, whereas models trained on energies and forces alone fail. The cost of supervision therefore grows with the number of building blocks, not with the number of their combinations.",
+  "authors": [
+   "Zhenzhu Li"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Zhenzhu Li",
+  "pdf_url": "http://arxiv.org/pdf/2612.18175",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-11",
+  "tags": [
+   "dft",
+   "mlip"
+  ],
+  "title": "Hidden Freedom in Machine-Learned Charges: Subsystem Chemical Potential Fixes Charge Transfer",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18259": {
+  "abstract": "Protein function often relies on transitions between long-lived conformations, known as metastable states, which are costly to capture with molecular dynamics (MD) simulations that advance in femtosecond steps. Existing generative approaches sample equilibrium conformations or emulate MD, but steering them toward a chosen state relies on a specified target structure or on external guidance. We introduce ProtWorld, an action-conditioned protein dynamics world model that predicts future structures at a specified physical time lag. Trained solely on unlabeled MD trajectories, an action lens maps protein structures to discrete codes that capture persistent conformational behavior and generalize to unseen proteins. The code assigned to each future MD frame serves as a hindsight action for training an action policy and an action-conditioned flow-matching generator. Selecting a target code steers a protein toward that state (Task 1), while sampling codes from the learned policy produces coarse trajectories at specified physical times (Task 2). On tetrapeptides, for target codes forecast to be rarely visited, a single call reaches the target in 47.3% of requests versus 31.2% for tuned classifier guidance, with substantially fewer deep atomic overlaps. On held-out protein domains at 450 K, trajectories spanning 500 ns take at most five calls and agree with MD better than MARS in secondary structure and benchmark state populations, and better than chained MDGen in time-resolved unfolding.",
+  "authors": [
+   "Jeongchan Kim",
+   "Hongeun Kim",
+   "Jong Chul Ye"
+  ],
+  "categories": [
+   "cs.AI",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Jeongchan Kim",
+  "pdf_url": "http://arxiv.org/pdf/2612.18259",
+  "primary_category": "cs.AI",
+  "published": "2026-12-11",
+  "tags": [
+   "molecular-dynamics",
+   "protein-function"
+  ],
+  "title": "ProtWorld: An Action-Conditioned World Model of Protein Molecular Dynamics",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18260": {
+  "abstract": "Porous materials differ fundamentally from monolithic solids because their mechanical properties depend critically not only on chemical composition and synthesis/testing conditions but also on pore and solid-matrix morphology. Mechanical tests were performed for the porous NiTi samples with different porosity, during which the Young's modulus, the yield strength and the ultimate tensile strength were determined. A generalized model was proposed that describes the mechanical properties of porous NiTi over a wide range of porosity and pore sizes: from a situation with micrometer-sized pores that is experimentally accessible to a situation with nanometer-sized pores that is well suited to investigation by molecular dynamics (MD) simulations. This model correctly takes into account the two limiting cases corresponding to the monolithic NiTi without pores and a highly porous system. The obtained results point the way to achieving an optimal balance between desired mechanical properties and porous structure parameters, which contributes to the development of advanced materials.",
+  "authors": [
+   "B. N. Galimzyanov",
+   "G. A. Nikiforov",
+   "S. G. Anikeev",
+   "N. V. Artyukhova",
+   "A. V. Mokshin"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cond-mat.mes-hall"
+  ],
+  "comment": "21 pages, 5 fugures, 1 table",
+  "first_author": "B. N. Galimzyanov",
+  "pdf_url": "http://arxiv.org/pdf/2612.18260",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-11",
+  "tags": [
+   "molecular-dynamics"
+  ],
+  "title": "Influence of Pore-Size Distribution on Mechanical Properties of Porous NiTi Alloys",
+  "topics": [
+   "Generative Design & Molecule Optimization",
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18355": {
+  "abstract": "Diffusion, flow-matching, transition-matching and generator-matching models generate images, molecules and protein conformations by gradually transforming noise into data. Each family, however, describes this transformation in its own language (stochastic denoising, continuous transport or discrete transitions), so there is no common way to ask how much probability a model moves during sampling, and whether that movement brings it closer to the target. Here we show that any generative probability path can be represented exactly by an effective jump process, in which probability hops from regions whose density is falling to regions whose density is rising. Requiring only the marginal densities, it yields an exact factorization of the rate of change of the Kullback--Leibler divergence into a redistribution activity, which measures how much probability is moved, and a redistribution effectiveness, which measures whether it is moved in the right direction. Applying the theory to four model families trained on the conformational ensemble of the Trp-cage miniprotein, we find that convergence is controlled by effectiveness rather than activity and, for flow, transition and generator matching, is concentrated in a well-defined window at intermediate-to-late sampling times. The framework provides a model-agnostic diagnostic for comparing generative models and for deciding where sampling effort matters.",
+  "authors": [
+   "Nagesh B. E.",
+   "Jagannath Mondal"
+  ],
+  "categories": [
+   "physics.chem-ph"
+  ],
+  "comment": null,
+  "first_author": "Nagesh B. E.",
+  "pdf_url": "http://arxiv.org/pdf/2612.18355",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-11",
+  "tags": [
+   "generative-model"
+  ],
+  "title": "Not How Much, but Where: A Jump-Process Theory of Probability Redistribution and Convergence in Generative Models",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18380": {
+  "abstract": "The structural response of $β$-Cu$_2$V$_2$O$_7$ to compression was investigated by synchrotron single-crystal X-ray diffraction up to 12.6 GPa using helium as a highly hydrostatic pressure-transmitting medium and complemented by density-functional theory calculations. Compared with previous studies using 4:1 methanol-ethanol, the present experiments reveal a different pressure-induced structural evolution and significantly lower compressibility. Instead of the previously reported $β$-$γ$ transition, $β$-Cu$_2$V$_2$O$_7$ transforms from monoclinic $β$ (C2/c) to a previously unreported monoclinic $β$$^{\\prime}$ (C2/m) phase at 0.3 GPa, followed by two triclinic polymorphs, $γ$$^{\\prime}$ (P$\\bar{1}$) at 3.3 GPa and $γ$$^{\\prime\\prime}$ (P$\\bar{1}$) at 8.4 GPa. These transitions involve increased Cu and V coordination numbers, substantial volume collapses, and enhanced framework connectivity. Accordingly, the bulk modulus increases from 54 GPa for the $β$ phase to approximately 103 GPa for the highest-pressure polymorph. Experimental equations of state agree closely with ab initio calculations, which further show that the competing polymorphs have small enthalpy differences, helping to explain the complex pressure-induced polymorphism. Differences between the present and the previously reported structural sequences are discussed in terms of the possible effects of experimental and intrinsic factors, although the available data do not stablish a specific origin for the discrepancy.",
+  "authors": [
+   "Benedito Donizeti Botan-Neto",
+   "Gaston Garbarino",
+   "Joao Elias Figueiredo Soares Rodrigues",
+   "Robin Turnbull",
+   "Alfonso Munoz",
+   "Daniel Errandonea"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.chem-ph"
+  ],
+  "comment": "10 pages, 12 figures, 8 tables",
+  "first_author": "Benedito Donizeti Botan-Neto",
+  "pdf_url": "http://arxiv.org/pdf/2612.18380",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-11",
+  "tags": [
+   "ab-initio",
+   "dft"
+  ],
+  "title": "Complex Structural Evolution and Compressibility of $β$-Cu$_2$V$_2$O$_7$ under Pressure",
+  "topics": [
+   "Protein & Biomolecules",
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18402": {
+  "abstract": "We study the influence of arm-length polydispersity on conformational properties of star-shaped polymers, focusing on the size ratio $g_c$ and asphericity $A_d$. The molecular weight (number of monomers) for each of the arms is sampled from the Schulz Zimm distribution, characterized by the dispersity parameter $k$ ($\\text{PDI} = 1 + 1/k$). We use the continuous chain model approach as well as three distinct simulation methods: lattice Monte Carlo (MC), coarse-grained molecular dynamics (MD), and dissipative particle dynamics (DPD) in order to test whether conformational universality holds in the presence of polydispersity. We find that all methods used are in good quantitative agreement with one another. Our results demonstrate that polydispersity leads to the increase of both the relative size of the polymer and conformational asymmetry, with a stronger effect for stars with a larger number of arms $f$.",
+  "authors": [
+   "Ostap Kalyuzhnyi",
+   "Khristine Haydukivska"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.stat-mech"
+  ],
+  "comment": null,
+  "first_author": "Ostap Kalyuzhnyi",
+  "pdf_url": "http://arxiv.org/pdf/2612.18402",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-11",
+  "tags": [
+   "molecular-dynamics",
+   "monte-carlo"
+  ],
+  "title": "Polydispersity manifestation on conformational properties of star polymers",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18520": {
+  "abstract": "The kagome superlattice is an important open architecture in condensed-matter physics and materials science, supporting unusual electronic, optical and mechanical properties across diverse systems. Nevertheless, self-assembling this structure from simple building blocks remains a longstanding challenge because conventional routes face narrow design tolerances, kinetic trapping, and competing dense-packing phases. Here we introduce a geometric selection scheme for monomer design that bypasses these limitations: a set of simple geometric conditions selects a kagome-compatible local motif and propagates this energetically preferred coordination into lattice-scale order. Molecular dynamics simulations of ball-stick polygons validate the scheme by showing that diverse types of monomers obeying this scheme, irrespective of convexity or symmetry, robustly crystallize into kagome superlattices over broad thermal parameter ranges. Moreover, the pore size and shape of the kagome superlattice are independently tunable through monomer geometry, and assembly across all successful designs proceeds without competing intermediates and thus avoids trapping into metastable states. We further propose experimentally plausible implementations spanning more than three orders of magnitude in length, from molecular crystals to patchy colloids. The geometric selection principle may also extend to other complex structures with uniform local environments, potentially facilitating the experimental realization of functional materials.",
+  "authors": [
+   "Ruijian Zhu",
+   "Yanting Wang"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.stat-mech"
+  ],
+  "comment": null,
+  "first_author": "Ruijian Zhu",
+  "pdf_url": "http://arxiv.org/pdf/2612.18520",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-11",
+  "tags": [
+   "materials-science",
+   "molecular-dynamics"
+  ],
+  "title": "Robust kagome superlattice self-assembly via geometric selection",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18523": {
+  "abstract": "Understanding irradiation-induced defect evolution at elevated temperatures is essential for assessing the irradiation resistance of refractory high-entropy alloys for fusion applications. In this work, the irradiation response of tungsten and a near-equiatomic WTaCrV alloy was investigated under 2.5 MeV He-irradiation at 800 and 1000°C. In WTaCrV, increasing He fluence at 800°C resulted in gradual bubble growth while the bubbles remained isolated. In contrast, irradiation at 1000°C promoted extensive bubble coalescence, leading to the formation of large faceted bubbles and elongated cavities. Under the same conditions, W exhibited only fine, isolated He bubbles. The evolution of irradiation-induced dislocation structures showed an opposite trend. In W, increasing temperature and He fluence promoted the evolution of fine dislocation loops into larger and interconnected structures. In WTaCrV, dislocation remained predominantly localized around the damage peak, with fine 1/2<111> loops dominating and an increased contribution of <100> loops at 1000 °C. Molecular dynamics simulations revealed distinct residual defect configurations and showed that chemical complexity modifies the spatial distribution and clustering of irradiation-induced defects. These results demonstrate the enhanced resistance of WTaCrV to the formation of extended dislocation structures; however, pronounced He bubble coarsening at elevated temperatures raises concerns regarding its long-term resistance to He-induced damage.",
+  "authors": [
+   "D. Kalita",
+   "K. Mulewska",
+   "M. Fedorov",
+   "G. Schoumacher",
+   "B. Tyburska-Pueschel",
+   "F. J. Dominguez-Gutierrez",
+   "I. Jozwik"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "D. Kalita",
+  "pdf_url": "http://arxiv.org/pdf/2612.18523",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-11",
+  "tags": [
+   "molecular-dynamics"
+  ],
+  "title": "Comparative study of high-temperature He irradiation effects in WTaCrV refractory high entropy alloy and tungsten",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18582": {
+  "abstract": "Large language models (LLMs) readily draft technical specifications and creative scripts in Markdown, yet autoregressive generation favors immediate commitment. On open-ended prompts, an LLM silently collapses unspoken trade-offs into a single implicit path. Static prose lists leave compatibility rules and budgets unverified, whereas sequential clarifying questions force early commitment before downstream trade-offs are visible. As a remedy, this paper presents MDO, a document format, exploration interface, and authoring workflow that embeds structured design spaces inside readable Markdown. For this purpose, an LLM generates an MDO document combining discrete, numeric, and ordering decisions with conditional text sections and option metadata. Boolean and pseudo-Boolean constraints capture cross-cutting dependencies and budgets while separating model recommendations from hard feasibility. A deterministic local solver evaluates these rules in under a second without LLM round-trips, surfacing implied choices, feasible ranges, and conflicts via unit and bound propagation. A compact authoring guide prevents common syntax slips upfront, while a local validator catches and repairs remaining structural or logical errors. As users explore choices in any order and settle decisions, progressive materialization simplifies remaining conditions and folds chosen text into plain Markdown. In controlled experiments on four data-sheet tasks across five models from two families, guided authoring achieves 100% first-pass validity at lower token cost, while open-ended authoring with a mid-tier reasoning model across 16 tasks reaches 90.6% first-pass validity (100% after one repair) and steers spaces from 25 to 10,000 feasible configurations. The open-source MDO implementation is available at https://github.com/axiomfab/mdo.",
+  "authors": [
+   "Martin Lukasiewycz"
+  ],
+  "categories": [
+   "cs.AI",
+   "cs.HC"
+  ],
+  "comment": "48 pages (including appendices). Code: https://github.com/axiomfab/mdo (v0.1.0); Experiments: https://github.com/axiomfab/mdo-experiments (v0.1.0)",
+  "first_author": "Martin Lukasiewycz",
+  "pdf_url": "http://arxiv.org/pdf/2612.18582",
+  "primary_category": "cs.AI",
+  "published": "2026-12-11",
+  "tags": [],
+  "title": "MDO: A File Format for Teaching LLMs to Define a Design Space",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18592": {
+  "abstract": "AI-assisted circuit design increasingly relies on large-scale, verifiable gate-level data. Register-transfer-level (RTL) generation methods produce behavioral descriptions that must undergo logic synthesis and technology mapping to obtain gate-level netlists instantiated from a target standard-cell library. By contrast, existing graph generators model only cell types and cell-level adjacency, leaving load-pin identities, driver endpoints, and complete source-to-demand assignments underdetermined; consequently, even topologically valid graphs require semantic completion or connectivity repair before structural Verilog export. We propose Endpoint-Level Demand Assignment (ELDA), a repair-free framework for generating endpoint-complete gate-level circuits. ELDA represents endpoint structures and complete assignments as a deterministic sequence modeled by an autoregressive language model. Circuit-state-constrained decoding enforces endpoint legality, complete demand coverage, consistency between declared assignment budgets and realized assignments, and combinational-topology safety, enabling direct structural Verilog export without repair. We further construct an auditable benchmark of 191,726 source-clean gate-level circuit samples. Across 1,024 one-shot attempts without resampling, backtracking, retries, or filtering, ELDA achieves 100% object completeness, ELDA validity, repair-free Verilog export, and Yosys read/check success, while preserving structural fidelity and cutting held-out physical-design prediction error by 20--40% and improving diffusion-based placement.",
+  "authors": [
+   "Yue Yuan",
+   "Jiajia Zhang",
+   "Zewei Zhou",
+   "Shan Shen",
+   "Daying Sun"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": "Extended version of AAAI2027",
+  "first_author": "Yue Yuan",
+  "pdf_url": "http://arxiv.org/pdf/2612.18592",
+  "primary_category": "cs.AI",
+  "published": "2026-12-11",
+  "tags": [],
+  "title": "ELDA: Repair-Free Autoregressive Generation of Gate-Level Circuit Graphs via Endpoint-Level Demand Assignment",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18610": {
+  "abstract": "We investigate light-induced charge transfer in a phenanthrene/water dimer complex using real-time time-dependent density functional theory (RT-TDDFT) coupled to multitrajectory Ehrenfest (MTEF) dynamics. The complex exhibits substantial large-amplitude nuclear motion that needs to be captured in the sampling of nuclear positions and momenta. We first benchmark sampling approaches for the isolated water dimer against path-integral methods, demonstrating that both anharmonic and quantum nuclear effects are essential for an accurate description of vibronic spectra. We find that quantum thermostat (QT) molecular dynamics offers an accurate and efficient description of these effects, whereas harmonic sampling leads to spurious low-energy spectral features. Our simulations on the phenanthrene/water dimer complex show that nuclear motion enables a reversal of the charge transfer after photoexcitation. By analysing the molecular-orbital populations and localization, as well as nonadiabatic coupling along selected trajectories, we establish that the hydrogen motion in one water molecule can have a decisive contribution to the charge-transfer reversal. We further establish that both adiabatic and nonadiabatic channels contribute to this process. Our results offer a deeper understanding of the nuclear motion mechanisms impacting charge transfer at water-carbon interfaces.",
+  "authors": [
+   "Hannah Bertschi",
+   "George Trenins",
+   "Connor L. Box",
+   "Mariana Rossi"
+  ],
+  "categories": [
+   "physics.chem-ph"
+  ],
+  "comment": null,
+  "first_author": "Hannah Bertschi",
+  "pdf_url": "http://arxiv.org/pdf/2612.18610",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-11",
+  "tags": [
+   "dft",
+   "excited-states",
+   "molecular-dynamics"
+  ],
+  "title": "The Signatures of Nuclear Motion in Electronic Excited State Dynamics of Water Complexes",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18623": {
+  "abstract": "Machine-learned interatomic potentials (MLIPs) enable atomistic simulations at a fraction of the cost of electronic structure calculations, but the growing computational demands of increasingly capable models limit the scale and duration of simulations. Sparse mixture-of-experts (MoE) architectures offer a way to increase model capacity without proportionally increasing inference cost. Here, we develop a sparse MoE graph-free transformer MLIP by converting the feed-forward layers of a trained dense model into smaller experts, routing each atom to a single expert per layer. We investigate fixed routing based on chemical element and learned routing with auxiliary-loss-free load balancing. Trained on the OMol25 dataset, the element-routed model recovers 81% of the force accuracy improvement achieved by increasing dense model size from 218M to 1.28B parameters, while running 4.3 times faster than the larger model and only 3% slower than the smaller one. Element routing outperforms learned routing, particularly for abundant chemical elements. In molecular dynamics, the sparse model maintains stability comparable to the larger dense model and reproduces the thermal unfolding behavior of a gas-phase polyalanine helix. These results demonstrate that sparse expert routing can substantially improve the accuracy-efficiency tradeoff of MLIPs, enabling greater model capacity without a proportional increase in inference cost.",
+  "authors": [
+   "Nicholas Casetti",
+   "Connor Coley"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "12 pages, 5 figures",
+  "first_author": "Nicholas Casetti",
+  "pdf_url": "http://arxiv.org/pdf/2612.18623",
+  "primary_category": "cs.LG",
+  "published": "2026-12-11",
+  "tags": [
+   "dft",
+   "electronic-structure",
+   "mlip",
+   "molecular-dynamics"
+  ],
+  "title": "Sparse Mixture of Experts for Accelerating Machine-Learned Interatomic Potentials",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18751": {
+  "abstract": "Colored Motzkin chains are integer-spin systems with short-range interactions whose configurations can be represented as lattice paths composed of up, down, and flat steps. Under open boundary conditions, they possess a unique, highly entangled zero-energy ground state. Remarkably, periodic boundary conditions give rise to a highly degenerate zero-energy ground-state manifold. We show that a combinatorial structure known as MacMahon necklaces-equivalence classes of colored sequences under cyclic rotation-organizes a large family of these ground states. The local interactions allow steps to move and same-color up-down pairs to be removed, while preserving the cyclic order of unmatched colors. Consequently, cyclic rotations of the unmatched-color sequence identify configurations within the same ground-state class, mirroring the defining equivalence of a necklace under rotation. Each distinct necklace labels one up-type and one down-type ground state. Together with the balanced state and the two families of maximally unmatched all-up and all-down product states, this structure yields an exact count of the ground states and determines their distribution across conserved-charge sectors. We further construct the ground-state wavefunctions, determine their momenta, and numerically verify the predicted counting. Finally, we derive exact spin-wave excitations for necklaces with one flat step and show that, for chains with multiple colors, these excitations provide an upper bound on the global gap that decays as the inverse fourth power of the chain length. This connection suggests a broader strategy for uncovering hidden structures in quantum spin chains by mapping them to suitable combinatorial objects.",
+  "authors": [
+   "Adishree Srinivasan",
+   "Ritajit Kundu",
+   "Ajit C. Balram"
+  ],
+  "categories": [
+   "cond-mat.str-el",
+   "cond-mat.stat-mech",
+   "quant-ph"
+  ],
+  "comment": "14 pages, 5 figures",
+  "first_author": "Adishree Srinivasan",
+  "pdf_url": "http://arxiv.org/pdf/2612.18751",
+  "primary_category": "cond-mat.str-el",
+  "published": "2026-12-11",
+  "tags": [],
+  "title": "MacMahon necklaces meet Motzkin spin chains",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18753": {
+  "abstract": "A new microsecond isomer in $^{59}_{21}$Sc$_{38}$ has been observed by the decay of three coincident $γ$-ray transitions at the Facility for Rare Isotope Beams (FRIB), and a previously known isomer in $^{58}_{21}$Sc$_{37}$ is reinterpreted using $γ$-$γ$ coincidences. Both states are interpreted as neutron excitations across $N=40$ from the negative-parity $fp$ shell into the positive-parity $sdg$ shell, favoring occupation of the $g_{9/2}$. As such, they provide constraints on the size of the pair-correlation energies and $N=40$ gap near $^{60}_{20}$Ca$_{40}$, potentially the sole remaining double-magic nucleus to be discovered. The low-lying states of $^{59}$Sc are found to be consistent with horizontal-systematic expectations of particle coupling to a spherical core, and an empirical analysis of the two isomer energies is consistent with a weak $\\sim 2.5$-MeV sub-shell closure. The experimental level schemes are also compared to the results of shell-model calculations with \\textit{ab initio} and semi-empirical interactions. Combined, one can conclude that (1) any potential $N=40$ sub-shell closure at $Z=20$ is weaker than that at $Z=28$ and (2) $^{61}$Ca should be bound.",
+  "authors": [
+   "T. J. Gray",
+   "J. M. Allmond",
+   "W. -J. Ong",
+   "B. A. Brown",
+   "A. Gargano",
+   "R. Grzywacz",
+   "T. Miyagi",
+   "F. Nowacki",
+   "B. C. Rasco",
+   "H. Schatz",
+   "B. M. Sherrill",
+   "O. B. Tarasov",
+   "S. Ajayi",
+   "H. Arora",
+   "A. D. Ayangeakaa",
+   "H. C. Berg",
+   "J. M. Berkman",
+   "D. L. Bleuel",
+   "K. Bosmpotinis",
+   "M. P. Carpenter",
+   "G. Cerizza",
+   "A. Chester",
+   "J. M. Christie",
+   "I. Cox",
+   "H. L. Crawford",
+   "J. Davis",
+   "A. A. Doetsch",
+   "J. G. Duarte",
+   "A. Estrade",
+   "A. Fijalkowska",
+   "C. Frantzis",
+   "K. Fukushima",
+   "T. Gaballah",
+   "E. C. Good",
+   "K. Haak",
+   "S. Hanai",
+   "J. T. Harke",
+   "C. Harris",
+   "A. C. Hartley",
+   "M. Hausmann",
+   "K. Hermansen",
+   "J. D. Holt",
+   "D. E. M. Hoff",
+   "D. Hoskins",
+   "J. Huffman",
+   "R. Jain",
+   "M. Karny",
+   "T. T. King",
+   "N. Kitamura",
+   "K. Kolos",
+   "E. Kwan",
+   "A. Laminack",
+   "S. N. Liddick",
+   "B. Longfellow",
+   "R. S. Lubna",
+   "S. Lyons",
+   "A. O. Macchiavelli",
+   "M. Madurga",
+   "M. J. Mogannam",
+   "S. Neupane",
+   "A. Nowicki",
+   "T. H. Ogunbeku",
+   "G. Owens-Fryar",
+   "J. R. Palomino",
+   "M. Portillo",
+   "M. M. Rajabali",
+   "A. L. Richard",
+   "I. J. Richardson",
+   "E. K. Ronning",
+   "G. E. Rose",
+   "T. J. Ruland",
+   "K. P. Rykaczewski",
+   "N. D. Scielzo",
+   "D. P. Scriven",
+   "D. Seweryniak",
+   "K. Siegl",
+   "M. Singh",
+   "A. Spyrou",
+   "M. Stepaniuk",
+   "A. E. Stuchbery",
+   "A. Sweet",
+   "V. Tripathi",
+   "A. Tsantiri",
+   "S. Uthayakumaar",
+   "W. B. Walters",
+   "S. Watters",
+   "M. Wolinska-Cichocka",
+   "Z. Y. Xu",
+   "R. Yokoyama"
+  ],
+  "categories": [
+   "nucl-ex",
+   "nucl-th"
+  ],
+  "comment": "13 pages, 7 figures, accepted in PLB",
+  "first_author": "T. J. Gray",
+  "pdf_url": "http://arxiv.org/pdf/2612.18753",
+  "primary_category": "nucl-ex",
+  "published": "2026-12-11",
+  "tags": [
+   "ab-initio"
+  ],
+  "title": "Probing the $N=40$ Shell Closure Near $^{60}$Ca with $g_{9/2}$ Particle-Hole Excitations",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18783": {
+  "abstract": "Machine-learned interatomic potentials give near-quantum accuracy in molecular dynamics, but every femtosecond time step requires a full network evaluation, which limits the accessible timescales. Photonic processors promise fast and energy-efficient matrix products, yet it is unknown whether simulations, in which every output becomes the next input, tolerate their analog errors, and what speed-up can potentially be expected. Here we run molecular dynamics with neural-network potentials evaluated on one of the first commercially available photonic processors, for proton transfer in a water cluster, lithium diffusion in a solid electrolyte and a ring-closing reaction. Networks distilled from foundation models into the operations of the photonic processor reproduce the structure, dynamics and free energies of the same networks on a CPU, mostly within statistical noise. We show that the precision of current photonic hardware meets the error tolerance of molecular dynamics, for a global descriptor once the few products amplified by the chain rule stay on the CPU. The time per call of the photonic processor already meets the requirement for a speed-up, and we determine the throughput at which future photonic processors that evaluate the whole network would accelerate atomistic simulations, several-fold for single networks and by more than an order of magnitude for committees of networks.",
+  "authors": [
+   "Pascal Friederich"
+  ],
+  "categories": [
+   "physics.comp-ph",
+   "cond-mat.mtrl-sci",
+   "cs.ET",
+   "cs.LG",
+   "physics.chem-ph"
+  ],
+  "comment": "25 pages, 6 figures, 2 tables; Supplementary Information (11 pages, 6 figures, 3 tables) included. Code: https://github.com/aimat-lab/photonic-mlip (doi:10.5281/zenodo.25096983), data: doi:10.5281/zenodo.24792432",
+  "first_author": "Pascal Friederich",
+  "pdf_url": "http://arxiv.org/pdf/2612.18783",
+  "primary_category": "physics.comp-ph",
+  "published": "2026-12-11",
+  "tags": [
+   "battery-materials",
+   "mlip",
+   "molecular-dynamics"
+  ],
+  "title": "Machine-learned molecular dynamics on a photonic processor",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18790": {
+  "abstract": "Molecular dynamics (MD) is a computational technique to explore the movement and interaction of atoms, from noble gases to biological macromolecules. Molly.jl is a pure Julia package for MD. It implements many features used for MD simulations, particularly those of biomolecules, and shows performance competitive with mature alternatives across a variety of backends. What sets it apart is its flexibility, with users able to combine components and define performant new ones in a high-level language. It is differentiable, meaning that it can be used to train force fields by taking gradients through various functions. It is well-suited for both methods development and production runs and is available under a permissive licence.",
+  "authors": [
+   "Joe G Greener",
+   "Alexandre Blanco-González",
+   "Ethan J Meitz",
+   "Richard Y Geng",
+   "Evianne Rovers",
+   "Giuseppe Gambini",
+   "Thea K Schulze",
+   "Matthew J Gummow",
+   "Minhong Guo",
+   "Jaydev Singh Rao",
+   "Pranay Venkatesh",
+   "Siva Sathyaseelan D N",
+   "Sebastian Micluta-Câmpeanu",
+   "Teemu Järvinen",
+   "Noé Blassel",
+   "Nathan Zimmerberg",
+   "Immanuel Sulzer",
+   "Yannick Witzky",
+   "Davide Crucitti",
+   "Diego Ugarte La Torre",
+   "Leandro Martínez",
+   "James Schloss",
+   "Tim Besard",
+   "William S Moses",
+   "Valentin Churavy"
+  ],
+  "categories": [
+   "q-bio.BM"
+  ],
+  "comment": null,
+  "first_author": "Joe G Greener",
+  "pdf_url": "http://arxiv.org/pdf/2612.18790",
+  "primary_category": "q-bio.BM",
+  "published": "2026-12-11",
+  "tags": [
+   "mlip",
+   "molecular-dynamics"
+  ],
+  "title": "Molly.jl: flexible, fast and differentiable molecular simulation",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18839": {
+  "abstract": "Finite-step sampling from generative ODEs depends on where a solver evaluates the frozen vector field. We present the Generative Inference Clock Optimization (GICO), an offline method for utility-aware allocation with the generator and solver fixed. A clock is a normalized flow-time density whose inverse CDF yields a grid at the requested evaluation budget. A surrogate fitted to completed-solve utility weights reference densities to anchor a policy conditioned on context, solver, and budget. It guides regularized refinement without further generator evaluations or differentiation through the generator. An exact finite-budget adjoint identity links solver defects to terminal utility; smooth asymptotics motivate a separate allocation surrogate. Experiments cover temporal sequences, molecular 3D coordinates, and images. Temporal errors decrease by up to 10.0% and Kabsch RMSD by 5.4-7.9% relative to uniform grids. Deterministic GICO attains the lowest mean FID in 10/12 low-resolution image settings; its stochastic extension leads in the other two. FID reductions over fixed-reference envelopes reach 30.9%. At full observation budgets on frozen SANA, GICO-global outperforms Bayesian optimization and GICO-prompt outperforms PPO-style clock policies on ImageReward and VQAScore at all tested NFEs. Ablations isolate weighting and refinement gains beyond selection and averaging; held-out tests support context and budget transfer without refitting.",
+  "authors": [
+   "Zinuo You",
+   "Zijian Shi",
+   "Xin Tian",
+   "Hongbo Bo",
+   "Pengju Zhang"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.CV"
+  ],
+  "comment": null,
+  "first_author": "Zinuo You",
+  "pdf_url": "http://arxiv.org/pdf/2612.18839",
+  "primary_category": "cs.LG",
+  "published": "2026-12-11",
+  "tags": [
+   "bayesian-optimization"
+  ],
+  "title": "Learning Inference Clocks for Finite-Step Generative ODEs",
+  "topics": [
+   "Generative Design & Molecule Optimization",
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18909": {
+  "abstract": "Parallel experimental design (PED) is becoming increasingly challenging as modern scientific applications combine expressive feature representations, massive candidate pools, and high-throughput experimentation. Batch Bayesian optimization (BO) methods improve decision quality through increasingly sophisticated acquisition strategies, but their computational and algorithmic complexity limits scalability to modern PED. In this work, we revisit batch BO from a weight-space perspective and propose the Bayesian Optimization Layer (BOL), a lightweight weight-space decision layer for scalable PED. The weight-space formulation enables an analytical characterization of the discrepancy introduced by deferred feedback: we show that this discrepancy accumulates with batch depth while remaining modulated by posterior uncertainty. Building on this insight, we derive a batch-depth-aware decision distribution via covariance inflation, enabling progressively stronger exploration while leaving posterior inference unchanged. This yields a fully decomposable batch construction strategy in which decisions are generated independently without hallucinated observations or intermediate posterior updates. Experiments on synthetic optimization benchmarks, molecular design, and perturbation screening demonstrate that BOL achieves competitive optimization performance while reducing computational cost by up to three orders of magnitude, making it well-suitable for modern PED.",
+  "authors": [
+   "Shengbo Wang",
+   "Ke Li"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "Full version of our paper accepted at AAAI 2027",
+  "first_author": "Shengbo Wang",
+  "pdf_url": "http://arxiv.org/pdf/2612.18909",
+  "primary_category": "cs.LG",
+  "published": "2026-12-11",
+  "tags": [
+   "bayesian-optimization"
+  ],
+  "title": "Traveling Light: A Bayesian Optimization Layer for Parallel Experimental Design",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18980": {
+  "abstract": "We investigate whether the observed baryon asymmetry of the universe could be produced by $(B+L)$-violating processes catalysed by magnetic monopoles in the Standard Model (SM). In the presence of $CP$-violating $θ$ parameters, in particular, the often overlooked and unconstrained $θ_{\\textrm{em}}$ of the QED sector, monopoles acquire an electric charge and become dyons. Their interactions with SM fermions then include a Coulomb potential that is repulsive or attractive depending on the fermion's electric charge. As a result, dyons scattering off fermions in the primordial plasma catalyse $C$- and $CP$-non-conserving baryon-number-violating processes, satisfying two of the three Sakharov conditions for generating a baryon asymmetry. We show, however, that in the absence of a mechanism for a substantial departure from thermal equilibrium after the electroweak crossover, dyon catalysis cannot generate the observed baryon asymmetry of the universe for any allowed abundance of monopoles.",
+  "authors": [
+   "Rodrigo Alonso",
+   "Despoina Dimakou",
+   "Valentin V. Khoze"
+  ],
+  "categories": [
+   "hep-ph",
+   "astro-ph.HE"
+  ],
+  "comment": "10 pages, 1 figure, 1 table, 62 equations",
+  "first_author": "Rodrigo Alonso",
+  "pdf_url": "http://arxiv.org/pdf/2612.18980",
+  "primary_category": "hep-ph",
+  "published": "2026-12-11",
+  "tags": [
+   "catalysis"
+  ],
+  "title": "No baryogenesis from Callan--Rubakov processes in the Standard Model",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18995": {
+  "abstract": "Since the early days of ultrafast pulse shaping technology, scientists have sought to tailor laser pulses to precisely control molecular dynamics. Theoretical calculations have played a key role towards this goal by providing insights into the control mechanisms. However, accurately modeling the laser-driven quantum dynamics in molecules remains a challenge and particularly so for the outstanding problem of spectroscopically differentiating the dynamics of isotopologues containing heavy elements. In this work, we present a theoretical framework for isotope-selective quantum control of ultrafast vibrational processes in the uranyl ion, enabling us to design optimally shaped IR pulses that steer the dynamics in a manner that enhances, on demand, a spectroscopic signature of $^{235}$UO$_{2}^{2+}$ over $^{238}$UO$_{2}^{2+}$ or vice versa. Our approach combines high-level electronic structure theory, simulations of vibrational quantum dynamics driven by a time-dependent IR pulse in a non-perturbative regime, and global methods for multiobjective optimization. Through this numerical analysis, we discover an optimal control mechanism that employs ultrafast vibrational excitation of the IR-active asymmetric stretch mode of UO$_{2}^{2+}$ followed by isotope-selective de-excitation, producing a large relative difference in the residual population of the first excited vibrational state between the two isotopologues. This effect, which can be detected spectroscopically, is stronger if ions are initially aligned by a preliminary pulse. While the isotope-selective spectral enhancement reported here is calculated in a small, gas-phase model system, the key findings can translate to larger uranyl complexes and condensed-phase environments, provided that vibrational coherence times are extended to about $2$~ps by cooling.",
+  "authors": [
+   "Juan E. Arias-Martinez",
+   "Mi'Kayla Word",
+   "Patrick J. Skrodzki",
+   "Pamela Bowlan",
+   "Mark W. Smith",
+   "Laura M. McCaslin",
+   "Constantin Brif"
+  ],
+  "categories": [
+   "physics.chem-ph"
+  ],
+  "comment": "11 pages, 4 figures",
+  "first_author": "Juan E. Arias-Martinez",
+  "pdf_url": "http://arxiv.org/pdf/2612.18995",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-11",
+  "tags": [
+   "electronic-structure",
+   "molecular-dynamics"
+  ],
+  "title": "Isotope-selective ultrafast vibrational excitation of the uranyl ion using quantum optimal control",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.19002": {
+  "abstract": "Effective risk communication and timely protective action are critical for reducing disaster risk, particularly during rapid-onset hazards such as tornadoes. This study examines protective-action decision-making during major tornado events in Oklahoma using 109 semi-structured interviews with affected household members and small-business owners. Interview transcripts were analyzed using qualitative thematic analysis to identify key behavioral, social, and contextual factors. Guided by the Protective Action Decision Model (PADM), individual behavioral decision trees were constructed for each interview and subsequently synthesized into consolidated household and small-business decision trees to capture decision pathways from warning reception through post-disaster recovery. Findings reveal that warning delays, unexpected hazard timing, shelter accessibility, household responsibilities, and physical limitations influenced the timing and sequence of protective actions. Trust and community networks supported warning verification and resource sharing played a critical role as well. While households primarily prioritized immediate safety and sheltering, small-business owners faced additional challenges related to infrastructure disruptions, operational continuity, and financial recovery. By integrating qualitative thematic analysis with decision-tree modeling, this study provides an interpretable framework for understanding how behavioral and contextual factors interact across sequential protective-action decisions. The findings offer practical insights for improving risk communication, strengthening community-based support networks, and identifying critical intervention points to enhance household and small-business disaster preparedness, response, and recovery.",
+  "authors": [
+   "Samiha Karim Subah",
+   "Richa Bhattarai",
+   "Shiko Wanjiku Gachunga",
+   "Hugh Gladwin",
+   "Arif Mohaimin Sadri"
+  ],
+  "categories": [
+   "cs.SI"
+  ],
+  "comment": null,
+  "first_author": "Samiha Karim Subah",
+  "pdf_url": "http://arxiv.org/pdf/2612.19002",
+  "primary_category": "cs.SI",
+  "published": "2026-12-11",
+  "tags": [],
+  "title": "Protective-Action-Decision-Making during Rapid-Onset Hazards: Critical Decision Sequences and Concerns among Households and Small Businesses in Oklahoma",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.19022": {
+  "abstract": "Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 W/(m K). The chemical space of candidate polymers is enormous, and physical simulation predictions, e.g., molecular dynamics (MD), cost significant time and computational resources. To choose where to sample, experts use their knowledge and intuition of structure-property relationships to select a polymer family. Here, we present PolyCoSci, a recurrent agent harness in which a large language model (LLM) agent starts each search round from the results of earlier rounds, mimicking what a domain expert would do. In each round, the agent defines a candidate polymer family with a substructure query and selects a batch of polymers ranked by a graph neural network (GNN) trained on MD data. It then revises its search from categorical MD outcomes, which indicate whether each result is above, near, or below a set target. We ran two independent campaigns, each with four thermal-conductivity targets from 0.45 to 0.60 W/(m K) and a budget of 80 MD evaluations. The agent cleared all four targets with 27 and 30 evaluations, respectively. In the first campaign, it explored aramids in all three rounds, and 12 of its 27 candidates were at or above 0.45 W/(m K), whereas none of 30 randomly selected polymers was. In the second, it explored para-aramids for three rounds without clearing 0.50 W/(m K), then switched to rigid-rod polyimides and cleared the remaining targets in one round. As a control for this switch, we continued down the GNN ranking of the para-aramid family without the agent. None of the 26 further candidates cleared the 0.55 W/(m K) target. Because the harness recorded each query, batch, and rationale before MD, the record shows how the agent made these search decisions.",
+  "authors": [
+   "Guoyue Xu",
+   "Renzheng Zhang",
+   "Yuhan Liu",
+   "Sobin Alosious",
+   "Mengzhao Jia",
+   "Zehong Wang",
+   "Qian Ouyang",
+   "Yanfang Ye",
+   "Meng Jiang",
+   "Tengfei Luo"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Guoyue Xu",
+  "pdf_url": "http://arxiv.org/pdf/2612.19022",
+  "primary_category": "cs.AI",
+  "published": "2026-12-11",
+  "tags": [
+   "chemical-space",
+   "gnn",
+   "molecular-dynamics"
+  ],
+  "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+  "topics": [
+   "Large Language Models & Materials",
+   "Molecular Representation & Learning",
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-11"
  }
 }

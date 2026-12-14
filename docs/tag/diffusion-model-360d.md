@@ -34,6 +34,12 @@ current_window: 360d
 <td><a href="http://arxiv.org/abs/2612.17224">2612.17224</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17576.html">Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures</a></div><div class="paper-tags"><a href="drug-discovery-360d.html">drug-discovery</a> · <a href="gnn-360d.html">gnn</a> · <a href="molecular-generation-360d.html">molecular-generation</a> · <a href="molecular-representation-360d.html">molecular-representation</a></div></td>
+<td>Alex Souza Carvalho et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17576">2612.17576</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11813.html">Plausible Biomolecular Structure Prediction via Physics-informed Reinforcement Learning</a></div><div class="paper-tags"><a href="drug-discovery-360d.html">drug-discovery</a> · <a href="protein-ligand-360d.html">protein-ligand</a> · <a href="reinforcement-learning-360d.html">reinforcement-learning</a> · <a href="structure-prediction-360d.html">structure-prediction</a></div></td>
 <td>Tai Dang et al.</td>
@@ -2468,11 +2474,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17859.html">InfinityEBSD : Metrics-Guided Infinite-Size EBSD Map Generation With Diffusion Models</a></div></td>
 <td>Sterley Labady et al.</td>
 <td><a href="http://arxiv.org/abs/2512.17859">2512.17859</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16266.html">Pixel Super-Resolved Fluorescence Lifetime Imaging Using Deep Learning</a></div></td>
-<td>Paloma Casteleiro Costa et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16266">2512.16266</a></td>
 </tr>
 </tbody></table>

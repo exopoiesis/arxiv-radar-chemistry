@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>thermal-properties — 360d</h1>
-  <span class="paper-count">275 papers</span>
+  <span class="paper-count">274 papers</span>
   <nav class="window-nav"><a href="thermal-properties-7d.html">7d</a> <a href="thermal-properties-30d.html">30d</a> <a href="thermal-properties-90d.html">90d</a> <strong>360d</strong> <a href="thermal-properties-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1658,11 +1658,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18089.html">Direct Observation of Energy Transport Dynamics and High Thermal Conductance across Single Solid-Molecule Junctions</a></div></td>
 <td>Md. Shahriar Hossain Shuvo et al.</td>
 <td><a href="http://arxiv.org/abs/2512.18089">2512.18089</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16137.html">Power-Law Suppression of Phonon Thermal Transport by Magnetic Excitations in a Molecular Quantum Spin Liquid</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
-<td>S. Fujiyama et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16137">2512.16137</a></td>
 </tr>
 </tbody></table>

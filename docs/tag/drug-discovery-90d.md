@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22775.html">FLEX-Edit: Constraint-Adaptive Molecular Editing with Mode-Aware Reward Optimization</a></div><div class="paper-tags"><a href="molecular-llm-90d.html">molecular-llm</a></div></td>
+<td>Jinwei Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22775">2612.22775</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16251.html">Structure-preserving and controllable molecular editing with reward-trained diffusion bridges</a></div></td>
 <td>Yuanxin Zhuang et al.</td>
@@ -608,11 +614,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.19476.html">Search at the Cost of Sampling: Nearly-Instant Latent Space Bayesian Optimization</a></div><div class="paper-tags"><a href="bayesian-optimization-90d.html">bayesian-optimization</a> · <a href="generative-model-90d.html">generative-model</a></div></td>
 <td>Donney Fan et al.</td>
 <td><a href="http://arxiv.org/abs/2609.19476">2609.19476</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.16468.html">GPCR Ligand Bioactivity Prediction with Physics-Informed Dual-State Query Learning</a></div></td>
-<td>Shuo Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2609.16468">2609.16468</a></td>
 </tr>
 </tbody></table>

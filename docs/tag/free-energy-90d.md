@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>free-energy — 90d</h1>
-  <span class="paper-count">82 papers</span>
+  <span class="paper-count">83 papers</span>
   <nav class="window-nav"><a href="free-energy-7d.html">7d</a> <a href="free-energy-30d.html">30d</a> <strong>90d</strong> <a href="free-energy-360d.html">360d</a> <a href="free-energy-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22072.html">Boltzmann Is All You Need</a></div></td>
+<td>Sai T. Reddy</td>
+<td><a href="http://arxiv.org/abs/2612.22072">2612.22072</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-13</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20886.html">Observable-dependent Kovacs memory in colloids under nonequilibrium piston compression</a></div><div class="paper-tags"><a href="dft-90d.html">dft</a></div></td>
+<td>José López-Molina et al.</td>
+<td><a href="http://arxiv.org/abs/2612.20886">2612.20886</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14894.html">Molecules in Neutron-Star Magnetic Fields from a Magnetic Green&#x27;s Function in Multiresolution Analysis</a></div><div class="paper-tags"><a href="electronic-structure-90d.html">electronic-structure</a> · <a href="magnetic-properties-90d.html">magnetic-properties</a></div></td>
@@ -500,11 +512,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.19469.html">DFT GGA based datasets for H$_2$O potential energy surfaces, permanent moment and polarizability tensors</a></div><div class="paper-tags"><a href="ab-initio-90d.html">ab-initio</a> · <a href="dft-90d.html">dft</a> · <a href="molecular-dynamics-90d.html">molecular-dynamics</a></div></td>
 <td>Anoop Ajaya Kumar Nair et al.</td>
 <td><a href="http://arxiv.org/abs/2609.19469">2609.19469</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.17823.html">METALICA: METAdynamics and repLICA exchange for enhanced diffusion sampling</a></div><div class="paper-tags"><a href="diffusion-model-90d.html">diffusion-model</a> · <a href="enhanced-sampling-90d.html">enhanced-sampling</a> · <a href="metadynamics-90d.html">metadynamics</a> · <a href="monte-carlo-90d.html">monte-carlo</a> · <a href="replica-exchange-90d.html">replica-exchange</a></div></td>
-<td>Alireza Omidi et al.</td>
-<td><a href="http://arxiv.org/abs/2609.17823">2609.17823</a></td>
 </tr>
 </tbody></table>

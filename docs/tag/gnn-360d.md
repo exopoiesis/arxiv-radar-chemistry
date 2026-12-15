@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>gnn — 360d</h1>
-  <span class="paper-count">345 papers</span>
+  <span class="paper-count">347 papers</span>
   <nav class="window-nav"><a href="gnn-7d.html">7d</a> <a href="gnn-30d.html">30d</a> <a href="gnn-90d.html">90d</a> <strong>360d</strong> <a href="gnn-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,24 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21401.html">CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis</a></div><div class="paper-tags"><a href="catalysis-360d.html">catalysis</a> · <a href="dft-360d.html">dft</a> · <a href="electronic-structure-360d.html">electronic-structure</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
+<td>Taishiro Wakamiya et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21401">2612.21401</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22643.html">Graph Neural Networks for Explainable and Uncertainty-Aware Design of Permanent-Magnet Microstructures</a></div><div class="paper-tags"><a href="materials-science-360d.html">materials-science</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
+<td>Heisam Moustafa et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22643">2612.22643</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-13</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21202.html">ChemRxnKG: Semantic Data Management for Historical and Sparse Chemical Reaction Data</a></div></td>
+<td>Quynh D. Tran et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21202">2612.21202</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-11</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17999.html">Pretrained Machine Learning Potential Descriptors Improve NMR Shielding Predictions for Large Molecules</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="mlip-360d.html">mlip</a></div></td>
@@ -2078,11 +2096,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20084.html">QE-Catalytic: A Graph-Language Multimodal Base Model for Relaxed-Energy Prediction in Catalytic Adsorption</a></div><div class="paper-tags"><a href="catalysis-360d.html">catalysis</a> · <a href="property-prediction-360d.html">property-prediction</a></div></td>
 <td>Yanjie Li et al.</td>
 <td><a href="http://arxiv.org/abs/2512.20084">2512.20084</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.14850.html">Beyond Force Metrics: Pre-Training MLFFs for Stable MD Simulations</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="mlip-360d.html">mlip</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Shagun Maheshwari et al.</td>
-<td><a href="http://arxiv.org/abs/2506.14850">2506.14850</a></td>
 </tr>
 </tbody></table>

@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22775.html">FLEX-Edit: Constraint-Adaptive Molecular Editing with Mode-Aware Reward Optimization</a></div><div class="paper-tags"><a href="molecular-llm-30d.html">molecular-llm</a></div></td>
+<td>Jinwei Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22775">2612.22775</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16251.html">Structure-preserving and controllable molecular editing with reward-trained diffusion bridges</a></div></td>
 <td>Yuanxin Zhuang et al.</td>
@@ -224,11 +230,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.19812.html">Reasoning in the loop: antibody lead optimization by probing mechanism and measurement</a></div></td>
 <td>Samuel Stanton et al.</td>
 <td><a href="http://arxiv.org/abs/2611.19812">2611.19812</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.19158.html">Simulated Annealing with Topological Spatial Chunking for De Novo Protein Sequence Design</a></div><div class="paper-tags"><a href="protein-structure-30d.html">protein-structure</a></div></td>
-<td>Kandula Eswara Sai Kumar</td>
-<td><a href="http://arxiv.org/abs/2611.19158">2611.19158</a></td>
 </tr>
 </tbody></table>

@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22248.html">Design of new chemical entities targeting both native and H275Y mutant influenza A virus by deep reinforcement learning</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="reinforcement-learning-360d.html">reinforcement-learning</a></div></td>
+<td>Mher Matevosyan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22248">2612.22248</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17203.html">Iterative Value-Guided Tilting for Fine-Tuning Discrete Diffusion Models</a></div><div class="paper-tags"><a href="diffusion-model-360d.html">diffusion-model</a> · <a href="generative-model-360d.html">generative-model</a> · <a href="property-prediction-360d.html">property-prediction</a></div></td>
 <td>Jawad Chemaou et al.</td>
@@ -812,11 +818,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21301.html">Transcriptome-Conditioned Personalized De Novo Drug Generation for AML Using Metaheuristic Assembly and Target-Driven Filtering</a></div><div class="paper-tags"><a href="drug-discovery-360d.html">drug-discovery</a> · <a href="free-energy-360d.html">free-energy</a> · <a href="generative-model-360d.html">generative-model</a></div></td>
 <td>Abdullah G. Elafifi et al.</td>
 <td><a href="http://arxiv.org/abs/2512.21301">2512.21301</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17815.html">Structure-Aware Antibody Design with Affinity-Optimized Inverse Folding</a></div><div class="paper-tags"><a href="free-energy-360d.html">free-energy</a> · <a href="protein-llm-360d.html">protein-llm</a></div></td>
-<td>Xinyan Zhao et al.</td>
-<td><a href="http://arxiv.org/abs/2512.17815">2512.17815</a></td>
 </tr>
 </tbody></table>

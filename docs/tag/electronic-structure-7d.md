@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>electronic-structure — 7d</h1>
-  <span class="paper-count">13 papers</span>
+  <span class="paper-count">12 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="electronic-structure-30d.html">30d</a> <a href="electronic-structure-90d.html">90d</a> <a href="electronic-structure-360d.html">360d</a> <a href="electronic-structure-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21401.html">CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis</a></div><div class="paper-tags"><a href="catalysis-7d.html">catalysis</a> · <a href="dft-7d.html">dft</a> · <a href="gnn-7d.html">gnn</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
+<td>Taishiro Wakamiya et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21401">2612.21401</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22484.html">Interstitial Fe tuned electronic and magnetic landscape of Fe$_{1+δ}$Se</a></div><div class="paper-tags"><a href="band-gap-7d.html">band-gap</a> · <a href="dft-7d.html">dft</a></div></td>
+<td>Jing Jiang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22484">2612.22484</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-11</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18623.html">Sparse Mixture of Experts for Accelerating Machine-Learned Interatomic Potentials</a></div><div class="paper-tags"><a href="dft-7d.html">dft</a> · <a href="mlip-7d.html">mlip</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
@@ -26,6 +38,12 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18995.html">Isotope-selective ultrafast vibrational excitation of the uranyl ion using quantum optimal control</a></div><div class="paper-tags"><a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
 <td>Juan E. Arias-Martinez et al.</td>
 <td><a href="http://arxiv.org/abs/2612.18995">2612.18995</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19391.html">Statistical prediction of vacancy thermodynamics and stress coupling in chalcogen-alloyed TMDs</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="catalysis-7d.html">catalysis</a> · <a href="tmd-7d.html">tmd</a></div></td>
+<td>Jacob Jeffries et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19391">2612.19391</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-10</td>
@@ -68,29 +86,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13681.html">Fermi surface topology of bilayer kagome metals AV6Sn6 (A = Sc, Y) revealed by high-field quantum oscillations up to 91 T</a></div><div class="paper-tags"><a href="dft-7d.html">dft</a> · <a href="magnetic-properties-7d.html">magnetic-properties</a></div></td>
 <td>Ramakanta Chapai et al.</td>
 <td><a href="http://arxiv.org/abs/2612.13681">2612.13681</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10709.html">Glass Formation of Two-Dimensional Carbide</a></div><div class="paper-tags"><a href="2d-materials-7d.html">2d-materials</a> · <a href="ab-initio-7d.html">ab-initio</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a> · <a href="thermodynamic-integration-7d.html">thermodynamic-integration</a></div></td>
-<td>Zhongyong Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.10709">2612.10709</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10886.html">Tunneling spectroscopy of proximitized metal phthalocyanines from nonequilibrium Green&#x27;s functions</a></div><div class="paper-tags"><a href="dft-7d.html">dft</a></div></td>
-<td>Oscar Moreno Segura et al.</td>
-<td><a href="http://arxiv.org/abs/2612.10886">2612.10886</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11410.html">Navigating the Kohn-Sham Energy Landscape with Neural Fock Flow</a></div><div class="paper-tags"><a href="dft-7d.html">dft</a></div></td>
-<td>Yuxuan Zeng et al.</td>
-<td><a href="http://arxiv.org/abs/2612.11410">2612.11410</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11984.html">Unified spin-fermion description of spiral magnetic order and altermagnetic splitting in the EuTX materials family</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="dft-7d.html">dft</a> · <a href="magnetic-properties-7d.html">magnetic-properties</a> · <a href="thermal-properties-7d.html">thermal-properties</a></div></td>
-<td>Rishi Rao et al.</td>
-<td><a href="http://arxiv.org/abs/2612.11984">2612.11984</a></td>
 </tr>
 </tbody></table>

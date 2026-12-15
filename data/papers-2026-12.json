@@ -5781,6 +5781,28 @@
   ],
   "updated": "2026-12-06"
  },
+ "2612.09812": {
+  "abstract": "Large language model (LLM) embeddings provide semantic information for items with sparse interaction histories, but improvements from LLM-enhanced cross-domain recommenders do not by themselves establish that transferable preferences have been learned. We examine the additional value of source-domain behavior when the LLM item embeddings are fixed. Our diagnostic framework covers item adapters, shared user embeddings, and mixed behavior sequences, using identity permutation, semantic permutation, inference-time source removal, auxiliary-only source training, and regularization replacement controls. For three Amazon domain pairs, LLM-enhanced models yield 7.85-10.40 percentage points in Recall@10 over SASRec, delivering long-tail gains, whereas the additional gains of cross-domain models vary across tasks and comparison baselines. With multiple-comparison correction, no detectable effects emerge from user matching or source-domain semantic correspondence. Single-domain counterparts reproduce most of the point-estimate gains of cross-domain models; relative to them, material source-domain gains (10% or more) are excluded in every setting, whereas noticeable gains (5-10%) remain possible on Dataset 1. The largest upper confidence bound (2.86 percentage points) lies below every lower bound of LLM-SA's Recall@10 gain over SASRec. Implementation choices produce changes comparable to the cross-domain increments. These findings motivate stronger baselines and diagnostic controls before attributing gains to cross-domain preference transfer.",
+  "authors": [
+   "Ruiying Liu",
+   "Dandan Chen",
+   "Jingyuan Liu"
+  ],
+  "categories": [
+   "cs.IR"
+  ],
+  "comment": "26 pages,3 figures; appendix included",
+  "first_author": "Ruiying Liu",
+  "pdf_url": "http://arxiv.org/pdf/2612.09812",
+  "primary_category": "cs.IR",
+  "published": "2026-12-06",
+  "tags": [],
+  "title": "Diagnosing Cross-Domain Gains in LLM-Enhanced Sequential Recommendation",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-12"
+ },
  "2612.09823": {
   "abstract": "G-quadruplexes are non-canonical nucleic acid structures formed by guanine-rich sequences and play important roles in genome regulation. In this work, we combine molecular dynamics (MD) simulations with theoretical and experimental linear and two-dimensional infrared (2D IR) spectroscopy to investigate (dG)n oligonucleotides that assemble into G-quadruplexes containing three to five stacked guanine quartets (G3-G5). MD simulations reveal pronounced layer-dependent structural heterogeneity. The outer quartets adopt relatively symmetric conformations stabilized by Hoogsteen hydrogen bonding, whereas interior quartets exhibit distorted geometries and weakened hydrogen bond networks. These structural variations modulate the guanine C=O stretching vibrations, giving rise to distinct features in the linear and 2D IR spectra within the 1600-1800 cm-1 region. Analysis of the vibrational Hamiltonian uncovers mode delocalization spanning multiple G-quartets, while layer-specific $^{13}$C/$^{15}$N isotope labeling in G5 perturbs inter-quartet couplings and produce characteristic spectral changes. This integrated computational and experimental approach establishes a direct link between structural and electrostatic heterogeneity, vibrational delocalization, and IR spectral response of G-quadruplexes, providing molecular-level insight into the origins of their spectroscopic signatures.",
   "authors": [
@@ -11050,5 +11072,1778 @@
    "Quantum Chemistry & Force Fields"
   ],
   "updated": "2026-12-11"
+ },
+ "2612.19149": {
+  "abstract": "The excess energy and pressure of a strongly screened Yukawa fluid (screening parameter $κ$ in the range $5\\leq κ\\leq 12$) are calculated using molecular dynamics (MD) simulations. These results are used to verify the accuracy of the variational approach that uses the fluid of hard spheres as a reference system, and a relatively high precision of this method is documented. We also show that the energy and pressure cannot be described by the ion sphere model, which works well at weak screening. The Rosenfeld-Tarazona scaling for the thermal component of excess energy remains applicable but in a slightly modified form compared to the weak screening regime. The effective inverse-power-law exponent is determined. The excess entropy is evaluated from the variational approach and from the MD excess energy data, and a good agreement is demonstrated. These results can be of some interest in the context of complex plasmas and colloidal suspensions as well as for systems in the vicinity of soft-to-hard interaction crossover in general.",
+  "authors": [
+   "Sergey Khrapak",
+   "Lenaic Couedel"
+  ],
+  "categories": [
+   "cond-mat.stat-mech",
+   "cond-mat.soft",
+   "physics.chem-ph",
+   "physics.plasm-ph"
+  ],
+  "comment": "10 pages, 6 figures, 2 tables",
+  "first_author": "Sergey Khrapak",
+  "pdf_url": "http://arxiv.org/pdf/2612.19149",
+  "primary_category": "cond-mat.stat-mech",
+  "published": "2026-12-08",
+  "tags": [
+   "molecular-dynamics"
+  ],
+  "title": "Strongly screened Yukawa fluids: Benchmark thermodynamics and the soft-to-hard interaction crossover",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-08"
+ },
+ "2612.19186": {
+  "abstract": "The rapid adoption of artificial intelligence and machine learning in chemistry coincides with mounting structural pressures on academic research, including funding constraints, talent competition, and changing attitudes toward scientific careers. In this Perspective, we argue that this combination of trends may reshape how and by whom chemical knowledge is produced, rather than simply increase research productivity. We discuss recent developments in the automation of experimentation and self-driving labs, ML-based modeling and digital twins, and the use of large language models for literature search, manuscript preparation, and review, and place them against the current financial and social pressures on universities. We outline these trends in the hope of softening the transition for the chemical research community and urging researchers, institutions, and funders to make their research ecosystems more resilient. Finally, we discuss possible shifts in the composition and structure of research groups and in the balance between universities, industry, and government laboratories, raising the central question: who will produce chemical knowledge in the research landscape changed by the wider adoption of artificial intelligence technologies?",
+  "authors": [
+   "Daniil A. Boiko",
+   "Mikhail V. Polynski"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cs.CY"
+  ],
+  "comment": "11 pages, 3 figures. Original submitted manuscript (pre-peer review) of an article published in Chemistry - A European Journal",
+  "first_author": "Daniil A. Boiko",
+  "pdf_url": "http://arxiv.org/pdf/2612.19186",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-10",
+  "tags": [],
+  "title": "Pondering the Future of Chemical Research Amid the Wider Adoption of Artificial Intelligence Technologies",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.19205": {
+  "abstract": "Interfaces between dissimilar materials govern the structural, mechanical, and transport properties of many functional devices. Silicon/graphene heterostructures are promising for energy storage, as graphene can provide mechanical confinement and conductive pathways while accommodating structural changes in Si. Their atomistic description is nevertheless challenging: the interfacial region combines disordered Si, graphitic carbon, lattice defects, and heterogeneous Si--C and van der Waals interactions, while density functional theory (DFT), although accurate, is restricted to small systems and short timescales. To address this, we develop three high-dimensional neural network potentials (HDNNPs) based on atom-centered symmetry functions for amorphous Si/graphene interfaces, graphene, and bulk Si, trained on DFT and ab initio molecular dynamics reference data. The datasets comprise 4811, 5346, and 4200 configurations, respectively, sampled between 300 and 1600 K. Sequential five-stage hyperparameter screening reveals system-dependent optimal angular exponents, symmetry-function scaling, cutoff functions and radii, and Kalman-filter parameters. The potentials achieve respective test root-mean-square errors of 0.989, 0.724, and 4.268 meV/atom for energies and 155.0, 66.2, and 128.2 meV $Å^{-1}$ for forces, with small generalization gaps. Validation on independent structures shows that test-level accuracy is retained for configurations whose local environments are represented in the reference data, whereas larger deviations arise for multilayer graphene, double interfaces, and new defect combinations that are absent from the training data. These results provide a foundation for large-scale atomistic simulations at near-DFT accuracy within the reference domain and suggest that the HDNNPs can be improved by expanding the reference datasets without modifying the network architecture.",
+  "authors": [
+   "Rumana Hasan",
+   "Dibakar Datta"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.comp-ph"
+  ],
+  "comment": "Code and configurations are available at https://github.com/mana121/MLIAP_HDNNP.git",
+  "first_author": "Rumana Hasan",
+  "pdf_url": "http://arxiv.org/pdf/2612.19205",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-11",
+  "tags": [
+   "2d-materials",
+   "ab-initio",
+   "dft",
+   "mlip",
+   "molecular-dynamics",
+   "thermal-properties",
+   "vdw-correction"
+  ],
+  "title": "High-Dimensional Neural Network Potentials for Silicon/Graphene Interfaces, Graphene, and Bulk Silicon",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.19282": {
+  "abstract": "Parameterization of a coarse-grained molecular model, for example with the Martini 3 force field, requires two chemistry decisions: grouping atoms into beads and assigning each bead an interaction type. Both tasks often rely on the judgment of an experienced computational chemist. Here, an agentic workflow is developed in which large language model (LLM) agents make these chemistry decisions, as a chemist would: they choose among candidate mappings proposed from published Martini 3 models and assign bead types from the evidence of those models following the Martini 3 guidelines. A deterministic harness is designed to supply mapping and typing evidence to the LLM agents and to fit the bonded parameters to reference structures from all-atom simulation trajectories. The workflow is tested on small and drug-like molecules, and the agents, bounded by the harness, are found to reliably produce topologies for molecules with up to 40 heavy atoms. Different LLMs, and repeated runs of the same LLM, yield the same mapping for nearly all molecules tested and the same bead type for about 93\\% of the beads. At a cost of about one to three cents per molecule, the workflow offers a practical route to build Martini 3 models for small and drug-like molecules.",
+  "authors": [
+   "Hao Jiang"
+  ],
+  "categories": [
+   "physics.chem-ph"
+  ],
+  "comment": null,
+  "first_author": "Hao Jiang",
+  "pdf_url": "http://arxiv.org/pdf/2612.19282",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-11",
+  "tags": [
+   "mlip"
+  ],
+  "title": "An LLM Agentic Workflow for Building Martini 3 Coarse-Grained Models of Small and Drug-Like Molecules",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.19375": {
+  "abstract": "Workflows represented as directed acyclic graphs (DAGs) give analysts and AI agents a structured view of a data analysis. Analysts can build and inspect workflows through a graphical interface, while agents can use a large language model to reason about individual steps and their dependencies. Yet the rules for repeating part of a workflow can be difficult to express on the graph. For example, an analyst running k-means may want to try several cluster counts and stop when a quality score reaches a target. Many visual workflow systems provide specialized operators for different loop patterns and focus on single-machine execution. We present WAFFLE, a novel framework for expressive loop control in distributed visual workflows. An author marks the part of the workflow to repeat and uses four programmable primitives to specify how the loop starts, what input each iteration receives, how the loop state changes, and when to continue. To execute such loops across machines, WAFFLE delivers loop variables to the workers that need them and coordinates when each iteration can begin. We implemented WAFFLE in Apache Texera and evaluated it through experiments and a user study. Our results show that WAFFLE expresses a wider range of loop behaviors than the specialized operators in existing systems and supports loops in both materialized and pipelined execution.",
+  "authors": [
+   "Xinyuan Lin",
+   "Xiaozhen Liu",
+   "Chen Li"
+  ],
+  "categories": [
+   "cs.DB",
+   "cs.DC"
+  ],
+  "comment": "14 pages, 14 figures",
+  "first_author": "Xinyuan Lin",
+  "pdf_url": "http://arxiv.org/pdf/2612.19375",
+  "primary_category": "cs.DB",
+  "published": "2026-12-11",
+  "tags": [],
+  "title": "WAFFLE: Expressive Loop Control for Distributed Visual Dataflows",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.19381": {
+  "abstract": "When the bonds near a crack tip are stiffer than the stretched material around it, the crack outruns the sound speed of that material, as atomistic simulations have shown. Here we prove that this supersonic fracture follows from the interatomic potential alone. For a chain of atoms bonded to a substrate and governed by undamped Newtonian dynamics, with a bilinear potential that makes the bonds at the tip stiffer than the prestretched material behind it, we prove that a steady crack exists that moves faster than the sound speed of the stretched material behind the tip, and that its speed is limited instead by the sound speed of the stiff bonds at the tip. The proof proceeds without any continuum fracture criterion and without damping, so the energy released beyond the bond energy leaves only as radiated waves and the crack speed is set by the atomic dynamics alone. We first derive the theory of the harmonic chain: the energy criterion of continuum fracture follows from the bond-snapping rule, and the steady crack exists, is unique, and has an exact fracture resistance whose excess over the bond energy is carried away by radiated waves. The supersonic crack is then established in two independent ways, by a computer-assisted argument at the parameters of earlier molecular dynamics simulations and by an analytic Wiener-Hopf argument valid over a range of speeds and for every material scale. All results are theorems of a Lean 4 library, checked by the proof assistant with no unproved steps and no axioms beyond the standard ones.",
+  "authors": [
+   "Markus J. Buehler"
+  ],
+  "categories": [
+   "cond-mat.mes-hall",
+   "cond-mat.mtrl-sci",
+   "cs.AI",
+   "cs.LO"
+  ],
+  "comment": null,
+  "first_author": "Markus J. Buehler",
+  "pdf_url": "http://arxiv.org/pdf/2612.19381",
+  "primary_category": "cond-mat.mes-hall",
+  "published": "2026-12-11",
+  "tags": [
+   "molecular-dynamics"
+  ],
+  "title": "Supersonic fracture proved from the interatomic potential",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.19391": {
+  "abstract": "The prediction and characterization of vacancy properties in complex, two-dimensional solid solutions is of particular interest for understanding functionalization and synthesis of transition metal dichalcogenides (TMDs). In this work, we combine statistical models for point defect thermodynamics and a tensor cluster expansion technique to predict thermodynamic vacancy formation energies and areas in $H$-$M(\\text{S},\\text{Se},\\text{Te})_2$ monolayers as a function of chalcogen composition with \\textit{ab-initio} accuracy, where $M$ is a transition metal $\\text{W}$, $\\text{Mo}$, and $\\text{Ta}$. We find that, in contrast to the $\\text{W}$- and $\\text{Mo}$-based monolayers, the vacancy formation area in $H$-$\\text{Ta}(\\text{S},\\text{Se},\\text{Te})_2$ strongly depends on the composition in the chalcogen layers, consistent with the electronic structure of the vacancies in the homogeneous TMDs. Our findings show possible implications for applications of novel TMD alloys for catalysis and strain-induced functionalization.",
+  "authors": [
+   "Jacob Jeffries",
+   "Austin Ellis",
+   "Samantha Ellis",
+   "Enrique Martinez",
+   "Eva Zarkadoula"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.comp-ph"
+  ],
+  "comment": "14 pages, 5 figures",
+  "first_author": "Jacob Jeffries",
+  "pdf_url": "http://arxiv.org/pdf/2612.19391",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-11",
+  "tags": [
+   "ab-initio",
+   "catalysis",
+   "electronic-structure",
+   "tmd"
+  ],
+  "title": "Statistical prediction of vacancy thermodynamics and stress coupling in chalcogen-alloyed TMDs",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.19416": {
+  "abstract": "The wetting temperature Tw, at which an oil starts to spread on water instead of forming lenses, is set by the balance of three interfacial tensions. To determine how sensitive Tw is to these tensions, we calculated the liquid-vapor and liquid-liquid tensions of n-heptane and n-octane on water over 225-345 K and 225-440 K, respectively, by molecular dynamics with the TraPPE-UA and TIP4P/2005 models, and from them the initial spreading coefficients and contact angles of the pure liquids. Near the transition, the initial spreading coefficient changes by only 0.017-0.020 mN m-1 per kelvin, so that Tw moves by about 50-60 K per mN m-1 of change in the tensions. As a result, one methylene unit, which raises the alkane-side tensions by only about 2 mN m-1, mainly through the alkane surface tension, shifts the initial wetting temperature by about 127 K, from about 286 K for heptane to about 413 K for octane (68% statistical interval 123-134 K). By contrast, interfacial water does not distinguish between the alkanes. Its tetrahedral and disordered populations and hydrogen-bond and reorientation times respond to replacing vapor by an alkane but hardly change with chain length and single out neither wetting temperature. Below about 300 K, the contact angle of octane levels off at about 29 degrees, whereas that of heptane keeps increasing down to about 240 K. Thus, absolute wetting temperatures require tensions accurate to a few tenths of a mN m-1, whereas differences between related oils are much less sensitive to errors in the model.",
+  "authors": [
+   "Fawaz Hrahsheh",
+   "Moaz M. Altarawneh",
+   "Gerald Wilemski"
+  ],
+  "categories": [
+   "physics.chem-ph"
+  ],
+  "comment": "Sumitted to the Journal of Chemical Physics (JCP)",
+  "first_author": "Fawaz Hrahsheh",
+  "pdf_url": "http://arxiv.org/pdf/2612.19416",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-11",
+  "tags": [
+   "molecular-dynamics"
+  ],
+  "title": "Sensitivity of n-alkane wetting temperatures on water to interfacial tensions",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.19460": {
+  "abstract": "Thermal fluctuations can destroy or stabilize ordered phases, but it remains elusive whether they can generate topological bands and boundary modes. A central obstacle is that the same anharmonic fluctuations that renormalize excitation spectra also broaden them, obscuring topological gaps and boundary modes. Here we demonstrate an entropic mechanism for band topology in anharmonic mechanical lattices, an unusually clean, programmable platform where the bare bandgaps can be tuned independently of anharmonicity. As temperature increases, thermal fluctuations renormalize lattice interactions via entropic rigidity, closing and reopening the bandgap with switched topological winding numbers while outpacing thermal broadening. Through agreement between analytic theory and molecular dynamics simulations, we demonstrate unambiguous equilibrium and driven dynamical signatures of emergent topological boundary states. These results connect entropic rigidity with topological band theory and establish a controllable route to topological excitations that emerge upon heating.",
+  "authors": [
+   "Jiadong Liu",
+   "Kai Sun",
+   "Xiaoming Mao"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.mes-hall",
+   "cond-mat.mtrl-sci",
+   "cond-mat.stat-mech"
+  ],
+  "comment": null,
+  "first_author": "Jiadong Liu",
+  "pdf_url": "http://arxiv.org/pdf/2612.19460",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-11",
+  "tags": [
+   "band-gap",
+   "molecular-dynamics"
+  ],
+  "title": "Entropy-enabled topological boundary states in mechanical lattices",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.19501": {
+  "abstract": "Cathode degradation is known to limit cycle life in sodium-ion batteries (NIBs). At high operating voltages and elevated temperatures, oxygen loss contributes to this degradation by driving surface reconstruction, for example, from a layered cathode structure to resistive rock-salt or spinel phases. Protective coatings provide a strategy to mitigate this issue. Ideally, a coating should be simultaneously electrochemically and chemically stable, block O2- loss, and exhibit fast Na+ transport. To this end, we perform a high-throughput computational screening of over 200,000 candidate compounds from the Materials Project, applying sequential electrochemical stability and thermodynamic compatibility filters against representative NIB cathode and electrolyte compositions to identify promising coating chemistries. We use machine learning molecular dynamics (ML-MD) to evaluate Na+ and O2- diffusivity in promising materials and compare their performance to target diffusivity thresholds derived at practical coating thicknesses (1-10 nm) and oxygen-reservoir conditions. We find that polyanionic oxides bind O2- while leaving Na+ largely free to move. Among the materials investigated, those with the most favorable transport properties fall short of the oxidation stability threshold, revealing a trade-off between electrochemical stability and oxygen blocking.",
+  "authors": [
+   "Roberta Pascazio",
+   "Vir Karan",
+   "Bryant Li",
+   "Kristin A. Persson"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Roberta Pascazio",
+  "pdf_url": "http://arxiv.org/pdf/2612.19501",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-11",
+  "tags": [
+   "battery-materials",
+   "molecular-dynamics",
+   "thermal-properties"
+  ],
+  "title": "Stability and selective ion transport in amorphous cathode coatings for Na-ion batteries",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.19557": {
+  "abstract": "We present AIMS-Matter, an AI agent that lets researchers use natural language to set up and run first-principles calculations. A large language model interprets user requests and plans workflows. AIMS-Matter then calls specialized tools to build atomic structures, prepare and check input files, manage cluster jobs, and analyze results. Researchers can use these tools individually or combine them in an end-to-end workflow. Currently, AIMS-Matter supports foundational electronic-structure calculations alongside three active research domains---catalysis, defects, and lattice dynamics. We illustrate these workflows with three examples: band-structure calculations for bulk silicon, hydrogen adsorption on Pt(111), and calculations of silicon phonons and lattice thermal conductivity. AIMS-Matter automates routine setup, execution, and analysis while allowing researchers to specify the physical model and trace reported results back to the underlying calculations. By connecting reusable tools for first-principles calculations, AIMS-Matter aims to serve as computational infrastructure for materials research.",
+  "authors": [
+   "Bin Shao",
+   "Xinyue Zhang",
+   "Huan Li",
+   "Wenchuang Yuan",
+   "Peixuan Liu",
+   "Zhiyang Liu",
+   "Weichao Wang"
+  ],
+  "categories": [
+   "cs.AI",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Bin Shao",
+  "pdf_url": "http://arxiv.org/pdf/2612.19557",
+  "primary_category": "cs.AI",
+  "published": "2026-12-12",
+  "tags": [
+   "ab-initio",
+   "catalysis",
+   "thermal-properties"
+  ],
+  "title": "AIMS-Matter: An AI Agent for First-Principles Calculations in Materials Science",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-12"
+ },
+ "2612.19623": {
+  "abstract": "Large language models realize a four-century ambition of universal knowledge compression, yet neural weights are opaque, unbounded, and subject to silent drift. As AI-driven knowledge velocity approaches machine speed, the reader's primary bottleneck shifts from retrieval to bounded finity: epistemic legibility, finite scope, and falsifiable provenance. We argue that the print encyclopedia is not obsolete under accelerating change; its function inverts from archiving settled consensus to crystallizing fast-moving, contested domains into finite, dated, audit-verified physical codices. First, we trace the human urge to encyclopedize across four roots--cognitive external symbolic storage, a 5,200-year lineage from archaic Mesopotamian lexical tablets through Diderot's 1751 reference system, mythopoeic framing of naming as a finite ark against chaos, and post-Wikipedia publishing economics framing a proposed USD 29--49 practitioner desk-volume opportunity. Second, we audit eight external reference-design benchmarks (Oxford Companions, DK, Phaidon, Taschen, Tufte, Lupi, Felton, and Stiftung Buchkunst / Irma Boom) under monochrome print-on-demand (POD) constraints. Third, we specify a canonical six-primitive 8x10-inch two-column LaTeX architecture (encyclopedia_8x10_2col.tex v2.0) and an emergent algorithmic imprint persona (Index & Plate: Renvoi AI, Ledger AI, Planche AI) suited to contested records, datasets, and simulations. Fourth, we report a full production run on Encyclopedia of Algorithmic Warfare (ISBN 9798259521575): 359 A--Z entries across all 26 letters, 237,718 words, 492 pages, 32 telemetry-scored dossiers, 12 commissioned 336.5-DPI DeviceGray plates, USD 37.99 retail list, 128/128 automated print checks passing, independent holistic review passing, and zero paid API spend, alongside eight build defects and five limitations.",
+  "authors": [
+   "Fred Zimmerman"
+  ],
+  "categories": [
+   "cs.DL"
+  ],
+  "comment": "8 pages, 3 figures, 4 tables",
+  "first_author": "Fred Zimmerman",
+  "pdf_url": "http://arxiv.org/pdf/2612.19623",
+  "primary_category": "cs.DL",
+  "published": "2026-12-12",
+  "tags": [],
+  "title": "Encyclopedia Design for the Singularity: Finite Print Codices, Epistemic Telemetry, and External Benchmark Architecture for Machine-Speed Knowledge, Demonstrated on Index & Plate Volume I",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-12"
+ },
+ "2612.19646": {
+  "abstract": "We introduce a drillhole-centred, geophysically informed formulation for the exploration of massive sulfide mineralization in which conventional assay-based positive prospectivity labels are contrasted with geologically characterized false-conductor negative labels. Non-target conductive materials, such as graphitic horizons, can produce electromagnetic anomalies resembling those associated with mineralization. Our task is to incorporate these geologically characterized false conductors as negative training labels for the purpose of copper prospectivity ranking. We utilize a large language model-assisted workflow that converts historical mineral assessment reports into traceable drillhole labels, including geologically verified false conductors such as graphitic horizons, and links them to local airborne electromagnetic and magnetic raster neighbourhoods. Therefore, the resulting classifier operates on a geophysically informed prospectivity problem involving contrasting geological drilling outcomes. A compact convolutional neural network trained on these labels was able to effectively discriminate between copper-enriched and false-conductor drillhole settings using local electromagnetic, magnetic, and structural raster data. The model achieved a pooled out-of-fold ROC-AUC of 0.733 under spatially grouped cross-validation, with a spatial-group bootstrap 95% confidence interval of 0.645 to 0.806. Results of this study demonstrate that in the context of local massive sulfide exploration, a classifier can distinguish potentially overlapping geophysical responses when provided with local geophysical observations linked to geological evidence. The workflow provided in this study forms a basis for future priority ranking of detected electromagnetic anomalies to support informed decision making in mineral exploration.",
+  "authors": [
+   "Arya Kimiaghalam",
+   "Mohammad Parsa",
+   "Andrei Swidinsky"
+  ],
+  "categories": [
+   "physics.geo-ph",
+   "cs.AI"
+  ],
+  "comment": "The authors acknowledge the support of the Critical Mineral and Geoscience Data (CMGD) Program of the Geological Survey of Canada for providing funding for this research",
+  "first_author": "Arya Kimiaghalam",
+  "pdf_url": "http://arxiv.org/pdf/2612.19646",
+  "primary_category": "physics.geo-ph",
+  "published": "2026-12-12",
+  "tags": [],
+  "title": "Documented False Conductors as Negative Labels for Copper Prospect Ranking in Massive Sulfide Exploration",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-12"
+ },
+ "2612.19651": {
+  "abstract": "PtBi2 is a recently predicted two-dimensional polar metal in which a spontaneous out-of-plane polarization coexists with metallicity. Using density functional theory combined with maximally localized Wannier functions, we investigate the Berry curvature dipole (BCD) and the resulting nonlinear Hall effect (NLHE) in monolayer, bilayer, and trilayer PtBi2. Our symmetry analysis shows that the threefold rotational symmetry of the pristine crystal forces the BCD to vanish in all three thicknesses, and that a small uniaxial strain along either in-plane axis lowers the symmetry to a single mirror line, activating one nonzero component. This BCD component is markedly enhanced in the bilayer, with its largest peak increasing from about 0.4 angstrom in the monolayer to 2.3 angstrom in the bilayer, and it grows further to above 5 angstrom in the trilayer. We attribute this growth to the larger number of bands and Berry curvature hot spots introduced by each additional layer. In all thicknesses, the sign of the BCD is tied to the direction of the polarization, so that the two degenerate polarization states yield nonlinear Hall currents of opposite sign. Our results identify few-layer PtBi2 as a platform in which the nonlinear Hall response can be tuned continuously by strain and, if the polarization can be reversed, switched in a nonvolatile manner.",
+  "authors": [
+   "Amiya Mondal",
+   "Awadhesh Narayan"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Amiya Mondal",
+  "pdf_url": "http://arxiv.org/pdf/2612.19651",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-12",
+  "tags": [
+   "2d-materials",
+   "dft"
+  ],
+  "title": "Strain-induced Berry curvature dipole in few layers of two-dimensional polar metal PtBi2",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-12"
+ },
+ "2612.19702": {
+  "abstract": "Fully homomorphic encryption (FHE) can protect user inputs during large language model (LLM) inference, but existing systems do not scale to modern checkpoints. CKKS encoding expands public model weights to hundreds of gigabytes, and a single polynomial approximation per nonlinear operator must span the widest range the whole network produces, spending multiplicative depth and forcing the bootstrapping that dominates latency. We present CKKStream, a checkpoint-compiled FHE inference system for the public-model setting, where model weights are public but user inputs and intermediate activations stay encrypted. Its quantized plaintext streaming stores CKKS weight plaintexts as narrow pre-RNS coefficients and materializes the level-specific residue-number-system representation only when each weight is used. Its softmax, SiLU, and RMSNorm operators take a separate compiled domain per layer and head, so each operator spans only its own range, cutting normalization depth to 14 and softmax normalization to two bootstraps. Against the closest baseline's reported 694-GB expanded-plaintext footprint, CKKStream reduces encoded-weight storage to 12.1--85.9 GB, an 8.1x--57.5x reduction, and runs the complete 32-layer LLaMA-3.1-8B decoder stack on a 32-GB NVIDIA RTX 5090, where a one-layer online-decoding microbenchmark cuts cold host weight-I/O time by up to 4.9x. Averaged over all 32 layers on an A100-80GB, per-layer decoder latency is 25% above that of the fastest prior GPU system. Across four storage-precision tiers, CKKStream reproduces every PyTorch decision on MRPC and selects the plaintext next token on 98--99% of WikiText-2 windows, at a word-level perplexity cost of 1.5--2.5 points.",
+  "authors": [
+   "Yongwoo Oh",
+   "Hyoungshick Kim"
+  ],
+  "categories": [
+   "cs.CR",
+   "cs.AI"
+  ],
+  "comment": "To appear in AAAI 2027. Extended version with supplementary material (14 pages)",
+  "first_author": "Yongwoo Oh",
+  "pdf_url": "http://arxiv.org/pdf/2612.19702",
+  "primary_category": "cs.CR",
+  "published": "2026-12-12",
+  "tags": [],
+  "title": "CKKStream: Memory-Efficient Fully Homomorphic LLM Inference via Quantized Plaintext Streaming",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-12"
+ },
+ "2612.19905": {
+  "abstract": "Event-driven molecular dynamics (EDMD) is the method of choice for simulating hard-particle systems, underpinning studies of phase behavior, nucleation, and glassy dynamics, as well as of non-equilibrium phenomena ranging from granular to active matter. Decades of algorithmic refinement---single-event scheduling, hybrid event calendars, and optimized neighbor searches -- have reduced the computational cost per event to the point where, as we show, the dominant bottleneck for large systems is no longer arithmetic but memory-access latency: the irregular, data-dependent access pattern of event processing defeats hardware prefetching once the particle data outgrow the processor cache. We eliminate this bottleneck by exploiting a structural feature that is unique to event-driven simulation: upcoming events are encoded in the event calendar before they are processed. A multi-stage software-prefetch pipeline, staged across consecutive events so as to resolve the pointer-chasing dependency from particle pairs to their neighbor lists, overlaps DRAM transfers with useful computation. The optimization leaves the algorithm, the event ordering, and the trajectories bit-for-bit unchanged, yet accelerates simulations of hard disks and hard spheres by 15-25% for N > 10^5 across mono- and polydisperse systems in two and three dimensions, outperforming existing EDMD codes. Our results demonstrate that hardware-aware event scheduling opens a new axis of optimization for event-driven algorithms in general.",
+  "authors": [
+   "Nobuaki Murase",
+   "Masahiro Miwa",
+   "Masaharu Isobe"
+  ],
+  "categories": [
+   "cond-mat.stat-mech"
+  ],
+  "comment": "10 pages, 6 figures, 3 tables, to appear in IJMPC",
+  "first_author": "Nobuaki Murase",
+  "pdf_url": "http://arxiv.org/pdf/2612.19905",
+  "primary_category": "cond-mat.stat-mech",
+  "published": "2026-12-12",
+  "tags": [
+   "molecular-dynamics"
+  ],
+  "title": "Software prefetch optimization for event-driven molecular dynamics of hard particles",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-12"
+ },
+ "2612.19957": {
+  "abstract": "Understanding the microscopic mechanisms of thermal transport across Si/GaN heterointerfaces is critical to the development of high-performance and reliable Si-based GaN electronic devices. Here, we systematically investigate the interfacial thermal conductance (ITC) of Si/GaN heterostructures with different interface configurations using a neuroevolution machine learning potential in conjunction with nonequilibrium molecular dynamics simulations. The results show that interfacial bonding type plays the dominant role in determining the ITC. Si-N-bonded interfaces exhibit substantially higher ITC, ranging from 456 to 670 $\\mathrm{MW m^{-2}K^{-1}}$, compared with 272-387 $\\mathrm{MW m^{-2}K^{-1}}$ for Si-Ga-bonded interfaces, with a 73 % higher maximum value. By comparison, the effects of polarity and surface orientation are comparatively modest. The superior ITC of Si-N-bonded interfaces originates from stronger low-frequency phonon transmission and stronger interfacial bonding. We further examine the influence of interlayers and find that, in contrast to the GaN/SiC interface, neither an amorphous interlayer nor an AlN buffer layer improves the effective ITC of the pristine Si/GaN interface over the investigated thickness range. The amorphous interlayer progressively suppresses ITC with increasing thickness through disorder-induced scattering, whereas the AlN buffer layer reduces ITC primarily through the serial thermal resistances of the Si/AlN and AlN/GaN interfaces. These results provide atomistic insight into interfacial heat transport in Si/GaN heterostructures and offer useful guidance for thermal-interface design in Si-based GaN devices.",
+  "authors": [
+   "Yuwen Zhang",
+   "Zhipeng Tang",
+   "Tao Ouyang",
+   "Wu Li"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Yuwen Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.19957",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-12",
+  "tags": [
+   "2d-materials",
+   "mlip",
+   "molecular-dynamics"
+  ],
+  "title": "Strong Impact of Interfacial Bonding on Thermal Transport across Si/GaN Heterointerfaces",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-12"
+ },
+ "2612.20010": {
+  "abstract": "Every child deserves an education that enables them to learn, participate, and thrive; for students with disabilities in particular, personalization is not an optional preference but a fundamental necessity. While an Individualized Education Program (IEP) records each student's needs, manually preparing compliant materials for every lesson exceeds teachers' available time and effort. Although Large Language Models (LLMs) could reduce this workload, simple prompt-based interactions often fail to meet documented compliance requirements. Furthermore, repeated prompting introduces a regression risk, in which subsequent revisions create new violations that were absent from the preceding draft.   To address these challenges, we propose a constraint-grounded framework comprising a profile-to-constraint compiler, a rubric-grounded revision loop, and a deterministic verifier. The compiler translates student profiles into machine-checkable constraints to guide initial generation; the revision loop restates these constraints to prevent compliance drift; and the verifier checks outputs and provides rule-level evidence for teacher review. We evaluate the framework across multiple conditions, models, and languages, generating 4,318 artifacts.   Our evaluation shows that profile conditioning substantially improves compliance across all model tiers, increasing rule-verified compliance from as low as 0.56 without profile conditioning to as high as 0.99 with profile-grounded constraints. Explicitly restating constraints during revision further prevents compliance drift, while rubric grounding steers qualitative improvements toward appropriate language use and student-interest integration. Finally, we find that symbolic feedback is highly effective for verification but provides minimal direct improvement in generation quality. Our code and data are available in the supplementary materials.",
+  "authors": [
+   "Dongjie Wang",
+   "Ye Zhang",
+   "Mao Tian",
+   "Yanyong Huang"
+  ],
+  "categories": [
+   "cs.AI",
+   "cs.CL",
+   "cs.HC"
+  ],
+  "comment": "Accepted at AAAI 2027, Special Track on AI for Social Impact (AISI)",
+  "first_author": "Dongjie Wang",
+  "pdf_url": "http://arxiv.org/pdf/2612.20010",
+  "primary_category": "cs.AI",
+  "published": "2026-12-12",
+  "tags": [],
+  "title": "From One Lesson to Every Child: Constraint-Grounded LLM Adaptation of Special-Education Materials",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-12"
+ },
+ "2612.20012": {
+  "abstract": "Modeling early solid-electrolyte interphase formation on graphite requires interatomic potentials that suppress unphysical charge leakage across the electrolyte while capturing electron transfer and bond-breaking energetics at lithiated interfaces. Building on qNEP's long-range electrostatics in GPUMD, we implemented GPU-accelerated global and split-charge equilibration (QEq and SQE) for the neuroevolution potential (NEP) in GPUMD, at 6-37 times the cost of short-range NEP at 4380 atoms (8.8 and 55ms/step for learned QEq and SQE) and tested up to 35 040 atoms. A 30 ns simulation with tabulated NEP-QEq sampled primary ethyl methyl carbonate cleavage and secondary H transfer between fragments, yet on 28 common reaction paths the trajectory potential underestimated 25 sampled energy maxima against PBE-D3 (mean absolute error 1.51 eV). Fixed-geometry controls isolate three distinct demands on charge models: as guaranteed by construction, split-charge equilibration preserved the net charge of disconnected ethylene carbonate under a 0 to 6V source change while retaining dipolar polarization; during ring opening at two LiC6 contacts, all tested NEP-QEq and NEP-SQE fits still predicted much smaller charge changes than DDEC6; and prescribing neutral and reduced regional states avoided the large overshoot of global QEq on contacts excluded from the targeted fit, but predicted near-zero ring-opening energies and still missed the PBE-D3 ordering. Together, these benchmarks separate blocking field-driven leakage from recovering interfacial electron transfer and charge-state energetics -- the bottlenecks that must be resolved to move from sampling reaction cascades to predicting interfacial reactivity.",
+  "authors": [
+   "Daniil S. Alekseev",
+   "Ilya V. Chepkasov",
+   "Alexander G. Kvashnin",
+   "Alexey S. Galushko",
+   "Viktor S. Baidyshev",
+   "Mikhail N. Khrizanforov",
+   "Vladimir Ya. Lee",
+   "Valentine P. Ananikov"
+  ],
+  "categories": [
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Daniil S. Alekseev",
+  "pdf_url": "http://arxiv.org/pdf/2612.20012",
+  "primary_category": "physics.comp-ph",
+  "published": "2026-12-12",
+  "tags": [
+   "battery-materials",
+   "mlip"
+  ],
+  "title": "Benchmarking Charge-Aware Neuroevolution Potentials for Reactive Molecular Dynamics at Graphite-Electrolyte Interfaces",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-12"
+ },
+ "2612.20053": {
+  "abstract": "We combine experimental characterizations and numerical simulations to explore collective behaviors of the model ciliate Paramecium. A novel collective structure named the icicle phenomenon is experimentally identified when paramecium populations undergo rapid proliferation, featuring vertical elongated cell aggregates accumulating near the water surface and growing downward. Three fundamental innate behaviors of paramecium -- chemotaxis, negative gravitaxis, and avoiding reaction -- are proven to be the indispensable drivers of this emergent pattern. Different from classic Active Brownian Particle and Run-and-Tumble models, our numerical framework incorporates a full active sensing-motility actuation strategy that mimics the microbe's real environmental sampling and signal decision process. Corresponding molecular dynamic simulations successfully replicate the experimentally observed horizontal aggregation and icicle collective patterns, and clarify the synergistic interplay of multiple taxic behaviors in generating large-scale self-organized structures.",
+  "authors": [
+   "Chaoyi Wei",
+   "Zhichao Liu",
+   "Shuqin Chen",
+   "Qiangzeng Huang",
+   "Wei Zhong",
+   "Lu Wang",
+   "Jianming Chen",
+   "Yongxiang Huang",
+   "Chi Xiong"
+  ],
+  "categories": [
+   "cond-mat.soft"
+  ],
+  "comment": "15 pages, 12 figures",
+  "first_author": "Chaoyi Wei",
+  "pdf_url": "http://arxiv.org/pdf/2612.20053",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-12",
+  "tags": [
+   "molecular-dynamics"
+  ],
+  "title": "Multisensory decision-making drives distinct aggregations in Paramecium: New collective phenomena and dynamics",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-12"
+ },
+ "2612.20132": {
+  "abstract": "The Grotthuss mechanism transports excess protons by reorganizing hydrogen-bond networks, but its response to local solvation changes and ion association in water-ethanol electrolytes remains incompletely resolved. We simulate water-ethanol cells with $[\\mathrm{HCl}]=[\\mathrm{NaCl}]\\approx 0.79$ - $0.92\\ \\mathrm{M}$ using molecular dynamics with an equivariant MACE potential fine-tuned to revPBE-D3 data over three active-learning rounds. Validation includes held-out structures, 84 DFT single points from the model's trajectories, 34 targeted DFT single points of water-starved hydronium environments, and 99 DFT points along frozen water-to-ethanol transfer coordinates. Across $x_{\\mathrm{EtOH}}=0$ - $0.7301$, sampled with 45 trajectories (eight one-proton cells and one four-proton cell per composition), the mean water-to-water hopping rate falls from $1.64\\pm 0.05$ to $0.59\\pm 0.22$ ps$^{-1}$ per proton (four-proton cells: $1.45$ to $0.54$ ps$^{-1}$), about 2.8-fold; because the high-ethanol cells are bimodal, the finite-sample slowdown plausibly spans 1.7-fold to 8-fold. The fraction of time in host-chloride contact rises from $0.05\\pm 0.01$ to $0.62\\pm 0.12$, and the hydronium first shell exchanges water (3.2 to 0.7 neighbors) for ethanol (0 to 1.6). At $x_{\\mathrm{EtOH}}=0.7301$, all mobile cells retain about one or more first-shell waters, whereas the nearly trapped cells remain persistently water-starved, averaging at most 0.4; chloride contact alone does not separate them. Because a water-to-water hop requires a nearby water acceptor, the low-water end of this relation is partly definitional, and the data do not establish whether contact causes water loss. Ethanol hosts the proton only transiently ($0.12\\pm 0.05$ of the time at highest ethanol). Frozen transfer scans show lower ethanol-side energies nearer transfer but provide no free-energy barrier.",
+  "authors": [
+   "Vishwajit Rajesh",
+   "Shiladitya Sengupta",
+   "Nandlal Pingua"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cond-mat.soft",
+   "physics.chem-ph"
+  ],
+  "comment": null,
+  "first_author": "Vishwajit Rajesh",
+  "pdf_url": "http://arxiv.org/pdf/2612.20132",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-12",
+  "tags": [
+   "battery-materials",
+   "dft",
+   "molecular-dynamics"
+  ],
+  "title": "Persistent Water-Starved Hydronium States Accompany Slow Grotthuss Hopping in HCl/NaCl Water-Ethanol Electrolytes",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-12"
+ },
+ "2612.20207": {
+  "abstract": "Sample-based quantum chemistry uses quantum measurements to select electronic configurations for classical diagonalization. We examine how excitation selection, the orbital basis, the final Givens circuit, phase coherence within the excitation sequence, and classical refinement affect the resulting CI energy. In noiseless simulations, we compare otherwise identical circuits with and without double excitations selected using classical correlation information. We measure the resulting energy lowering after one refinement step at matched sample counts and subspace dimensions. For [2Fe-2S], the circuit with 16 double excitations ranked by heat-bath CI excitation weights outperforms all ten random controls. With excitations ranked by the target-state 2-RDM, a prespecified orbital-basis rotation lowers the gain for the same [2Fe-2S] target wave function from 15.6 to 0.8 mEh, whereas target natural orbitals raise it to 28.8 mEh. In a fixed orbital basis for stretched N2, changing the final Givens circuit increases the gain from 7.3 to 28.2 mEh almost entirely by raising the CI energy obtained from the baseline circuit. In Cu2, refinement reduces an initial 16.5 mEh gain to 0.3 mEh. To test whether phase coherence lowers the energy after classical configuration selection and rediagonalization, we remove the phase relations between configurations after each elementary excitation (dephasing). Dephasing changes the sampled distributions, yet six of the seven comparisons with an informed gain above 1 mEh give energies equivalent within 1 mEh. With dephasing after each elementary excitation, the full circuit, including the final Givens circuit, can be sampled classically at polynomial cost per draw. These gains are properties of the complete calculation, not the target state alone, and attributing them to state preparation requires a control for each step.",
+  "authors": [
+   "Jiri Brabec",
+   "Libor Veis"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "quant-ph"
+  ],
+  "comment": "26 pages, 8 figures, 2 tables; Supplementary Information (31 pages) as ancillary file; data and code at https://gitlab.com/jik.jiri/paper_a",
+  "first_author": "Jiri Brabec",
+  "pdf_url": "http://arxiv.org/pdf/2612.20207",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-12",
+  "tags": [
+   "quantum-chemistry"
+  ],
+  "title": "Understanding the origins of fixed-budget energy gains in sample-based quantum chemistry",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-12"
+ },
+ "2612.20220": {
+  "abstract": "Machine learning now ranks millions of candidate materials and molecules, outpacing ab initio verification. Yet accurate rankings alone cannot determine how to allocate a limited verification budget while controlling false discoveries. Here we introduce AuditMatML, an adaptive conformal framework combining pilot-guided screening with a fresh target-pool audit to control the false discovery rate (FDR). Across an evaluation spanning 1.27 million candidate entries in crystals, catalysts, frameworks, molecules and proteins, AuditMatML achieved state-of-the-art performance in comparison with ten alternatives, attaining the highest mean certified recall among FDR-controlling procedures and reaching 97.7-100% of empirical oracle-screen recall. By accounting for competing crystal phases and differences in energy references, AuditMatML connects statistical error control to reliable stability assessment. In a campaign evaluating crystal structures predicted by GNoME, AuditMatML confirmed 335 previously unverified stable crystals versus 21 for historical-prior screening, with the audit accounting for 17% of total audit-and-verification compute, enabling reliable AI-driven discovery.",
+  "authors": [
+   "Can Polat",
+   "Mustafa Kurban",
+   "Erchin Serpedin",
+   "Hasan Kurban"
+  ],
+  "categories": [
+   "cs.LG",
+   "cond-mat.mtrl-sci",
+   "quant-ph"
+  ],
+  "comment": null,
+  "first_author": "Can Polat",
+  "pdf_url": "http://arxiv.org/pdf/2612.20220",
+  "primary_category": "cs.LG",
+  "published": "2026-12-12",
+  "tags": [
+   "ab-initio"
+  ],
+  "title": "Trustworthy materials discovery from machine learning at a fraction of ab initio cost",
+  "topics": [
+   "Large Language Models & Materials",
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-12"
+ },
+ "2612.20227": {
+  "abstract": "Magnetic shape-memory and magnetocaloric Heusler alloys respond to a magnetic field through a martensitic transformation coupled to their magnetic order. Simulating this coupling requires a molecular-dynamics model in which the spins can reorder as the atoms move. Most machine-learning interatomic potentials, however, depend only on atomic positions and species. Here, we introduce SpinEAM, a machine-learning potential for collinear spins whose energy is the sum of four physically motivated contributions: an embedded-atom term, a Heisenberg exchange, and non-magnetic and magnetic angular interactions. In spin--lattice simulations, SpinEAM reproduces the coupled magnetic and martensitic transitions of Ni$_2$MnGa, with transition temperatures close to experiment. It also predicts a magnetocaloric candidate, Mn$_3$Ni$_3$Ga$_2$, to transform only with a small change of magnetization.",
+  "authors": [
+   "Felipe Hawthorne",
+   "Cristiano F. Woellner",
+   "Ronaldo Rodrigues Pelá"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Felipe Hawthorne",
+  "pdf_url": "http://arxiv.org/pdf/2612.20227",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-12",
+  "tags": [
+   "magnetic-properties",
+   "mlip"
+  ],
+  "title": "A machine-learned embedded-atom potential with spin-dependent angular terms for magnetostructural transformations",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-12"
+ },
+ "2612.20290": {
+  "abstract": "Coarse-graining replaces groups of particles with single effective ones, making time and length scales accessible that fine-grained molecular dynamics simulations cannot reach. The effective interaction, however, is no longer conservative: modeling it requires a dissipative force and an associated random force by the fluctuation-dissipation relation. Machine-learned force fields that integrate physical laws offer great promise compared to pure black-box approaches in physically consistent modeling. Optimizing network parameters using iterative gradient descent algorithms (e.g., Adam) is, however, often computationally expensive and can lead to slow convergence. In this contribution, we build the dissipative DPD structure into a random feature graph network instead: the force is pairwise, acts along the line joining the two particles by construction, and splits into a conservative and a dissipative term. The hidden weights of the graph network are sampled at random from a data-dependent distribution, instead of using iterative optimization with gradient descent. This allows us to use a single linear system solve to train the final layer weights. We evaluate our framework on coarse-grained data generated with LAMMPS and report that training the same architecture with gradient descent is 3.9x worse on accuracy while being 630x slower. We further evaluate our method and report that it can reproduce the physics of the reference: its temperature, equilibrium structure, and short-time dynamics.",
+  "authors": [
+   "Maissa Nouicer",
+   "Atamert Rahma",
+   "Maximilian Gollwitzer",
+   "Felix Dietrich"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "21 pages, 6 figures. Accepted at the NeurIPS 2026 Workshop ML4Molecules: Agentic Systems for Molecular Sciences, Paris. Code: https://github.com/MAyssa7/sampling-weights-of-graph-networks-for-molecular-dynamics",
+  "first_author": "Maissa Nouicer",
+  "pdf_url": "http://arxiv.org/pdf/2612.20290",
+  "primary_category": "cs.LG",
+  "published": "2026-12-12",
+  "tags": [
+   "mlip",
+   "molecular-dynamics"
+  ],
+  "title": "Learning Dissipative Particle Dynamics without gradient descent",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-12"
+ },
+ "2612.20349": {
+  "abstract": "Recent advances in multimodal driving generation enable controllable synthesis of RGB videos and LiDAR sequences. However, maintaining cross-modal geometric agreement while preserving fine LiDAR structure remains challenging. In this paper, we propose UniDriveDreamer2, a geometry-guided dual-stream diffusion framework that jointly generates multi-view RGB videos and LiDAR sequences from a first-frame RGB-LiDAR reference, layout conditions, and ego motion. The framework comprises separate RGB and LiDAR diffusion transformers linked by bidirectional bridges. The RGB branch combines history conditioning with cross-view attention for temporal and surround-view consistency. The LiDAR branch couples metric BEV voxels with a ray-aware temporal VAE and surface-ray decoding to recover sub-voxel geometry and scan structure, while semantic and height-aware layouts provide precise object control. Calibrated projection, depth-guided feature selection, and shared geometric supervision align the two streams during denoising. Furthermore, we conduct extensive experiments on nuScenes and Waymo. Specifically, on nuScenes, UniDriveDreamer2 reduces FID, FVD, JSD, and MMD by 6.41%, 9.88%, 28.21%, and 33.33%, respectively, relative to UniDriveDreamer, while maintaining strong RGB-LiDAR consistency. Our jointly generated data further improve downstream mAP and NDS by 0.31 and 0.16 percentage points, respectively.",
+  "authors": [
+   "Ziang Cui",
+   " ZhangZichuan",
+   "Jiagang Zhu",
+   "Li Ang",
+   "Tingdong Yu",
+   "Guosheng Zhao",
+   "Chaojun Ni",
+   "Xiaofeng Wang",
+   "Jiming Mao",
+   "Guan Huang",
+   "Weilong Hu",
+   "Fei Xiansong",
+   "Xiaoqi Jiang",
+   " Xiaxue",
+   "Zheng Zhu"
+  ],
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "30 pages, 14 figures, 8 tables; includes supplementary material",
+  "first_author": "Ziang Cui",
+  "pdf_url": "http://arxiv.org/pdf/2612.20349",
+  "primary_category": "cs.CV",
+  "published": "2026-12-13",
+  "tags": [],
+  "title": "UniDriveDreamer2: Geometry-Guided Dual-Stream Diffusion for Joint Driving Video and LiDAR Generation",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-13"
+ },
+ "2612.20427": {
+  "abstract": "Artificial intelligence (AI) is changing how power system engineering is taught and learned. Beyond reading static textbooks and slides, students can now absorb a concept by interacting with it and receive help as soon as a question arises. This paper presents an interactive and personalized learning platform that supports this way of learning. Each lecture leads through four stages: concept, experiment, Python, and practice. Students learn a concept, verify it in interactive visualizations that respond instantly, edit the same model in Python, and solve exercises with immediate feedback. The online platform runs in the web browser through JavaScript and WebAssembly. An AI tutor embedded in the platform gives personal guidance at every stage. It is a large language model (LLM)-based agent that retrieves course materials and uses layered memory to personalize its answers. The platform has been deployed in a power system course at Kansas State University. Case studies from transformers to power flow illustrate how experiments and AI tutoring work together. Finally, we discuss how instructors can define learning goals, guide students, and assess understanding in the AI era, and how this approach can transfer to other courses.",
+  "authors": [
+   "Buxin She"
+  ],
+  "categories": [
+   "eess.SY"
+  ],
+  "comment": "10 pages, 11 figures, 1 table",
+  "first_author": "Buxin She",
+  "pdf_url": "http://arxiv.org/pdf/2612.20427",
+  "primary_category": "eess.SY",
+  "published": "2026-12-13",
+  "tags": [],
+  "title": "Power System Education in the AI Era: An Interactive and Personalized Learning Platform",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-13"
+ },
+ "2612.20542": {
+  "abstract": "Link prediction over biomedical knowledge graphs (KGs) supports drug repurposing, drug-drug interaction prediction, and target discovery. Compared with general KGs, biomedical KGs involve specialized relation semantics, with query-relevant evidence often sparse and distributed across multiple hops. Large language models (LLMs) can leverage biomedical knowledge and entity semantics but cannot process a full KG, requiring a compact, query-specific evidence subgraph. Most methods either fix evidence before prediction, preventing refinement during reasoning, or generate post-hoc explanations that cannot inform prediction. Here, we introduce BioScout, an agentic framework that integrates multi-turn evidence acquisition from query-relevant KG regions with relation prediction within a single trajectory. We further design two complementary tools for biomedical KGs that expose relation-diverse connecting paths and type-matched structural analogies. The agent is trained in three stages comprising biomedical knowledge adaptation, KG interaction behavior cloning, and agentic policy optimization. Experiments on three public biomedical benchmarks show that BioScout outperforms all baselines, while a single checkpoint consistently outperforms same-scale LLM baselines across heterogeneous relation-prediction tasks on PrimeKG. Ablations and evidence interventions further validate the training pipeline and confirm that predictions depend on query-relevant graph evidence.",
+  "authors": [
+   "Pengcheng Wu",
+   "Jiahua Rao",
+   "Yuedong Yang"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": "Accepted at AAAI 2027. 9 pages, 4 figures, 4 tables",
+  "first_author": "Pengcheng Wu",
+  "pdf_url": "http://arxiv.org/pdf/2612.20542",
+  "primary_category": "cs.AI",
+  "published": "2026-12-13",
+  "tags": [],
+  "title": "BioScout: Agentic Evidence Navigation for Biomedical Knowledge Graph Link Prediction",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-13"
+ },
+ "2612.20545": {
+  "abstract": "In metallic magnets, vacancies and substitutions on nonmagnetic sites modify the electronic states that mediate exchange between local moments. Theories directly addressing disorder-modified RKKY exchange have largely focused on dilute moments, leaving collective order on a dense and intact moment lattice less understood. To examine this regime, we study single crystals of GdGa$_{0.32}$Ge$_{1.39}$, in which the Gd sublattice remains fully occupied while the nonmagnetic framework contains substantial Ga substitution and a nominal vacancy concentration of 14.5\\%. Despite substantial nonstoichiometry, GdGa$_{0.32}$Ge$_{1.39}$ remains a weak-scattering metal with robust magnetic phases and ordering scales comparable to those of other metallic Gd--Ga--Ge compounds. Density functional theory calculations reveal how local structural relaxation accommodates these defects while preserving dispersive states at the Fermi level. These results provide an experimental benchmark for the dense-moment limit and strongly constrain theoretical models of nonmagnetic disorder in RKKY magnets.",
+  "authors": [
+   "Wenbo Han",
+   "Xuhao Zhang",
+   "Ziming Wu",
+   "Mengyu Gao",
+   "Yunong Wang",
+   "Gang Li",
+   "Han Ge",
+   "Liusuo Wu",
+   "Jie-Xiang Yu",
+   "Zhenzhong Shi"
+  ],
+  "categories": [
+   "cond-mat.str-el"
+  ],
+  "comment": "6 pages, 4 figures",
+  "first_author": "Wenbo Han",
+  "pdf_url": "http://arxiv.org/pdf/2612.20545",
+  "primary_category": "cond-mat.str-el",
+  "published": "2026-12-13",
+  "tags": [
+   "band-gap",
+   "dft"
+  ],
+  "title": "Robust RKKY-like Magnetism in a Dense-Moment Metal with Nonmagnetic-Site Disorder",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-13"
+ },
+ "2612.20583": {
+  "abstract": "Property prediction and inverse design are two core tasks in data-driven materials discovery, yet existing methods typically model them separately. In mainstream closed-loop inverse design systems, structure generation and property evaluation are often performed by two independent models. Differences in their representation spaces and data distributions may lead to mismatched domains of applicability, introducing distribution shifts and evaluation biases that reduce the reliability and stability of the generation-evaluation process. In this work, we propose CatalytOne, a graph-text multimodal large language model that unifies catalytic material property prediction and CIF-level inverse generation within a shared representation space. CatalytOne adopts a two-stage training strategy. In the first stage, multimodal supervised fine-tuning jointly learns property prediction and inverse design, capturing the bidirectional relationship between catalytic configurations and target properties within a shared representation space. In the second stage, Group Relative Policy Optimization (GRPO) is introduced together with a multi-objective reward function that accounts for factors such as the physical plausibility of generated CIFs, thereby improving structural quality. Experimental results demonstrate that CatalytOne achieves strong performance on both property prediction and inverse design tasks.",
+  "authors": [
+   "Yanjie Li",
+   "Jian Xu",
+   "Shiming Xiang",
+   "Weijun Li",
+   "Cheng-lin Liu"
+  ],
+  "categories": [
+   "cs.LG",
+   "cond-mat.mtrl-sci",
+   "cs.AI"
+  ],
+  "comment": "This paper has been accepted for publication at AAAI 2027",
+  "first_author": "Yanjie Li",
+  "pdf_url": "http://arxiv.org/pdf/2612.20583",
+  "primary_category": "cs.LG",
+  "published": "2026-12-13",
+  "tags": [
+   "materials-discovery",
+   "multimodal-llm",
+   "property-prediction"
+  ],
+  "title": "CatalytOne: A Graph-Language Multimodal Model for Catalytic Materials",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-13"
+ },
+ "2612.20696": {
+  "abstract": "Using spin-polarized density functional theory and finite-displacement phonon calculations, we study the site preference, phase stability, and lattice dynamics of Cu-substituted YCo$_5$, with particular attention to the predicted Co($2c$)-driven lattice instability of the parent compound. Calculations are performed for YCo$_5$, YCo$_4$Cu, YCo$_3$Cu$_2$, and YCu$_5$. Cu strongly prefers the $2c$ site in the Y plane: in YCo$_4$Cu, the $2c$ configuration is 85 meV/f.u. lower in energy than the $3g$ one, and the ground state of YCo$_3$Cu$_2$ has both $2c$ sites occupied by Cu. Cu is nearly nonmagnetic and reduces the magnetization by about 1.7 $μ_\\mathrm{B}$ per Cu atom. All substituted compounds are stable with respect to the elements, but their mixing energies relative to YCo$_5$ and YCu$_5$ are positive ($+0.17$ and $+0.28$ eV/f.u. for the lowest-energy YCo$_4$Cu and YCo$_3$Cu$_2$ configurations), indicating a tendency toward Co/Cu segregation at low temperature. For YCo$_5$ we find an imaginary phonon branch near the $L$ point dominated by Co($2c$) vibrations. Cu on a $2c$ site removes this instability and strongly reduces the density of states at the Fermi level, whereas configurations with Cu only on $3g$ sites remain dynamically unstable. The energetically favored configurations are thus also the dynamically stable ones, which shows that the Co($2c$) sublattice controls both the site preference and the lattice stability of Cu-substituted YCo$_5$.",
+  "authors": [
+   "Priyanka Sinha",
+   "Alexander B. Shick",
+   "Dominik Legut"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "6 figures",
+  "first_author": "Priyanka Sinha",
+  "pdf_url": "http://arxiv.org/pdf/2612.20696",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-13",
+  "tags": [
+   "band-gap",
+   "dft"
+  ],
+  "title": "The structural stability and lattice dynamics of YCo$_5$ and Y(Co$_{1-x}$Cu$_x$)$_5$ alloys",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-13"
+ },
+ "2612.20725": {
+  "abstract": "Density functional theory underpins much of computational chemistry, yet even the best hybrid functionals err systematically for recurring chemical environments. Here we show that a density functional correction expanded over atoms, atom pairs and atom triples, built on a partition of the electron density into overlapping atomic contributions, removes about a quarter of the error of one of the most accurate hybrid functionals. Linear in its element-specific coefficients, the functional correction is fitted under exact constraints and applied self-consistently. Applied to ωB97M-V, the resulting λB97M-V density functional lowers the GMTKN55 weighted mean absolute deviation (WTMAD-2) from 3.239 to 2.389 kcal/mol, to 2.393 kcal/mol when no training reaction reuses a polyatomic GMTKN55 molecule, and to 2.519 kcal/mol under the stricter fragment-level rule of the machine-learned functional Skala, which reaches 2.813 kcal/mol. The gain is carried mainly by element-pair terms that act as bond corrections, while bond lengths, dipole moments and polarizabilities stay close to those of the parent functional.",
+  "authors": [
+   "Giuseppe M. J. Barca",
+   "Albert Thie"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cs.LG",
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Giuseppe M. J. Barca",
+  "pdf_url": "http://arxiv.org/pdf/2612.20725",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-13",
+  "tags": [
+   "dft"
+  ],
+  "title": "A simple and interpretable parameterization route to more accurate density functionals",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-13"
+ },
+ "2612.20764": {
+  "abstract": "The Debye temperature provides a characteristic energy scale for lattice dynamics and is linked to a wide range of thermodynamic and transport phenomena. Here, we develop an interpretable machine learning framework to identify the material descriptors governing Debye temperature and translate these relationships into quantitative design principles. Using data from more than 11000 inorganic compounds, partial least squares regression first reduces more than 20 material properties to four governing descriptors: the shear modulus, Young's modulus, atomic volume, and density. The compact set enables symbolic regression using SISSO to yield an analytical scaling relation that recovers the established elastic Debye description while providing accurate predictions across chemically diverse materials and agreement with a broad experimental dataset. Guided by these design principles, targeted screening of the Open Quantum Materials Database identifies 23 dynamically stable high Debye temperature compounds (> 1000 K), including transition-metal ceramics and UHTCs. First-principles phonon calculations further reveal that high Debye temperature can coexist with either high or strongly suppressed lattice thermal conductivity, depending on optical phonon contributions and phonon scattering. This phonon diversity underlies a range of extreme thermal and mechanical properties across the predicted materials, including high thermal conductivity, superhardness, phonon glass thermal transport, and thermoelectric functionality. The results establish an interpretable route from macroscopic elastic properties to targeted discovery of materials with extreme vibrational and thermal characteristics.",
+  "authors": [
+   "Shaswat Pathak",
+   "Vardhman Dwivedi",
+   "Albert Linda",
+   "Somnath Bhowmick"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Shaswat Pathak",
+  "pdf_url": "http://arxiv.org/pdf/2612.20764",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-13",
+  "tags": [
+   "ab-initio",
+   "materials-science",
+   "thermal-properties"
+  ],
+  "title": "Explainable Learning of Debye Temperature for Physics-Guided Materials Discovery",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-13"
+ },
+ "2612.20886": {
+  "abstract": "Using dynamical density functional theory, we investigate Kovacs memory effects in a confined hard-sphere colloidal suspension coupled to an overdamped mobile piston. We consider two-step pressure protocols in which the fluid pressure or the piston position is matched to its final equilibrium value at the switching time. Pressure matching leads to an undershoot, whereas position matching leads to an overshoot. The two observables exhibit qualitatively different dependences on piston mobility: the pressure hump is largest at intermediate mobilities, while the position-hump amplitude approaches a finite limiting value at high mobilities. This shows that memory can persist in the fluid structure even when it becomes barely visible in the pressure response. Remarkably, we find that the switching times that yield the largest Kovacs humps are closely related to nonequilibrium thermodynamic quantities: the entropy production rate for pressure matching and an energetic bound constructed from the nonequilibrium excess free energy for position matching.",
+  "authors": [
+   "José López-Molina",
+   "María L. Jiménez",
+   "Joachim Dzubiella",
+   "Arturo Moncho-Jordá"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.stat-mech"
+  ],
+  "comment": "16 pages, 12 figures",
+  "first_author": "José López-Molina",
+  "pdf_url": "http://arxiv.org/pdf/2612.20886",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-13",
+  "tags": [
+   "dft",
+   "free-energy"
+  ],
+  "title": "Observable-dependent Kovacs memory in colloids under nonequilibrium piston compression",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-13"
+ },
+ "2612.20895": {
+  "abstract": "We investigate Rayleigh--Taylor instability at a liquid--liquid interface using molecular dynamics simulations. Oppositely directed forces drive two immiscible fluids of equal density. By imposing a single-mode sinusoidal perturbation on the initial interface, we suppress the relative influence of thermal fluctuations and accurately measure the growth and decay rates of individual modes, including stable modes. This approach enables us to determine the dispersion relation over a wide range of wavenumbers, including the stable regime. The resulting dispersion relation is well described by the functional form predicted by continuum linear stability theory. From the critical wavenumber and the slope of the dispersion relation near it, we estimate the interfacial tension and shear viscosity. However, these estimates differ significantly from the values independently obtained from equilibrium simulations.",
+  "authors": [
+   "Yuki Ito",
+   "Hiroshi Watanabe"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "physics.flu-dyn"
+  ],
+  "comment": "22 pages, 4 figures",
+  "first_author": "Yuki Ito",
+  "pdf_url": "http://arxiv.org/pdf/2612.20895",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-13",
+  "tags": [
+   "molecular-dynamics"
+  ],
+  "title": "Molecular Dynamics Study of Rayleigh--Taylor Instability at Liquid-Liquid Interfaces",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-13"
+ },
+ "2612.20905": {
+  "abstract": "Interatomic potentials based on machine-learning (ML) techniques have greatly extended the size and time scales accessible to molecular-dynamics simulations. A complementary approach to accelerate simulations uses an ML model to predict the evolution of an atomic-scale system with much longer strides than permissible with conventional trajectory methods. The recently proposed FlashMD [arXiv:2505.19350] force-free integrator can reach one or two orders of magnitude longer time steps, and works transferably across chemical composition and thermodynamic conditions. We present a high-quality training dataset of trajectories computed with an r2SCAN-trained ML potential, and a FlashMD model trained on it. We analyze the artifacts caused by the equipartition violations that arise from the approximate nature of force-free integration, and show how they can be controlled and corrected to a large extent by using efficient generalized Langevin equation (GLE) thermostats. We then demonstrate the use of FlashMD to study long-time-scale processes including different glassy systems and an archetypal biological model system. We find that in all cases FlashMD reproduces the key mechanisms at play, even though in some cases we observe deviations in dynamical rates. These deviations are greatly reduced by the application of GLE thermostatting schemes.",
+  "authors": [
+   "Johannes Spies",
+   "Andrea Corradini",
+   "Sanggyu Chong",
+   "Filippo Bigi",
+   "Michele Ceriotti"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cond-mat.mtrl-sci",
+   "cs.LG",
+   "physics.comp-ph"
+  ],
+  "comment": "22 pages, 9 figures in the main text, 13 figures in the SI. Code and data: https://doi.org/10.5281/zenodo.25004296. Models: https://huggingface.co/lab-cosmo/flashmd",
+  "first_author": "Johannes Spies",
+  "pdf_url": "http://arxiv.org/pdf/2612.20905",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-13",
+  "tags": [
+   "mlip"
+  ],
+  "title": "Simulating Long Timescale Processes with a Force-Free Integrator",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-13"
+ },
+ "2612.20928": {
+  "abstract": "The internal density structure of molecular clouds governs where, when, and how efficiently stars form, but has rarely been measured directly on few-parsec scales. Here, we present radial intensity profiles of 215 resolved molecular gas peaks in the nearby star-forming spiral NGC 253, measured from ALMA $^{12}$CO(2-1) observations at 7 pc resolution across a $1.4\\times5.6~\\mathrm{kpc}$ field in the disk. Stacking the background-subtracted profiles reveals a characteristic two-component form. The inner profile (with density power-law index $α_\\mathrm{in}=1.65^{+0.02}_{-0.05}$, underestimated by $\\lesssim$0.3 given opacity effects) matches predictions for self-gravitating collapse and sub-parsec scale observations, but steepens to $α_\\mathrm{out}\\approx2.7$ at larger radii. This steepening is largely geometric, as the stacked peaks reach an elongated aspect ratio of $q=2.4^{+0.1}_{-0.2}$ by $r=30$ pc, with a milder steepening along their major axes. To test how star formation and feedback reshape this structure, we compare the CO profiles to spatially matched VLT/MUSE H$α$ and JWST/MIRI 21$~μ$m imaging of the ionized and dusty interstellar medium (ISM), a combination previously not available beyond the Local Group at these scales. Peaks near H$α$ and 21$~μ$m emission are systematically brighter in CO at all radii, yet their normalized median profile shapes appear unchanged. Their degree of disruption, however, does vary: scatter, asymmetry, and elongation all increase modestly with H$α$ association, with similar but much weaker trends for 21$~μ$m. The imprint of star formation thus disturbs the regularity of these structures while leaving their median shape intact, with the 21$~μ$m vs. H$α$ contrast hinting at a sequence sampled from embedded to exposed star formation.",
+  "authors": [
+   "Elias K. Oakes",
+   "Christopher M. Faesi",
+   "Rebecca McClain",
+   "Adam K. Leroy",
+   "Erik Rosolowsky",
+   "Enrico Congiu",
+   "Annie Hughes",
+   "Amirnezam Amiri",
+   "Ashley T. Barnes",
+   "Frank Bigiel",
+   "Ryan Chown",
+   "Dario Colombo",
+   "Helena Faustino Vieira",
+   "Simon C. O. Glover",
+   "Kathryn Grasha",
+   "Eric Habjan",
+   "Hao He",
+   "Remy Indebetouw",
+   "Eric W. Koch",
+   "Sushma Kurapati",
+   "Sharon Meidt",
+   "Hsi-An Pan",
+   "Sophia K. Stuber",
+   "Thomas G. Williams"
+  ],
+  "categories": [
+   "astro-ph.GA"
+  ],
+  "comment": "Accepted to the Astrophysical Journal Letters",
+  "first_author": "Elias K. Oakes",
+  "pdf_url": "http://arxiv.org/pdf/2612.20928",
+  "primary_category": "astro-ph.GA",
+  "published": "2026-12-13",
+  "tags": [],
+  "title": "The Imprint of Star Formation Seen on Parsec-scale Molecular Gas Profiles in NGC 253",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-13"
+ },
+ "2612.20971": {
+  "abstract": "Identifying the electronic character of dressed states provides microscopic insight into light-induced band shifts, gaps, and hybridization in Floquet-engineered materials. We present a set of analysis tools, implemented in the real-time time-dependent density-functional theory (TDDFT) code Octopus for both scalar and spinor wavefunctions, that resolve this character from first principles. Floquet harmonics reconstructed from the time-dependent Kohn-Sham states are projected onto the field-free Kohn-Sham bands and onto pseudo-atomic orbitals, yielding complex overlap coefficients and their weights. Summing atomic weights over selected sites resolves layer and sublattice contributions, and integrating the squared harmonic norms over the Brillouin zone gives a Floquet density of states. We apply the approach to monolayer 1H-WS$_2$ with spin-orbit coupling and to Bernal bilayer graphene. In WS$_2$, spin-allowed interband coupling near the optically active valley gives valence-derived sidebands substantial conduction-band character, and vice versa, with corresponding changes in their W $d$-orbital composition. In bilayer graphene driven by left circularly polarized light, the harmonics at the edges of the light-induced gap near K come mainly from non-dimer sites and have opposite layer character. These tools resolve the microscopic makeup of individual Floquet harmonics directly from real-time simulations, linking first-principles dynamics to photoemission and optical probes of Floquet matter.",
+  "authors": [
+   "Benshu Fan",
+   "Umberto De Giovannini",
+   "Hannes Hübener",
+   "Angel Rubio"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Benshu Fan",
+  "pdf_url": "http://arxiv.org/pdf/2612.20971",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-13",
+  "tags": [
+   "2d-materials",
+   "ab-initio",
+   "dft",
+   "magnetic-properties"
+  ],
+  "title": "Floquet states resolved: band, orbital, and layer character from real-time TDDFT",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-13"
+ },
+ "2612.21088": {
+  "abstract": "Training machine-learned interatomic potentials for diverse compositions and structures often requires large reference datasets and substantial computational time. We present the Wisevolve Potential Trainer (WPT), CUDA-native software for training the neuroevolution potential (NEP) and the neuroevolution potential with dynamic charges (qNEP). For each mini-batch, WPT evaluates the loss, computes its analytical gradients, and updates the model parameters on the GPU. On a single RTX 5090, each of the 44 selected NEP fits across 19 datasets takes at most 46.3 min. Training each of the three qNEP modes on water data with Born effective charge labels takes less than 30 min. On the same GPU, WPT completes 100 epochs on the original NEP89 dataset (537,641 configurations) in 37.6 min at a batch size of 512. We then expand this dataset to broaden its chemical coverage and train a separate model, NEP89-WPT. Among the models compared on the Matbench Discovery molecular dynamics benchmark, NEP89-WPT achieves the highest combined molecular dynamics score (0.825) and the shortest reported simulation time (6.8 min).",
+  "authors": [
+   "Hekai Bu",
+   "Zheyong Fan"
+  ],
+  "categories": [
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Hekai Bu",
+  "pdf_url": "http://arxiv.org/pdf/2612.21088",
+  "primary_category": "physics.comp-ph",
+  "published": "2026-12-13",
+  "tags": [
+   "mlip",
+   "molecular-dynamics"
+  ],
+  "title": "Wisevolve Potential Trainer: Sub-Hour Training of NEP and qNEP Models on a Single GPU",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-13"
+ },
+ "2612.21202": {
+  "abstract": "Open-source chemical reaction data for predicting yield, synthesis pathways, and potential precursors is sparse, imbalanced, and heterogeneous, making replication of results more difficult and creating challenges to using data in artificial intelligence and machine learning (AI/ML) applications. There is a critical need to build linked data for chemical reactions with complete context at scale. A semantic data management (SDM) framework using ontologies, knowledge graphs, the Resource Description Framework (RDF), and OWL 2 Web Ontology Language was developed to generate RDF linked data as JSON-LDs for chemical reactions. The mds:ChemRxn ontology, a subdomain ontology developed within the Materials Data Science Ontology (MDS-Onto) framework, was built as a semantic model to describe chemical reaction processes and the relevant inputs, outputs, and analyses at the macroscopic level. A chemical reaction knowledge graph (ChemRxnKG) containing historical chemical reaction data represented as graph data obtained from The Open Reaction Database (ORD) was mapped to terms in mds:ChemRxn ontology and transformed into RDF triple statements constructed for efficient learning and reasoning. The ChemRxnKG is a knowledge representation of chemical reactions with enrich metadata and context for organizing and understanding reaction data and results. The ChemRxnKG contains chemical reaction linked data that can be queried using the SPARQL query language to extract desired reactions for downstream AI/ML graph learning tasks. rxn-rdf-converter, an open-source Python package, was developed to re-structure and transform chemical reactions from the Open Reaction Database (ORD) Protobuf schema into RDF triples. A case study using linked reaction data from ChemRxnKG with a graph neural network to predict reaction yield is presented.",
+  "authors": [
+   "Quynh D. Tran",
+   "Holly L. Schreiber",
+   "Meredith A. Francis",
+   "Brandon K. Lee",
+   "Owen P. Schessler",
+   "Erika I. Barcelos",
+   "Laura S. Bruckman",
+   "Roger H. French"
+  ],
+  "categories": [
+   "cs.LG",
+   "physics.chem-ph"
+  ],
+  "comment": "12 figures (8 images, 4 code listings), 3 tables. Code: https://github.com/cwru-sdle/rxn-rdf-converter ; Data: https://doi.org/10.17605/OSF.IO/5ECSF",
+  "first_author": "Quynh D. Tran",
+  "pdf_url": "http://arxiv.org/pdf/2612.21202",
+  "primary_category": "cs.LG",
+  "published": "2026-12-13",
+  "tags": [
+   "gnn"
+  ],
+  "title": "ChemRxnKG: Semantic Data Management for Historical and Sparse Chemical Reaction Data",
+  "topics": [
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-13"
+ },
+ "2612.21271": {
+  "abstract": "Scattering of lattice vibrations by static defects is a fundamental process that governs energy transport in crystalline materials. Yet direct observation of how individual phonons interact with defects has remained elusive, requiring femtosecond resolution of their dynamics in momentum space. Here, we report ultrafast electron diffuse scattering measurements unveiling phonon-defect interactions in femtosecond laser-excited tungsten containing implanted point defects. We resolve nonequilibrium phonon dynamics in both time and momentum space and observe large-wavevector phonons scattering into smaller-wavevector modes of the same frequency. This redistribution conserves energy but not crystal momentum, directly revealing the two-phonon elastic scattering channel opened by defects. Molecular dynamics simulations reproduce our observations, providing microscopic insight into defect-mediated phonon scattering and its role in controlling energy transport in defective materials.",
+  "authors": [
+   "Umang Agarwal",
+   "Erki Metsanurk",
+   "Zhijiang Chen",
+   "Ling Wang",
+   "Mungo Frost",
+   "Nicholas J. Hartley",
+   "Fuhao Ji",
+   "Silvia Pandolfi",
+   "Alexander H. Reid",
+   "Peihao Sun",
+   "Xiaozhe Shen",
+   "Yongqiang Wang",
+   "Xijie Wang",
+   "Siegfried Glenzer",
+   "Alfredo A. Correa",
+   "Artur Tamm",
+   "Mianzhen Mo"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.app-ph",
+   "physics.atom-ph"
+  ],
+  "comment": null,
+  "first_author": "Umang Agarwal",
+  "pdf_url": "http://arxiv.org/pdf/2612.21271",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-14",
+  "tags": [
+   "molecular-dynamics"
+  ],
+  "title": "Capturing the phonon-defect interaction with femtosecond electron diffuse scattering",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.21289": {
+  "abstract": "The neutron analyzing power in low-energy neutron-deuteron scattering remains a long-standing challenge for \\textit{ab initio} calculations with high-precision two-nucleon interactions. To address this puzzle, we derive and solve a new relativistic three-body scattering equation that enables the first application of relativistic chiral two-nucleon interactions to the three-nucleon system. The resulting equation retains the Faddeev--AGS structure while consistently incorporating relativistic kinematics and dynamics throughout the scattering kernel. With the interaction constrained exclusively by two-nucleon observables, the predicted $A_y$ maxima at incident energies of 1.2, 2, 3, 5, and 10 MeV approach the data from LO through NLO to N$^2$LO, showing clear order-by-order convergence. At N$^2$LO, the maxima show little cutoff dependence and agree overall with experiment within the estimated uncertainties. The same interaction also yields triton binding energies close to the experimental value. Further analysis reveals that $A_y$ is particularly sensitive to recoil corrections in subleading two-pion exchanges. Truncating the corresponding amplitudes at first order in the inverse nucleon mass substantially reduces the predicted maxima even after refitting the contact couplings. Such relativistic effects, previously identified in other nuclear and hadronic systems, are expected to play an important role in other polarization observables.",
+  "authors": [
+   "Qing-Yu Zhai",
+   "Duo-Lun Ge",
+   "Jun-Xu Lu",
+   "Rui-Rui Xu",
+   "Ju-Jun Xie",
+   "Haozhao Liang",
+   "Li-Sheng Geng"
+  ],
+  "categories": [
+   "nucl-th",
+   "hep-ph",
+   "nucl-ex"
+  ],
+  "comment": "6 pages, 3 figures",
+  "first_author": "Qing-Yu Zhai",
+  "pdf_url": "http://arxiv.org/pdf/2612.21289",
+  "primary_category": "nucl-th",
+  "published": "2026-12-14",
+  "tags": [
+   "ab-initio"
+  ],
+  "title": "Relativistic Dynamics in Resolving the Neutron-Deuteron Analyzing-Power Puzzle",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.21314": {
+  "abstract": "Bulk metallic glasses span diverse alloy families, but alloys based on tungsten (W)-the metal with the highest melting temperature-have remained a conspicuous exception because of their poor glass-forming ability. Here we report the first family of W-based bulk metallic glasses, discovered through an a priori alloy-design strategy guided by an icosahedral-rich Frank-Kasper phase. The resulting W-Co-Ta-B glasses combine record-breaking glass transition temperatures approaching 1,200K with high stiffness, hardness, and exceptional wear resistance up to 1,073K. Electron nanodiffraction, neutron diffraction, and ab initio molecular dynamics reveal pronounced five-fold order and diverse distorted motifs. Geometric frustration, efficient atomic packing, and diverse local environments increase the topological and chemical complexity of crystallization, establishing Frank-Kasper phases as structural and compositional prototypes for discovering new glass-forming alloys.",
+  "authors": [
+   "Limin Lai",
+   "Shengbiao Zhang",
+   "Chenyang Li",
+   "Carter Francis",
+   "Jian Liu",
+   "Joerg C. Neuefeind",
+   "Ke An",
+   "Paul M. Voyles",
+   "Wei Chen",
+   "Shengfeng Guo",
+   "Wen Chen"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Limin Lai",
+  "pdf_url": "http://arxiv.org/pdf/2612.21314",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-14",
+  "tags": [
+   "ab-initio",
+   "molecular-dynamics"
+  ],
+  "title": "Tungsten-based bulk metallic glasses",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.21331": {
+  "abstract": "Agents that build software together must talk, and every word they exchange is paid for in tokens. Little is known about what their messages carry or what they cost. Here, in the second letter of our series on software thermodynamics, we extend the theory from one agent to a swarm and read the swarm as a hot molecule: the agents are its atoms, their messages are its interactions and the record of who wrote to whom, and when, is its trajectory. We measure the information of a message with Shannon's guessing experiment and, from the cybernetic temperature that Mandelbrot defined for a message, derive an agentic temperature, the tokens an agent generates for each nat of information it delivers. Reviewers and queues act as Maxwell's daemons, whose decisions have a price in tokens per bit. We test these ideas on one month of the messages of a working swarm of 21 to 36 coding agents. From senders, receivers and times alone, the 21 agents of its core formed a molecule of 40 bonds, and those bonds broke and re-formed as agents joined and rules changed. A landed change, one accepted into the main line, cost between 2,900 and 3,400 tokens of messages, and a reviewer's verdict about 35,000 tokens a bit. Messages of a fixed format were longer than free text, but they drew replies, whereas free text more often ended the exchange. A limit on length cut the median request by two thirds, and 97 per cent of requests were still answered. Our tools can be extended to any agentic swarm.",
+  "authors": [
+   "Alán Aspuru-Guzik",
+   "Varinia Bernales"
+  ],
+  "categories": [
+   "cs.AI",
+   "cond-mat.stat-mech",
+   "cs.MA"
+  ],
+  "comment": "65 pages, 23 figures, 15 tables, including Supplementary Information. The first letter of the series is arXiv:2611.23375",
+  "first_author": "Alán Aspuru-Guzik",
+  "pdf_url": "http://arxiv.org/pdf/2612.21331",
+  "primary_category": "cs.AI",
+  "published": "2026-12-14",
+  "tags": [],
+  "title": "Swarms as Hot Molecules: A Thermodynamics of Agentic Communication",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.21346": {
+  "abstract": "Antibody discovery outpaces lab testing, making computational screening essential. To test whether general-purpose large language models (LLMs) can predict antibody-antigen binding from sequence alone, BaGround benchmarks 12 frontier LLMs against protein folding models (PFMs) across 136 targets spanning patents, literature retests, and blinded screens. On patent tasks, 11 LLMs performed near chance or abstained, while Claude Fable 5.2 outperformed all six PFMs in binder-decoy pairs (91.9% versus 69.8% for IntelliFold v2) and 1-in-50 selection (42.1% versus 29.5% for Protenix-v2). Affinity ranking across 496 measured KD pairs was weak for both classes (top Spearman's rho = 0.078 for LLMs; 0.057 for PFMs). However, Fable 5.2 named all 45 antigens across prompts and still favored patent antibodies on wrong antigens; its epitope hit rate barely beat random (60.0% versus 54.8%), and masking predicted contacts retained 90.6% of its original-antigen advantage. Lab retests confirmed only 46 of 123 published single-domain designs: default-positive LLMs matched up to 86.2% of published claims but fell to 32.0% on retest, whereas conservative models scored higher mainly by rejecting nonbinders. In blinded screens of 221 IL-7Ralpha candidates (nine binders), every PFM outperformed all LLMs in precision-recall area under the curve, while the best LLM yielded at most 0.54 expected binders in ten picks; on 105 PD-L1 nonbinders, majority LLM voting called an average of 71.7 positive. Thus, recognizing familiar sequences did not translate into interface localization or prospective binder recovery. Turning LLMs into reliable screening tools will require coupling them with structural models or training on 3D interface contacts, negative-inclusive binding data, and wrong-antigen contrastive tasks.",
+  "authors": [
+   "Yang Tan",
+   "Gangyu Sun",
+   "Fan Jiang",
+   "Dongxin Ye",
+   "Jiajun Yu",
+   "Jin Su",
+   "Juncheng Qian",
+   "Yukun Zhang",
+   "Zhixing Zhang",
+   "Bozitao Zhong",
+   "Qijia Tian",
+   "Zijie Huang",
+   "Fang Wu",
+   "Lei Bai",
+   "Weiran Huang",
+   "Tianfan Fu",
+   "Yu Kang",
+   "Tianlei Ying",
+   "Stan Z. Li",
+   "Liang Hong",
+   "Nanqing Dong",
+   "Yuanxi Yu"
+  ],
+  "categories": [
+   "q-bio.BM"
+  ],
+  "comment": null,
+  "first_author": "Yang Tan",
+  "pdf_url": "http://arxiv.org/pdf/2612.21346",
+  "primary_category": "q-bio.BM",
+  "published": "2026-12-14",
+  "tags": [
+   "protein-structure"
+  ],
+  "title": "Benchmarking large language models for antibody binding prediction with BaGround",
+  "topics": [
+   "Large Language Models & Materials",
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.21351": {
+  "abstract": "Rare-earth (RE) crystal-field theory assumes integer $4f^n$ occupation, approximate $LS$ coupling, and Hund-rule atomic states. We propose, develop, and test a low-cost anisotropy add-on for high-throughput density-functional searches and artificial intelligence/machine learning (AI/ML) screening of structurally selected RE magnets. A collinear calculation with magnetic $4f$ electrons in the core supplies the nonspherical crystal potential. Direct integration with tabulated Dirac-Fock wavefunctions gives single-ion anisotropy, magnetic-dipole spectra, and temperature-dependent easy directions without repeated spin-orbit-coupled self-consistency. Tests on the RCo$_5$ series show that anisotropy depends strongly on the radial localization of the atomic wavefunction and the spatial variation of the crystal potential. With fixed exchange fields and a transferred Co anisotropy, the model gives thermal plane-cone-axis reorientation and reproduces its sequence in NdCo$_5$, but not the observed low-temperature cone states in PrCo$_5$ and HoCo$_5$. SmCo$_5$ excitation energies agree with neutron data when the experimentally inferred exchange field is used, whereas the calculated hexagonal field in NdCo$_5$ is too weak to reproduce its spectrum. Tests of self-consistent valence response and crystal-field projection establish the limits of the fixed-potential approximation. Comparison with measured anisotropy coefficients shows reasonable agreement for some compounds but substantial overestimates of the negative local curvature in others. The resulting crystal-field levels, anisotropy, and sensitivity indicators can provide physics-based AI/ML targets and screening descriptors, although no predictive AI/ML model is trained here. Quantitative predictions require validated local potentials and exchange fields.",
+  "authors": [
+   "Zhen Zhang",
+   "Vladimir P. Antropov"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Zhen Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.21351",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-14",
+  "tags": [],
+  "title": "An atomic-wavefunction route to rapid screening of rare-earth magnetic anisotropy: Crystal-field levels and anisotropy in RCo$_5$",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.21401": {
+  "abstract": "We present CatHamIP, a single equivariant graph neural network for heterogeneous catalysis that predicts energy, forces, stress, and spin-polarized Kohn--Sham Hamiltonian matrices of multielement periodic systems in an atomic orbital basis. We pretrained CatHamIP on energies, forces, and stresses from a large-scale density-functional theory (DFT) dataset and on spin-independent Hamiltonian matrices distilled from a general-purpose machine-learning Hamiltonian model, and fine-tuned it on spin-polarized DFT data, mainly for metal surfaces and adsorbates. On surface test structures, CatHamIP predicted adsorption energies, band energies, and d-band centers with accuracy close to that of two standalone models trained separately, one on energy, forces, and stress only and the other on Hamiltonian matrices and magnetic moments. It also reproduced the well-known correlation between the adsorption energy and the d-band center on metals and alloys. For the H$_2$ dissociative adsorption on Cu(111), the activation energy relative to gas-phase H$_2$ and the clean surface agreed well with DFT calculations along the reaction path. The occupation of the anti-bonding $σ^*$ orbital of H$_2$, obtained from the predicted Hamiltonian matrices, increased sharply before the transition state, as in DFT, capturing the weakening and cleavage of the H--H bond in terms of electronic structure. In molecular dynamics of O on Co(0001), the d-band exchange splitting of O-bonded Co atoms correlated positively with the Co--O distance, again reproducing the DFT results. CatHamIP enables electronic structure analysis to be integrated directly into geometry optimization, reaction path searches, and molecular dynamics simulations.",
+  "authors": [
+   "Taishiro Wakamiya",
+   "Atsushi Ishikawa"
+  ],
+  "categories": [
+   "physics.comp-ph",
+   "cond-mat.mtrl-sci",
+   "physics.chem-ph"
+  ],
+  "comment": null,
+  "first_author": "Taishiro Wakamiya",
+  "pdf_url": "http://arxiv.org/pdf/2612.21401",
+  "primary_category": "physics.comp-ph",
+  "published": "2026-12-14",
+  "tags": [
+   "catalysis",
+   "dft",
+   "electronic-structure",
+   "gnn",
+   "molecular-dynamics"
+  ],
+  "title": "CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis",
+  "topics": [
+   "Molecular Representation & Learning",
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.21778": {
+  "abstract": "A series of machine learning interatomic potentials (MLIPs) were trained by calculating energies, forces and stresses for BaTiO$_3$ configurations using density functional theory calculations and the PBEsol functional. These potentials have different effective interaction radii and some also include an explicit description of the electrostatic interaction. Metadynamics calculations performed using these potentials reveal that the transition temperature between the tetragonal and cubic phases of this material depends on the choice of potential. In particular, the shortest-ranged potentials without explicit electrostatics predict a $T_\\mathrm{C}$ value that is approximately 55 K lower than that predicted by longer ranged potentials. This result is surprising as the short range potentials appear to reproduce the energies and forces in small simulation cells very accurately. However, strong needle-like correlations, which cause the dipoles to align in end-to-end chains, persist well into the cubic phase in all our simulations. These correlations introduce significant finite size effects for the value of $T_\\mathrm{C}$. Most critically, however, potentials that do not include the electrostatic interaction explicitly, and that therefore underestimate $T_\\mathrm{C}$, do so because the energy associated with breaking these chains is underestimated.",
+  "authors": [
+   "Mohamed Abdelilah Fadla",
+   "Miryam Arredondo",
+   "David M. Wilkins",
+   "Gareth A. Tribello"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "29 pages, 5 figures, 4 tables",
+  "first_author": "Mohamed Abdelilah Fadla",
+  "pdf_url": "http://arxiv.org/pdf/2612.21778",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-14",
+  "tags": [
+   "dft",
+   "metadynamics",
+   "mlip"
+  ],
+  "title": "Using machine learning to determine the effect of long-range electrostatics on the ferroelectric transition in BaTiO$_3$",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.21819": {
+  "abstract": "The response of liquid water to intense electric fields couples molecular polarization, cooperative hydrogen-bond (HB) reorganization, and proton transfer. Here, we develop a finite-field implementation of MB-pol to investigate bulk water using classical molecular dynamics (MD) and path-integral molecular dynamics (PIMD), supplemented by ring-polymer molecular dynamics (RPMD) for approximate quantum dynamics. A static homogeneous field progressively aligns the molecular dipoles and enhances their magnitudes, promotes tetrahedral and six-membered-ring order, suppresses HB exchange and translational motion, and produces persistent orientational correlations. At 0.3 V/A, no sustained translational diffusion is resolved over the analyzed time interval, and orientational and HB correlations become long-lived. Analysis of the oxygen structure factor, local environments, crystalline-cluster connectivity, and HB-ring topology reveals extensive, connected ice-like local order in PIMD simulations at 0.4 V/A, consistent with partial crystallization, with nearly 90% of molecules in ice-like environments and \\sim93% of HB rings being six-membered. This state differs from the amorphous ferroelectric glassy water (f-GW) state previously obtained from ab initio molecular dynamics simulations at 0.15 V/A, showing that field-induced arrest can lead to distinct microscopic structures. MB-pol simulations including quantum fluctuations lose stability between 0.4 and 0.5 V/A, compared with approximately 0.9 V/A with classical nuclei. Although MB-pol does not describe molecular dissociation, its PIMD trajectories lose stability at field strengths close to the ionization thresholds reported in field-emitter experiments. This proximity, together with the observed enhancement of proton-sharing fluctuations, suggests that the loss of stability may signal the approach to a dissociative regime.",
+  "authors": [
+   "Richa Rashmi",
+   "Gaetano Denaro",
+   "Ethan F. Bull-Vulpe",
+   "Henry Agnew",
+   "Francesco Paesani",
+   "Giuseppe Cassone"
+  ],
+  "categories": [
+   "physics.chem-ph"
+  ],
+  "comment": null,
+  "first_author": "Richa Rashmi",
+  "pdf_url": "http://arxiv.org/pdf/2612.21819",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-14",
+  "tags": [
+   "ab-initio",
+   "molecular-dynamics"
+  ],
+  "title": "From electrofreezing to quantum destabilization of MB-pol water under electric fields",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.21872": {
+  "abstract": "The rich moiré physics emerging in twisted bilayer transition metal dichalcogenides is usually approached computationally, with few tight-binding-based exceptions, either in the continuum limit valid for small twist angles or by using density functional theory (DFT) for the entire moiré supercell. Here, we bridge these two extreme cases by combining Wannier interpolation between a few DFT calculations for high-symmetry stackings with a systematic truncation scheme for interlayer coupling in reciprocal space. In this way, we not only find a compromise between predictive power and computational effort, but also provide physical insight into moiré effects in terms of on- and off-site hopping between mini-Brillouin zones (mBZs) in the extended zone scheme. We apply our method to the prototypical bilayer MoSe$_2$ from large twist angles towards the limit of the untwisted bilayer, highlighting the role of effective band structures in the original monolayer Brillouin zones (BZs). For large angles, we find nontrivial moiré-induced hybridization effects at specific effective momenta, which can be understood geometrically in the extended zone scheme. For small angles, we demonstrate that the emergence and structure of minibands around the Q- and $Γ$-points can be well described even in the absence of reconstruction effects by including first-order relaxation effects of the interlayer distance.",
+  "authors": [
+   "Ruven Hübner",
+   "Matthias Florian",
+   "Alexander Steinhoff"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Ruven Hübner",
+  "pdf_url": "http://arxiv.org/pdf/2612.21872",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-14",
+  "tags": [
+   "2d-materials",
+   "dft",
+   "tmd"
+  ],
+  "title": "Efficient Wannier interpolation for transition metal dichalcogenide homobilayers over a wide range of twist angles",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.21899": {
+  "abstract": "Recent advances at the intersection of condensed matter physics and artificial intelligence are opening new directions in spintronics. As magnetic devices approach the nanometer scale, continued scaling is increasingly limited by superparamagnetic instability and Joule heating, posing challenges for conventional magnetic memory technologies and motivating the exploration of more complex magnetic phenomena, including topological spin textures and ultrafast antiferromagnetic dynamics. Traditional numerical methods face growing challenges due to high computational costs and limited capabilities for inverse design. This topical review discusses the integration of Physics-Informed Neural Networks (PINNs) and Scientific Machine Learning (SciML) into spintronic research. Recent developments in differentiable micromagnetics, including NeuralMAG, are discussed together with geometric deep-learning foundation models such as DeepH-pack. These approaches enable efficient discovery of magnetic materials and estimation of Hamiltonian parameters from experimental imaging. Moving from modeling to engineering, the review highlights new approaches to inverse design, in which physics-constrained optimization enables the automated development of spintronic devices, including magnonic logic gates and skyrmion-based storage devices. The review also discusses the use of spintronic devices as neuromorphic hardware platforms for implementing physical neural networks and stochastic solvers such as NeuroPDE. Finally, key challenges including spectral bias and stiff dynamics are discussed, together with future directions such as autonomous laboratories and quantum physics-informed learning.",
+  "authors": [
+   "Fengjun Zhuo",
+   "Zhenyu Dai",
+   "Mengchao Jiang",
+   "Aurelien Manchon",
+   "Hongxin Yang",
+   "Zhenxiang Cheng"
+  ],
+  "categories": [
+   "cond-mat.mes-hall",
+   "physics.comp-ph"
+  ],
+  "comment": "31 pages, 14 figures; Comments are welcome!",
+  "first_author": "Fengjun Zhuo",
+  "pdf_url": "http://arxiv.org/pdf/2612.21899",
+  "primary_category": "cond-mat.mes-hall",
+  "published": "2026-12-14",
+  "tags": [],
+  "title": "Physics-Informed Machine Learning in Spintronics: From Modeling and Inverse Problems to Neuromorphic and Autonomous Systems",
+  "topics": [
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.22072": {
+  "abstract": "Boltzmann defined entropy as the logarithm of physical microstates (1877), Shannon derived the same form for message uncertainty (1948), and Jaynes proved that maximizing Shannon entropy at fixed mean energy yields the Boltzmann distribution (1957). Deep learning implements this convergence: softmax attention is the Boltzmann distribution, and sequence negative log-probability has the form of a free energy. Here we apply computational thermodynamics, where statistical mechanics provides the framework and neural networks estimate its parameters. Protein and large language models (LLMs) learn single-sequence energy landscapes as proposal generators without a partner. Binding moves molecular pairs to lower free energy; selection under competition and uncertainty favors the lowest-energy partner, defining molecular specificity. Likewise, a matching question and answer move to lower semantic free energy; competitive selection defines semantic specificity, our operational definition of intelligence (human or artificial) wherever a verifier determines correctness. This prescribes one architecture: pretrained models supply single-sequence landscapes, a contrastive encoder computes pairwise energies via scaled dot-product attention under symmetric InfoNCE, and a cross-attentive decoder synthesizes target-conditioned candidates. Extending our Specificity Foundation Model (SFM) for molecular specificity, we derive the Thermodynamic Language Model (TLM) for semantic specificity. Applying directed evolution to ground-truth domains defines semantic engineering: generators propose candidates, verifiers screen them, and TLMs select and generate solutions. Like immune positive and negative selection, verifier-coupled TLMs favor verified answers and reject off-target responses rather than reshaping LLM landscapes, unifying molecular and semantic specificity.",
+  "authors": [
+   "Sai T. Reddy"
+  ],
+  "categories": [
+   "q-bio.BM"
+  ],
+  "comment": null,
+  "first_author": "Sai T. Reddy",
+  "pdf_url": "http://arxiv.org/pdf/2612.22072",
+  "primary_category": "q-bio.BM",
+  "published": "2026-12-14",
+  "tags": [
+   "free-energy"
+  ],
+  "title": "Boltzmann Is All You Need",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.22080": {
+  "abstract": "Extending electronic-structure models to broad chemical space and large molecules requires efficient computation and graph parallelism. We propose Chemistry-aware graph Parallelism (ChemP), which enables chemically effective computation via per-atom degree bounds and balances the resulting heterogeneous computation across GPUs. We also extend the training data to 1.07 M molecules up to 350 atoms and spanning 83 elements at the $ω$B97M-V/def2-TZVPD level of theory. Based on ChemP and the extended data, we train models to predict the density functional theory (DFT) Fock matrix across parameter sizes from 30.7 M to 14.5 B. On twelve chemical domains, including lanthanides, ChemP reduces the training time of a 14.5 B-parameter model by 60.1%, relative to prior edge-balancing parallelism with uniform degree execution. The Fock prediction error decreases monotonically as the model scales, and every model has a lower Fock-matrix mean absolute error than the previous state-of-the-art model, HELM, on its two released test sets. Finally, as a DFT self-consistent field initial guess, the Fock matrix predicted by the 14.5 B model reduces DFT computation wall time by an average 22.0% on molecules of up to 350 atoms, and by 22.7% on molecules of up to 455 atoms beyond the training scale.",
+  "authors": [
+   "Chanhui Lee",
+   "Jaedeok Kim",
+   "Sungwoong Kim",
+   "Sungbin Lim"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.DC",
+   "physics.chem-ph"
+  ],
+  "comment": "Preprint. 28 pages, 7 figures, 10 tables",
+  "first_author": "Chanhui Lee",
+  "pdf_url": "http://arxiv.org/pdf/2612.22080",
+  "primary_category": "cs.LG",
+  "published": "2026-12-14",
+  "tags": [
+   "chemical-space",
+   "dft"
+  ],
+  "title": "Scaling Electronic Structure Prediction via Chemistry-Aware Graph Parallelism",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.22153": {
+  "abstract": "For large-scale materials, including twisted, incommensurate, and disordered systems, unit cells containing thousands of atoms make density functional theory computationally expensive and sometimes difficult even to reach self-consistency. Machine-learning electronic models have so far generally reached such cells one material at a time, whereas universal models have been benchmarked on small cells. To overcome this limitation, one needs a learned quantity that is sufficiently local to transfer from small cells to large ones, while still correcting the long-range electrostatics, together with a representation whose size is independent of the number of chemical elements. In this work, we introduce the Fully-relativistic Universal Site-resolved Electron Density (FUSED) model, a foundation model for the all-electron Kohn-Sham density in the site-resolved form, which we generate with the full-potential local-orbital code FPLO. The site-resolved density is local, unique, and well conditioned, and it fixes the long-range electrostatics exactly via its low-order multipole moments. A single radial basis, derived from the training densities themselves and independent of the basis set of the FPLO code, is shared across all elements and materials. This basis compresses the density to approximately 6 kB per atom, so that the training set of 67k fully relativistic bilayer unit cells occupies 4.6 GB. With the electron density inferred by the foundation model, a single non-self-consistent step reproduces the self-consistent bands of moiré, incommensurate and disordered structures with a mean error of 1.85 meV.",
+  "authors": [
+   "Ning Mao",
+   "Gen Zu",
+   "Claudia Felser",
+   "Yang Zhang"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Ning Mao",
+  "pdf_url": "http://arxiv.org/pdf/2612.22153",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-14",
+  "tags": [
+   "2d-materials",
+   "dft"
+  ],
+  "title": "FUSED: An electron-density foundation model for large-scale materials",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.22238": {
+  "abstract": "Frontier scientific reasoning in large language models (LLMs) remains concentrated in models with more than ten billion parameters, while compact models struggle with long-chain deduction and cross-disciplinary problem solving. Standard post-training pipelines that combine supervised fine-tuning (SFT), domain-specific reinforcement learning (RL), and multi-teacher on-policy distillation (MOPD) face two obstacles when scaled down to compact LLMs: 1) enhancing complex reasoning capability with SFT sharply concentrates the output distribution and limits subsequent RL exploration; 2) MOPD with domain-specialized teachers harms other disciplines. Considering these bottlenecks, we present Sumeru-4B, a 4B model trained to push the upper bound of compact scientific reasoning. We obtain the proof-SFT model by fine-tuning on mathematical proofs. Instead of starting RL from this low-entropy model, we freeze it as a teacher and redistill it into the base model through entropy-regularized on-policy distillation (ER-OPD). ER-OPD regularizes the student's top-k-plus-tail entropy and transfers rigorous deductive behaviors while retaining predictive uncertainty for downstream exploration. From the shared initialization, we specialize mathematics, physics, chemistry-biology, and scientific-coding teachers at the 4B scale using domain-specific RL, which leaves all disciplines with a common architecture and vocabulary. When consolidating these teachers with MOPD, we pair each teacher with prompts matched to its empirical strengths to combine their complementary expertise while limiting the transfer of off-domain weaknesses.",
+  "authors": [
+   "Shengji Tang",
+   "Haonan He",
+   "Yichen Jiang",
+   "Weihao Lin",
+   "Fangchen Yu",
+   "Wenlong Zhang",
+   "Shufei Zhang",
+   "Wanli Ouyang",
+   "Bo Zhang",
+   "Peng Ye"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Shengji Tang",
+  "pdf_url": "http://arxiv.org/pdf/2612.22238",
+  "primary_category": "cs.LG",
+  "published": "2026-12-14",
+  "tags": [
+   "reinforcement-learning"
+  ],
+  "title": "Sumeru-4B: Pushing the Frontier of Scientific Reasoning at 4B Scale",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.22248": {
+  "abstract": "Influenza virus remains a major public health challenge due to its high morbidity and mortality and seasonal surge. Although antiviral drugs against the influenza virus are widely used as a first-line defense, the virus undergoes rapid genetic changes, resulting in the emergence of drug-resistant strains. Thus, new antiviral drugs that can outwit resistant strains are of significant importance. Herein, we used deep reinforcement learning (RL) algorithm to design new chemical entities (NCEs) that are able to bind to the native and H275Y mutant (oseltamivir-resistant) neuraminidases (NAs) of influenza A virus with better binding energy than oseltamivir. We generated 66,211 NCEs, which were prioritized based on the filtering rules, structural alerts, and synthetic accessibility. Then, 18 NCEs with better MM/PBSA scores than oseltamivir were further analyzed in molecular dynamics (MD) simulations. The MD experiments showed that 8 NCEs are able to form very stable complexes with the binding pocket of both native and H275Y mutant NAs of H1N1. Furthermore, most NCEs demonstrated much better binding affinity to group 2 (N2, N3, and N9) and influenza B virus NAs than oseltamivir, suggesting that our RL-generated chemical structures could be considered as antiviral candidates against influenza A and B viruses.",
+  "authors": [
+   "Mher Matevosyan",
+   "Vardan Harutyunyan",
+   "Narek Abelyan",
+   "Hamlet Khachatryan",
+   "Irina Tirosyan",
+   "Yeva Gabrielyan",
+   "Valter Sahakyan",
+   "Smbat Gevorgyan",
+   "Vahram Arakelov",
+   "Grigor Arakelov",
+   "Hovakim Zakaryan"
+  ],
+  "categories": [
+   "q-bio.BM",
+   "cs.LG"
+  ],
+  "comment": "Author's Original Manuscript (preprint) of the article published in Journal of Biomolecular Structure and Dynamics 41(20), 10798-10812 (2023; online 21 Dec 2022). 27 pages total (18 pages main text with 9 figures and 2 tables, plus 9 pages of supplementary material including Figures S1-S6 and Table S1)",
+  "first_author": "Mher Matevosyan",
+  "pdf_url": "http://arxiv.org/pdf/2612.22248",
+  "primary_category": "q-bio.BM",
+  "published": "2026-12-14",
+  "tags": [
+   "molecular-dynamics",
+   "protein-ligand",
+   "reinforcement-learning"
+  ],
+  "title": "Design of new chemical entities targeting both native and H275Y mutant influenza A virus by deep reinforcement learning",
+  "topics": [
+   "Protein & Biomolecules",
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.22296": {
+  "abstract": "Crystal generative models hold the potential to expand materials space, yet their overall capacity to translate plausible sampling into effective materials discovery remains unclear. Here we introduce CrystalGenBench, integrating yield, efficiency, predicted synthesizability, innovation and diversity (YESID) under unified energetic, harmonic-phonon and structural-matching protocols. Twelve representative models spanning major generative paradigms are trained from scratch on 1.16 million Crystoria structures screened for thermodynamic and dynamical viability and evaluated alongside a conventional substitution-relaxation method. Physical and structural evaluation reveals fivefold differences in distinct new prototype counts at comparable material yields, while the highest innovation ratio coincides with limited diversity. Among learned-model discoveries, materials with new prototypes receive favourable structure-based synthesis predictions less frequently than those with known prototypes (25.3% versus 37.9%). Because downstream evaluation dominates runtime, integrating exploration breadth, predicted synthesis support and complete generation and evaluation time reveals more than 40-fold variation in discovery productivity, with the leading model achieving approximately ten times that of conventional substitution. CrystalGenBench pinpoints paradigm-specific bottlenecks, guiding the development of next-generation crystal generative models.",
+  "authors": [
+   "Ke-Xin Pang",
+   "Ze-Feng Gao",
+   "Zhong-Yi Lu",
+   "Yan Gao"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "19 pages, 4 figures, 2 tables",
+  "first_author": "Ke-Xin Pang",
+  "pdf_url": "http://arxiv.org/pdf/2612.22296",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-14",
+  "tags": [
+   "generative-model",
+   "materials-discovery"
+  ],
+  "title": "CrystalGenBench: benchmarking crystal generative models for physically viable prototype discovery",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.22351": {
+  "abstract": "Cracks and delamination in solid oxide fuel cells can arise from the stresses that heating and cooling build between the cell materials and at their interfaces, and predicting them requires the stiffness of porous layers at the operating temperature, for which data remain scarce. In this study, we use molecular dynamics to obtain the mechanical properties of porous La${0.6}$Sr${0.4}$Co${0.2}$Fe${0.8}$O$_{3-δ}$ (LSCF), gadolinium-doped ceria (GDC) and their $50/50$ composite. The structures were built by compacting nanoparticles, taken through three thermal cycles and, in separate runs, deformed between $300$ and $1100$~K. The compacted structures retain residual stress that continues to relax: the first heating swells all three irreversibly, and in later cycles their linear expansion coefficient follows the order measured by dilatometry at about half its magnitude. During deformation, this ongoing relaxation causes the stress to drift; a conventional least-squares fit yields a bulk modulus that rises with temperature in LSCF and GDC, whereas simulation-box fluctuations show no such rise, indicating that part of the relaxation is counted as stiffness. To separate these effects, a drift--history regression was developed that fits a stress-drift and a strain-history term alongside the elastic matrix across the six deformation runs, yielding all $21$ elastic constants between $300$ and $1100$~K. At $300$~K, the resulting elastic modulus lies within or just below the range measured on sintered samples, and in all three structures both the elastic and shear moduli are lower at $1100$~K than at $300$~K.",
+  "authors": [
+   "Felipe Hawthorne",
+   "Pedro A. Santos-Florez",
+   "Levy A. Galindo",
+   "Thiago Lopes",
+   "Nigel P. Brandon",
+   "Erich A. Müller",
+   "Cristiano F. Woellner",
+   "Daniela A. Damasceno"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Felipe Hawthorne",
+  "pdf_url": "http://arxiv.org/pdf/2612.22351",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-14",
+  "tags": [
+   "molecular-dynamics"
+  ],
+  "title": "Separating stress drift from stiffness in molecular dynamics of porous solid oxide fuel cell layers",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.22484": {
+  "abstract": "A recent experiment reported ambient-pressure superconductivity at 30 K in Fe$_{1.11}$Se [M. Yang et al., J. Am. Chem. Soc. 148, 6695 (2026)], challenging the conventional view that even 3% excess Fe suppresses superconductivity in bulk FeSe. To clarify the relationship between interstitial Fe concentration and superconductivity in Fe$_{1+δ}$Se, we systematically investigate its electronic and magnetic structures for $δ= 0$, 0.0625, 0.1250, and 0.1875 via a closed-loop workflow combining density functional theory (DFT) and an effective Heisenberg spin model, where the DFT-parameterized model enumerates candidate magnetic configurations prior to DFT verification. This approach uncovers a previously unidentified mixed-dimer antiferromagnetic (AFM) state and reveals pronounced AFM fluctuations near $δ= 0.16$, where the uniformly oriented dimer AFM state is nearly degenerate with randomly mixed orthogonal dimer configurations, potentially suppressing the nematic phase in Fe$_{1+δ}$Se. Furthermore, beyond donating electrons to the FeSe layers, interstitial Fe induces an orbital-selective enhancement of the $d_{xy}$ density of states and an emergent $d_{z^2}$ spectral weight near the Fermi level. These findings suggest that at higher concentrations, the interstitial-Fe-promoted magnetic transition and Fermi surface reconstruction may be closely associated with the high-$T_c$ superconductivity in Fe$_{1.11}$Se. Our work indicates that depending on concentration, interstitial Fe acts as a pair-breaking impurity or a multifunctional modulator governing AFM fluctuations and electronic structure, advancing the understanding of superconductivity in iron chalcogenides with excess Fe. This DFT-spin-model framework also establishes an efficient paradigm for exploring complex magnetic landscapes and discovering novel low-energy magnetic states in quantum materials.",
+  "authors": [
+   "Jing Jiang",
+   "Yu-Qi Wang",
+   "Jun Fan",
+   "Zi-Feng Pan",
+   "Zhong-Yi Lu",
+   "Kai Liu"
+  ],
+  "categories": [
+   "cond-mat.supr-con",
+   "cond-mat.mtrl-sci",
+   "cond-mat.str-el"
+  ],
+  "comment": "11 pages, 9 figures, 3 tables",
+  "first_author": "Jing Jiang",
+  "pdf_url": "http://arxiv.org/pdf/2612.22484",
+  "primary_category": "cond-mat.supr-con",
+  "published": "2026-12-14",
+  "tags": [
+   "band-gap",
+   "dft",
+   "electronic-structure"
+  ],
+  "title": "Interstitial Fe tuned electronic and magnetic landscape of Fe$_{1+δ}$Se",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.22518": {
+  "abstract": "In the increasingly data-rich landscape of computational materials science research, new bottlenecks in material property elucidation have emerged stemming from data processing. Duplicate detection is often an essential data processing step for active learning, global optimization, and general PES exploration algorithms to ensure efficiency and functionality. Such duplication checks typically scale unfavorably with the number of structures, potentially taking longer to perform than data generation. Hashing-based methods, which have decoupled scaling from dataset size, circumvent this but are conventionally too rigid to reliably find duplicates. In this work, we present a multi hashing duplicate detection algorithm that can detect duplicate structures with arbitrarily similar, but distinct, global descriptors nearly instantly on datasets of practically any size. The uniqueness of the structure can be determined by an ensemble of hash functions associated with a set of Gaussian-perturbed global descriptors. We compare our duplicate detection algorithm against conventional distance matrix-based methods using new duplicate-detection benchmarks. Our algorithm is fast and reliable enough to provide meaningful insights into datasets previously inaccessible to regular techniques.",
+  "authors": [
+   "Julian Holland",
+   "Juan Manuel Lombardi",
+   "Chiara Panosetti",
+   "Karsten Reuter"
+  ],
+  "categories": [
+   "cs.LG",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Julian Holland",
+  "pdf_url": "http://arxiv.org/pdf/2612.22518",
+  "primary_category": "cs.LG",
+  "published": "2026-12-11",
+  "tags": [
+   "active-learning",
+   "materials-science"
+  ],
+  "title": "A Soft Hashing Algorithm for Computational Materials Science",
+  "topics": [
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.22643": {
+  "abstract": "Relating the performance of permanent magnets to their microstructure typically relies on expensive micromagnetic simulations. We develop a graph neural network surrogate for an embedded Stoner-Wohlfarth reduced-order model (ESW). We train it on 1612 synthetic microstructures, represented as grain adjacency graphs. All have the material properties of Nd2Fe14B and a non-magnetic intergranular phase. Three independently trained models predict coercivity, maximum energy product, and the applied field at which each grain switches. For coercivity, an R^2 = 0.97 is achieved on the test set. Gradient-based saliency analysis identifies the magnetocrystalline easy-axis orientation as the dominant feature for all prediction targets. Consistent with this finding, the maximum energy product without the non-magnetic phase can be described by a function of the volume-weighted easy-axis orientation alone. The maximum energy product of the magnet follows by multiplying with the squared volume fraction of the magnetic grains. Coercivity, by contrast, depends strongly on the microstructure. On larger microstructures outside the training range, the coercivity model still reaches R^2 = 0.82. Predictive uncertainty is quantified using heteroscedastic variance estimation, Monte Carlo dropout, and deep ensembles. While both approaches give accurate predictions and reasonable uncertainty estimates within the training distribution, in our setup only deep ensembles reliably predict higher epistemic uncertainty for out-of-distribution microstructures. Finally, the surrogate is applied to grain structures whose grain-size distribution and easy-axis misalignment are not well covered by the training data. It qualitatively reproduces the grain-size dependence of coercivity predicted by the ESW and observed experimentally in sintered NdFeB magnets, but systematically overestimates the coercivity.",
+  "authors": [
+   "Heisam Moustafa",
+   "Sebastian Schaffer",
+   "Claus O. W. Trost",
+   "Alexander Kovacs",
+   "Lukas Exl",
+   "Harald Oezelt"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.comp-ph"
+  ],
+  "comment": "22 pages, 16 figures, 8 tables. Data: https://doi.org/10.5281/zenodo.25201686; code: https://doi.org/10.5281/zenodo.25201940",
+  "first_author": "Heisam Moustafa",
+  "pdf_url": "http://arxiv.org/pdf/2612.22643",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-14",
+  "tags": [
+   "gnn",
+   "materials-science",
+   "monte-carlo"
+  ],
+  "title": "Graph Neural Networks for Explainable and Uncertainty-Aware Design of Permanent-Magnet Microstructures",
+  "topics": [
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.22708": {
+  "abstract": "Inverse folding is the task of designing protein sequences compatible with a given backbone and molecular environment. Leading approaches choose residues autoregressively, in a number of steps that grows with sequence length. In this work, we introduce InverseFlow, a message-passing neural network that updates all residues in parallel through continuous flow matching. We propose a simple formulation of assignment flow matching where the flow velocity is a closed-form function of the categorical denoising posterior, learned by cross-entropy. This lets us derive a second-order sampler that is accurate with few network evaluations. We benchmark InverseFlow on 1172 protein complexes from FoldBench. At matched diversity, InverseFlow improves native sequence recovery by 1.6-2.3 percentage points and refolding rate by 1.2-5.3 percentage points over LigandMPNN, while generating designs in a third of the GPU time.",
+  "authors": [
+   "François Rozet",
+   "David Narganes-Carlon",
+   "Flaviu Cipcigan"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "François Rozet",
+  "pdf_url": "http://arxiv.org/pdf/2612.22708",
+  "primary_category": "cs.LG",
+  "published": "2026-12-14",
+  "tags": [],
+  "title": "Inverse Folding with Assignment Flow Matching",
+  "topics": [
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.22775": {
+  "abstract": "Molecular editing aims to achieve desired property changes while maintaining a task-appropriate relationship to the source molecule. In medicinal chemistry, this spans conservative analog design and broader scaffold exploration during hit-to-lead and lead optimization, where the appropriate degree of structural freedom can change as knowledge of the structure-activity relationship accumulates and design constraints evolve. Prior text-guided molecular editing benchmarks typically fix the structural regime as scaffold-preserving or property-first, rather than expose it as a request-level choice, and center evaluation on property hit ratio. Such settings do not capture workflows requiring hard scaffold preservation, a relaxable scaffold preference, or broader source-conditioned exploration. We study constraint-adaptive molecular editing, where each request specifies property objectives and a structural constraint mode. We introduce FLEX-Edit, a fine-tuned molecular language model that generates edited molecules conditioned on the source, objectives, and constraint mode. FLEX-Edit combines molecular warmup, supervised edit tuning, mode-aware online Group Relative Policy Optimization (GRPO), and optional reward-guided reranking. Its reward accounts for objective satisfaction, mode-specific scaffold behavior, source relatedness, and anti-hack safeguards. We construct FLEX-EditBench, a mode-aware benchmark that evaluates editing success and diagnostic behavior beyond hit ratio alone. On FLEX-EditBench, FLEX-Edit rerank@4 achieves 86.20-90.93% strict property success and 76.87-89.97% complete-edit success across modes, exceeding the strongest baseline by up to 29.60 and 14.43 percentage points, respectively. It yields mode-dependent scaffold-retention patterns and generalizes to unseen attachment-aware scaffolds, sources, and three-objective combinations.",
+  "authors": [
+   "Jinwei Zhang",
+   "Mengdi Yu",
+   "Yu Zhang",
+   "Jidong Tian",
+   "Xiaokang Yang",
+   "Yaohui Jin",
+   "Yanyan Xu"
+  ],
+  "categories": [
+   "cs.AI",
+   "cs.LG"
+  ],
+  "comment": "Accepted at AAAI 2027. 9 pages, 3 figures, plus 51 pages of supplementary material with 2 additional figures. Code, model weights, and benchmark data are available at https://github.com/Khadaz/FlexEdit",
+  "first_author": "Jinwei Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.22775",
+  "primary_category": "cs.AI",
+  "published": "2026-12-14",
+  "tags": [
+   "drug-discovery",
+   "molecular-llm"
+  ],
+  "title": "FLEX-Edit: Constraint-Adaptive Molecular Editing with Mode-Aware Reward Optimization",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.22808": {
+  "abstract": "The electronic band structure is the critical characteristic of crystalline materials, determining their electrical and optical properties. Experimental investigations of electronic energy states are essential for both advancing materials science and driving technological innovation. Here, we introduce van der Waals tunneling spectroscopy as a method for probing the intrinsic electronic band structure of transition metal dichalcogenide heterobilayers. Using vertical Au/hBN/graphene tunnel junctions, we resolve multiple features in the differential conductance of TMD bilayers. For WS2/MoS2, comparison of the sequence and relative spacing of the measured features with the valley-resolved density of states calculated by density functional theory supports assignments to electronic states near Γ, K, M, and Q. In particular, the two prominent positive-bias resonances are consistent with interlayer hybridized valence states near Γ. The TMD bilayer sits on the grounded graphene electrode, outside the hBN tunnel barrier, allowing its electronic states to be probed without a separate electrostatic gate or applying an electric field. The signatures persist up to room temperature and across multiple material combinations, demonstrating the versatility of our approach.",
+  "authors": [
+   "Karolina Łempicka-Mirek",
+   "Jonas D. Ziegler",
+   "Jiang Cao",
+   "Nicolas Vetsch",
+   "Shengyu Shan",
+   "Yang Xu",
+   "Mauro Dossena",
+   "Takashi Taniguchi",
+   "Kenji Watanabe",
+   "Mathieu Luisier",
+   "Lukas Novotny"
+  ],
+  "categories": [
+   "cond-mat.mes-hall",
+   "cond-mat.mtrl-sci",
+   "physics.optics"
+  ],
+  "comment": "10 pages, 5 figures",
+  "first_author": "Karolina Łempicka-Mirek",
+  "pdf_url": "http://arxiv.org/pdf/2612.22808",
+  "primary_category": "cond-mat.mes-hall",
+  "published": "2026-12-14",
+  "tags": [
+   "2d-materials",
+   "band-gap",
+   "dft",
+   "materials-science",
+   "thermal-properties",
+   "tmd",
+   "vdw-correction"
+  ],
+  "title": "Hybridized electronic states in TMD heterobilayers revealed by van der Waals tunneling spectroscopy",
+  "topics": [
+   "Protein & Biomolecules",
+   "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-14"
  }
 }

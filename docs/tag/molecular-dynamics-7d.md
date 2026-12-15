@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 7d</h1>
-  <span class="paper-count">36 papers</span>
+  <span class="paper-count">47 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="molecular-dynamics-30d.html">30d</a> <a href="molecular-dynamics-90d.html">90d</a> <a href="molecular-dynamics-360d.html">360d</a> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,84 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21271.html">Capturing the phonon-defect interaction with femtosecond electron diffuse scattering</a></div></td>
+<td>Umang Agarwal et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21271">2612.21271</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21314.html">Tungsten-based bulk metallic glasses</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a></div></td>
+<td>Limin Lai et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21314">2612.21314</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21401.html">CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis</a></div><div class="paper-tags"><a href="catalysis-7d.html">catalysis</a> · <a href="dft-7d.html">dft</a> · <a href="electronic-structure-7d.html">electronic-structure</a> · <a href="gnn-7d.html">gnn</a></div></td>
+<td>Taishiro Wakamiya et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21401">2612.21401</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21819.html">From electrofreezing to quantum destabilization of MB-pol water under electric fields</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a></div></td>
+<td>Richa Rashmi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21819">2612.21819</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22248.html">Design of new chemical entities targeting both native and H275Y mutant influenza A virus by deep reinforcement learning</a></div><div class="paper-tags"><a href="protein-ligand-7d.html">protein-ligand</a> · <a href="reinforcement-learning-7d.html">reinforcement-learning</a></div></td>
+<td>Mher Matevosyan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22248">2612.22248</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22351.html">Separating stress drift from stiffness in molecular dynamics of porous solid oxide fuel cell layers</a></div></td>
+<td>Felipe Hawthorne et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22351">2612.22351</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-13</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20895.html">Molecular Dynamics Study of Rayleigh--Taylor Instability at Liquid-Liquid Interfaces</a></div></td>
+<td>Yuki Ito et al.</td>
+<td><a href="http://arxiv.org/abs/2612.20895">2612.20895</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-13</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21088.html">Wisevolve Potential Trainer: Sub-Hour Training of NEP and qNEP Models on a Single GPU</a></div><div class="paper-tags"><a href="mlip-7d.html">mlip</a></div></td>
+<td>Hekai Bu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21088">2612.21088</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19905.html">Software prefetch optimization for event-driven molecular dynamics of hard particles</a></div></td>
+<td>Nobuaki Murase et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19905">2612.19905</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19957.html">Strong Impact of Interfacial Bonding on Thermal Transport across Si/GaN Heterointerfaces</a></div><div class="paper-tags"><a href="2d-materials-7d.html">2d-materials</a> · <a href="mlip-7d.html">mlip</a></div></td>
+<td>Yuwen Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19957">2612.19957</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20053.html">Multisensory decision-making drives distinct aggregations in Paramecium: New collective phenomena and dynamics</a></div></td>
+<td>Chaoyi Wei et al.</td>
+<td><a href="http://arxiv.org/abs/2612.20053">2612.20053</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20132.html">Persistent Water-Starved Hydronium States Accompany Slow Grotthuss Hopping in HCl/NaCl Water-Ethanol Electrolytes</a></div><div class="paper-tags"><a href="battery-materials-7d.html">battery-materials</a> · <a href="dft-7d.html">dft</a></div></td>
+<td>Vishwajit Rajesh et al.</td>
+<td><a href="http://arxiv.org/abs/2612.20132">2612.20132</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20290.html">Learning Dissipative Particle Dynamics without gradient descent</a></div><div class="paper-tags"><a href="mlip-7d.html">mlip</a></div></td>
+<td>Maissa Nouicer et al.</td>
+<td><a href="http://arxiv.org/abs/2612.20290">2612.20290</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-11</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18259.html">ProtWorld: An Action-Conditioned World Model of Protein Molecular Dynamics</a></div><div class="paper-tags"><a href="protein-function-7d.html">protein-function</a></div></td>
@@ -80,6 +158,36 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19022.html">PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics</a></div><div class="paper-tags"><a href="chemical-space-7d.html">chemical-space</a> · <a href="gnn-7d.html">gnn</a></div></td>
 <td>Guoyue Xu et al.</td>
 <td><a href="http://arxiv.org/abs/2612.19022">2612.19022</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19205.html">High-Dimensional Neural Network Potentials for Silicon/Graphene Interfaces, Graphene, and Bulk Silicon</a></div><div class="paper-tags"><a href="2d-materials-7d.html">2d-materials</a> · <a href="ab-initio-7d.html">ab-initio</a> · <a href="dft-7d.html">dft</a> · <a href="mlip-7d.html">mlip</a> · <a href="thermal-properties-7d.html">thermal-properties</a> · <a href="vdw-correction-7d.html">vdw-correction</a></div></td>
+<td>Rumana Hasan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19205">2612.19205</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19381.html">Supersonic fracture proved from the interatomic potential</a></div></td>
+<td>Markus J. Buehler</td>
+<td><a href="http://arxiv.org/abs/2612.19381">2612.19381</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19416.html">Sensitivity of n-alkane wetting temperatures on water to interfacial tensions</a></div></td>
+<td>Fawaz Hrahsheh et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19416">2612.19416</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19460.html">Entropy-enabled topological boundary states in mechanical lattices</a></div><div class="paper-tags"><a href="band-gap-7d.html">band-gap</a></div></td>
+<td>Jiadong Liu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19460">2612.19460</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19501.html">Stability and selective ion transport in amorphous cathode coatings for Na-ion batteries</a></div><div class="paper-tags"><a href="battery-materials-7d.html">battery-materials</a> · <a href="thermal-properties-7d.html">thermal-properties</a></div></td>
+<td>Roberta Pascazio et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19501">2612.19501</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-10</td>
@@ -184,51 +292,9 @@ current_window: 7d
 <td><a href="http://arxiv.org/abs/2612.13461">2612.13461</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10416.html">Machine-learning-assisted simulated annealing for two-level systems in superconducting qubits</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="dft-7d.html">dft</a> · <a href="mlip-7d.html">mlip</a></div></td>
-<td>Yosep Park et al.</td>
-<td><a href="http://arxiv.org/abs/2612.10416">2612.10416</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10574.html">Bessel-Function Expansions and Terras decomposition of the Inhomogeneous Epstein Zeta Function with Applications to Lattice Theory</a></div><div class="paper-tags"><a href="monte-carlo-7d.html">monte-carlo</a></div></td>
-<td>Andres Robles-Navarro et al.</td>
-<td><a href="http://arxiv.org/abs/2612.10574">2612.10574</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10576.html">Ensemble-dependent interfacial capacitance of Pt(111) from fixed-charge atomistic simulations</a></div><div class="paper-tags"><a href="free-energy-7d.html">free-energy</a></div></td>
-<td>Nicolas G. Hörmann et al.</td>
-<td><a href="http://arxiv.org/abs/2612.10576">2612.10576</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10666.html">Schmid factor and temperature control of ε martensite evolution in a Co34Cr23Fe25Ni18 metastable compositionally complex alloy</a></div><div class="paper-tags"><a href="materials-science-7d.html">materials-science</a></div></td>
-<td>Junhua Hou et al.</td>
-<td><a href="http://arxiv.org/abs/2612.10666">2612.10666</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10709.html">Glass Formation of Two-Dimensional Carbide</a></div><div class="paper-tags"><a href="2d-materials-7d.html">2d-materials</a> · <a href="ab-initio-7d.html">ab-initio</a> · <a href="electronic-structure-7d.html">electronic-structure</a> · <a href="thermodynamic-integration-7d.html">thermodynamic-integration</a></div></td>
-<td>Zhongyong Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.10709">2612.10709</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11592.html">LLM agents refine a single-site water model</a></div></td>
-<td>Alexander Zhao et al.</td>
-<td><a href="http://arxiv.org/abs/2612.11592">2612.11592</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11619.html">Friction changes the temperature partition in a liquid with nonreciprocal forces and reveals the memory of interspecies energy exchange</a></div></td>
-<td>Carlos Rey</td>
-<td><a href="http://arxiv.org/abs/2612.11619">2612.11619</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12025.html">Thermal Relaxation, Glassy Dynamics, and Collision Connectivity in Hard Sphere Systems</a></div></td>
-<td>Matthew Kafker et al.</td>
-<td><a href="http://arxiv.org/abs/2612.12025">2612.12025</a></td>
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19149.html">Strongly screened Yukawa fluids: Benchmark thermodynamics and the soft-to-hard interaction crossover</a></div></td>
+<td>Sergey Khrapak et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19149">2612.19149</a></td>
 </tr>
 </tbody></table>

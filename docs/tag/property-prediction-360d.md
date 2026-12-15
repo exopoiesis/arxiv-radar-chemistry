@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-13</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20583.html">CatalytOne: A Graph-Language Multimodal Model for Catalytic Materials</a></div><div class="paper-tags"><a href="materials-discovery-360d.html">materials-discovery</a> · <a href="multimodal-llm-360d.html">multimodal-llm</a></div></td>
+<td>Yanjie Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.20583">2612.20583</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16035.html">CreSTAL: An In Silico Reinforcement Learning Environment for Targeted Materials Editing</a></div><div class="paper-tags"><a href="reinforcement-learning-360d.html">reinforcement-learning</a></div></td>
 <td>Jordan Madison et al.</td>
@@ -1388,11 +1394,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20084.html">QE-Catalytic: A Graph-Language Multimodal Base Model for Relaxed-Energy Prediction in Catalytic Adsorption</a></div><div class="paper-tags"><a href="catalysis-360d.html">catalysis</a> · <a href="gnn-360d.html">gnn</a></div></td>
 <td>Yanjie Li et al.</td>
 <td><a href="http://arxiv.org/abs/2512.20084">2512.20084</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2505.01912.html">BOOM: Benchmarking Out-Of-distribution Molecular Property Predictions of Machine Learning Models</a></div><div class="paper-tags"><a href="molecular-representation-360d.html">molecular-representation</a></div></td>
-<td>Evan R. Antoniuk et al.</td>
-<td><a href="http://arxiv.org/abs/2505.01912">2505.01912</a></td>
 </tr>
 </tbody></table>

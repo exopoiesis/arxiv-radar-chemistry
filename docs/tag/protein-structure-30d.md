@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21346.html">Benchmarking large language models for antibody binding prediction with BaGround</a></div></td>
+<td>Yang Tan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21346">2612.21346</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-11</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18048.html">Benchmarking Agentic Protein Design across Model Development and Candidate Screening</a></div></td>
 <td>Junde Xu et al.</td>
@@ -146,11 +152,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.21857.html">tmol: a GPU-accelerated implementation of the Rosetta energy function for machine learning</a></div></td>
 <td>Andrew Leaver-Fay et al.</td>
 <td><a href="http://arxiv.org/abs/2611.21857">2611.21857</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.19158.html">Simulated Annealing with Topological Spatial Chunking for De Novo Protein Sequence Design</a></div><div class="paper-tags"><a href="drug-discovery-30d.html">drug-discovery</a></div></td>
-<td>Kandula Eswara Sai Kumar</td>
-<td><a href="http://arxiv.org/abs/2611.19158">2611.19158</a></td>
 </tr>
 </tbody></table>

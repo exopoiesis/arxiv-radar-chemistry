@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>metadynamics — all</h1>
-  <span class="paper-count">35 papers</span>
+  <span class="paper-count">36 papers</span>
   <nav class="window-nav"><a href="metadynamics-7d.html">7d</a> <a href="metadynamics-30d.html">30d</a> <a href="metadynamics-90d.html">90d</a> <a href="metadynamics-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: all
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21778.html">Using machine learning to determine the effect of long-range electrostatics on the ferroelectric transition in BaTiO$_3$</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="mlip-all.html">mlip</a></div></td>
+<td>Mohamed Abdelilah Fadla et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21778">2612.21778</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-07</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10209.html">Quasi-Static Approach to Solid-Solid Nucleation</a></div><div class="paper-tags"><a href="phase-transition-all.html">phase-transition</a></div></td>

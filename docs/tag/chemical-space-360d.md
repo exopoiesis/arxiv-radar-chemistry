@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22080.html">Scaling Electronic Structure Prediction via Chemistry-Aware Graph Parallelism</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
+<td>Chanhui Lee et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22080">2612.22080</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-11</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19022.html">PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics</a></div><div class="paper-tags"><a href="gnn-360d.html">gnn</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
 <td>Guoyue Xu et al.</td>
@@ -692,11 +698,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18531.html">Pushing the limits of one-dimensional NMR spectroscopy for automated structure elucidation using artificial intelligence</a></div><div class="paper-tags"><a href="drug-discovery-360d.html">drug-discovery</a></div></td>
 <td>Frank Hu et al.</td>
 <td><a href="http://arxiv.org/abs/2512.18531">2512.18531</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17659.html">Generative Multi-Objective Bayesian Optimization with Scalable Batch Evaluations for Sample-Efficient De Novo Molecular Design</a></div><div class="paper-tags"><a href="battery-materials-360d.html">battery-materials</a> · <a href="bayesian-optimization-360d.html">bayesian-optimization</a> · <a href="drug-discovery-360d.html">drug-discovery</a> · <a href="generative-model-360d.html">generative-model</a> · <a href="molecular-generation-360d.html">molecular-generation</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
-<td>Madhav R. Muthyala et al.</td>
-<td><a href="http://arxiv.org/abs/2512.17659">2512.17659</a></td>
 </tr>
 </tbody></table>

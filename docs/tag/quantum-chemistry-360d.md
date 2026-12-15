@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20207.html">Understanding the origins of fixed-budget energy gains in sample-based quantum chemistry</a></div></td>
+<td>Jiri Brabec et al.</td>
+<td><a href="http://arxiv.org/abs/2612.20207">2612.20207</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-06</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09689.html">On the electronic absorption spectra of specific aromatic molecules in space</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
 <td>Qi Lin et al.</td>
@@ -1988,11 +1994,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18395.html">Size-Consistent Quantum Chemistry on Quantum Computers</a></div></td>
 <td>Noah Garrett et al.</td>
 <td><a href="http://arxiv.org/abs/2512.18395">2512.18395</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.26300.html">Fermionic dynamics on a trapped-ion quantum computer beyond exact classical simulation</a></div><div class="paper-tags"><a href="quantum-computing-360d.html">quantum-computing</a></div></td>
-<td>Faisal Alam et al.</td>
-<td><a href="http://arxiv.org/abs/2510.26300">2510.26300</a></td>
 </tr>
 </tbody></table>

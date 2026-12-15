@@ -16,6 +16,12 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22248.html">Design of new chemical entities targeting both native and H275Y mutant influenza A virus by deep reinforcement learning</a></div><div class="paper-tags"><a href="molecular-dynamics-7d.html">molecular-dynamics</a> · <a href="reinforcement-learning-7d.html">reinforcement-learning</a></div></td>
+<td>Mher Matevosyan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22248">2612.22248</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17203.html">Iterative Value-Guided Tilting for Fine-Tuning Discrete Diffusion Models</a></div><div class="paper-tags"><a href="diffusion-model-7d.html">diffusion-model</a> · <a href="generative-model-7d.html">generative-model</a> · <a href="property-prediction-7d.html">property-prediction</a></div></td>
 <td>Jawad Chemaou et al.</td>
@@ -38,11 +44,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15018.html">Aligning Denoising Generative Models with Reinforcement Learning for Structure-based Drug Design</a></div><div class="paper-tags"><a href="drug-discovery-7d.html">drug-discovery</a> · <a href="generative-model-7d.html">generative-model</a> · <a href="reinforcement-learning-7d.html">reinforcement-learning</a></div></td>
 <td>Yizhen Luo et al.</td>
 <td><a href="http://arxiv.org/abs/2612.15018">2612.15018</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10870.html">BDRL: Budget-Aware Dual-Fidelity Reinforcement Learning for De Novo Drug Design</a></div><div class="paper-tags"><a href="drug-discovery-7d.html">drug-discovery</a> · <a href="molecular-generation-7d.html">molecular-generation</a> · <a href="reinforcement-learning-7d.html">reinforcement-learning</a></div></td>
-<td>Guozheng Sun et al.</td>
-<td><a href="http://arxiv.org/abs/2612.10870">2612.10870</a></td>
 </tr>
 </tbody></table>

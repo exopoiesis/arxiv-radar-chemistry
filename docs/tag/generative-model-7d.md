@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>generative-model — 7d</h1>
-  <span class="paper-count">14 papers</span>
+  <span class="paper-count">11 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="generative-model-30d.html">30d</a> <a href="generative-model-90d.html">90d</a> <a href="generative-model-360d.html">360d</a> <a href="generative-model-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22296.html">CrystalGenBench: benchmarking crystal generative models for physically viable prototype discovery</a></div><div class="paper-tags"><a href="materials-discovery-7d.html">materials-discovery</a></div></td>
+<td>Ke-Xin Pang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22296">2612.22296</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-11</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18355.html">Not How Much, but Where: A Jump-Process Theory of Probability Redistribution and Convergence in Generative Models</a></div></td>
@@ -74,29 +80,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14084.html">Dr.Agent: Agentic Scene Reconstruction Using Differentiable Rendering</a></div></td>
 <td>Peiyu Xu et al.</td>
 <td><a href="http://arxiv.org/abs/2612.14084">2612.14084</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10350.html">Depicting Proteins in Cells: Sequence-Conditioned Generation of Subcellular Localization Images</a></div><div class="paper-tags"><a href="protein-function-7d.html">protein-function</a></div></td>
-<td>Yuhang Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.10350">2612.10350</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10833.html">HRFlowNet: Hierarchical Reaction-Driven GFlowNet for Million-Scale Building-Block Libraries</a></div><div class="paper-tags"><a href="molecular-generation-7d.html">molecular-generation</a></div></td>
-<td>Kai Zhao et al.</td>
-<td><a href="http://arxiv.org/abs/2612.10833">2612.10833</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11198.html">Sheaf-Based Geometric Transport for Structure-Based Drug Design</a></div><div class="paper-tags"><a href="drug-discovery-7d.html">drug-discovery</a> · <a href="gnn-7d.html">gnn</a> · <a href="molecular-generation-7d.html">molecular-generation</a> · <a href="molecular-representation-7d.html">molecular-representation</a></div></td>
-<td>Alessio Borgi et al.</td>
-<td><a href="http://arxiv.org/abs/2612.11198">2612.11198</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11317.html">LQ-Molecule: Modeling all-atom biomolecular dynamics</a></div><div class="paper-tags"><a href="enhanced-sampling-7d.html">enhanced-sampling</a> · <a href="structure-prediction-7d.html">structure-prediction</a></div></td>
-<td>Yi Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.11317">2612.11317</a></td>
 </tr>
 </tbody></table>

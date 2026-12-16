@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>generative-model — 7d</h1>
-  <span class="paper-count">11 papers</span>
+  <span class="paper-count">7 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="generative-model-30d.html">30d</a> <a href="generative-model-90d.html">90d</a> <a href="generative-model-360d.html">360d</a> <a href="generative-model-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -56,29 +56,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15018.html">Aligning Denoising Generative Models with Reinforcement Learning for Structure-based Drug Design</a></div><div class="paper-tags"><a href="drug-discovery-7d.html">drug-discovery</a> · <a href="protein-ligand-7d.html">protein-ligand</a> · <a href="reinforcement-learning-7d.html">reinforcement-learning</a></div></td>
 <td>Yizhen Luo et al.</td>
 <td><a href="http://arxiv.org/abs/2612.15018">2612.15018</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.08478.html">SimpleFold2: Efficient Biomolecular Co-folding with Transformers</a></div><div class="paper-tags"><a href="protein-llm-7d.html">protein-llm</a> · <a href="protein-structure-7d.html">protein-structure</a></div></td>
-<td>Yuyang Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.08478">2612.08478</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12548.html">Large-Scale Screening of Perovskite Compositional Space through Generative Adversarial Networks and Machine Learning Property Prediction</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="band-gap-7d.html">band-gap</a> · <a href="chemical-space-7d.html">chemical-space</a> · <a href="crystal-structure-7d.html">crystal-structure</a> · <a href="materials-discovery-7d.html">materials-discovery</a> · <a href="property-prediction-7d.html">property-prediction</a></div></td>
-<td>Masih Bagheri et al.</td>
-<td><a href="http://arxiv.org/abs/2612.12548">2612.12548</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13226.html">Securing LLM-Based Resume Parsing Systems from Adversarial Document Threats</a></div></td>
-<td>Sai Yashwant et al.</td>
-<td><a href="http://arxiv.org/abs/2612.13226">2612.13226</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14084.html">Dr.Agent: Agentic Scene Reconstruction Using Differentiable Rendering</a></div></td>
-<td>Peiyu Xu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.14084">2612.14084</a></td>
 </tr>
 </tbody></table>

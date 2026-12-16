@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 360d</h1>
-  <span class="paper-count">1565 papers</span>
+  <span class="paper-count">1560 papers</span>
   <nav class="window-nav"><a href="molecular-dynamics-7d.html">7d</a> <a href="molecular-dynamics-30d.html">30d</a> <a href="molecular-dynamics-90d.html">90d</a> <strong>360d</strong> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -9374,35 +9374,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18775.html">Peeling-Induced Rolling and Heterogeneous Adhesion in Blistered Films</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a></div></td>
 <td>Amit Kumar Pandey et al.</td>
 <td><a href="http://arxiv.org/abs/2512.18775">2512.18775</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.05443.html">Power Laws for the Thermal Slip Length of a Liquid/Solid Interface From the Structure and Frequency Response of the Contact Zone</a></div></td>
-<td>Hiroki Kaifu et al.</td>
-<td><a href="http://arxiv.org/abs/2412.05443">2412.05443</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18167.html">Dehydration-Driven Ion Aggregation and the Onset of Gelation in ZnCl$_2$ Solution</a></div></td>
-<td>Alexei V. Tkachenko et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18167">2512.18167</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18272.html">Hybrid multiscale method for polymer melts: analysis and simulations</a></div></td>
-<td>Ranajay Datta et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18272">2512.18272</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18420.html">Simulating alternating bias assisted annealing of amorphous oxide tunnel junctions</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
-<td>Alexander C. Tyner et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18420">2512.18420</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18514.html">Enhanced diffusion in self-nanoconfined water channels between periodically modulated surfaces: insights from molecular dynamics simulations</a></div></td>
-<td>Bruno H. S. Mendonça et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18514">2512.18514</a></td>
 </tr>
 </tbody></table>

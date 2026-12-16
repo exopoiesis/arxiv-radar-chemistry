@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>gnn — 7d</h1>
-  <span class="paper-count">11 papers</span>
+  <span class="paper-count">9 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="gnn-30d.html">30d</a> <a href="gnn-90d.html">90d</a> <a href="gnn-360d.html">360d</a> <a href="gnn-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -68,17 +68,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15849.html">ChemWind-GNN: A Physics-Informed Graph Neural Network for Joint PM2.5 and O3 Forecasting</a></div></td>
 <td>Douaa Elagrari et al.</td>
 <td><a href="http://arxiv.org/abs/2612.15849">2612.15849</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12701.html">Gannet: Accelerating Full-Batch GCN Training on Multi-SLR FPGAs</a></div><div class="paper-tags"><a href="property-prediction-7d.html">property-prediction</a></div></td>
-<td>Kevin Jude Concessao et al.</td>
-<td><a href="http://arxiv.org/abs/2612.12701">2612.12701</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13310.html">Chemical Knowledge Distilled from Language Models Improves Environmental Biodegradability Prediction of Small Molecules</a></div></td>
-<td>Maarten R. Dobbelaere et al.</td>
-<td><a href="http://arxiv.org/abs/2612.13310">2612.13310</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>ab-initio — 360d</h1>
-  <span class="paper-count">1498 papers</span>
+  <span class="paper-count">1494 papers</span>
   <nav class="window-nav"><a href="ab-initio-7d.html">7d</a> <a href="ab-initio-30d.html">30d</a> <a href="ab-initio-90d.html">90d</a> <strong>360d</strong> <a href="ab-initio-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -8978,29 +8978,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18926.html">Nuclear collectivity and the harmonic spectrum of two-body correlations</a></div></td>
 <td>Jean-Paul Blaizot et al.</td>
 <td><a href="http://arxiv.org/abs/2512.18926">2512.18926</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18242.html">Super-Poissonian Squeezed Light in the Ground State of Strongly Coupled Light-matter Systems</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
-<td>Cankut Tasci et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18242">2512.18242</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18270.html">First-principles study of magnetic and spin-dependent transport properties of Mn2VZ (Z = Al, Ga) with negative spin polarization using a disordered local moment approach at finite temperatures</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="electronic-structure-360d.html">electronic-structure</a> · <a href="magnetic-properties-360d.html">magnetic-properties</a></div></td>
-<td>Shogo Yamashita et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18270">2512.18270</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18338.html">Full Quantum Work Statistics for Non-Homogeneous Many-Body Systems</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="excited-states-360d.html">excited-states</a></div></td>
-<td>Antonio Palamara et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18338">2512.18338</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18420.html">Simulating alternating bias assisted annealing of amorphous oxide tunnel junctions</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Alexander C. Tyner et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18420">2512.18420</a></td>
 </tr>
 </tbody></table>

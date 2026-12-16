@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>ab-initio — 7d</h1>
-  <span class="paper-count">31 papers</span>
+  <span class="paper-count">22 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="ab-initio-30d.html">30d</a> <a href="ab-initio-90d.html">90d</a> <a href="ab-initio-360d.html">360d</a> <a href="ab-initio-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -146,59 +146,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15071.html">Origin of Negative Thermal Expansion in Metal-Organic Framework 5 beyond the Quasi-Harmonic Approximation</a></div><div class="paper-tags"><a href="mof-7d.html">mof</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
 <td>Julia Santana-Andreo et al.</td>
 <td><a href="http://arxiv.org/abs/2612.15071">2612.15071</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10636.html">Study of the astrophysical S-factor and the rate of proton radiative capture by 20Ne reaction with the use of ab initio based approach</a></div></td>
-<td>D. M. Rodkin et al.</td>
-<td><a href="http://arxiv.org/abs/2612.10636">2612.10636</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12548.html">Large-Scale Screening of Perovskite Compositional Space through Generative Adversarial Networks and Machine Learning Property Prediction</a></div><div class="paper-tags"><a href="band-gap-7d.html">band-gap</a> · <a href="chemical-space-7d.html">chemical-space</a> · <a href="crystal-structure-7d.html">crystal-structure</a> · <a href="generative-model-7d.html">generative-model</a> · <a href="materials-discovery-7d.html">materials-discovery</a> · <a href="property-prediction-7d.html">property-prediction</a></div></td>
-<td>Masih Bagheri et al.</td>
-<td><a href="http://arxiv.org/abs/2612.12548">2612.12548</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12863.html">Structural, electronic and magnetic properties of iron carbonitrides $ {\rm FeC _{1-x}N_x} $ compounds from first principles</a></div><div class="paper-tags"><a href="dft-7d.html">dft</a> · <a href="magnetic-properties-7d.html">magnetic-properties</a></div></td>
-<td>Rebiha Moussouni et al.</td>
-<td><a href="http://arxiv.org/abs/2612.12863">2612.12863</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12936.html">Altermagnetic Spin Splitting and Anomalous Hall Responses in Rare-Earth hexagonal antimonides</a></div><div class="paper-tags"><a href="electronic-structure-7d.html">electronic-structure</a> · <a href="magnetic-properties-7d.html">magnetic-properties</a></div></td>
-<td>Chanchal K. Barman et al.</td>
-<td><a href="http://arxiv.org/abs/2612.12936">2612.12936</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13044.html">Probing Interlayer Spin Orders in 2D Magnets by Nonlinear Transport: A Two-Parameter Building Block Model</a></div><div class="paper-tags"><a href="band-gap-7d.html">band-gap</a></div></td>
-<td>Kamal Das et al.</td>
-<td><a href="http://arxiv.org/abs/2612.13044">2612.13044</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13059.html">Real-space origin of the electron-phonon interaction landscape in a layered polar-covalent MBene: Doping-dependent polaron signatures and transport</a></div><div class="paper-tags"><a href="2d-materials-7d.html">2d-materials</a> · <a href="dft-7d.html">dft</a> · <a href="thermal-properties-7d.html">thermal-properties</a> · <a href="vdw-correction-7d.html">vdw-correction</a></div></td>
-<td>Chinmaya Datt et al.</td>
-<td><a href="http://arxiv.org/abs/2612.13059">2612.13059</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13512.html">Radiative Neutron Capture on $^{16}$O from a Microscopic Self-Energy beyond the Mean Field</a></div></td>
-<td>T. Dieu Thuy et al.</td>
-<td><a href="http://arxiv.org/abs/2612.13512">2612.13512</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13619.html">Ligand-Dependent Stability and ORR/OER Activity of Single-Layer Metal-Organic Frameworks</a></div><div class="paper-tags"><a href="electrocatalysis-7d.html">electrocatalysis</a> · <a href="mof-7d.html">mof</a></div></td>
-<td>Walter Orellana</td>
-<td><a href="http://arxiv.org/abs/2612.13619">2612.13619</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13789.html">Interpretable Machine Learning and First-Principles Design of Single-Atom MXene Electrocatalysts for Selective Methane-to-Methanol Conversion</a></div><div class="paper-tags"><a href="2d-materials-7d.html">2d-materials</a> · <a href="band-gap-7d.html">band-gap</a> · <a href="catalysis-7d.html">catalysis</a> · <a href="dft-7d.html">dft</a></div></td>
-<td>Swetarekha Ram et al.</td>
-<td><a href="http://arxiv.org/abs/2612.13789">2612.13789</a></td>
 </tr>
 </tbody></table>

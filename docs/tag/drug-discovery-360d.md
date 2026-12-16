@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>drug-discovery — 360d</h1>
-  <span class="paper-count">458 papers</span>
+  <span class="paper-count">456 papers</span>
   <nav class="window-nav"><a href="drug-discovery-7d.html">7d</a> <a href="drug-discovery-30d.html">30d</a> <a href="drug-discovery-90d.html">90d</a> <strong>360d</strong> <a href="drug-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2750,17 +2750,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.04628.html">Projecting Molecules into Synthesizable Chemical Spaces</a></div><div class="paper-tags"><a href="chemical-space-360d.html">chemical-space</a> · <a href="generative-model-360d.html">generative-model</a> · <a href="retrosynthesis-360d.html">retrosynthesis</a></div></td>
 <td>Shitong Luo et al.</td>
 <td><a href="http://arxiv.org/abs/2406.04628">2406.04628</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18203.html">Benchmarking the Impact of Active Space Selection on the VQE Pipeline for Quantum Drug Discovery</a></div><div class="paper-tags"><a href="electronic-structure-360d.html">electronic-structure</a> · <a href="quantum-chemistry-360d.html">quantum-chemistry</a> · <a href="quantum-computing-360d.html">quantum-computing</a></div></td>
-<td>Zhi Yin et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18203">2512.18203</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18531.html">Pushing the limits of one-dimensional NMR spectroscopy for automated structure elucidation using artificial intelligence</a></div><div class="paper-tags"><a href="chemical-space-360d.html">chemical-space</a></div></td>
-<td>Frank Hu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18531">2512.18531</a></td>
 </tr>
 </tbody></table>

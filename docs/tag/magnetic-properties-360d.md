@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>magnetic-properties — 360d</h1>
-  <span class="paper-count">332 papers</span>
+  <span class="paper-count">330 papers</span>
   <nav class="window-nav"><a href="magnetic-properties-7d.html">7d</a> <a href="magnetic-properties-30d.html">30d</a> <a href="magnetic-properties-90d.html">90d</a> <strong>360d</strong> <a href="magnetic-properties-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1994,17 +1994,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19916.html">Electronic and magnetic properties of the NdNiO$_2$/SrTiO$_3$ thin films</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="dft-360d.html">dft</a> · <a href="electronic-structure-360d.html">electronic-structure</a></div></td>
 <td>Sajid Sekh et al.</td>
 <td><a href="http://arxiv.org/abs/2512.19916">2512.19916</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18253.html">Multi-Functional Properties of Manganese Pnictides: A First-Principles Study on Magneto-Optics and Magnetocaloric Properties</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
-<td>Jayendran S et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18253">2512.18253</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18270.html">First-principles study of magnetic and spin-dependent transport properties of Mn2VZ (Z = Al, Ga) with negative spin polarization using a disordered local moment approach at finite temperatures</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="dft-360d.html">dft</a> · <a href="electronic-structure-360d.html">electronic-structure</a></div></td>
-<td>Shogo Yamashita et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18270">2512.18270</a></td>
 </tr>
 </tbody></table>

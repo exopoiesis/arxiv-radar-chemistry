@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 7d</h1>
-  <span class="paper-count">47 papers</span>
+  <span class="paper-count">42 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="molecular-dynamics-30d.html">30d</a> <a href="molecular-dynamics-90d.html">90d</a> <a href="molecular-dynamics-360d.html">360d</a> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -266,35 +266,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15825.html">Crosstalk Accelerated Self-Limiting Assembly</a></div></td>
 <td>Andrew Bo Xiong Lasher et al.</td>
 <td><a href="http://arxiv.org/abs/2612.15825">2612.15825</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12892.html">When short-range order decouples partial dislocations</a></div></td>
-<td>Yong-Chao Wu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.12892">2612.12892</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13305.html">Classification of collision events in atomic gases: A microscopic view of gas-phase Xe and its nuclear spin interactions</a></div><div class="paper-tags"><a href="vdw-correction-7d.html">vdw-correction</a></div></td>
-<td>Perttu Hilla et al.</td>
-<td><a href="http://arxiv.org/abs/2612.13305">2612.13305</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13328.html">Stochastic path integral study of electron-phonon coupling and superconductivity in Mg$_2$RhH$_6$</a></div><div class="paper-tags"><a href="band-gap-7d.html">band-gap</a></div></td>
-<td>Yucheng Ding et al.</td>
-<td><a href="http://arxiv.org/abs/2612.13328">2612.13328</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13461.html">Molecular-scale control of organic adsorption and mobility by clay basal-surface chemistry</a></div></td>
-<td>Rixin Zhao et al.</td>
-<td><a href="http://arxiv.org/abs/2612.13461">2612.13461</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19149.html">Strongly screened Yukawa fluids: Benchmark thermodynamics and the soft-to-hard interaction crossover</a></div></td>
-<td>Sergey Khrapak et al.</td>
-<td><a href="http://arxiv.org/abs/2612.19149">2612.19149</a></td>
 </tr>
 </tbody></table>

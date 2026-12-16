@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>2d-materials — 360d</h1>
-  <span class="paper-count">509 papers</span>
+  <span class="paper-count">508 papers</span>
   <nav class="window-nav"><a href="2d-materials-7d.html">7d</a> <a href="2d-materials-30d.html">30d</a> <a href="2d-materials-90d.html">90d</a> <strong>360d</strong> <a href="2d-materials-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3062,11 +3062,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18775.html">Peeling-Induced Rolling and Heterogeneous Adhesion in Blistered Films</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
 <td>Amit Kumar Pandey et al.</td>
 <td><a href="http://arxiv.org/abs/2512.18775">2512.18775</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18314.html">MatSpray: Fusing 2D Material World Knowledge on 3D Geometry</a></div><div class="paper-tags"><a href="diffusion-model-360d.html">diffusion-model</a></div></td>
-<td>Philipp Langsteiner et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18314">2512.18314</a></td>
 </tr>
 </tbody></table>

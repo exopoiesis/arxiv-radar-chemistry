@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>generative-model — all</h1>
-  <span class="paper-count">890 papers</span>
+  <span class="paper-count">891 papers</span>
   <nav class="window-nav"><a href="generative-model-7d.html">7d</a> <a href="generative-model-30d.html">30d</a> <a href="generative-model-90d.html">90d</a> <a href="generative-model-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -20,6 +20,12 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22296.html">CrystalGenBench: benchmarking crystal generative models for physically viable prototype discovery</a></div><div class="paper-tags"><a href="materials-discovery-all.html">materials-discovery</a></div></td>
 <td>Ke-Xin Pang et al.</td>
 <td><a href="http://arxiv.org/abs/2612.22296">2612.22296</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-13</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20626.html">Synthesizability-Guided Discrete Diffusion Model for Molecular Generation</a></div><div class="paper-tags"><a href="molecular-generation-all.html">molecular-generation</a> · <a href="retrosynthesis-all.html">retrosynthesis</a></div></td>
+<td>Haokun Zhao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.20626">2612.20626</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-11</td>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 360d</h1>
-  <span class="paper-count">1560 papers</span>
+  <span class="paper-count">1556 papers</span>
   <nav class="window-nav"><a href="molecular-dynamics-7d.html">7d</a> <a href="molecular-dynamics-30d.html">30d</a> <a href="molecular-dynamics-90d.html">90d</a> <strong>360d</strong> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -9350,29 +9350,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19863.html">On the Role of Internal Degrees of Freedom in Structural Relaxation of Ring-Tail Structured Liquids Across Temperature Regimes</a></div></td>
 <td>Rolf Zeißler et al.</td>
 <td><a href="http://arxiv.org/abs/2512.19863">2512.19863</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18615.html">Phase separation kinetics of 2-TIPS at low density: Cluster growth by ballistic agglomeration</a></div></td>
-<td>Nayana Venkatareddy et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18615">2512.18615</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18716.html">Extreme Nanoconfinement Reshapes the Self-Dissociation of Water</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="ab-initio-360d.html">ab-initio</a></div></td>
-<td>Chenyu Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18716">2512.18716</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18757.html">Topological surface phonons modulate thermal transport in semiconductor thin films</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="mlip-360d.html">mlip</a> · <a href="thermal-properties-360d.html">thermal-properties</a></div></td>
-<td>Zhe Su et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18757">2512.18757</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18775.html">Peeling-Induced Rolling and Heterogeneous Adhesion in Blistered Films</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a></div></td>
-<td>Amit Kumar Pandey et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18775">2512.18775</a></td>
 </tr>
 </tbody></table>

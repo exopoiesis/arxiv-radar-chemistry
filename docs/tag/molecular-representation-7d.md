@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>molecular-representation — 7d</h1>
-  <span class="paper-count">3 papers</span>
+  <span class="paper-count">2 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="molecular-representation-30d.html">30d</a> <a href="molecular-representation-90d.html">90d</a> <a href="molecular-representation-360d.html">360d</a> <a href="molecular-representation-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -26,11 +26,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17675.html">From Performance to Decision: Evaluation, Not Architecture, Drives Virtual-Screening Conclusions</a></div><div class="paper-tags"><a href="drug-discovery-7d.html">drug-discovery</a> · <a href="gnn-7d.html">gnn</a></div></td>
 <td>Marvellous O. Ajala</td>
 <td><a href="http://arxiv.org/abs/2612.17675">2612.17675</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15163.html">fpsketch: GPU-friendly min-max Tanimoto similarity for count fingerprints</a></div></td>
-<td>Austin Tripp</td>
-<td><a href="http://arxiv.org/abs/2612.15163">2612.15163</a></td>
 </tr>
 </tbody></table>

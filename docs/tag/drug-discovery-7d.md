@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>drug-discovery — 7d</h1>
-  <span class="paper-count">10 papers</span>
+  <span class="paper-count">5 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="drug-discovery-30d.html">30d</a> <a href="drug-discovery-90d.html">90d</a> <a href="drug-discovery-360d.html">360d</a> <a href="drug-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -44,35 +44,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17675.html">From Performance to Decision: Evaluation, Not Architecture, Drives Virtual-Screening Conclusions</a></div><div class="paper-tags"><a href="gnn-7d.html">gnn</a> · <a href="molecular-representation-7d.html">molecular-representation</a></div></td>
 <td>Marvellous O. Ajala</td>
 <td><a href="http://arxiv.org/abs/2612.17675">2612.17675</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11813.html">Plausible Biomolecular Structure Prediction via Physics-informed Reinforcement Learning</a></div><div class="paper-tags"><a href="diffusion-model-7d.html">diffusion-model</a> · <a href="protein-ligand-7d.html">protein-ligand</a> · <a href="reinforcement-learning-7d.html">reinforcement-learning</a> · <a href="structure-prediction-7d.html">structure-prediction</a></div></td>
-<td>Tai Dang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.11813">2612.11813</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14272.html">Beyond Shared Metrics: Learning Target-Aware Metrics for Protein-Ligand Affinity Ranking</a></div><div class="paper-tags"><a href="protein-ligand-7d.html">protein-ligand</a></div></td>
-<td>Kelin Wu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.14272">2612.14272</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14519.html">LoopChem: Addressing Representation Alignment and Derivation-State Decay across Loops in Molecular String Generation</a></div><div class="paper-tags"><a href="molecular-generation-7d.html">molecular-generation</a></div></td>
-<td>Farshad Noravesh et al.</td>
-<td><a href="http://arxiv.org/abs/2612.14519">2612.14519</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15018.html">Aligning Denoising Generative Models with Reinforcement Learning for Structure-based Drug Design</a></div><div class="paper-tags"><a href="generative-model-7d.html">generative-model</a> · <a href="protein-ligand-7d.html">protein-ligand</a> · <a href="reinforcement-learning-7d.html">reinforcement-learning</a></div></td>
-<td>Yizhen Luo et al.</td>
-<td><a href="http://arxiv.org/abs/2612.15018">2612.15018</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15914.html">Accelerating QSAR Modeling with Human-AI Collaboration: A Case Study from a Computational Blind Challenge</a></div></td>
-<td>Thibaud Southiratn et al.</td>
-<td><a href="http://arxiv.org/abs/2612.15914">2612.15914</a></td>
 </tr>
 </tbody></table>

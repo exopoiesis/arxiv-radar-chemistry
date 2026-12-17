@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>2d-materials — 360d</h1>
-  <span class="paper-count">508 papers</span>
+  <span class="paper-count">506 papers</span>
   <nav class="window-nav"><a href="2d-materials-7d.html">7d</a> <a href="2d-materials-30d.html">30d</a> <a href="2d-materials-90d.html">90d</a> <strong>360d</strong> <a href="2d-materials-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3050,17 +3050,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19033.html">Interfacial Polarons Driven by Charge Transfer In WSe2/Cuprate Superconductor Systems</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="dft-360d.html">dft</a> · <a href="electronic-structure-360d.html">electronic-structure</a> · <a href="phase-transition-360d.html">phase-transition</a></div></td>
 <td>Huimin Liu et al.</td>
 <td><a href="http://arxiv.org/abs/2512.19033">2512.19033</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18716.html">Extreme Nanoconfinement Reshapes the Self-Dissociation of Water</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Chenyu Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18716">2512.18716</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18775.html">Peeling-Induced Rolling and Heterogeneous Adhesion in Blistered Films</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Amit Kumar Pandey et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18775">2512.18775</a></td>
 </tr>
 </tbody></table>

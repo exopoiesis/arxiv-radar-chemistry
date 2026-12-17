@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>ab-initio — 360d</h1>
-  <span class="paper-count">1494 papers</span>
+  <span class="paper-count">1489 papers</span>
   <nav class="window-nav"><a href="ab-initio-7d.html">7d</a> <a href="ab-initio-30d.html">30d</a> <a href="ab-initio-90d.html">90d</a> <strong>360d</strong> <a href="ab-initio-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -8948,35 +8948,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19910.html">Anisotropic electron-phonon coupling and chiral phonons in van der Waals room temperature ferromagnet Fe$_{5}$GeTe$_{2}$</a></div><div class="paper-tags"><a href="vdw-correction-360d.html">vdw-correction</a></div></td>
 <td>Smrutiranjan Mekap et al.</td>
 <td><a href="http://arxiv.org/abs/2512.19910">2512.19910</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16803.html">Comparing Hubbard parameters from linear-response theory and Hartree-Fock-based approach</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="materials-science-360d.html">materials-science</a></div></td>
-<td>Wooil Yang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16803">2512.16803</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18650.html">Neural Network Construction of the Equation of State from Relativistic ab initio Calculations</a></div></td>
-<td>Kangmin Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18650">2512.18650</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18716.html">Extreme Nanoconfinement Reshapes the Self-Dissociation of Water</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Chenyu Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18716">2512.18716</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18757.html">Topological surface phonons modulate thermal transport in semiconductor thin films</a></div><div class="paper-tags"><a href="mlip-360d.html">mlip</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="thermal-properties-360d.html">thermal-properties</a></div></td>
-<td>Zhe Su et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18757">2512.18757</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18926.html">Nuclear collectivity and the harmonic spectrum of two-body correlations</a></div></td>
-<td>Jean-Paul Blaizot et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18926">2512.18926</a></td>
 </tr>
 </tbody></table>

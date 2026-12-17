@@ -11247,7 +11247,8 @@
   ],
   "title": "Statistical prediction of vacancy thermodynamics and stress coupling in chalcogen-alloyed TMDs",
   "topics": [
-   "Quantum Chemistry & Force Fields"
+   "Quantum Chemistry & Force Fields",
+   "Reaction, Synthesis & Catalysis"
   ],
   "updated": "2026-12-11"
  },
@@ -11357,7 +11358,8 @@
   ],
   "title": "AIMS-Matter: An AI Agent for First-Principles Calculations in Materials Science",
   "topics": [
-   "Large Language Models & Materials"
+   "Large Language Models & Materials",
+   "Reaction, Synthesis & Catalysis"
   ],
   "updated": "2026-12-12"
  },
@@ -11583,6 +11585,29 @@
   "title": "Multisensory decision-making drives distinct aggregations in Paramecium: New collective phenomena and dynamics",
   "topics": [
    "Quantum Chemistry & Force Fields"
+  ],
+  "updated": "2026-12-12"
+ },
+ "2612.20063": {
+  "abstract": "Motlagh and Azad recently showed that three reusable catalyst qubits roughly halve the expected T-count of mixed-fallback synthesis of single-qubit rotations. We ask what fixes the size of this gain and how far it can be pushed. First, we classify single-qubit phase-kickback catalysts by exact enumeration of all 294840 single-qubit Clifford+T operators with T-count at most 12: the three known catalysts realise every kickback phase available with at most four T gates, and the first new phases cost five. Second, we treat a catalyst bank $B$ as a weighted gate set and give a normal form for the group it generates, an upper bound on the number of exactly implementable operators of a given T-cost, and its exponential growth rate $ρ_B$. Third, we test the hypothesis that the cost of synthesis scales as $1/\\log_2ρ_B$, which extends the $\\log_b(1/\\varepsilon)$ scaling of Bocharov, Roetteler and Svore to catalytic gate sets. With no fitted parameter it reproduces the three published slope ratios to within 2%. In our own optimiser of mixed-fallback protocols, run on seven banks including three not studied before, the fitted slopes equal $κ/(2\\log_2ρ_B)$ with $κ$ between 1.28 and 1.36 while the slopes vary by a factor of 2.2; the measured slope ratios lie 1.6 to 5.5% below the prediction, a small but statistically significant deviation. Fourth, the hypothesis fails for deterministic, measurement-free catalytic synthesis, where the measured ratios deviate by between -26% and +46%; catalysts nevertheless reduce the mean deterministic T-count at $\\varepsilon=2^{-9}$ by 37 to 71%. Finally, the growth rate implies that single-qubit kickback catalysis is nearly saturated by the three known catalysts, and we show that the catalysts cannot be prepared exactly in Clifford+T but that their preparation error enters the error budget only once.",
+  "authors": [
+   "Yevgen Kotukh"
+  ],
+  "categories": [
+   "quant-ph",
+   "cs.ET"
+  ],
+  "comment": null,
+  "first_author": "Yevgen Kotukh",
+  "pdf_url": "http://arxiv.org/pdf/2612.20063",
+  "primary_category": "quant-ph",
+  "published": "2026-12-12",
+  "tags": [
+   "catalysis"
+  ],
+  "title": "Growth rates of catalytic gate sets and the cost of Clifford+T rotation synthesis",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
   ],
   "updated": "2026-12-12"
  },
@@ -11855,6 +11880,35 @@
   ],
   "updated": "2026-12-13"
  },
+ "2612.20626": {
+  "abstract": "Molecular generative models can propose candidates with favorable predicted properties, but are not guaranteed to generate synthesizable molecules. Candidates that are hard to synthesize cannot readily enter wet-lab experiments. Computer-aided synthesis planning (CASP) tools provide route-specific evidence towards synthesizability, but are too slow to integrate into generation. In this paper, we introduce SynGuide, a planner-supervised guidance method for masked discrete diffusion that distills CASP outcomes into a noise-conditioned guidance signal. We define a fixed-budget retrosynthetic-accessibility (RA) label indicating whether a CASP tool finds a route to purchasable building blocks within a fixed search budget. We then train a noise-conditioned predictor of the RA-label, and combine its gradient with a docking objective under a normalized multi-objective rule to guide the generation. Under RA-label guidance, the measured planner solve rate increases by 22.4% relative to the unguided backbone. Across three protein targets, combining the two objectives raises the hit rate by 145-152% relative to unguided sampling, while either objective alone is worse than the combination. This work provides a practical way to incorporate planner-derived synthesizability objectives into molecular generation without placing expensive retrosynthesis searches in the sampling loop.",
+  "authors": [
+   "Haokun Zhao",
+   "Sharvaree Vadgama",
+   "Kunhuan Liu",
+   "Andrew Y. Zhou",
+   "Michael K. Gilson",
+   "Rose Yu"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "Preprint. Under review. 31 pages (11 pages main text), 13 figures, 12 tables",
+  "first_author": "Haokun Zhao",
+  "pdf_url": "http://arxiv.org/pdf/2612.20626",
+  "primary_category": "cs.LG",
+  "published": "2026-12-13",
+  "tags": [
+   "generative-model",
+   "molecular-generation",
+   "retrosynthesis"
+  ],
+  "title": "Synthesizability-Guided Discrete Diffusion Model for Molecular Generation",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-13"
+ },
  "2612.20696": {
   "abstract": "Using spin-polarized density functional theory and finite-displacement phonon calculations, we study the site preference, phase stability, and lattice dynamics of Cu-substituted YCo$_5$, with particular attention to the predicted Co($2c$)-driven lattice instability of the parent compound. Calculations are performed for YCo$_5$, YCo$_4$Cu, YCo$_3$Cu$_2$, and YCu$_5$. Cu strongly prefers the $2c$ site in the Y plane: in YCo$_4$Cu, the $2c$ configuration is 85 meV/f.u. lower in energy than the $3g$ one, and the ground state of YCo$_3$Cu$_2$ has both $2c$ sites occupied by Cu. Cu is nearly nonmagnetic and reduces the magnetization by about 1.7 $μ_\\mathrm{B}$ per Cu atom. All substituted compounds are stable with respect to the elements, but their mixing energies relative to YCo$_5$ and YCu$_5$ are positive ($+0.17$ and $+0.28$ eV/f.u. for the lowest-energy YCo$_4$Cu and YCo$_3$Cu$_2$ configurations), indicating a tendency toward Co/Cu segregation at low temperature. For YCo$_5$ we find an imaginary phonon branch near the $L$ point dominated by Co($2c$) vibrations. Cu on a $2c$ site removes this instability and strongly reduces the density of states at the Fermi level, whereas configurations with Cu only on $3g$ sites remain dynamically unstable. The energetically favored configurations are thus also the dynamically stable ones, which shows that the Co($2c$) sublattice controls both the site preference and the lattice stability of Cu-substituted YCo$_5$.",
   "authors": [
@@ -12107,6 +12161,83 @@
   ],
   "updated": "2026-12-13"
  },
+ "2612.21094": {
+  "abstract": "Science advances by connecting observations to explanations and revisiting those connections as new evidence emerges. Yet the context needed to interpret and reuse scientific findings is unevenly preserved across publications, laboratory records, and data repositories. Herein, we introduce SCALE (Shared Concepts, Attributes, and Links with Evidence), a community-driven framework for evolving scientific knowledge, with catalysis as a testbed. SCALE employs a two-layer schema with a science kernel for general concepts, such as observations and claims, and a module for catalysis-specific vocabularies. SCALE uses this schema to organize scientific records into knowledge graphs that connect methodologies, experimental observations, computational predictions, and scientific claims, while preserving their context, provenance, and uncertainties. Building on existing ontologies and data resources, SCALE integrates three recurring tasks: developing the schema, organizing source information into structured records, and querying the resulting graphs. In this framework, AI agents prepare and evaluate proposed revisions in response to new scientific findings, laboratory needs, and community feedback, then implement changes after human approval. The repository brings together specifications, agent skills, and tools in versioned releases, supporting continued revision of the schema and curated records while keeping earlier interpretations traceable. SCALE helps researchers query scientific knowledge, identify sources of disagreement, generate hypotheses, and plan experiments.",
+  "authors": [
+   "Hongliang Xin",
+   "Frederick G. Baddour",
+   "Elizabeth J. Biddinger",
+   "Juliana S. A. Carneiro",
+   "Fanglin Che",
+   "Kamal Choudhary",
+   "Sutanay Choudhury",
+   "Phillip Christopher",
+   "Massimiliano Delferro",
+   "Raúl Díaz",
+   "Rui Ding",
+   "Anatoly I. Frenkel",
+   "Rebecca Fushimi",
+   "Joseph A. Gauthier",
+   "Bryan R. Goldsmith",
+   "Rajamani Gounder",
+   "Lars C. Grabow",
+   "G. T. Kasun Kalhara Gunasooriya",
+   "Tanjin He",
+   "Guoxiang Hu",
+   "Ayman M. Karim",
+   "John R. Kitchin",
+   "Heather J. Kulik",
+   "Stephanie Kwon",
+   "Jaehyung Lee",
+   "Wan-Lu Li",
+   "Suljo Linic",
+   "Chong Liu",
+   "Cong Liu",
+   "Fudong Liu",
+   "Andrew J. Medford",
+   "Tianyou Mou",
+   "Sukrit Mukhopadhyay",
+   "Mariefel V. Olarte",
+   "Joel A. Paulson",
+   "Jiayu Peng",
+   "Cory Phillips",
+   "Marc D. Porosoff",
+   "Long Qi",
+   "Robert M. Rioux",
+   "Joshua A. Schaidle",
+   "Marcel Schreier",
+   "Yuyan Shao",
+   "Wendy J. Shaw",
+   "Kara J. Stowers",
+   "Ji Su",
+   "Tibor Szilvási",
+   "Johannes Voss",
+   "Kirsten T. Winther",
+   "Qin Wu",
+   "Victor M. Zavala",
+   "Zisheng Zhang",
+   "Huiyuan Zhu"
+  ],
+  "categories": [
+   "cs.DL",
+   "cond-mat.mtrl-sci",
+   "cs.AI",
+   "physics.chem-ph"
+  ],
+  "comment": "39 pages (22 main text + 17 Supporting Information), 5 figures. Code, schema, and graphs: https://github.com/trace-ai-org/scale (release v0.5.0); graph explorer: https://trace-ai-org.github.io/scale/",
+  "first_author": "Hongliang Xin",
+  "pdf_url": "http://arxiv.org/pdf/2612.21094",
+  "primary_category": "cs.DL",
+  "published": "2026-12-13",
+  "tags": [
+   "catalysis"
+  ],
+  "title": "SCALE Catalysis: A Community Framework for Evolving Knowledge",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-13"
+ },
  "2612.21202": {
   "abstract": "Open-source chemical reaction data for predicting yield, synthesis pathways, and potential precursors is sparse, imbalanced, and heterogeneous, making replication of results more difficult and creating challenges to using data in artificial intelligence and machine learning (AI/ML) applications. There is a critical need to build linked data for chemical reactions with complete context at scale. A semantic data management (SDM) framework using ontologies, knowledge graphs, the Resource Description Framework (RDF), and OWL 2 Web Ontology Language was developed to generate RDF linked data as JSON-LDs for chemical reactions. The mds:ChemRxn ontology, a subdomain ontology developed within the Materials Data Science Ontology (MDS-Onto) framework, was built as a semantic model to describe chemical reaction processes and the relevant inputs, outputs, and analyses at the macroscopic level. A chemical reaction knowledge graph (ChemRxnKG) containing historical chemical reaction data represented as graph data obtained from The Open Reaction Database (ORD) was mapped to terms in mds:ChemRxn ontology and transformed into RDF triple statements constructed for efficient learning and reasoning. The ChemRxnKG is a knowledge representation of chemical reactions with enrich metadata and context for organizing and understanding reaction data and results. The ChemRxnKG contains chemical reaction linked data that can be queried using the SPARQL query language to extract desired reactions for downstream AI/ML graph learning tasks. rxn-rdf-converter, an open-source Python package, was developed to re-structure and transform chemical reactions from the Open Reaction Database (ORD) Protobuf schema into RDF triples. A case study using linked reaction data from ChemRxnKG with a graph neural network to predict reaction yield is presented.",
   "authors": [
@@ -12354,7 +12485,35 @@
   "title": "CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis",
   "topics": [
    "Molecular Representation & Learning",
-   "Quantum Chemistry & Force Fields"
+   "Quantum Chemistry & Force Fields",
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.21760": {
+  "abstract": "Single-step retrosynthesis predicts the reactants of a target product, and these predictions guide the expansion of candidate routes in computer-aided synthesis planning. Under limited search budgets, higher-ranked predictions are typically explored earlier, making top-1 accuracy particularly relevant. Graph-edit models, an important class of retrosynthesis methods, may generate the ground-truth reactants within the beam without ranking them first, revealing a generation-ranking gap. On USPTO-50K, a reproduced Graph2Edits baseline places the ground-truth reactants within its top-10 candidates for 90.4% of reactions, but ranks them first for only 55.1%. To investigate this gap, we examine three aspects of candidate ranking: trajectory scoring, prediction stability, and the mismatch between stepwise training and beam-level decoding. Based on these analyses, we propose FoRD, a ranking-aware training-and-decoding framework for graph-edit retrosynthesis. FoRD combines length-normalized decoding with a two-view training objective built on label-smoothed supervision and Focused R-Drop. Length normalization mitigates trajectory-length bias, while label smoothing regularizes per-step action prediction. Focused R-Drop focuses cross-view consistency on high-probability actions and the ground-truth edit, reinforces the ground-truth action, applies a local margin against its strongest alternative, and aligns gold-path scores across stochastic views. Experiments on USPTO-50K demonstrate top-1 improvements across multiple retrosynthesis backbones and competitive performance in both reaction-class-unknown and reaction-class-known settings, without relying on external chemical knowledge.",
+  "authors": [
+   "Shuyang Jiao",
+   "Xiaoyu Xing",
+   "Chengcheng Xu",
+   "Wenzhuo Song",
+   "Xueyan Liu"
+  ],
+  "categories": [
+   "cs.AI",
+   "cs.LG"
+  ],
+  "comment": "Accepted at AAAI 2027. This version includes supplementary material",
+  "first_author": "Shuyang Jiao",
+  "pdf_url": "http://arxiv.org/pdf/2612.21760",
+  "primary_category": "cs.AI",
+  "published": "2026-12-14",
+  "tags": [
+   "retrosynthesis"
+  ],
+  "title": "Bridging Generation and Ranking in Graph-Edit Retrosynthesis",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
   ],
   "updated": "2026-12-14"
  },
@@ -12845,5 +13004,36 @@
    "Quantum Chemistry & Force Fields"
   ],
   "updated": "2026-12-14"
+ },
+ "2612.26520": {
+  "abstract": "Gas-liquid interfaces in confined spaces are crucial in governing liquid imbibition, fluid transport, and interfacial processes in nanostructured materials. Understanding their dynamics is essential for elucidating confinement-dependent phenomena and developing nanostructures for applications in catalysis, energy storage, and nanofluidics. However, directly observing and manipulating these interfaces remains challenging because of their nanoscale dimensions and the limitations of conventional ensemble-averaged characterization techniques. In this work, we demonstrate a liquid-phase transmission electron microscopy (LPTEM) approach to generate and control gas-liquid interfaces inside individual amorphous carbon-based nanotubes that are produced by an in situ TEM heating step. Subsequently, the nanotubes are exposed to an aqueous environment and gas bubbles within the water-filled nanotubes are intentionally induced by the electron beam, turning usually undesired bubble generation into an active tool. Further alterations of the electron flux density result in water meniscus motion inside the nanotubes. The electron flux density profile is transferred to the relative meniscus position with a delay of a few seconds, depending on the electron flux density level and its history. Water meniscus motion can not only be initiated but also be reversed or stopped by tuning the electron flux density. The meniscus acts as a manometer for the gas content of the bubble, and its position reports the balance between bubble pressure and local Laplace pressure. These results establish electron flux density modulation in LPTEM as a means of actively manipulating gas-liquid interfaces under confinement and provide a route for real-time investigation of confined multiphase dynamics in individual nanostructures.",
+  "authors": [
+   "Carina Hedrich",
+   "Hongyu Sun",
+   "Arixin Bo",
+   "Tobias Krekeler",
+   "Patrick Huber",
+   "Ronald Spruit",
+   "Eva Bladt",
+   "Martin Ritter"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cond-mat.mes-hall",
+   "physics.app-ph"
+  ],
+  "comment": null,
+  "first_author": "Carina Hedrich",
+  "pdf_url": "http://arxiv.org/pdf/2612.26520",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-16",
+  "tags": [
+   "catalysis"
+  ],
+  "title": "Electron-beam-controlled gas-liquid interface dynamics of water in confinement",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-16"
  }
 }

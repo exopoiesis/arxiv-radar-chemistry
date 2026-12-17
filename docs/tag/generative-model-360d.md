@@ -22,6 +22,12 @@ current_window: 360d
 <td><a href="http://arxiv.org/abs/2612.22296">2612.22296</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-13</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20626.html">Synthesizability-Guided Discrete Diffusion Model for Molecular Generation</a></div><div class="paper-tags"><a href="molecular-generation-360d.html">molecular-generation</a> · <a href="retrosynthesis-360d.html">retrosynthesis</a></div></td>
+<td>Haokun Zhao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.20626">2612.20626</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-11</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18355.html">Not How Much, but Where: A Jump-Process Theory of Probability Redistribution and Convergence in Generative Models</a></div></td>
 <td>Nagesh B. E. et al.</td>
@@ -2816,11 +2822,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19420.html">Generative Krylov Subspace Representations for Scalable Quantum Eigensolvers</a></div><div class="paper-tags"><a href="materials-science-360d.html">materials-science</a> · <a href="quantum-chemistry-360d.html">quantum-chemistry</a></div></td>
 <td>Changwon Lee et al.</td>
 <td><a href="http://arxiv.org/abs/2512.19420">2512.19420</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.04628.html">Projecting Molecules into Synthesizable Chemical Spaces</a></div><div class="paper-tags"><a href="chemical-space-360d.html">chemical-space</a> · <a href="drug-discovery-360d.html">drug-discovery</a> · <a href="retrosynthesis-360d.html">retrosynthesis</a></div></td>
-<td>Shitong Luo et al.</td>
-<td><a href="http://arxiv.org/abs/2406.04628">2406.04628</a></td>
 </tr>
 </tbody></table>

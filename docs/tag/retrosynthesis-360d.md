@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>retrosynthesis — 360d</h1>
-  <span class="paper-count">93 papers</span>
+  <span class="paper-count">94 papers</span>
   <nav class="window-nav"><a href="retrosynthesis-7d.html">7d</a> <a href="retrosynthesis-30d.html">30d</a> <a href="retrosynthesis-90d.html">90d</a> <strong>360d</strong> <a href="retrosynthesis-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21760.html">Bridging Generation and Ranking in Graph-Edit Retrosynthesis</a></div></td>
+<td>Shuyang Jiao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21760">2612.21760</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-13</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20626.html">Synthesizability-Guided Discrete Diffusion Model for Molecular Generation</a></div><div class="paper-tags"><a href="generative-model-360d.html">generative-model</a> · <a href="molecular-generation-360d.html">molecular-generation</a></div></td>
+<td>Haokun Zhao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.20626">2612.20626</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-11</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17986.html">RetroGraft: Verifier-Guided Multi-Scale Repair for LLM-Based Retrosynthesis Planning</a></div></td>
@@ -566,11 +578,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19530.html">Learning Continuous Solvent Effects from Transient Flow Data: A Graph Neural Network Benchmark on Catechol Rearrangement</a></div></td>
 <td>Hongsheng Xing et al.</td>
 <td><a href="http://arxiv.org/abs/2512.19530">2512.19530</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.04628.html">Projecting Molecules into Synthesizable Chemical Spaces</a></div><div class="paper-tags"><a href="chemical-space-360d.html">chemical-space</a> · <a href="drug-discovery-360d.html">drug-discovery</a> · <a href="generative-model-360d.html">generative-model</a></div></td>
-<td>Shitong Luo et al.</td>
-<td><a href="http://arxiv.org/abs/2406.04628">2406.04628</a></td>
 </tr>
 </tbody></table>

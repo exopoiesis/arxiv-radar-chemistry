@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>battery-materials — 360d</h1>
-  <span class="paper-count">199 papers</span>
+  <span class="paper-count">198 papers</span>
   <nav class="window-nav"><a href="battery-materials-7d.html">7d</a> <a href="battery-materials-30d.html">30d</a> <a href="battery-materials-90d.html">90d</a> <strong>360d</strong> <a href="battery-materials-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1202,11 +1202,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22680.html">From Electrochemical Energy Storage to Next-Generation Intelligent Battery Technologies for Electric Vehicles: A Survey</a></div></td>
 <td>Abderaouf Bahi et al.</td>
 <td><a href="http://arxiv.org/abs/2512.22680">2512.22680</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00994.html">Calculated state-of-the art results for solvation and ionization energies of thousands of organic molecules relevant to battery design</a></div></td>
-<td>Jan Weinreich et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00994">2411.00994</a></td>
 </tr>
 </tbody></table>

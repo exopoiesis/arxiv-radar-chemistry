@@ -5,15 +5,21 @@ title: "Chemistry arxiv-radar"
 
 # Chemistry arxiv-radar
 
-_Updated 2026-12-16._
+_Updated 2026-12-17._
 
-**16918** chemistry-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**16923** chemistry-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.26520.html">Electron-beam-controlled gas-liquid interface dynamics of water in confinement</a></div><div class="paper-tags"><a href="tag/catalysis-30d.html">catalysis</a></div></td>
+<td>Carina Hedrich et al.</td>
+<td><a href="http://arxiv.org/abs/2612.26520">2612.26520</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-14</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.21271.html">Capturing the phonon-defect interaction with femtosecond electron diffuse scattering</a></div><div class="paper-tags"><a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
@@ -55,6 +61,12 @@ _Updated 2026-12-16._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.21401.html">CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis</a></div><div class="paper-tags"><a href="tag/catalysis-30d.html">catalysis</a> · <a href="tag/dft-30d.html">dft</a> · <a href="tag/electronic-structure-30d.html">electronic-structure</a> · <a href="tag/gnn-30d.html">gnn</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
 <td>Taishiro Wakamiya et al.</td>
 <td><a href="http://arxiv.org/abs/2612.21401">2612.21401</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.21760.html">Bridging Generation and Ranking in Graph-Edit Retrosynthesis</a></div><div class="paper-tags"><a href="tag/retrosynthesis-30d.html">retrosynthesis</a></div></td>
+<td>Shuyang Jiao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21760">2612.21760</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-14</td>
@@ -181,17 +193,5 @@ _Updated 2026-12-16._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.20583.html">CatalytOne: A Graph-Language Multimodal Model for Catalytic Materials</a></div><div class="paper-tags"><a href="tag/materials-discovery-30d.html">materials-discovery</a> · <a href="tag/multimodal-llm-30d.html">multimodal-llm</a> · <a href="tag/property-prediction-30d.html">property-prediction</a></div></td>
 <td>Yanjie Li et al.</td>
 <td><a href="http://arxiv.org/abs/2612.20583">2612.20583</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.20696.html">The structural stability and lattice dynamics of YCo$_5$ and Y(Co$_{1-x}$Cu$_x$)$_5$ alloys</a></div><div class="paper-tags"><a href="tag/band-gap-30d.html">band-gap</a> · <a href="tag/dft-30d.html">dft</a></div></td>
-<td>Priyanka Sinha et al.</td>
-<td><a href="http://arxiv.org/abs/2612.20696">2612.20696</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.20725.html">A simple and interpretable parameterization route to more accurate density functionals</a></div><div class="paper-tags"><a href="tag/dft-30d.html">dft</a></div></td>
-<td>Giuseppe M. J. Barca et al.</td>
-<td><a href="http://arxiv.org/abs/2612.20725">2612.20725</a></td>
 </tr>
 </tbody></table>

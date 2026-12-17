@@ -7,24 +7,9 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>mof — 7d</h1>
-  <span class="paper-count">2 papers</span>
+  <span class="paper-count">0 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="mof-30d.html">30d</a> <a href="mof-90d.html">90d</a> <a href="mof-360d.html">360d</a> <a href="mof-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
 
-<table class="papers">
-<thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
-<tbody>
-<tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14927.html">AI-Guided Discovery of Magnetism in a Trinuclear Fe2Ni Metal-Organic Framework</a></div><div class="paper-tags"><a href="magnetic-properties-7d.html">magnetic-properties</a></div></td>
-<td>Thilini M. Dinamithra et al.</td>
-<td><a href="http://arxiv.org/abs/2612.14927">2612.14927</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15071.html">Origin of Negative Thermal Expansion in Metal-Organic Framework 5 beyond the Quasi-Harmonic Approximation</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
-<td>Julia Santana-Andreo et al.</td>
-<td><a href="http://arxiv.org/abs/2612.15071">2612.15071</a></td>
-</tr>
-</tbody></table>
+_No papers in this window._

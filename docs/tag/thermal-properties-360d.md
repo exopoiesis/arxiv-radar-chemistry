@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28720.html">Microscopic origin of contrasting molecular diffusion on atomically flat two-dimensional materials</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="catalysis-360d.html">catalysis</a> · <a href="dft-360d.html">dft</a> · <a href="vdw-correction-360d.html">vdw-correction</a></div></td>
+<td>Noah J. Hourigan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.28720">2612.28720</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-14</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22808.html">Hybridized electronic states in TMD heterobilayers revealed by van der Waals tunneling spectroscopy</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="band-gap-360d.html">band-gap</a> · <a href="dft-360d.html">dft</a> · <a href="materials-science-360d.html">materials-science</a> · <a href="tmd-360d.html">tmd</a> · <a href="vdw-correction-360d.html">vdw-correction</a></div></td>
 <td>Karolina Łempicka-Mirek et al.</td>
@@ -1670,11 +1676,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21784.html">Unveiling the Thermoelectric Properties of Group III-Nitride Biphenylene Networks</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="mlip-360d.html">mlip</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
 <td>Gözde Özbal Sargin et al.</td>
 <td><a href="http://arxiv.org/abs/2512.21784">2512.21784</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18952.html">Photonic variational quantum eigensolver for NISQ-compatible quantum technology</a></div><div class="paper-tags"><a href="quantum-chemistry-360d.html">quantum-chemistry</a> · <a href="quantum-computing-360d.html">quantum-computing</a></div></td>
-<td>Kang-Min Hu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18952">2512.18952</a></td>
 </tr>
 </tbody></table>

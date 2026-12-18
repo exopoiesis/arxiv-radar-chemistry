@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>generative-model — 360d</h1>
-  <span class="paper-count">468 papers</span>
+  <span class="paper-count">467 papers</span>
   <nav class="window-nav"><a href="generative-model-7d.html">7d</a> <a href="generative-model-30d.html">30d</a> <a href="generative-model-90d.html">90d</a> <strong>360d</strong> <a href="generative-model-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2816,11 +2816,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20263.html">Drug-like antibodies with low immunogenicity in human panels designed with Latent-X2</a></div><div class="paper-tags"><a href="drug-discovery-360d.html">drug-discovery</a></div></td>
 <td>Latent Labs Team et al.</td>
 <td><a href="http://arxiv.org/abs/2512.20263">2512.20263</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19420.html">Generative Krylov Subspace Representations for Scalable Quantum Eigensolvers</a></div><div class="paper-tags"><a href="materials-science-360d.html">materials-science</a> · <a href="quantum-chemistry-360d.html">quantum-chemistry</a></div></td>
-<td>Changwon Lee et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19420">2512.19420</a></td>
 </tr>
 </tbody></table>

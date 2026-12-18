@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>mlip — 7d</h1>
-  <span class="paper-count">18 papers</span>
+  <span class="paper-count">14 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="mlip-30d.html">30d</a> <a href="mlip-90d.html">90d</a> <a href="mlip-360d.html">360d</a> <a href="mlip-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -98,29 +98,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19282.html">An LLM Agentic Workflow for Building Martini 3 Coarse-Grained Models of Small and Drug-Like Molecules</a></div></td>
 <td>Hao Jiang</td>
 <td><a href="http://arxiv.org/abs/2612.19282">2612.19282</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15932.html">TurboMACE: Fast and Memory-Efficient Inference for MACE Interatomic Potentials</a></div><div class="paper-tags"><a href="dft-7d.html">dft</a></div></td>
-<td>Oskar G. Soulas et al.</td>
-<td><a href="http://arxiv.org/abs/2612.15932">2612.15932</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16718.html">Co-designing interatomic potentials with molecular dynamics shifts the accuracy-speed Pareto frontier</a></div><div class="paper-tags"><a href="materials-discovery-7d.html">materials-discovery</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
-<td>Yongchao Wu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.16718">2612.16718</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16752.html">Force-Field-Aligned Equivariant Path Complex Neural Networks for Learning Interatomic Potentials</a></div><div class="paper-tags"><a href="gnn-7d.html">gnn</a></div></td>
-<td>Long Nguyen et al.</td>
-<td><a href="http://arxiv.org/abs/2612.16752">2612.16752</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17267.html">Massively Parallel Simulation of Peptide Interactions</a></div><div class="paper-tags"><a href="molecular-dynamics-7d.html">molecular-dynamics</a> · <a href="replica-exchange-7d.html">replica-exchange</a></div></td>
-<td>Charlie B. Tan et al.</td>
-<td><a href="http://arxiv.org/abs/2612.17267">2612.17267</a></td>
 </tr>
 </tbody></table>

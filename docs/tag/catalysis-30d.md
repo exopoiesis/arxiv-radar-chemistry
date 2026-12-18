@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>catalysis — 30d</h1>
-  <span class="paper-count">29 papers</span>
+  <span class="paper-count">28 papers</span>
   <nav class="window-nav"><a href="catalysis-7d.html">7d</a> <strong>30d</strong> <a href="catalysis-90d.html">90d</a> <a href="catalysis-360d.html">360d</a> <a href="catalysis-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,10 +16,22 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28720.html">Microscopic origin of contrasting molecular diffusion on atomically flat two-dimensional materials</a></div><div class="paper-tags"><a href="2d-materials-30d.html">2d-materials</a> · <a href="dft-30d.html">dft</a> · <a href="thermal-properties-30d.html">thermal-properties</a> · <a href="vdw-correction-30d.html">vdw-correction</a></div></td>
+<td>Noah J. Hourigan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.28720">2612.28720</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-16</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26520.html">Electron-beam-controlled gas-liquid interface dynamics of water in confinement</a></div></td>
 <td>Carina Hedrich et al.</td>
 <td><a href="http://arxiv.org/abs/2612.26520">2612.26520</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27193.html">All about entanglement cost</a></div></td>
+<td>Marco Parentin et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27193">2612.27193</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-14</td>
@@ -170,23 +182,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.25106.html">Agentic MLIR-to-QIR Translation with Dual-Backend Testing: A Hybrid Deterministic and LLM Approach</a></div></td>
 <td>Sharmin Afrose et al.</td>
 <td><a href="http://arxiv.org/abs/2611.25106">2611.25106</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.22667.html">Generating Circularly Polarized and Chiral Cathodoluminescence from a Single Plasmonic Nanoantenna</a></div></td>
-<td>Stan de Peinder et al.</td>
-<td><a href="http://arxiv.org/abs/2611.22667">2611.22667</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.22734.html">Catalytic imaginarity transformations</a></div></td>
-<td>Ying-Hui Yang et al.</td>
-<td><a href="http://arxiv.org/abs/2611.22734">2611.22734</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.23593.html">Cold Magnetized Quark Matter under Compact-Star Conditions</a></div><div class="paper-tags"><a href="magnetic-properties-30d.html">magnetic-properties</a></div></td>
-<td>S. A. Ferraris et al.</td>
-<td><a href="http://arxiv.org/abs/2611.23593">2611.23593</a></td>
 </tr>
 </tbody></table>

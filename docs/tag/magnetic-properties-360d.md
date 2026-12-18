@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>magnetic-properties — 360d</h1>
-  <span class="paper-count">330 papers</span>
+  <span class="paper-count">326 papers</span>
   <nav class="window-nav"><a href="magnetic-properties-7d.html">7d</a> <a href="magnetic-properties-30d.html">30d</a> <a href="magnetic-properties-90d.html">90d</a> <strong>360d</strong> <a href="magnetic-properties-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1970,29 +1970,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.10036.html">Phonon-Mediated Chirality Transfer from Organic Cation to Inorganic lattice in Hybrid Perovskites</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="crystal-structure-360d.html">crystal-structure</a></div></td>
 <td>Sankaran Ramesh et al.</td>
 <td><a href="http://arxiv.org/abs/2507.10036">2507.10036</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00974.html">First-principles study of KCoF$_3$: Jahn-Teller effect, dynamical magnetic charges, magnetoelectric multipoles and antimagnetoelectricity</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="phase-transition-360d.html">phase-transition</a></div></td>
-<td>Bogdan Guster et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00974">2411.00974</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.04144.html">Orbital mixing as key ingredient for magnetic order in a van der Waals ferromagnet</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="electronic-structure-360d.html">electronic-structure</a> · <a href="vdw-correction-360d.html">vdw-correction</a></div></td>
-<td>Alessandro De Vita et al.</td>
-<td><a href="http://arxiv.org/abs/2507.04144">2507.04144</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19427.html">Measuring the Hall effect in hysteretic materials</a></div><div class="paper-tags"><a href="materials-discovery-360d.html">materials-discovery</a></div></td>
-<td>Jaime M. Moya et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19427">2512.19427</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19916.html">Electronic and magnetic properties of the NdNiO$_2$/SrTiO$_3$ thin films</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="dft-360d.html">dft</a> · <a href="electronic-structure-360d.html">electronic-structure</a></div></td>
-<td>Sajid Sekh et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19916">2512.19916</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>protein-llm — all</h1>
-  <span class="paper-count">189 papers</span>
+  <span class="paper-count">191 papers</span>
   <nav class="window-nav"><a href="protein-llm-7d.html">7d</a> <a href="protein-llm-30d.html">30d</a> <a href="protein-llm-90d.html">90d</a> <a href="protein-llm-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: all
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28687.html">EnzymeForge: Enzyme Function Prediction Under Entry-Disjoint Evaluation</a></div></td>
+<td>Han Le Hoang Ngoc et al.</td>
+<td><a href="http://arxiv.org/abs/2612.28687">2612.28687</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23929.html">EPIC: Epitope-Paratope Interleaved Contact Learning for Antibody-Antigen Interface Prediction</a></div></td>
+<td>Yijingxiu Lu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.23929">2612.23929</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16089.html">Diagnosing and Correcting Structural Deficiencies in Protein Language Model-Based Mutation Stability Predictions</a></div></td>

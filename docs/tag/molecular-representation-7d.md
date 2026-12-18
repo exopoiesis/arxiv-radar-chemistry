@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>molecular-representation — 7d</h1>
-  <span class="paper-count">2 papers</span>
+  <span class="paper-count">3 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="molecular-representation-30d.html">30d</a> <a href="molecular-representation-90d.html">90d</a> <a href="molecular-representation-360d.html">360d</a> <a href="molecular-representation-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,15 +16,21 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17576.html">Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures</a></div><div class="paper-tags"><a href="diffusion-model-7d.html">diffusion-model</a> · <a href="drug-discovery-7d.html">drug-discovery</a> · <a href="gnn-7d.html">gnn</a> · <a href="molecular-generation-7d.html">molecular-generation</a></div></td>
-<td>Alex Souza Carvalho et al.</td>
-<td><a href="http://arxiv.org/abs/2612.17576">2612.17576</a></td>
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28193.html">Mechanism or Memorisation? Stress-Testing Relational Generalisation in Drug-Target Interaction Prediction</a></div></td>
+<td>Favour O. Igwezeke et al.</td>
+<td><a href="http://arxiv.org/abs/2612.28193">2612.28193</a></td>
 </tr>
 <tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17675.html">From Performance to Decision: Evaluation, Not Architecture, Drives Virtual-Screening Conclusions</a></div><div class="paper-tags"><a href="drug-discovery-7d.html">drug-discovery</a> · <a href="gnn-7d.html">gnn</a></div></td>
-<td>Marvellous O. Ajala</td>
-<td><a href="http://arxiv.org/abs/2612.17675">2612.17675</a></td>
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28738.html">A Foundation Model for Small-Molecule Annotation from Tandem Mass Spectra</a></div></td>
+<td>Xujun Che et al.</td>
+<td><a href="http://arxiv.org/abs/2612.28738">2612.28738</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24693.html">Local path spectral learning for protein-ligand binding affinity prediction</a></div><div class="paper-tags"><a href="drug-discovery-7d.html">drug-discovery</a> · <a href="protein-ligand-7d.html">protein-ligand</a></div></td>
+<td>Hongsong Feng et al.</td>
+<td><a href="http://arxiv.org/abs/2612.24693">2612.24693</a></td>
 </tr>
 </tbody></table>

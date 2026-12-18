@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dft — 360d</h1>
-  <span class="paper-count">2009 papers</span>
+  <span class="paper-count">2001 papers</span>
   <nav class="window-nav"><a href="dft-7d.html">7d</a> <a href="dft-30d.html">30d</a> <a href="dft-90d.html">90d</a> <strong>360d</strong> <a href="dft-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28720.html">Microscopic origin of contrasting molecular diffusion on atomically flat two-dimensional materials</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="catalysis-360d.html">catalysis</a> · <a href="thermal-properties-360d.html">thermal-properties</a> · <a href="vdw-correction-360d.html">vdw-correction</a></div></td>
+<td>Noah J. Hourigan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.28720">2612.28720</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-14</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21401.html">CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis</a></div><div class="paper-tags"><a href="catalysis-360d.html">catalysis</a> · <a href="electronic-structure-360d.html">electronic-structure</a> · <a href="gnn-360d.html">gnn</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
@@ -12014,59 +12020,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20564.html">Kinetic energy constructed from exact gradient expansion of second order in uniform gas limit</a></div></td>
 <td>Abhishek Bhattacharjee et al.</td>
 <td><a href="http://arxiv.org/abs/2512.20564">2512.20564</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00974.html">First-principles study of KCoF$_3$: Jahn-Teller effect, dynamical magnetic charges, magnetoelectric multipoles and antimagnetoelectricity</a></div><div class="paper-tags"><a href="magnetic-properties-360d.html">magnetic-properties</a> · <a href="phase-transition-360d.html">phase-transition</a></div></td>
-<td>Bogdan Guster et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00974">2411.00974</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2505.22207.html">Modulation of Polarization and Metallicity in Janus Sliding Ferroelectrics</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="band-gap-360d.html">band-gap</a> · <a href="tmd-360d.html">tmd</a></div></td>
-<td>Akshay Mahajan et al.</td>
-<td><a href="http://arxiv.org/abs/2505.22207">2505.22207</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.04144.html">Orbital mixing as key ingredient for magnetic order in a van der Waals ferromagnet</a></div><div class="paper-tags"><a href="electronic-structure-360d.html">electronic-structure</a> · <a href="magnetic-properties-360d.html">magnetic-properties</a> · <a href="vdw-correction-360d.html">vdw-correction</a></div></td>
-<td>Alessandro De Vita et al.</td>
-<td><a href="http://arxiv.org/abs/2507.04144">2507.04144</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.03460.html">&quot;Aftereffects&#x27;&#x27; phenomenon in $^{111}$In($\rightarrow$$^{111}$Cd)-implanted $α$-Al$_2$O$_3$ single crystals: Novel approach integrating experimental double-model analysis with density-functional theory</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
-<td>G. N. Darriba et al.</td>
-<td><a href="http://arxiv.org/abs/2509.03460">2509.03460</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14630.html">Mapping the Optical Landscape of a Squaraine Molecule in the Visible and Ultraviolet Energy Range</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="excited-states-360d.html">excited-states</a></div></td>
-<td>Narges Taghizade et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14630">2512.14630</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19033.html">Interfacial Polarons Driven by Charge Transfer In WSe2/Cuprate Superconductor Systems</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="band-gap-360d.html">band-gap</a> · <a href="electronic-structure-360d.html">electronic-structure</a> · <a href="phase-transition-360d.html">phase-transition</a></div></td>
-<td>Huimin Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19033">2512.19033</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19529.html">Computational Design of Metal-Free Porphyrin Dyes for Sustainable Dye-Sensitized Solar Cells Informing Energy Informatics and Decision Support</a></div><div class="paper-tags"><a href="excited-states-360d.html">excited-states</a> · <a href="materials-discovery-360d.html">materials-discovery</a></div></td>
-<td>Md Mahmudul Hasan et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19529">2512.19529</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19624.html">Trapping and Tunneling of Hydrogen, Deuterium and Oxygen in Niobium</a></div></td>
-<td>Abdulaziz Abogoda et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19624">2512.19624</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19916.html">Electronic and magnetic properties of the NdNiO$_2$/SrTiO$_3$ thin films</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="electronic-structure-360d.html">electronic-structure</a> · <a href="magnetic-properties-360d.html">magnetic-properties</a></div></td>
-<td>Sajid Sekh et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19916">2512.19916</a></td>
 </tr>
 </tbody></table>

@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24693.html">Local path spectral learning for protein-ligand binding affinity prediction</a></div><div class="paper-tags"><a href="molecular-representation-90d.html">molecular-representation</a> · <a href="protein-ligand-90d.html">protein-ligand</a></div></td>
+<td>Hongsong Feng et al.</td>
+<td><a href="http://arxiv.org/abs/2612.24693">2612.24693</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-14</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22775.html">FLEX-Edit: Constraint-Adaptive Molecular Editing with Mode-Aware Reward Optimization</a></div><div class="paper-tags"><a href="molecular-llm-90d.html">molecular-llm</a></div></td>
 <td>Jinwei Zhang et al.</td>
@@ -602,11 +608,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.25355.html">MolExplain: An Interactive Tool for Explainable Molecular Property Prediction</a></div><div class="paper-tags"><a href="property-prediction-90d.html">property-prediction</a></div></td>
 <td>Pirm Dhararag et al.</td>
 <td><a href="http://arxiv.org/abs/2609.25355">2609.25355</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.21165.html">SpecOpt: Contact-Diff Reasoning for Agentic Molecule Optimization Toward Binding Specificity</a></div></td>
-<td>Thao Nguyen et al.</td>
-<td><a href="http://arxiv.org/abs/2609.21165">2609.21165</a></td>
 </tr>
 </tbody></table>

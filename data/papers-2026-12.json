@@ -6231,6 +6231,36 @@
   ],
   "updated": "2026-12-07"
  },
+ "2612.10606": {
+  "abstract": "Dexterous manipulation requires extensive physical exploration to resolve contact, collision, and force constraints. Yet semantically diverse tasks often share the same underlying physical transitions. We present \\textbf{DexRUA-Zero}, an agentic framework that exploits this structure to build a compact basis of reusable physical skills. The framework discovers recurring physical specifications from task descriptions and compiles core transitions into white-box programs through physical exploration on independently synthesized simulation assets. Functional contact skeletons structure this exploration and preserve interaction strategies across robot embodiments. At deployment, a vision-language agent grounds tasks, plans skill sequences, and invokes frozen programs and tools without task-specific training or program synthesis. Analysis of over ten thousand task descriptions reveals a diminishing rate of new skill discovery under a canonical physical taxonomy. Across four simulation benchmarks, the agent achieves zero-shot generalization using only four to eleven distinct skills per benchmark. The shared basis reduces repeated physical exploration and transfers to real hardware without skill modifications. These findings support a physical narrow waist between diverse semantic tasks and high-dimensional dexterous execution, providing a foundation for cumulative physical knowledge acquisition.",
+  "authors": [
+   "Yijie Liao",
+   "Tianrun Huang",
+   "Siheng Wang",
+   "Xin Fei",
+   "Miaomiao Dai",
+   "Yuner Zhang",
+   "Zeyu Xiao",
+   "Yiwen Hou",
+   "Zixuan Liu",
+   "Chongkai Gao",
+   "Lin Shao"
+  ],
+  "categories": [
+   "cs.RO"
+  ],
+  "comment": null,
+  "first_author": "Yijie Liao",
+  "pdf_url": "http://arxiv.org/pdf/2612.10606",
+  "primary_category": "cs.RO",
+  "published": "2026-12-07",
+  "tags": [],
+  "title": "DexRUA-Zero: Spanning Dexterous Manipulation via Agent-Explored Skill Bases for Zero-Shot Generalization",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-15"
+ },
  "2612.10613": {
   "abstract": "Pretraining loss of chemical language models (CLMs) decreases predictably with parameter count, yet downstream transfer to realistic drug-design benchmarks remains poorly understood. Prior work (NovoMolGen) reported flat docking optimization from 32M to 1B parameters, suggesting early scaling limits. To test this more broadly, we pretrain four Llama-3-based CLMs (170M, 380M, 1B and 3B parameters) from scratch on a PubChem-derived corpus under a matched token budget. We evaluate transfer across zero-shot property-conditioned generation, docking-based optimization (PMO-Dock and NovoMolGen's five-target benchmark), and supervised fine-tuning on three modern property prediction benchmarks (Polaris ADME, OpenADMET PXR induction, BELKA). Zero-shot conditional generation improves consistently with scale across single- and multi-property prompts. On NovoMolGen's novel-docking benchmark, evolutionary search with our 380M, 1B and 3B models surpasses NovoMolGen's flat ceiling, with 3B reaching the highest mean score. Expanding the oracle budget improves all four sizes consistently. Across PMO-Dock, no single size ranking emerges. Hit generation saturates at 380M, while lead optimization and specificity binding shift with oracle budget and overlap closely among 380M, 1B and 3B. Supervised fine-tuning is similarly mixed: mean Polaris ADME $R^2$ rises modestly from 0.493 to 0.505, whereas PXR induction and BELKA peak at 380M. Under a fixed pretraining token budget, scaling CLM parameter count alone is therefore not a reliable lever for realistic drug-design tasks.",
   "authors": [
@@ -12960,7 +12990,8 @@
   ],
   "title": "FLEX-Edit: Constraint-Adaptive Molecular Editing with Mode-Aware Reward Optimization",
   "topics": [
-   "Large Language Models & Materials"
+   "Large Language Models & Materials",
+   "Property Prediction & ADMET"
   ],
   "updated": "2026-12-14"
  },
@@ -13005,6 +13036,281 @@
   ],
   "updated": "2026-12-14"
  },
+ "2612.23629": {
+  "abstract": "Protein dynamics is central to understanding biological function, while atomistic molecular dynamics simulation is too costly to observe rare transitions across high free-energy barriers. Recent MD surrogates accelerate trajectory generation by learning ps-to-ns finite-lag transitions, but faster propagation alone does not solve rare-event sampling: their default rollouts remain dominated by common transitions, making rare conformational transitions difficult to observe. We introduce DuET-MD, a training-free inference-time framework for steering frozen iterative MD surrogates. DuET-MD couples two particle processes along distinct inference axes: the internal decoder steps of next-frame generation and the physical-time steps of trajectory evolution. Within each next-frame generation, inner particles use guidance and intermediate resampling to discover promising transitions before frame completion. Across physical time, an outer particle process uses the selected frame together with an estimated local normalizer to properly weight and resample competing trajectory prefixes. This enables path conditioning without retraining the surrogate. Across protein-folding and cryptic-pocket-opening tasks, DuET-MD increases the recovery of rare-transition candidates over default surrogate rollouts under matched decoder-sampling budgets. We further evaluate geometric validity and mechanistic ordering not encoded in the steering objective. DuET-MD thus extends accelerated MD surrogates from fast rollout to training-free rare-transition sampling.",
+  "authors": [
+   "Sejin Na",
+   "Wooyeol Lee",
+   "Kyungsu Kim"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "28 pages, 8 figures, 10 tables",
+  "first_author": "Sejin Na",
+  "pdf_url": "http://arxiv.org/pdf/2612.23629",
+  "primary_category": "cs.LG",
+  "published": "2026-12-15",
+  "tags": [
+   "enhanced-sampling",
+   "molecular-dynamics"
+  ],
+  "title": "DuET-MD: Training-Free Rare-Event Steering for Frozen Molecular Dynamics Surrogates",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.23698": {
+  "abstract": "Reaction-to-enzyme design requires translating reaction knowledge into coordinated protein sequence and all-atom structure. We introduce R2E, a reaction-grounded co-design framework whose flow-matching model, R2E-Flow, jointly generates sequence, backbone, and side chains under explicit catalytic specifications. Agent-RAG compiles reaction mechanisms, three-dimensional intermediates, and retrieved evidence into catalytic roles, functional-atom contacts, geometric windows, and provenance. R2E-Flow encodes these requirements as structured conditioning and is trained with direct functional-atom supervision through a frozen all-atom decoder. R2E checks, refines, and ranks candidates using the same contacts, each traceable to its supporting evidence. With the generator held fixed, scrambling atom-role assignments disrupts the intended general-base contact. Under matched sampling, independent refolding of the generated sequences shows a decrease in median histidine Ca-RMSD from 1.30 to 0.76 Angstrom after adaptation. In the chloramphenicol acetyltransferase (CAT) case, test-time refinement raises joint catalytic-contact satisfaction from 16% to 84%, measured after restraint release. Across CAT and AadA, the same framework identifies and corrects geometric deviations in opposite directions using specifications constructed without the target structures.",
+  "authors": [
+   "Qiaochu Xing",
+   "Hanqi Feng",
+   "Peng Qiu",
+   "Chenhao Zhang",
+   "You Fan",
+   "Xianyang Chen",
+   "Mutian Li",
+   "Junqian Zhao",
+   "Barnabas Poczos"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Qiaochu Xing",
+  "pdf_url": "http://arxiv.org/pdf/2612.23698",
+  "primary_category": "cs.AI",
+  "published": "2026-12-15",
+  "tags": [],
+  "title": "R2E: Reaction-Grounded Catalytic Specifications for All-Atom Enzyme Co-Design",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.23719": {
+  "abstract": "Discrete structural representations provide a crucial foundation for applying modern machine learning frameworks, including language modeling and large multimodal models to protein structures and their integration with sequences and functional annotations. Despite the central role of antibodies in therapeutic development, effective tokenization of antibody-antigen complex structures remains a challenging problem. In particular, accurately capturing binding sites is difficult due to their high sensitivity to local geometric and energetic perturbations. To address this challenge, we propose a structure tokenization method that preserves binding-relevant compatibility signals during token-based reconstruction. Motivated by a free-energy decomposition of the antibody-antigen complex, we introduce two complementary consistency objectives: a sequence-compatibility term based on inverse-folding distributions and a structural-compatibility term based on distogram distributions. Both are obtained from decoder heads already present in the tokenizer, requiring no additional pretrained scoring model or architectural modification. We evaluate the proposed method on the Rosetta AntibodyDesign (RAbD) benchmark, demonstrating substantial improvements in Binding-lDDT and DockQ, reductions in I-RMSD, and transfer of the resulting tokens to downstream antibody modeling.",
+  "authors": [
+   "Junseok Lee",
+   "Yunhak Oh",
+   "Namkyeong Lee",
+   "Hyunchul Kim",
+   "Chanyoung Park"
+  ],
+  "categories": [
+   "q-bio.BM",
+   "cs.LG"
+  ],
+  "comment": "AAAI-27 accepted",
+  "first_author": "Junseok Lee",
+  "pdf_url": "http://arxiv.org/pdf/2612.23719",
+  "primary_category": "q-bio.BM",
+  "published": "2026-12-15",
+  "tags": [],
+  "title": "Free-Energy-Inspired Tokenization of Antibody-Antigen Complexes",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.23929": {
+  "abstract": "Predicting antibody-antigen interfaces directly from sequence is challenging because residue-residue contacts are sparse, the interface depends on the specific antibody-antigen pair, and predictions must remain consistent between residue-pair contacts and residue-level binding sites. We present EPIC, a geometry-aware multi-task framework for predicting antibody-antigen contacts, paratopes, and epitopes from sequence inputs. EPIC combines pretrained protein language model representations with sequence-derived geometry obtained from predicted monomer structures, without requiring experimentally determined structures at inference time. Its geometry-aware interleaved interaction block integrates dense sequence self-attention with geometry-aware self-attention over local distance, direction, and relative-orientation features, and uses contact-gated cross-attention to enable information exchange conditioned on the specific antibody-antigen pair. A low-rank pair decoder models residue-pair interactions, while pairwise contact supervision and antibody- and antigen-side marginal supervision jointly constrain a shared representation of the interface. Task-specific readouts produce contact, paratope, and epitope predictions. We evaluate EPIC on SAbDab2, with additional evaluation on AsEP to assess out-of-distribution generalization. EPIC achieves the best contact AUROC and recall, matches a dedicated sequence-only predictor in paratope AUROC, and trails methods using experimental structures in epitope ranking. These results show that interleaving pretrained sequence representations with predicted geometric priors enables a unified framework for jointly predicting epitopes, paratopes, and residue--residue contacts from antibody--antigen sequences.",
+  "authors": [
+   "Yijingxiu Lu",
+   "Yin Li",
+   "Wuyu Yang",
+   "Xinyu Chen",
+   "Tianyuan Wang"
+  ],
+  "categories": [
+   "cs.CE",
+   "q-bio.BM"
+  ],
+  "comment": "accepted by NeurIPS 2026 AI4DD",
+  "first_author": "Yijingxiu Lu",
+  "pdf_url": "http://arxiv.org/pdf/2612.23929",
+  "primary_category": "cs.CE",
+  "published": "2026-12-15",
+  "tags": [
+   "protein-llm"
+  ],
+  "title": "EPIC: Epitope-Paratope Interleaved Contact Learning for Antibody-Antigen Interface Prediction",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.24545": {
+  "abstract": "The coordinated motion of animal groups is commonly explained by models in which individuals explicitly align their direction of travel with nearby neighbours. That explanation emerged from a sequence of impactful models and became the default before individual interactions could be measured. High-resolution tracking revealed strong responses to neighbour position but no evidence of explicit alignment in several fish species. In parallel, models showed that position-based interactions can generate aligned groups without explicit alignment. A sustained attraction-based research programme extended this capacity from aligned groups to three-dimensional structure, internal rearrangement, bistability, spontaneous switching, and collective predator evasion. It also identified asynchronous updating, anticipation, intermittent locomotion, and asymmetric sensing as mechanisms that alter the effects of attraction. Recent marching locust experiments found responses to neighbour bearing rather than explicit alignment in a system historically used to support the alignment paradigm. Here I synthesise these developments into an attraction-based account. Attraction provides positional coupling, while the timing and geometry of perception, decision-making, and locomotion convert positional information into effective directional order. Alignment may remain useful as a coarse-grained description, but need not be the underlying behavioural rule. Attraction, which forms and sustains groups, may also be a key driver of collective motion.",
+  "authors": [
+   "Daniel Strömbom"
+  ],
+  "categories": [
+   "q-bio.PE",
+   "nlin.AO"
+  ],
+  "comment": "14 pages, 1 figure",
+  "first_author": "Daniel Strömbom",
+  "pdf_url": "http://arxiv.org/pdf/2612.24545",
+  "primary_category": "q-bio.PE",
+  "published": "2026-12-15",
+  "tags": [],
+  "title": "Towards an attraction-based theory of collective motion",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.24597": {
+  "abstract": "Echocardiography captures complex, nonlinear cardiac motion, and acquiring and registering images from complementary views is costly and difficult. Generating a physiologically plausible video in another view from a single frame requires inferring both the target anatomy and its motion throughout the cardiac cycle. Existing cross-view generation methods typically rely on a video from the source view, whereas methods that synthesize a cardiac cycle from a single frame generally operate within the same view. We introduce EchoCVDiff, which unifies cross-view structure inference and full-cycle video synthesis. To our knowledge, EchoCVDiff is the first framework to generate a complete cardiac cycle in the apical two-chamber (A2C) view from a single apical four-chamber (A4C) frame acquired at an arbitrary phase. EchoCVDiff uses the estimated phase of the input frame to infer an end-diastolic left ventricular contour in the target view and samples a continuous sequence of contours over the cardiac cycle. The framewise contours and source image features then guide video diffusion, providing explicit control over ventricular geometry and motion during synthesis. Experiments on EchoXFlow and CAMUS show that EchoCVDiff outperforms leading baselines in video quality and produces left ventricular contours that closely match the reference contours. The source code and pretrained models will be publicly released upon acceptance.",
+  "authors": [
+   "Ruoyu Wang",
+   "Wenqi Ren",
+   "Yuning Cui",
+   "Xiaorui Luo",
+   "Xintong Liu",
+   "Shirui Luo",
+   "Linchao Zhang"
+  ],
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "11 pages, 5 figures, 3 tables",
+  "first_author": "Ruoyu Wang",
+  "pdf_url": "http://arxiv.org/pdf/2612.24597",
+  "primary_category": "cs.CV",
+  "published": "2026-12-15",
+  "tags": [],
+  "title": "Let It Beat with EchoCVDiff: Cross-View Generation of Full-Cycle Echocardiographic Videos from an Arbitrary Frame",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.24693": {
+  "abstract": "Developing informative molecular representations of protein--ligand interactions is essential for accurate binding affinity prediction and remains a challenging problem in structure-based drug discovery. In this work, we develop a mathematical framework, termed the persistent local path Laplacian (PLPL), that constructs local path complexes from directed molecular graphs across multiple distance thresholds, allowing localized and directional structural relationships to be characterized through spectral information. The resulting multiscale descriptors encode structural and chemical characteristics of protein--ligand interactions and are integrated with machine learning algorithms for binding affinity prediction. We systematically evaluate PLPL on six benchmark datasets, including PDBbind-v2007, PDBbind-v2013, PDBbind-v2016, LBA30, LBA60, and CSAR-NRC-HiQ, where it achieves strong predictive performance that is competitive with or superior to existing approaches, demonstrating the effectiveness of local path spectral representations for protein--ligand binding affinity prediction and highlighting their potential for broader applications in structure-based molecular learning.",
+  "authors": [
+   "Hongsong Feng",
+   "Jian Liu"
+  ],
+  "categories": [
+   "q-bio.BM"
+  ],
+  "comment": null,
+  "first_author": "Hongsong Feng",
+  "pdf_url": "http://arxiv.org/pdf/2612.24693",
+  "primary_category": "q-bio.BM",
+  "published": "2026-12-15",
+  "tags": [
+   "drug-discovery",
+   "molecular-representation",
+   "protein-ligand"
+  ],
+  "title": "Local path spectral learning for protein-ligand binding affinity prediction",
+  "topics": [
+   "Property Prediction & ADMET",
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.24892": {
+  "abstract": "Open clusters (OCs) provide powerful benchmarks for investigating stellar rotation and its dependence on both age and chemical composition. In this study, we present a systematic analysis of the rotational properties of 20 OCs spanning a wide range of ages (~4 Myr to 2.5 Gyr) and metallicities ($-0.47 \\le \\mathrm{[Fe/H]} \\le +0.14$ dex). This analysis combines spectroscopic projected rotational velocities ($v \\sin i$; Gold Group, 834 stars) with equatorial velocities ($V_{\\mathrm{eq}}$; Silver Group, 993 stars) derived from photometric rotation periods ($P_{\\mathrm{rot}}$). Cross-validation against four benchmark clusters having both diagnostics (Blanco 1, the Hyades, the Pleiades, and Praesepe) confirms that the photometric $V_{\\mathrm{eq}}$ scale is statistically consistent with spectroscopic $v \\sin i$ measurements once geometric $\\sin i$ projection ($\\langle \\sin i \\rangle = π/4$) and observational uncertainties are accounted for. Across the sample, stellar age is the dominant parameter governing rotational evolution: the broad velocity dispersion observed in young clusters (~5-20 Myr) progressively converges onto tight, mass-dependent slow-rotator sequences by intermediate and older ages (~0.1-2.5 Gyr). Using a fixed-color regression and Monte Carlo uncertainty analysis of F/G dwarfs ($0.75 \\le (G_{\\mathrm{BP}} - G_{\\mathrm{RP}})_0 \\le 1.05$ mag), we find no dependence of the observed stellar rotational properties on metallicity within the uncertainties. Thus, within the metallicity baseline and ~0.1 dex abundance uncertainties of the current cluster sample, age-dependent magnetic braking and structural transitions across the Kraft break dominate over any detectable secondary metallicity trend.",
+  "authors": [
+   "Ahmet Usta",
+   "Cenk Kayhan",
+   "Inci Akkaya-Oralhan"
+  ],
+  "categories": [
+   "astro-ph.SR",
+   "astro-ph.GA"
+  ],
+  "comment": "25 pages, 9 figures, 7 tables",
+  "first_author": "Ahmet Usta",
+  "pdf_url": "http://arxiv.org/pdf/2612.24892",
+  "primary_category": "astro-ph.SR",
+  "published": "2026-12-15",
+  "tags": [
+   "monte-carlo"
+  ],
+  "title": "Stellar Rotation in Open Clusters: Exploring Rotational Properties in 20 Clusters with Different Ages and Metallicities",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.25498": {
+  "abstract": "Allostery allows a perturbation at one site to alter protein function at a distant site, but how propagation relates to the change in function remains poorly understood, and whether it follows one dominant pathway is unclear.   We revisit anisotropic thermal diffusion (ATD), a non-equilibrium molecular dynamics method tracking kinetic energy redistribution after heating one residue. Inspired by ATD, we construct residue networks from three types of information: force-field interaction energies, structural contacts, and protein language-model substitution responses from sequence alone. The graph Laplacian gives transient diffusion and, under specified boundary conditions, stationary flow.   In PSD95-PDZ3 the five-residue arrival order reported by ATD is largely retained, and for this readout depends mainly on which residues are connected rather than on precise interaction strengths. The arrival order is transient; the stationary flow on the same graph is distributed across the network, and no single route can carry a majority of it.   We compare the readouts with published measurements at three perturbation sites that also differ in networks and measurements. The positive correlation of the stationary potential with coupling free energies from double-mutant cycles reverses once spatial distance is accounted for when the source is the buried histidine ATD heated, and remains moderate when it is the ligand-contacting residues. With the distal helix as the source, the readouts add no detectable explanatory power for binding changes from deep mutational scanning across 46 residues, once four structural covariates are controlled.   Reproducing propagation does not establish a functional allosteric pathway: a fixed network describes how a perturbation spreads, not the change in structure, the redistribution over conformational states, or how such changes alter binding and activity.",
+  "authors": [
+   "Nobuyuki Ota"
+  ],
+  "categories": [
+   "q-bio.BM",
+   "q-bio.MN"
+  ],
+  "comment": "30 pages, 8 figures. Supporting information (S1 Appendix) included as an ancillary file",
+  "first_author": "Nobuyuki Ota",
+  "pdf_url": "http://arxiv.org/pdf/2612.25498",
+  "primary_category": "q-bio.BM",
+  "published": "2026-12-15",
+  "tags": [
+   "molecular-dynamics",
+   "protein-function"
+  ],
+  "title": "Allosteric pathways revisited: conduction without a dominant path",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.25896": {
+  "abstract": "Identifying critical points of nonequilibrium phase transitions from the spatiotemporal evolution of microscopic configurations is an important problem in statistical physics. In this work, we propose a hybrid neural network combining a one-dimensional convolutional neural network (CNN) with a Transformer to investigate absorbing-state phase transitions in the one-dimensional fixed-energy Manna model, the conserved threshold transfer process (CTTP), and the conserved lattice gas (CLG). The network takes sequences of raw configurations sampled at discrete time steps as input. A multiscale CNN extracts spatial features from individual configurations, while the Transformer captures temporal correlations among different stages of the dynamical evolution through a self-attention mechanism. By combining neural network predictions with finite-size scaling analysis, we obtain critical densities of $ζ_c=0.949564$ and $ζ_c=0.930219$ for the Manna and CTTP models, respectively. For the CLG model, the estimated pseudocritical densities remain close to the exact critical density of $ζ_c=0.5$. Furthermore, an analysis of the attention weights for the Manna model reveals that the network assigns greater attention to later stages of the evolution in the subcritical and near-critical regimes than in the supercritical regime. These results demonstrate the potential of jointly learning spatial structures and temporal correlations for identifying critical points of absorbing-state phase transitions.",
+  "authors": [
+   "Feng Gao",
+   "Jianmin Shen",
+   "Wei Li"
+  ],
+  "categories": [
+   "cond-mat.stat-mech"
+  ],
+  "comment": null,
+  "first_author": "Feng Gao",
+  "pdf_url": "http://arxiv.org/pdf/2612.25896",
+  "primary_category": "cond-mat.stat-mech",
+  "published": "2026-12-16",
+  "tags": [
+   "phase-transition"
+  ],
+  "title": "Learning spatiotemporal features of absorbing-state phase transitions with a CNN--Transformer network",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-16"
+ },
+ "2612.26339": {
+  "abstract": "Generating diverse, renderable, and editable 3D assets from sparse observations of a single home remains challenging. Synthesized scenes often lack the explicit spatial structure needed for editing and reuse. We present PanoWorld 2.0, a framework that closes the loop between whole-house reconstruction and generation. At its core is PanoWorld-Inverse, a room-centric feed-forward network that jointly reconstructs a renderable 3D Gaussian scene and its explicit spatial structure from sparse posed panoramas. Sparse panoramas leave parts of the home unobserved, and occlusions across rooms can make feature associations ambiguous during multiview fusion. To address these challenges, we organize spatial reasoning around rooms, which link local objects to the overall architecture. Predicted Gaussian centers anchor reconstruction and semantic features in a multiscale voxel pyramid. Entity-specific queries retrieve evidence from this pyramid, and room-centric relation attention uses predicted geometry to guide information exchange between room queries and queries for building elements and scene contents. From the recovered structure, we assemble an untextured white model that can be edited with PanoWorld-Edit. Conditioned on the resulting geometry and style references, PanoWorld synthesizes multiple whole-house panorama sequences. PanoWorld-Inverse reconstructs each sequence into a distinct 3D asset that can guide further generation. We introduce a benchmark of 3,118 homes furnished by professional designers. On 500 held-out homes, our fine-tuned model achieves an input-view PSNR of 30.37 dB. At an IoU threshold of 0.50, F1 scores are 87.47%, 53.69%, and 23.56% for room regions, building elements, and scene contents, respectively. An eight-round study on ten homes reveals cumulative geometric drift, particularly for building elements and major furnishings.",
+  "authors": [
+   "Jinrang Jia",
+   "Yifeng Shi",
+   "Zhenjia Li",
+   "Mingwei Xing",
+   "Xinliang Wang"
+  ],
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "12 pages, 7 figures",
+  "first_author": "Jinrang Jia",
+  "pdf_url": "http://arxiv.org/pdf/2612.26339",
+  "primary_category": "cs.CV",
+  "published": "2026-12-16",
+  "tags": [],
+  "title": "PanoWorld 2.0: Closing the Loop for Whole-House Reconstruction and Generation",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-16"
+ },
  "2612.26520": {
   "abstract": "Gas-liquid interfaces in confined spaces are crucial in governing liquid imbibition, fluid transport, and interfacial processes in nanostructured materials. Understanding their dynamics is essential for elucidating confinement-dependent phenomena and developing nanostructures for applications in catalysis, energy storage, and nanofluidics. However, directly observing and manipulating these interfaces remains challenging because of their nanoscale dimensions and the limitations of conventional ensemble-averaged characterization techniques. In this work, we demonstrate a liquid-phase transmission electron microscopy (LPTEM) approach to generate and control gas-liquid interfaces inside individual amorphous carbon-based nanotubes that are produced by an in situ TEM heating step. Subsequently, the nanotubes are exposed to an aqueous environment and gas bubbles within the water-filled nanotubes are intentionally induced by the electron beam, turning usually undesired bubble generation into an active tool. Further alterations of the electron flux density result in water meniscus motion inside the nanotubes. The electron flux density profile is transferred to the relative meniscus position with a delay of a few seconds, depending on the electron flux density level and its history. Water meniscus motion can not only be initiated but also be reversed or stopped by tuning the electron flux density. The meniscus acts as a manometer for the gas content of the bubble, and its position reports the balance between bubble pressure and local Laplace pressure. These results establish electron flux density modulation in LPTEM as a means of actively manipulating gas-liquid interfaces under confinement and provide a route for real-time investigation of confined multiphase dynamics in individual nanostructures.",
   "authors": [
@@ -13035,5 +13341,293 @@
    "Reaction, Synthesis & Catalysis"
   ],
   "updated": "2026-12-16"
+ },
+ "2612.27101": {
+  "abstract": "An environment-aware charge assignment method, XP-ESP, is proposed to improve binding affinity ranking in congeneric series of small molecules binding to protein targets, which is suitable to derive relative binding free energies with alchemical transformations. Involved simulations are known to be sensitive to ligand charge assignment, yet improving electrostatic parameterization has not consistently improved predictions. We introduce a charge prediction model that has been trained on the Aquamarine dataset with QM-optimized drug-like molecules with conformations derived from an aqueous environment and using atomic embedding features. The method is applied to 14 ligand series, each binding to a different target, with 293 complexes in total. Binding affinity ranking is compared with the commonly used semi-empirical charge assignment method AM1-BCC. For five series a significant ranking improvement is observed, for four series a comparable performance was obtained, whereas for the remaining five systems ligand ranking power declined. A straightforward criterion based on ligand electron properties and bind pocket composition is presented that allows to determine a priori which charge set is most beneficial for which series. Overall, the results suggest that XP-ESP charges are complementary to AM1-BCC charges and can be used to improve affinity ranking of various series with negligible additional computational cost.",
+  "authors": [
+   "Mathias Hilfiker",
+   "Ola Engkvist",
+   "Alexandre Tkatchenko",
+   "Marco Klähn"
+  ],
+  "categories": [
+   "physics.chem-ph"
+  ],
+  "comment": null,
+  "first_author": "Mathias Hilfiker",
+  "pdf_url": "http://arxiv.org/pdf/2612.27101",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-16",
+  "tags": [
+   "protein-ligand"
+  ],
+  "title": "Environment-Aware Partial Charges for Relative Binding Free Energy Calculations",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-16"
+ },
+ "2612.27193": {
+  "abstract": "The entanglement cost of a bipartite state is the minimum rate of Bell pairs per copy needed to prepare many copies of it under a set of allowed operations. Considering local operations and classical communication (LOCC) and operations that completely preserve states with positive partial transpose (PPT), we prove that a correlated catalyst of arbitrary dimension can never improve the cost in the standard setting of asymptotically vanishing error. However, catalysis can help in the zero-error setting, for which we give a formula based on the concept of broadcast regularization. Surprisingly, for any full rank state, catalysis allows us to achieve dilution at the standard rate, but at zero error. Moreover, we prove an exponential strong converse for entanglement dilution. In particular, under LOCC, the fidelity vanishes exponentially below the regularized entanglement of formation. The effect of correlated catalysis is then to remove the strong converse, reducing the cost of achieving squared fidelity $0<f<1$ to a fraction $f$ of the ordinary cost. The results follow from a surprising connection between smoothed and broadcast regularizations of entanglement measures.",
+  "authors": [
+   "Marco Parentin",
+   "Ray Ganardi"
+  ],
+  "categories": [
+   "quant-ph"
+  ],
+  "comment": "6+44 pages, 1 figure",
+  "first_author": "Marco Parentin",
+  "pdf_url": "http://arxiv.org/pdf/2612.27193",
+  "primary_category": "quant-ph",
+  "published": "2026-12-16",
+  "tags": [
+   "catalysis"
+  ],
+  "title": "All about entanglement cost",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-16"
+ },
+ "2612.27570": {
+  "abstract": "Text encoders are widely used for materials information retrieval, yet they have no explicit notion of periodic crystal structure. To a sentence encoder, a chemical formula, a space-group symbol, or a set of fractional coordinates is a sequence of ordinary tokens. Methods that connect crystal structures with language typically rely on separate structure and text encoders, leaving few options for embedding a crystal and its description with a single model. We introduce CheMatE-M, a single text-encoder architecture provided as two models: CheMatE-M-base for materials property prediction and CheMatE-M-contrastive for structure-language retrieval. Both models share one ModernBERT backbone trained in sequential stages: masked language modeling (MLM) on materials prose and Mat2Seq crystal serializations, contrastive alignment to a frozen Orb-v3 interatomic potential, and contrastive alignment between Mat2Seq structures and text descriptions. CheMatE-M-base uses the first two stages and CheMatE-M-contrastive uses all three. On Matbench linear probes, CheMatE-M-base ranks first among fifteen frozen text encoders (mean rank 1.86, compared with 13.71 before Orb-v3 alignment), also when baselines receive raw CIF inputs. CheMatE-M-contrastive ranks first on all six retrieval tasks when all encoders receive Mat2Seq inputs, significantly outperforming every evaluated model, while its mean property performance remains essentially unchanged (mean R^2 0.492 vs. 0.494). Along the main training sequence, adding Orb-v3 alignment after MLM improves linear-probe performance on all seven Matbench regression tasks. Retrieval ablations across all eight training configurations show that structure-text alignment yields the largest gains. MLM alone has little effect on retrieval, but including it before text alignment improves mean MRR@10 both with and without Orb-v3 alignment.",
+  "authors": [
+   "Xianrong Liu",
+   "David Ming Segura",
+   "Jeremy Goumaz",
+   "Philippe Schwaller",
+   "Tong Xie"
+  ],
+  "categories": [
+   "cs.IR",
+   "cond-mat.mtrl-sci",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Xianrong Liu",
+  "pdf_url": "http://arxiv.org/pdf/2612.27570",
+  "primary_category": "cs.IR",
+  "published": "2026-12-12",
+  "tags": [
+   "crystal-structure",
+   "property-prediction"
+  ],
+  "title": "Learning Shared Crystal-Language Representations through Progressive Alignment",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-12"
+ },
+ "2612.27676": {
+  "abstract": "Inverse folding uses a target biomolecular structure to design sequences that can fold into it. In complexes, sequence design also needs to account for interactions between components. Here we present ComplexMPNN, a unified model for protein, RNA and DNA inverse folding. Its hierarchical encoder integrates structural and chemical information across the complex, and its coupled flow decoder refines sequences at selected positions. It can design individual chains or multiple components together and complete partially specified sequences. Across monomer and complex benchmarks, ComplexMPNN improves sequence recovery and refolding performance. Context analyses show that its predictions respond to partner sequences and local chemistry. Experimental tests identified rhodopsin designs with pigmentation indicating successful expression and zinc-finger designs with DNA-binding activity. By allowing interacting proteins and nucleic acids to be designed together, ComplexMPNN provides a basis for developing new protein-RNA and protein-DNA recognition pairs. Such pairs could support synthetic gene circuits in which individual regulators recognize distinct target sequences, allowing different genes to be controlled separately.",
+  "authors": [
+   "Yijie Zhang",
+   "Pengcheng Li",
+   "Yanyi Wang",
+   "Lingdong Shen",
+   "Tongyue Xu",
+   "Wenjie Yan",
+   "Qi Liu",
+   "Dongxu Zhang",
+   "Jue Wang",
+   "Tang Liu",
+   "Shaohua Ma",
+   "Asher Qin",
+   "Odin Zhang",
+   "Conghui He",
+   "Hongmei Wang",
+   "Jinren Ni",
+   "Mathieu Blanchette",
+   "Cheng Tan"
+  ],
+  "categories": [
+   "q-bio.BM"
+  ],
+  "comment": null,
+  "first_author": "Yijie Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.27676",
+  "primary_category": "q-bio.BM",
+  "published": "2026-12-17",
+  "tags": [],
+  "title": "Scalable and universal biomolecular inverse folding with ComplexMPNN",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-17"
+ },
+ "2612.28117": {
+  "abstract": "Despite significant advances in reasoning capabilities, large language models (LLMs) still struggle to reason over heterogeneous multi-source telemetry streams and integrate diagnostic evidence across long temporal horizons in root cause analysis (RCA). Consequently, LLMs often lack the reliable reasoning processes necessary for accurate failure diagnosis. While a straightforward solution is to use large-scale, fine-grained, human-annotated reasoning data to adapt LLMs for RCA, generating such supervision data is prohibitively costly. In this paper, we propose \\textbf{RootReasoner}, a novel LLM reasoning framework for RCA, which synthesizes RCA-structured reasoning rationale with fine-grained distribution optimization-based self-rectification to address these challenges. The basis of RootReasoner is a novel \\textbf{RCA-specific rationale chain-of-thought (CoT)} schema that decomposes the reasoning over the long-horizon, heterogeneous telemetry into a sequence of progressive, system-transferable stages for RCA. To ensure reliable execution under this reasoning schema, a fine-grained \\textbf{self-rectification mechanism} is further introduced to directly optimize token-level distributions throughout the generated reasoning trajectory. Together, RootReasoner offers a principled approach for reliable RCA reasoning without requiring human-annotated reasoning data. Extensive experiments on four datasets from diverse RCA domains show that RootReasoner substantially outperforms conventional and LLM-based methods in root cause diagnosis and localization, delivering average gains of 16.96\\%, 27.05\\%, and 23.98\\% in location accuracy, type accuracy, and macro-F1, respectively.",
+  "authors": [
+   "Pengcheng Zhang",
+   "Hui He",
+   "Yi Zhang",
+   "David Lo",
+   "Debin Gao",
+   "Guansong Pang"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": "AAAI2027",
+  "first_author": "Pengcheng Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.28117",
+  "primary_category": "cs.AI",
+  "published": "2026-12-17",
+  "tags": [],
+  "title": "RootReasoner: Root Cause Analysis with Self-Rectified LLMs",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-17"
+ },
+ "2612.28193": {
+  "abstract": "Drug-target interaction (DTI) models are often evaluated on held-out interactions for which the drug and target have each appeared elsewhere during training. Such warm-start evaluation establishes that the exact edge is unseen, but not whether the relationship is supported by analogous training interactions. We introduce relational support, a training-relative evaluation approach that distinguishes familiarity with individual drugs and targets from familiarity with their relationships. Using 1,584,215 positive interactions derived from BindingDB, we construct a positive-edge holdout containing 80,094 warm/warm interactions with valid molecular and protein similarity representations. We quantify marginal drug and target familiarity, same-endpoint support, and cross-endpoint relational support using chirality-aware molecular fingerprints and full-length protein sequence identity. We evaluate three DTI representation families (MoLFormer+ESM-2, ChemBERTa+ESM-2, and Morgan fingerprints+ESM-2) under an identical supervised prediction head that never receives relational-support quantities as input. Across all three families, matched average precision was higher for high- than low-relational-support positives: Core-4 $SRG_X$ ranged from +0.0064 to +0.0099, with all model-level 95% bootstrap confidence intervals above zero. Higher $R_X$ was associated with lower adjusted positive-pair loss ($β_X = -0.0863$ to $-0.1933$). High-confidence false negatives were rare (7-22 of 8,010 top-confidence positives per seed) but sharply localised, with mean $R_X$ 0.363-0.369 lower than for high-confidence correct predictions. Thus, near-ceiling warm-start ranking can coexist with a small, systematically structured error tail in relationally unsupported regions. In DTI screening, relationship-level support may help identify familiar pairs needing additional validation before experimental prioritisation.",
+  "authors": [
+   "Favour O. Igwezeke",
+   "Mary A. Adewunmi"
+  ],
+  "categories": [
+   "cs.LG",
+   "q-bio.QM"
+  ],
+  "comment": "Accepted at the NeurIPS 2026 Workshop: I Can't Believe It's Not Better (ICBINB): Failure Modes of AI in Biology",
+  "first_author": "Favour O. Igwezeke",
+  "pdf_url": "http://arxiv.org/pdf/2612.28193",
+  "primary_category": "cs.LG",
+  "published": "2026-12-17",
+  "tags": [
+   "molecular-representation"
+  ],
+  "title": "Mechanism or Memorisation? Stress-Testing Relational Generalisation in Drug-Target Interaction Prediction",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-17"
+ },
+ "2612.28687": {
+  "abstract": "Computational enzyme function prediction annotates protein sequences that lack experimental characterization, but on standard benchmarks, most test enzymes have a close homolog in the training data, so accuracy may overstate performance on novel enzymes. We describe MechSplit, a benchmark of 34,644 enzymes from 1,003 Mechanism and Catalytic Site Atlas entries, assigning whole entries to training or test. Only 10.0% of its 6,309 test proteins retain a full-length training homolog, against 83.2% on the standard split, and retrained on MechSplit, a leading method (CLEAN) falls from 0.951 on the standard split to 0.372 first-level accuracy (means of four training runs). We evaluate EnzymeForge, a multimodal classifier that combines protein language model embeddings, structure, cofactor context and a predicted active-site feature, using paired intervals combining class resampling with run-to-run training variance. On MechSplit the best configuration exceeds CLEAN's four-run mean by 10.84 percentage points at the first level (95% interval 2.15 to 19.53), and four configurations that share an autoregressive hierarchical output head exceed it at the second level; these intervals are not corrected for the 66 comparisons made, and the configurations were selected on the test set. Among component effects, the one resolved is that output head, which raises second-level accuracy over a flat head by 6.65 points (0.73 to 12.56), but not first-level accuracy. A control using only the language model embedding with that head is not separable from two of three multimodal configurations, so we find no resolved benefit from structure or cofactor inputs, and an active-site contribution remains unresolved. On the standard benchmark the classifier matches CLEAN. Of 66 comparisons, seven exclude zero.",
+  "authors": [
+   "Han Le Hoang Ngoc",
+   "Hieu Nguyen Van",
+   "Truong-Son Hy"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Han Le Hoang Ngoc",
+  "pdf_url": "http://arxiv.org/pdf/2612.28687",
+  "primary_category": "cs.LG",
+  "published": "2026-12-17",
+  "tags": [
+   "protein-llm"
+  ],
+  "title": "EnzymeForge: Enzyme Function Prediction Under Entry-Disjoint Evaluation",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-17"
+ },
+ "2612.28720": {
+  "abstract": "Molecular diffusion at surfaces underpins processes ranging from heterogeneous catalysis to molecular self-assembly, yet its microscopic mechanisms are often inferred indirectly from macroscopic observables, such as diffusion coefficients. Here, we use benzene as a prototypical molecular adsorbate to investigate diffusion on graphene/Ni(111) and h-BN/Ni(111) using helium spin-echo spectroscopy, van der Waals density functional theory and Green-Kubo calculations. Despite forming the same commensurate molecular overlayer as on graphite, both supported interfaces exhibit thermally activated jump diffusion, in contrast to the previously established continuous Brownian motion on graphite. Moreover, despite nearly identical activation barriers, the two supported 2D materials display contrasting microscopic dynamics, revealing differences in diffusion pathways and intermolecular correlations. On graphene, diffusion is dominated by short-range hopping and pronounced collective correlations associated with repulsive intermolecular interactions, whereas h-BN supports anisotropic motion, longer-range jumps and an additional confined-motion component. Calculations further reveal a substantial influence of the supporting Ni substrate on molecular friction. These findings demonstrate that macroscopic transport properties and activation barriers alone cannot fully describe microscopic diffusion, which instead emerges from the interplay of the adsorption-energy landscape, intermolecular correlations and dissipative coupling.",
+  "authors": [
+   "Noah J. Hourigan",
+   "Louie Slocombe",
+   "Adam P. Motala",
+   "Emanuel Bahn",
+   "Boyao Liu",
+   "Jack Kelsall",
+   "Marco Sacchi",
+   "Anton Tamtögl"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cond-mat.mes-hall"
+  ],
+  "comment": null,
+  "first_author": "Noah J. Hourigan",
+  "pdf_url": "http://arxiv.org/pdf/2612.28720",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-17",
+  "tags": [
+   "2d-materials",
+   "catalysis",
+   "dft",
+   "thermal-properties",
+   "vdw-correction"
+  ],
+  "title": "Microscopic origin of contrasting molecular diffusion on atomically flat two-dimensional materials",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-17"
+ },
+ "2612.28738": {
+  "abstract": "Tandem mass spectrometry (MS/MS) is the main route to small-molecule identification in untargeted studies, yet most spectra remain unannotated, and each step of annotation (spectral library search, molecular formula, structure retrieval, structure generation and spectrum prediction) relies on a separate model. Here we present MS2FM, a foundation model that writes a spectrum, its molecular formula, a molecular fingerprint and the molecular structure as aligned tracks of one token sequence. A single Transformer performs each task by reading some tracks and writing another, specialized by small task adapters. Trained without spectra of test molecules or their close analogs, MS2FM ranks the correct structure first for 45.1% of MassSpecGym test spectra when the formula is known, and for 60.3% when candidates are selected by mass with its own formula annotation as a prior. At 90% precision it annotates 19.4% of the test spectra. Without a candidate list it generates the correct structure for 8.2% of spectra, and when part of the structure is known, as for a metabolite of a known drug, for 16-69% of molecules, and for 36-61% in the settings tested without the molecular formula. Formula annotation built on its spectral embeddings is correct for 68.1% of spectra with measured precursor masses. At each step except spectrum prediction, MS2FM is more accurate than the strongest compared method evaluated on the same test spectra, so a single model can cover the whole annotation chain.",
+  "authors": [
+   "Xujun Che",
+   "Xiuxia Du",
+   "Depeng Xu"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Xujun Che",
+  "pdf_url": "http://arxiv.org/pdf/2612.28738",
+  "primary_category": "cs.LG",
+  "published": "2026-12-17",
+  "tags": [
+   "molecular-representation"
+  ],
+  "title": "A Foundation Model for Small-Molecule Annotation from Tandem Mass Spectra",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-17"
+ },
+ "2612.28900": {
+  "abstract": "Therapeutic antibody programmes increasingly demand more than high-affinity binding: antibodies that modulate difficult targets, distinguish closely related ones, and retain function in advanced formats such as bispecifics. Designing such antibodies computationally, from sequence alone, is a long-standing goal. With Latent-X3, we present a frontier AI model that represents a significant step towards the zero-shot design of therapeutic starting points. Antibodies designed by Latent-X3 act as GPCR agonists and antagonists and as ion-channel inhibitors. Designed antibodies to a KRAS G12V peptide-MHC complex enable T-cell-mediated killing of cells displaying the cancer-associated peptide at picomolar concentrations while sparing those displaying the wild-type peptide, which differs by only a single amino acid. Forty bispecific constructs assembled from independently designed binding regions engage both targets simultaneously across three bispecific architectures and without further optimization. These advances reflect Latent-X3's design precision and reliability, demonstrated further by selective binding across seven targets, three experimental structures matching the designed antibody complexes to atomic accuracy and a 100% target-level hit rate on 24 benchmark antigens. By advancing on frontier therapeutic challenges in one model, Latent-X3 constitutes the next step towards the computational design of human-ready molecules. The model is available at https://platform.latentlabs.com.",
+  "authors": [
+   " Latent Labs Team",
+   "Daniella Pretorius",
+   "Simon Mathis",
+   "Rebecca Bartke-Croughan",
+   "Amir Motmaen",
+   "Bridget Li",
+   "Rokas Elijošius",
+   "James Vuckovic",
+   "Jonathan Crabbé",
+   "Henry Kenlay",
+   "Prasanth Kumar",
+   "Akshay Subramanian",
+   "Alex Bridgland",
+   "David Li",
+   "Mária Vlachynská",
+   "Oliver Turnbull",
+   "Ward Haddadin",
+   "Sean Thompson",
+   "Jake Vikoren",
+   "Alexander W. R. Nelson",
+   "Aishaini Puvanendran",
+   "Amedra Basgaran",
+   "Paul F. Jaeger",
+   "Simon A. A. Kohl"
+  ],
+  "categories": [
+   "q-bio.BM"
+  ],
+  "comment": "Includes supplementary information with 15 supplementary figures",
+  "first_author": " Latent Labs Team",
+  "pdf_url": "http://arxiv.org/pdf/2612.28900",
+  "primary_category": "q-bio.BM",
+  "published": "2026-12-17",
+  "tags": [],
+  "title": "Latent-X3: Antibody Design for Frontier Therapeutic Challenges",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-17"
  }
 }

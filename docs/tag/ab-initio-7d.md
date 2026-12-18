@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>ab-initio — 7d</h1>
-  <span class="paper-count">18 papers</span>
+  <span class="paper-count">11 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="ab-initio-30d.html">30d</a> <a href="ab-initio-90d.html">90d</a> <a href="ab-initio-360d.html">360d</a> <a href="ab-initio-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -80,47 +80,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19391.html">Statistical prediction of vacancy thermodynamics and stress coupling in chalcogen-alloyed TMDs</a></div><div class="paper-tags"><a href="catalysis-7d.html">catalysis</a> · <a href="electronic-structure-7d.html">electronic-structure</a> · <a href="tmd-7d.html">tmd</a></div></td>
 <td>Jacob Jeffries et al.</td>
 <td><a href="http://arxiv.org/abs/2612.19391">2612.19391</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16170.html">Topological altermagnetism in K$_3$Fe$_2$Se$_4$</a></div><div class="paper-tags"><a href="magnetic-properties-7d.html">magnetic-properties</a></div></td>
-<td>Takahiro Misawa et al.</td>
-<td><a href="http://arxiv.org/abs/2612.16170">2612.16170</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16201.html">Sampling correlated nucleons in $^{16}$O with flow matching generative model</a></div><div class="paper-tags"><a href="diffusion-model-7d.html">diffusion-model</a> · <a href="generative-model-7d.html">generative-model</a> · <a href="monte-carlo-7d.html">monte-carlo</a></div></td>
-<td>Jia-Nan Lu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.16201">2612.16201</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16327.html">{\em Ab Initio} Many Body Perturbation Theory of Electrons and Phonons with Cubic Anharmonicity</a></div></td>
-<td>Alessandro Moreci et al.</td>
-<td><a href="http://arxiv.org/abs/2612.16327">2612.16327</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16542.html">What can a reservoir compute? Revealing computational structure from quantum dynamics</a></div></td>
-<td>Maxime Jeanfavre et al.</td>
-<td><a href="http://arxiv.org/abs/2612.16542">2612.16542</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17224.html">MatterGen2: Inverse design of inorganic materials with up to 100 atoms</a></div><div class="paper-tags"><a href="band-gap-7d.html">band-gap</a> · <a href="diffusion-model-7d.html">diffusion-model</a> · <a href="generative-model-7d.html">generative-model</a> · <a href="materials-discovery-7d.html">materials-discovery</a></div></td>
-<td>Daniel Zügner et al.</td>
-<td><a href="http://arxiv.org/abs/2612.17224">2612.17224</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17266.html">Quasinormal modes, regularized quasinormal modes and quantum commutators from ordinary FDTD simulations</a></div></td>
-<td>S. Hughes</td>
-<td><a href="http://arxiv.org/abs/2612.17266">2612.17266</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17340.html">Learning Electron Densities for Quantum-Informed Modeling of Biological Systems</a></div><div class="paper-tags"><a href="electronic-structure-7d.html">electronic-structure</a></div></td>
-<td>Alejandro J. Garza et al.</td>
-<td><a href="http://arxiv.org/abs/2612.17340">2612.17340</a></td>
 </tr>
 </tbody></table>

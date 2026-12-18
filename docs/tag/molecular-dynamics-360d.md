@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 360d</h1>
-  <span class="paper-count">1556 papers</span>
+  <span class="paper-count">1555 papers</span>
   <nav class="window-nav"><a href="molecular-dynamics-7d.html">7d</a> <a href="molecular-dynamics-30d.html">30d</a> <a href="molecular-dynamics-90d.html">90d</a> <strong>360d</strong> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23629.html">DuET-MD: Training-Free Rare-Event Steering for Frozen Molecular Dynamics Surrogates</a></div><div class="paper-tags"><a href="enhanced-sampling-360d.html">enhanced-sampling</a></div></td>
+<td>Sejin Na et al.</td>
+<td><a href="http://arxiv.org/abs/2612.23629">2612.23629</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.25498.html">Allosteric pathways revisited: conduction without a dominant path</a></div><div class="paper-tags"><a href="protein-function-360d.html">protein-function</a></div></td>
+<td>Nobuyuki Ota</td>
+<td><a href="http://arxiv.org/abs/2612.25498">2612.25498</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-14</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21271.html">Capturing the phonon-defect interaction with femtosecond electron diffuse scattering</a></div></td>
@@ -9332,23 +9344,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20828.html">Using bosons to improve resource efficiency of quantum simulation of vibronic molecular dynamics</a></div></td>
 <td>Henry L. Nourse et al.</td>
 <td><a href="http://arxiv.org/abs/2512.20828">2512.20828</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19152.html">Flexible Framework for Surface Hopping: From Hybrid Schemes for Machine Learning to Benchmarkable Nonadiabatic Dynamics</a></div><div class="paper-tags"><a href="quantum-chemistry-360d.html">quantum-chemistry</a></div></td>
-<td>Jakub Martinka et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19152">2512.19152</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19352.html">Measurement of Fifth- and Sixth-Order Fluctuations of (Net-)proton Number in Au+Au Collisions from Phase II of the Beam Energy Scan Program at RHIC</a></div><div class="paper-tags"><a href="phase-transition-360d.html">phase-transition</a></div></td>
-<td>The STAR Collaboration</td>
-<td><a href="http://arxiv.org/abs/2512.19352">2512.19352</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19863.html">On the Role of Internal Degrees of Freedom in Structural Relaxation of Ring-Tail Structured Liquids Across Temperature Regimes</a></div></td>
-<td>Rolf Zeißler et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19863">2512.19863</a></td>
 </tr>
 </tbody></table>

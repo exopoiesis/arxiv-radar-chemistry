@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24693.html">Local path spectral learning for protein-ligand binding affinity prediction</a></div><div class="paper-tags"><a href="molecular-representation-360d.html">molecular-representation</a> · <a href="protein-ligand-360d.html">protein-ligand</a></div></td>
+<td>Hongsong Feng et al.</td>
+<td><a href="http://arxiv.org/abs/2612.24693">2612.24693</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-14</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22775.html">FLEX-Edit: Constraint-Adaptive Molecular Editing with Mode-Aware Reward Optimization</a></div><div class="paper-tags"><a href="molecular-llm-360d.html">molecular-llm</a></div></td>
 <td>Jinwei Zhang et al.</td>
@@ -2738,11 +2744,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20263.html">Drug-like antibodies with low immunogenicity in human panels designed with Latent-X2</a></div><div class="paper-tags"><a href="generative-model-360d.html">generative-model</a></div></td>
 <td>Latent Labs Team et al.</td>
 <td><a href="http://arxiv.org/abs/2512.20263">2512.20263</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17624.html">Fast, systematic and robust relative binding free energies for simple and complex transformations : dual-LAO</a></div><div class="paper-tags"><a href="free-energy-360d.html">free-energy</a> · <a href="mlip-360d.html">mlip</a></div></td>
-<td>Narjes Ansari et al.</td>
-<td><a href="http://arxiv.org/abs/2512.17624">2512.17624</a></td>
 </tr>
 </tbody></table>

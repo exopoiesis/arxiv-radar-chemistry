@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>ab-initio — 360d</h1>
-  <span class="paper-count">1489 papers</span>
+  <span class="paper-count">1481 papers</span>
   <nav class="window-nav"><a href="ab-initio-7d.html">7d</a> <a href="ab-initio-30d.html">30d</a> <a href="ab-initio-90d.html">90d</a> <strong>360d</strong> <a href="ab-initio-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -8900,53 +8900,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20849.html">Interfacial Charge Transfer and Electronic Structure Modulation in Ultrathin Graphene P3HT Hybrid Heterostructures</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="band-gap-360d.html">band-gap</a></div></td>
 <td>Yosra Mater et al.</td>
 <td><a href="http://arxiv.org/abs/2512.20849">2512.20849</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.03460.html">&quot;Aftereffects&#x27;&#x27; phenomenon in $^{111}$In($\rightarrow$$^{111}$Cd)-implanted $α$-Al$_2$O$_3$ single crystals: Novel approach integrating experimental double-model analysis with density-functional theory</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
-<td>G. N. Darriba et al.</td>
-<td><a href="http://arxiv.org/abs/2509.03460">2509.03460</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14630.html">Mapping the Optical Landscape of a Squaraine Molecule in the Visible and Ultraviolet Energy Range</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="excited-states-360d.html">excited-states</a></div></td>
-<td>Narges Taghizade et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14630">2512.14630</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18965.html">Lag Operator SSMs: A Geometric Framework for Structured State Space Modeling</a></div></td>
-<td>Sutashu Tomonaga et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18965">2512.18965</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19458.html">An Agentic Framework for Autonomous Materials Computation</a></div></td>
-<td>Zeyu Xia et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19458">2512.19458</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19477.html">Strong model-agnostic constraints for twin-star solutions</a></div><div class="paper-tags"><a href="materials-science-360d.html">materials-science</a> · <a href="phase-transition-360d.html">phase-transition</a></div></td>
-<td>Sofia Blomqvist et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19477">2512.19477</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19520.html">Compressive Strain Turns $s^{\pm}$ into $d$-Wave Pairing in One-unit-cell La$_3$Ni$_2$O$_7$ Thin Film Via Substrate-Induced Hole Doping</a></div></td>
-<td>Yang Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19520">2512.19520</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19906.html">Topological character of the antiferromagnetic EuMg$_{2}$Bi$_{2}$</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="electronic-structure-360d.html">electronic-structure</a></div></td>
-<td>Mazharul Islam Mondal et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19906">2512.19906</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19910.html">Anisotropic electron-phonon coupling and chiral phonons in van der Waals room temperature ferromagnet Fe$_{5}$GeTe$_{2}$</a></div><div class="paper-tags"><a href="vdw-correction-360d.html">vdw-correction</a></div></td>
-<td>Smrutiranjan Mekap et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19910">2512.19910</a></td>
 </tr>
 </tbody></table>

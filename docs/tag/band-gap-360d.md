@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>band-gap — 360d</h1>
-  <span class="paper-count">403 papers</span>
+  <span class="paper-count">401 papers</span>
   <nav class="window-nav"><a href="band-gap-7d.html">7d</a> <a href="band-gap-30d.html">30d</a> <a href="band-gap-90d.html">90d</a> <strong>360d</strong> <a href="band-gap-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2420,17 +2420,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15822.html">Ab initio study of mechanical and functional properties of novel CaZnC and CaZnSi half-Heusler materials</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
 <td>P. K. Kamlesh et al.</td>
 <td><a href="http://arxiv.org/abs/2512.15822">2512.15822</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.02715.html">Revealing the Electronic Structure of van der Waals Antiferromagnetic NiPS$_3$ through Synchrotron-Based $μ$-ARPES and Alkali Metal Dosing</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="electronic-structure-360d.html">electronic-structure</a> · <a href="vdw-correction-360d.html">vdw-correction</a></div></td>
-<td>Yifeng Cao et al.</td>
-<td><a href="http://arxiv.org/abs/2407.02715">2407.02715</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20849.html">Interfacial Charge Transfer and Electronic Structure Modulation in Ultrathin Graphene P3HT Hybrid Heterostructures</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="ab-initio-360d.html">ab-initio</a></div></td>
-<td>Yosra Mater et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20849">2512.20849</a></td>
 </tr>
 </tbody></table>

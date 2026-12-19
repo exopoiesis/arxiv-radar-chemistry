@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 360d</h1>
-  <span class="paper-count">1555 papers</span>
+  <span class="paper-count">1547 papers</span>
   <nav class="window-nav"><a href="molecular-dynamics-7d.html">7d</a> <a href="molecular-dynamics-30d.html">30d</a> <a href="molecular-dynamics-90d.html">90d</a> <strong>360d</strong> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -9296,53 +9296,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21373.html">AInsteinBench: Benchmarking Coding Agents on Scientific Repositories</a></div><div class="paper-tags"><a href="quantum-chemistry-360d.html">quantum-chemistry</a> · <a href="quantum-computing-360d.html">quantum-computing</a></div></td>
 <td>Titouan Duston et al.</td>
 <td><a href="http://arxiv.org/abs/2512.21373">2512.21373</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19996.html">Molecular Dynamics Investigation of Mass Transport During Evaporation for the Binary System of n-Dodecane and Nitrogen</a></div></td>
-<td>Suman Chakraborty et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19996">2512.19996</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20121.html">Linking Thermal History to Shear Band Interaction and Macroscopic Ductility in Metallic Glasses</a></div></td>
-<td>Lechuan Sun et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20121">2512.20121</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20196.html">Turing Pattern Engineering Enables Kinetically Ultrastable yet Ductile Metallic Glasses</a></div><div class="paper-tags"><a href="mlip-360d.html">mlip</a> · <a href="replica-exchange-360d.html">replica-exchange</a></div></td>
-<td>Huanrong Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20196">2512.20196</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20300.html">Local composition fluctuations act as precursors for crystal nucleation in polydisperse hard spheres</a></div></td>
-<td>Marjolein de Jager et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20300">2512.20300</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20313.html">Finite-Temperature Thermally-Assisted-Occupation Density Functional Theory, Ab Initio Molecular Dynamics, and Quantum Mechanics/Molecular Mechanics Methods</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="dft-360d.html">dft</a> · <a href="electronic-structure-360d.html">electronic-structure</a></div></td>
-<td>Shaozhi Li et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20313">2512.20313</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20365.html">Before We Inject: Assessing the Impact of Silica-Based Aerosols on Stratospheric Chemistry via a Kinetic Model Informed by Molecular Dynamics</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
-<td>Dennis Lima et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20365">2512.20365</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20804.html">Towards predictive atomistic simulations of SiC crystal growth</a></div><div class="paper-tags"><a href="mlip-360d.html">mlip</a></div></td>
-<td>Alexander Reichmann et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20804">2512.20804</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20828.html">Using bosons to improve resource efficiency of quantum simulation of vibronic molecular dynamics</a></div></td>
-<td>Henry L. Nourse et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20828">2512.20828</a></td>
 </tr>
 </tbody></table>

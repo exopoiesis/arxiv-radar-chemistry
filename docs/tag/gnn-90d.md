@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>gnn — 90d</h1>
-  <span class="paper-count">85 papers</span>
+  <span class="paper-count">82 papers</span>
   <nav class="window-nav"><a href="gnn-7d.html">7d</a> <a href="gnn-30d.html">30d</a> <strong>90d</strong> <a href="gnn-360d.html">360d</a> <a href="gnn-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -506,23 +506,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.28782.html">The Mechanics of Delta Learning: Target Design for Generalizable Scientific Machine Learning</a></div></td>
 <td>Kareem M. Gameel et al.</td>
 <td><a href="http://arxiv.org/abs/2609.28782">2609.28782</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.22862.html">CurvFlow-DTA: dual-graph discrete Ricci curvature flow for drug--target affinity prediction</a></div></td>
-<td>Jicheng Ma et al.</td>
-<td><a href="http://arxiv.org/abs/2609.22862">2609.22862</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.23134.html">ECENet: An Edge Cluster Expansion Line-Graph Neural Network</a></div><div class="paper-tags"><a href="ab-initio-90d.html">ab-initio</a> · <a href="mlip-90d.html">mlip</a></div></td>
-<td>R. Allen LaCour et al.</td>
-<td><a href="http://arxiv.org/abs/2609.23134">2609.23134</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.25088.html">An Accurate and Interpretable Hyper Graph Neural Network for GBM Survival Prediction</a></div></td>
-<td>Mushahid Intesum</td>
-<td><a href="http://arxiv.org/abs/2609.25088">2609.25088</a></td>
 </tr>
 </tbody></table>

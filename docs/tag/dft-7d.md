@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>dft — 7d</h1>
-  <span class="paper-count">24 papers</span>
+  <span class="paper-count">15 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="dft-30d.html">30d</a> <a href="dft-90d.html">90d</a> <a href="dft-360d.html">360d</a> <a href="dft-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -104,59 +104,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20132.html">Persistent Water-Starved Hydronium States Accompany Slow Grotthuss Hopping in HCl/NaCl Water-Ethanol Electrolytes</a></div><div class="paper-tags"><a href="battery-materials-7d.html">battery-materials</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
 <td>Vishwajit Rajesh et al.</td>
 <td><a href="http://arxiv.org/abs/2612.20132">2612.20132</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17995.html">ICE-CP2K: Variational Coupling and Dual-Window Potential Referencing for Implicit Continuum Electrolytes in Gaussian and Plane Wave DFT</a></div><div class="paper-tags"><a href="battery-materials-7d.html">battery-materials</a></div></td>
-<td>Yichen Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.17995">2612.17995</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17999.html">Pretrained Machine Learning Potential Descriptors Improve NMR Shielding Predictions for Large Molecules</a></div><div class="paper-tags"><a href="gnn-7d.html">gnn</a> · <a href="mlip-7d.html">mlip</a></div></td>
-<td>Ryoichi Uchiyama et al.</td>
-<td><a href="http://arxiv.org/abs/2612.17999">2612.17999</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18044.html">GOAT: Learning Geometry-Guided Mapping via Optimal Transport for Fast Adsorption Configuration Identification</a></div><div class="paper-tags"><a href="catalysis-7d.html">catalysis</a></div></td>
-<td>Yipeng Su et al.</td>
-<td><a href="http://arxiv.org/abs/2612.18044">2612.18044</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18173.html">Dielectric Screening and Nonlocal Recombination in High-Harmonic Generation from Silicon Nanoclusters</a></div></td>
-<td>Siyuan Li et al.</td>
-<td><a href="http://arxiv.org/abs/2612.18173">2612.18173</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18175.html">Hidden Freedom in Machine-Learned Charges: Subsystem Chemical Potential Fixes Charge Transfer</a></div><div class="paper-tags"><a href="mlip-7d.html">mlip</a></div></td>
-<td>Zhenzhu Li</td>
-<td><a href="http://arxiv.org/abs/2612.18175">2612.18175</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18380.html">Complex Structural Evolution and Compressibility of $β$-Cu$_2$V$_2$O$_7$ under Pressure</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a></div></td>
-<td>Benedito Donizeti Botan-Neto et al.</td>
-<td><a href="http://arxiv.org/abs/2612.18380">2612.18380</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18610.html">The Signatures of Nuclear Motion in Electronic Excited State Dynamics of Water Complexes</a></div><div class="paper-tags"><a href="excited-states-7d.html">excited-states</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
-<td>Hannah Bertschi et al.</td>
-<td><a href="http://arxiv.org/abs/2612.18610">2612.18610</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18623.html">Sparse Mixture of Experts for Accelerating Machine-Learned Interatomic Potentials</a></div><div class="paper-tags"><a href="electronic-structure-7d.html">electronic-structure</a> · <a href="mlip-7d.html">mlip</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
-<td>Nicholas Casetti et al.</td>
-<td><a href="http://arxiv.org/abs/2612.18623">2612.18623</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19205.html">High-Dimensional Neural Network Potentials for Silicon/Graphene Interfaces, Graphene, and Bulk Silicon</a></div><div class="paper-tags"><a href="2d-materials-7d.html">2d-materials</a> · <a href="ab-initio-7d.html">ab-initio</a> · <a href="mlip-7d.html">mlip</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a> · <a href="thermal-properties-7d.html">thermal-properties</a> · <a href="vdw-correction-7d.html">vdw-correction</a></div></td>
-<td>Rumana Hasan et al.</td>
-<td><a href="http://arxiv.org/abs/2612.19205">2612.19205</a></td>
 </tr>
 </tbody></table>

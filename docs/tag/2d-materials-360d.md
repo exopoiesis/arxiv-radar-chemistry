@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>2d-materials — 360d</h1>
-  <span class="paper-count">505 papers</span>
+  <span class="paper-count">500 papers</span>
   <nav class="window-nav"><a href="2d-materials-7d.html">7d</a> <a href="2d-materials-30d.html">30d</a> <a href="2d-materials-90d.html">90d</a> <strong>360d</strong> <a href="2d-materials-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3014,35 +3014,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21142.html">Thermodynamic sampling of materials using neutral-atom quantum computers</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
 <td>Bruno Camino et al.</td>
 <td><a href="http://arxiv.org/abs/2512.21142">2512.21142</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2508.19694.html">MnBr$_2$ on the graphene on Ir(110) substrate: growth, structure, and super-moirè</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
-<td>Affan Safeer et al.</td>
-<td><a href="http://arxiv.org/abs/2508.19694">2508.19694</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.10930.html">Correlated interlayer quantum Hall state in large-angle twisted trilayer graphene</a></div><div class="paper-tags"><a href="electronic-structure-360d.html">electronic-structure</a></div></td>
-<td>Dohun Kim et al.</td>
-<td><a href="http://arxiv.org/abs/2509.10930">2509.10930</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19391.html">Ab initio prediction of strain-tunable spin defects in quasi-1D TiS3 and NbS3 nanowires</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="vdw-correction-360d.html">vdw-correction</a></div></td>
-<td>Jordan Chapman et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19391">2512.19391</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20366.html">Intercalant-induced Kekule ordering and gap opening in quasi-free-standing graphene</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
-<td>Huu Thoai Ngo et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20366">2512.20366</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20849.html">Interfacial Charge Transfer and Electronic Structure Modulation in Ultrathin Graphene P3HT Hybrid Heterostructures</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="band-gap-360d.html">band-gap</a></div></td>
-<td>Yosra Mater et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20849">2512.20849</a></td>
 </tr>
 </tbody></table>

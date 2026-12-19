@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dft — 360d</h1>
-  <span class="paper-count">2001 papers</span>
+  <span class="paper-count">1993 papers</span>
   <nav class="window-nav"><a href="dft-7d.html">7d</a> <a href="dft-30d.html">30d</a> <a href="dft-90d.html">90d</a> <strong>360d</strong> <a href="dft-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -11972,53 +11972,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21142.html">Thermodynamic sampling of materials using neutral-atom quantum computers</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
 <td>Bruno Camino et al.</td>
 <td><a href="http://arxiv.org/abs/2512.21142">2512.21142</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.02715.html">Revealing the Electronic Structure of van der Waals Antiferromagnetic NiPS$_3$ through Synchrotron-Based $μ$-ARPES and Alkali Metal Dosing</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="electronic-structure-360d.html">electronic-structure</a> · <a href="vdw-correction-360d.html">vdw-correction</a></div></td>
-<td>Yifeng Cao et al.</td>
-<td><a href="http://arxiv.org/abs/2407.02715">2407.02715</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2505.03698.html">Bridging constrained random-phase approximation and linear response theory for computing Hubbard parameters</a></div></td>
-<td>Alberto Carta et al.</td>
-<td><a href="http://arxiv.org/abs/2505.03698">2505.03698</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.09001.html">Surprisingly High Redundancy in Electronic Structure Data</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="electronic-structure-360d.html">electronic-structure</a> · <a href="materials-science-360d.html">materials-science</a></div></td>
-<td>Sazzad Hossain et al.</td>
-<td><a href="http://arxiv.org/abs/2507.09001">2507.09001</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20114.html">Geometry, electronic structure, and optical properties of boron cages: A first-principles DFT study</a></div></td>
-<td>Kashinath T. Chavan et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20114">2512.20114</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20313.html">Finite-Temperature Thermally-Assisted-Occupation Density Functional Theory, Ab Initio Molecular Dynamics, and Quantum Mechanics/Molecular Mechanics Methods</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="electronic-structure-360d.html">electronic-structure</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Shaozhi Li et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20313">2512.20313</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20366.html">Intercalant-induced Kekule ordering and gap opening in quasi-free-standing graphene</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a></div></td>
-<td>Huu Thoai Ngo et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20366">2512.20366</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20424.html">Iterative learning scheme for crystal structure prediction with anharmonic lattice dynamics</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="crystal-structure-360d.html">crystal-structure</a> · <a href="free-energy-360d.html">free-energy</a> · <a href="mlip-360d.html">mlip</a> · <a href="phase-transition-360d.html">phase-transition</a> · <a href="structure-prediction-360d.html">structure-prediction</a></div></td>
-<td>Hao Gao et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20424">2512.20424</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20564.html">Kinetic energy constructed from exact gradient expansion of second order in uniform gas limit</a></div></td>
-<td>Abhishek Bhattacharjee et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20564">2512.20564</a></td>
 </tr>
 </tbody></table>

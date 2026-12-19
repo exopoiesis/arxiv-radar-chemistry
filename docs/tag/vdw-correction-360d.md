@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>vdw-correction — 360d</h1>
-  <span class="paper-count">139 papers</span>
+  <span class="paper-count">137 papers</span>
   <nav class="window-nav"><a href="vdw-correction-7d.html">7d</a> <a href="vdw-correction-30d.html">30d</a> <a href="vdw-correction-90d.html">90d</a> <strong>360d</strong> <a href="vdw-correction-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -836,17 +836,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02086.html">Liquid-vapor critical behavior of the TIP4P/2005 water model: effects of NaCl solutes and hydrophobic confinement</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
 <td>Mayank Sharma et al.</td>
 <td><a href="http://arxiv.org/abs/2601.02086">2601.02086</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.02715.html">Revealing the Electronic Structure of van der Waals Antiferromagnetic NiPS$_3$ through Synchrotron-Based $μ$-ARPES and Alkali Metal Dosing</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="dft-360d.html">dft</a> · <a href="electronic-structure-360d.html">electronic-structure</a></div></td>
-<td>Yifeng Cao et al.</td>
-<td><a href="http://arxiv.org/abs/2407.02715">2407.02715</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19391.html">Ab initio prediction of strain-tunable spin defects in quasi-1D TiS3 and NbS3 nanowires</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="ab-initio-360d.html">ab-initio</a></div></td>
-<td>Jordan Chapman et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19391">2512.19391</a></td>
 </tr>
 </tbody></table>

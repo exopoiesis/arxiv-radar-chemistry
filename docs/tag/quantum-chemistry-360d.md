@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>quantum-chemistry — 360d</h1>
-  <span class="paper-count">324 papers</span>
+  <span class="paper-count">322 papers</span>
   <nav class="window-nav"><a href="quantum-chemistry-7d.html">7d</a> <a href="quantum-chemistry-30d.html">30d</a> <a href="quantum-chemistry-90d.html">90d</a> <strong>360d</strong> <a href="quantum-chemistry-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1946,17 +1946,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21385.html">Hybrid digital-analog protocols for simulating quantum multi-body interactions</a></div></td>
 <td>Or Katz et al.</td>
 <td><a href="http://arxiv.org/abs/2512.21385">2512.21385</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20064.html">FastMPS: Revisit Data Parallel in Large-scale Matrix Product State Sampling</a></div></td>
-<td>Yaojian Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20064">2512.20064</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20414.html">Topological resolution of conical intersection seams and the coupled cluster bifurcation via mixed Hodge modules</a></div><div class="paper-tags"><a href="electronic-structure-360d.html">electronic-structure</a></div></td>
-<td>Prasoon Saurabh</td>
-<td><a href="http://arxiv.org/abs/2512.20414">2512.20414</a></td>
 </tr>
 </tbody></table>

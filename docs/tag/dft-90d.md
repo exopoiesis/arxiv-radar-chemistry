@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>dft — 90d</h1>
-  <span class="paper-count">490 papers</span>
+  <span class="paper-count">489 papers</span>
   <nav class="window-nav"><a href="dft-7d.html">7d</a> <a href="dft-30d.html">30d</a> <strong>90d</strong> <a href="dft-360d.html">360d</a> <a href="dft-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2948,11 +2948,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.23689.html">Effects of particle-induced electron emission on transport properties in electrically-biased plasma sheaths under fusion-relevant conditions</a></div></td>
 <td>Lucio Murillo et al.</td>
 <td><a href="http://arxiv.org/abs/2609.23689">2609.23689</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.22794.html">Pressure-induced unconventional charge-density-wave states in kagome metal AV3Sb5 (A = K, Rb, Cs)</a></div></td>
-<td>Zhimian Wu et al.</td>
-<td><a href="http://arxiv.org/abs/2609.22794">2609.22794</a></td>
 </tr>
 </tbody></table>

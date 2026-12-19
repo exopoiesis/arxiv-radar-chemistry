@@ -5,9 +5,9 @@ title: "Chemistry arxiv-radar"
 
 # Chemistry arxiv-radar
 
-_Updated 2026-12-18._
+_Updated 2026-12-19._
 
-**16945** chemistry-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**16946** chemistry-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
@@ -55,6 +55,12 @@ _Updated 2026-12-18._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.28900.html">Latent-X3: Antibody Design for Frontier Therapeutic Challenges</a></div></td>
 <td> Latent Labs Team et al.</td>
 <td><a href="http://arxiv.org/abs/2612.28900">2612.28900</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.29416.html">Executable annotations of SAE features</a></div><div class="paper-tags"><a href="tag/protein-llm-30d.html">protein-llm</a></div></td>
+<td>Aditya N. Singh</td>
+<td><a href="http://arxiv.org/abs/2612.29416">2612.29416</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-16</td>
@@ -187,11 +193,5 @@ _Updated 2026-12-18._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.21401.html">CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis</a></div><div class="paper-tags"><a href="tag/catalysis-30d.html">catalysis</a> · <a href="tag/dft-30d.html">dft</a> · <a href="tag/electronic-structure-30d.html">electronic-structure</a> · <a href="tag/gnn-30d.html">gnn</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
 <td>Taishiro Wakamiya et al.</td>
 <td><a href="http://arxiv.org/abs/2612.21401">2612.21401</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.21760.html">Bridging Generation and Ranking in Graph-Edit Retrosynthesis</a></div><div class="paper-tags"><a href="tag/retrosynthesis-30d.html">retrosynthesis</a></div></td>
-<td>Shuyang Jiao et al.</td>
-<td><a href="http://arxiv.org/abs/2612.21760">2612.21760</a></td>
 </tr>
 </tbody></table>

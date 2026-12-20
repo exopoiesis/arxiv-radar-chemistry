@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>diffusion-model — 30d</h1>
-  <span class="paper-count">31 papers</span>
+  <span class="paper-count">35 papers</span>
   <nav class="window-nav"><a href="diffusion-model-7d.html">7d</a> <strong>30d</strong> <a href="diffusion-model-90d.html">90d</a> <a href="diffusion-model-360d.html">360d</a> <a href="diffusion-model-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,42 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27316.html">Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded Interfaces</a></div><div class="paper-tags"><a href="band-gap-30d.html">band-gap</a> · <a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
+<td>Bryant Yuhao Liu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27316">2612.27316</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24153.html">On Data-Regularized Entropic Optimal Transport and Exponentially-Tilted Joint Diffusion Models</a></div><div class="paper-tags"><a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
+<td>Marco Bertolini et al.</td>
+<td><a href="http://arxiv.org/abs/2612.24153">2612.24153</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24484.html">Learning Fermi surfaces from quasiparticle interference with conditional generative diffusion models</a></div><div class="paper-tags"><a href="2d-materials-30d.html">2d-materials</a> · <a href="ab-initio-30d.html">ab-initio</a> · <a href="electronic-structure-30d.html">electronic-structure</a> · <a href="generative-model-30d.html">generative-model</a></div></td>
+<td>Greta Lupi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.24484">2612.24484</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22590.html">Twist Redistribution and Mechanical Work Driven by Traveling Growth in a Pre-Twisted Self-Oscillating Gel</a></div></td>
+<td>Shunsuke Kobayashi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22590">2612.22590</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19554.html">Toward scalable virtual imaging trials: Synthesizing virtual patient populations using guided diffusion models informed by body size</a></div></td>
+<td>Cornelio Salvador III Salinas et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19554">2612.19554</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19636.html">LapDiGS: Real-Time Anatomy-Consistent Laparoscopic Simulation via Video Diffusion and Relightable Gaussian Splatting</a></div><div class="paper-tags"><a href="materials-science-30d.html">materials-science</a></div></td>
+<td>Xuanwei Chang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19636">2612.19636</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.16201.html">Sampling correlated nucleons in $^{16}$O with flow matching generative model</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="generative-model-30d.html">generative-model</a> · <a href="monte-carlo-30d.html">monte-carlo</a></div></td>
@@ -188,17 +224,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.27188.html">Generating grain boundary structures at a specified energy with a symmetry-constrained diffusion model</a></div><div class="paper-tags"><a href="generative-model-30d.html">generative-model</a></div></td>
 <td>Kazuya Miyamoto et al.</td>
 <td><a href="http://arxiv.org/abs/2611.27188">2611.27188</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.26186.html">Reward misalignment as an opportunity for materials discovery</a></div><div class="paper-tags"><a href="materials-discovery-30d.html">materials-discovery</a></div></td>
-<td>Ryotaro Okabe et al.</td>
-<td><a href="http://arxiv.org/abs/2611.26186">2611.26186</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.26359.html">Learning from Context: Leave-One-Out Prediction in Jump Diffusions</a></div></td>
-<td>Christian Wald</td>
-<td><a href="http://arxiv.org/abs/2611.26359">2611.26359</a></td>
 </tr>
 </tbody></table>

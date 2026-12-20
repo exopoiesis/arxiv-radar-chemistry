@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>molecular-generation — 360d</h1>
-  <span class="paper-count">143 papers</span>
+  <span class="paper-count">144 papers</span>
   <nav class="window-nav"><a href="molecular-generation-7d.html">7d</a> <a href="molecular-generation-30d.html">30d</a> <a href="molecular-generation-90d.html">90d</a> <strong>360d</strong> <a href="molecular-generation-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,24 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28622.html">MolToken: Scaling a Molecular Foundation Model with Unified Graph Tokenization across Chemical and Biological Space</a></div></td>
+<td>Shanyuan Cui et al.</td>
+<td><a href="http://arxiv.org/abs/2612.28622">2612.28622</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.25694.html">Property-Aware Molecular Representation Learning for Inverse Molecular Design via Conditional Diffusion Prior VAEs</a></div><div class="paper-tags"><a href="generative-model-360d.html">generative-model</a> · <a href="molecular-representation-360d.html">molecular-representation</a></div></td>
+<td>Daiki Koge</td>
+<td><a href="http://arxiv.org/abs/2612.25694">2612.25694</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-13</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13364.html">Retrieval-Augmented Activation Steering for Fine-Grained Molecule Editing</a></div><div class="paper-tags"><a href="property-prediction-360d.html">property-prediction</a></div></td>
+<td>Yan Sun et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13364">2612.13364</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-13</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20626.html">Synthesizability-Guided Discrete Diffusion Model for Molecular Generation</a></div><div class="paper-tags"><a href="generative-model-360d.html">generative-model</a> · <a href="retrosynthesis-360d.html">retrosynthesis</a></div></td>
@@ -860,17 +878,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2505.21318.html">Beyond Chemical QA: Evaluating LLM&#x27;s Chemical Reasoning with Modular Chemical Operations</a></div><div class="paper-tags"><a href="drug-discovery-360d.html">drug-discovery</a> · <a href="property-prediction-360d.html">property-prediction</a> · <a href="retrosynthesis-360d.html">retrosynthesis</a></div></td>
 <td>Hao Li et al.</td>
 <td><a href="http://arxiv.org/abs/2505.21318">2505.21318</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.13704.html">A study of EHVI vs fixed scalarization for molecule design</a></div><div class="paper-tags"><a href="bayesian-optimization-360d.html">bayesian-optimization</a> · <a href="drug-discovery-360d.html">drug-discovery</a> · <a href="molecular-representation-360d.html">molecular-representation</a></div></td>
-<td>Anabel Yong et al.</td>
-<td><a href="http://arxiv.org/abs/2507.13704">2507.13704</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20135.html">MolAct: An Agentic RL Framework for Molecular Editing and Property Optimization</a></div><div class="paper-tags"><a href="reinforcement-learning-360d.html">reinforcement-learning</a></div></td>
-<td>Zhuo Yang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20135">2512.20135</a></td>
 </tr>
 </tbody></table>

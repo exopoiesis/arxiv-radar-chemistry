@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dft — 360d</h1>
-  <span class="paper-count">1993 papers</span>
+  <span class="paper-count">1992 papers</span>
   <nav class="window-nav"><a href="dft-7d.html">7d</a> <a href="dft-30d.html">30d</a> <a href="dft-90d.html">90d</a> <strong>360d</strong> <a href="dft-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -17,9 +17,21 @@ current_window: 360d
 <tbody>
 <tr class="paper">
 <td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27896.html">NOMUS-preview, A Neural Operator Model for Universal Simulation</a></div><div class="paper-tags"><a href="materials-science-360d.html">materials-science</a></div></td>
+<td>E. W. et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27896">2612.27896</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-17</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28720.html">Microscopic origin of contrasting molecular diffusion on atomically flat two-dimensional materials</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="catalysis-360d.html">catalysis</a> · <a href="thermal-properties-360d.html">thermal-properties</a> · <a href="vdw-correction-360d.html">vdw-correction</a></div></td>
 <td>Noah J. Hourigan et al.</td>
 <td><a href="http://arxiv.org/abs/2612.28720">2612.28720</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23659.html">A compact physical representation for learning the Kohn-Sham potential</a></div><div class="paper-tags"><a href="materials-discovery-360d.html">materials-discovery</a></div></td>
+<td>Jialin Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.23659">2612.23659</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-14</td>
@@ -11954,23 +11966,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21666.html">Linear Foundation Model for Quantum Embedding: Data-Driven Compression of the Ghost Gutzwiller Variational Space</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
 <td>Samuele Giuli et al.</td>
 <td><a href="http://arxiv.org/abs/2512.21666">2512.21666</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.10298.html">GEARS H: Accurate machine-learned Hamiltonians for next-generation device-scale modeling</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="electronic-structure-360d.html">electronic-structure</a></div></td>
-<td>Anubhab Haldar et al.</td>
-<td><a href="http://arxiv.org/abs/2506.10298">2506.10298</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21077.html">Active Learning Guided Computational Discovery of 2D Materials with Large Spin Hall Conductivity</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="ab-initio-360d.html">ab-initio</a> · <a href="active-learning-360d.html">active-learning</a> · <a href="chemical-space-360d.html">chemical-space</a> · <a href="magnetic-properties-360d.html">magnetic-properties</a></div></td>
-<td>Abhijeet J. Kale et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21077">2512.21077</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21142.html">Thermodynamic sampling of materials using neutral-atom quantum computers</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
-<td>Bruno Camino et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21142">2512.21142</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>dft — 30d</h1>
-  <span class="paper-count">166 papers</span>
+  <span class="paper-count">163 papers</span>
   <nav class="window-nav"><a href="dft-7d.html">7d</a> <strong>30d</strong> <a href="dft-90d.html">90d</a> <a href="dft-360d.html">360d</a> <a href="dft-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -17,9 +17,21 @@ current_window: 30d
 <tbody>
 <tr class="paper">
 <td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27896.html">NOMUS-preview, A Neural Operator Model for Universal Simulation</a></div><div class="paper-tags"><a href="materials-science-30d.html">materials-science</a></div></td>
+<td>E. W. et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27896">2612.27896</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-17</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28720.html">Microscopic origin of contrasting molecular diffusion on atomically flat two-dimensional materials</a></div><div class="paper-tags"><a href="2d-materials-30d.html">2d-materials</a> · <a href="catalysis-30d.html">catalysis</a> · <a href="thermal-properties-30d.html">thermal-properties</a> · <a href="vdw-correction-30d.html">vdw-correction</a></div></td>
 <td>Noah J. Hourigan et al.</td>
 <td><a href="http://arxiv.org/abs/2612.28720">2612.28720</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23659.html">A compact physical representation for learning the Kohn-Sham potential</a></div><div class="paper-tags"><a href="materials-discovery-30d.html">materials-discovery</a></div></td>
+<td>Jialin Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.23659">2612.23659</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-14</td>
@@ -980,35 +992,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.28324.html">MatHarness: Towards Long-Horizon Open-ended AutoResearch for Computational Materials Science</a></div><div class="paper-tags"><a href="catalysis-30d.html">catalysis</a> · <a href="materials-science-30d.html">materials-science</a></div></td>
 <td>Yanlin Fei et al.</td>
 <td><a href="http://arxiv.org/abs/2611.28324">2611.28324</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.25646.html">AdsNet: A Graph Neural Network for Direct Adsorption Energy Prediction</a></div><div class="paper-tags"><a href="catalysis-30d.html">catalysis</a> · <a href="gnn-30d.html">gnn</a> · <a href="mlip-30d.html">mlip</a></div></td>
-<td>Changzhi Ai et al.</td>
-<td><a href="http://arxiv.org/abs/2611.25646">2611.25646</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.25907.html">Ab-initio study of magnetic interaction in RNiO2: role of rare-earth size and epitaxial strain</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a></div></td>
-<td>Ramasamy Murugesan et al.</td>
-<td><a href="http://arxiv.org/abs/2611.25907">2611.25907</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.25928.html">Thermal investigation of buffer and transition layers in AlGaN HEMT stacks</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="thermal-properties-30d.html">thermal-properties</a></div></td>
-<td>Simon Fernbach et al.</td>
-<td><a href="http://arxiv.org/abs/2611.25928">2611.25928</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.25944.html">Alloying effects on the interface cohesion of grain boundaries in the Ni--Fe--Cr system</a></div></td>
-<td>Aljoscha Felix Baumann et al.</td>
-<td><a href="http://arxiv.org/abs/2611.25944">2611.25944</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.26533.html">Emergent Fatigue Dynamics from Foundational Interatomic Potentials</a></div><div class="paper-tags"><a href="mlip-30d.html">mlip</a> · <a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
-<td>Jingye Tan et al.</td>
-<td><a href="http://arxiv.org/abs/2611.26533">2611.26533</a></td>
 </tr>
 </tbody></table>

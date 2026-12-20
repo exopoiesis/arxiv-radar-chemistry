@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>ab-initio — 360d</h1>
-  <span class="paper-count">1472 papers</span>
+  <span class="paper-count">1471 papers</span>
   <nav class="window-nav"><a href="ab-initio-7d.html">7d</a> <a href="ab-initio-30d.html">30d</a> <a href="ab-initio-90d.html">90d</a> <strong>360d</strong> <a href="ab-initio-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24484.html">Learning Fermi surfaces from quasiparticle interference with conditional generative diffusion models</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="diffusion-model-360d.html">diffusion-model</a> · <a href="electronic-structure-360d.html">electronic-structure</a> · <a href="generative-model-360d.html">generative-model</a></div></td>
+<td>Greta Lupi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.24484">2612.24484</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-14</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21289.html">Relativistic Dynamics in Resolving the Neutron-Deuteron Analyzing-Power Puzzle</a></div></td>
@@ -8834,17 +8840,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23741.html">Quantization of Physical Interaction Strengths via Singular Moduli</a></div></td>
 <td>Prasoon Saurabh</td>
 <td><a href="http://arxiv.org/abs/2512.23741">2512.23741</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20969.html">Ab initio Approach to Collective Excitations in Excitonic Insulators</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="excited-states-360d.html">excited-states</a></div></td>
-<td>Fengyuan Xuan et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20969">2512.20969</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21077.html">Active Learning Guided Computational Discovery of 2D Materials with Large Spin Hall Conductivity</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="active-learning-360d.html">active-learning</a> · <a href="chemical-space-360d.html">chemical-space</a> · <a href="dft-360d.html">dft</a> · <a href="magnetic-properties-360d.html">magnetic-properties</a></div></td>
-<td>Abhijeet J. Kale et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21077">2512.21077</a></td>
 </tr>
 </tbody></table>

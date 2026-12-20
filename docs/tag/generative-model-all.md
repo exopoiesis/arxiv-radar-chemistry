@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>generative-model — all</h1>
-  <span class="paper-count">891 papers</span>
+  <span class="paper-count">896 papers</span>
   <nav class="window-nav"><a href="generative-model-7d.html">7d</a> <a href="generative-model-30d.html">30d</a> <a href="generative-model-90d.html">90d</a> <a href="generative-model-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,10 +16,40 @@ current_window: all
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.25694.html">Property-Aware Molecular Representation Learning for Inverse Molecular Design via Conditional Diffusion Prior VAEs</a></div><div class="paper-tags"><a href="molecular-generation-all.html">molecular-generation</a> · <a href="molecular-representation-all.html">molecular-representation</a></div></td>
+<td>Daiki Koge</td>
+<td><a href="http://arxiv.org/abs/2612.25694">2612.25694</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.25761.html">Multi-objective molecular inverse design through weighted and autonomous preference optimization</a></div></td>
+<td>Andrew Salij et al.</td>
+<td><a href="http://arxiv.org/abs/2612.25761">2612.25761</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24484.html">Learning Fermi surfaces from quasiparticle interference with conditional generative diffusion models</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="ab-initio-all.html">ab-initio</a> · <a href="diffusion-model-all.html">diffusion-model</a> · <a href="electronic-structure-all.html">electronic-structure</a></div></td>
+<td>Greta Lupi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.24484">2612.24484</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22052.html">An Interpretable and Invertible Structure-Chemistry Distance for Crystals</a></div></td>
+<td>Rogério Almeida Gouvêa et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22052">2612.22052</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-14</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22296.html">CrystalGenBench: benchmarking crystal generative models for physically viable prototype discovery</a></div><div class="paper-tags"><a href="materials-discovery-all.html">materials-discovery</a></div></td>
 <td>Ke-Xin Pang et al.</td>
 <td><a href="http://arxiv.org/abs/2612.22296">2612.22296</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23165.html">Trained classically, deployed on 100-qubit processors: quantum generative models for spin-ensemble thermometry</a></div></td>
+<td>Oleksandr Kyriienko</td>
+<td><a href="http://arxiv.org/abs/2612.23165">2612.23165</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-13</td>

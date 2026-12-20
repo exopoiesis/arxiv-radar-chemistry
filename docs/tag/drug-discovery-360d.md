@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>drug-discovery — 360d</h1>
-  <span class="paper-count">454 papers</span>
+  <span class="paper-count">451 papers</span>
   <nav class="window-nav"><a href="drug-discovery-7d.html">7d</a> <a href="drug-discovery-30d.html">30d</a> <a href="drug-discovery-90d.html">90d</a> <strong>360d</strong> <a href="drug-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2720,23 +2720,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22031.html">From In Silico to In Vitro: Evaluating Molecule Generative Models for Hit Generation</a></div><div class="paper-tags"><a href="chemical-space-360d.html">chemical-space</a> · <a href="generative-model-360d.html">generative-model</a> · <a href="molecular-representation-360d.html">molecular-representation</a></div></td>
 <td>Nagham Osman et al.</td>
 <td><a href="http://arxiv.org/abs/2512.22031">2512.22031</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.13704.html">A study of EHVI vs fixed scalarization for molecule design</a></div><div class="paper-tags"><a href="bayesian-optimization-360d.html">bayesian-optimization</a> · <a href="molecular-generation-360d.html">molecular-generation</a> · <a href="molecular-representation-360d.html">molecular-representation</a></div></td>
-<td>Anabel Yong et al.</td>
-<td><a href="http://arxiv.org/abs/2507.13704">2507.13704</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20958.html">ReACT-Drug: Reaction-Template Guided Reinforcement Learning for de novo Drug Design</a></div><div class="paper-tags"><a href="chemical-space-360d.html">chemical-space</a> · <a href="reinforcement-learning-360d.html">reinforcement-learning</a></div></td>
-<td>R Yadunandan et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20958">2512.20958</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21301.html">Transcriptome-Conditioned Personalized De Novo Drug Generation for AML Using Metaheuristic Assembly and Target-Driven Filtering</a></div><div class="paper-tags"><a href="free-energy-360d.html">free-energy</a> · <a href="generative-model-360d.html">generative-model</a> · <a href="protein-ligand-360d.html">protein-ligand</a></div></td>
-<td>Abdullah G. Elafifi et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21301">2512.21301</a></td>
 </tr>
 </tbody></table>

@@ -17,14 +17,14 @@ current_window: 7d
 <tbody>
 <tr class="paper">
 <td>2026-12-13</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13364.html">Retrieval-Augmented Activation Steering for Fine-Grained Molecule Editing</a></div><div class="paper-tags"><a href="molecular-generation-7d.html">molecular-generation</a></div></td>
+<td>Yan Sun et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13364">2612.13364</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-13</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20583.html">CatalytOne: A Graph-Language Multimodal Model for Catalytic Materials</a></div><div class="paper-tags"><a href="materials-discovery-7d.html">materials-discovery</a> · <a href="multimodal-llm-7d.html">multimodal-llm</a></div></td>
 <td>Yanjie Li et al.</td>
 <td><a href="http://arxiv.org/abs/2612.20583">2612.20583</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27570.html">Learning Shared Crystal-Language Representations through Progressive Alignment</a></div><div class="paper-tags"><a href="crystal-structure-7d.html">crystal-structure</a></div></td>
-<td>Xianrong Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.27570">2612.27570</a></td>
 </tr>
 </tbody></table>

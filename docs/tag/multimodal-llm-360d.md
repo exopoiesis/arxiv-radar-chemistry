@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24609.html">Composed Image Retrieval for Cultural Heritage Collections through Query Reformulation with Generative Multimodal Large Language Models</a></div></td>
+<td>Fan Xu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.24609">2612.24609</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-13</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20583.html">CatalytOne: A Graph-Language Multimodal Model for Catalytic Materials</a></div><div class="paper-tags"><a href="materials-discovery-360d.html">materials-discovery</a> · <a href="property-prediction-360d.html">property-prediction</a></div></td>
 <td>Yanjie Li et al.</td>
@@ -548,11 +554,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23024.html">With Great Context Comes Great Prediction Power: Classifying Objects via Geo-Semantic Scene Graphs</a></div><div class="paper-tags"><a href="materials-science-360d.html">materials-science</a></div></td>
 <td>Ciprian Constantinescu et al.</td>
 <td><a href="http://arxiv.org/abs/2512.23024">2512.23024</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22257.html">LiveProteinBench: A Contamination-Free Benchmark for Assessing Models&#x27; Specialized Capabilities in Protein Science</a></div></td>
-<td>Dingyi Rong et al.</td>
-<td><a href="http://arxiv.org/abs/2512.22257">2512.22257</a></td>
 </tr>
 </tbody></table>

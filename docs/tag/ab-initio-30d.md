@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>ab-initio — 30d</h1>
-  <span class="paper-count">102 papers</span>
+  <span class="paper-count">97 papers</span>
   <nav class="window-nav"><a href="ab-initio-7d.html">7d</a> <strong>30d</strong> <a href="ab-initio-90d.html">90d</a> <a href="ab-initio-360d.html">360d</a> <a href="ab-initio-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24484.html">Learning Fermi surfaces from quasiparticle interference with conditional generative diffusion models</a></div><div class="paper-tags"><a href="2d-materials-30d.html">2d-materials</a> · <a href="diffusion-model-30d.html">diffusion-model</a> · <a href="electronic-structure-30d.html">electronic-structure</a> · <a href="generative-model-30d.html">generative-model</a></div></td>
+<td>Greta Lupi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.24484">2612.24484</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-14</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21289.html">Relativistic Dynamics in Resolving the Neutron-Deuteron Analyzing-Power Puzzle</a></div></td>
@@ -590,41 +596,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.28279.html">First-Principles Investigation of the {ScSe2} TMDs Monolayer: Structural Stability, Electronic and Optical Properties</a></div><div class="paper-tags"><a href="2d-materials-30d.html">2d-materials</a> · <a href="band-gap-30d.html">band-gap</a> · <a href="dft-30d.html">dft</a></div></td>
 <td>Takwa Ben Othman et al.</td>
 <td><a href="http://arxiv.org/abs/2611.28279">2611.28279</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.25907.html">Ab-initio study of magnetic interaction in RNiO2: role of rare-earth size and epitaxial strain</a></div><div class="paper-tags"><a href="dft-30d.html">dft</a></div></td>
-<td>Ramasamy Murugesan et al.</td>
-<td><a href="http://arxiv.org/abs/2611.25907">2611.25907</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.25928.html">Thermal investigation of buffer and transition layers in AlGaN HEMT stacks</a></div><div class="paper-tags"><a href="dft-30d.html">dft</a> · <a href="thermal-properties-30d.html">thermal-properties</a></div></td>
-<td>Simon Fernbach et al.</td>
-<td><a href="http://arxiv.org/abs/2611.25928">2611.25928</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.26233.html">Triplet adiabatic potential energy surfaces for the O($^3$P) + C$_2$(X$^1Σ_g^+$, a$^3Π_u$) reaction and quasiclassical trajectory dynamics</a></div><div class="paper-tags"><a href="free-energy-30d.html">free-energy</a></div></td>
-<td>A. Veselinova-Marinova et al.</td>
-<td><a href="http://arxiv.org/abs/2611.26233">2611.26233</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.26349.html">Perfumer: A Large Language Model-based Agentic Framework Accelerating Structural Relaxation and Electronic Band Prediction for First-Principle Calculation</a></div><div class="paper-tags"><a href="gnn-30d.html">gnn</a></div></td>
-<td>Zhiwei Li et al.</td>
-<td><a href="http://arxiv.org/abs/2611.26349">2611.26349</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.26404.html">Interpretation follows computation for deformed atomic nuclei</a></div></td>
-<td>G. Hagen et al.</td>
-<td><a href="http://arxiv.org/abs/2611.26404">2611.26404</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.26819.html">Recovering from Averages: An Inverse Problem Perspective on Machine-Learning Interatomic Potentials</a></div><div class="paper-tags"><a href="free-energy-30d.html">free-energy</a> · <a href="mlip-30d.html">mlip</a></div></td>
-<td>Tina Torabi et al.</td>
-<td><a href="http://arxiv.org/abs/2611.26819">2611.26819</a></td>
 </tr>
 </tbody></table>

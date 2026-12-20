@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 90d</h1>
-  <span class="paper-count">397 papers</span>
+  <span class="paper-count">395 papers</span>
   <nav class="window-nav"><a href="molecular-dynamics-7d.html">7d</a> <a href="molecular-dynamics-30d.html">30d</a> <strong>90d</strong> <a href="molecular-dynamics-360d.html">360d</a> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,10 +16,22 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27316.html">Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded Interfaces</a></div><div class="paper-tags"><a href="band-gap-90d.html">band-gap</a> · <a href="diffusion-model-90d.html">diffusion-model</a></div></td>
+<td>Bryant Yuhao Liu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27316">2612.27316</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-15</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23629.html">DuET-MD: Training-Free Rare-Event Steering for Frozen Molecular Dynamics Surrogates</a></div><div class="paper-tags"><a href="enhanced-sampling-90d.html">enhanced-sampling</a></div></td>
 <td>Sejin Na et al.</td>
 <td><a href="http://arxiv.org/abs/2612.23629">2612.23629</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24153.html">On Data-Regularized Entropic Optimal Transport and Exponentially-Tilted Joint Diffusion Models</a></div><div class="paper-tags"><a href="diffusion-model-90d.html">diffusion-model</a></div></td>
+<td>Marco Bertolini et al.</td>
+<td><a href="http://arxiv.org/abs/2612.24153">2612.24153</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-15</td>
@@ -2372,29 +2384,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.25317.html">Impact of Chemical Clustering on the Structural, Topological, and Functional Properties of Ba(Zr$_x$Ti$_{1-x}$)O$_3$: An Atomistic Simulation Study</a></div><div class="paper-tags"><a href="thermodynamic-integration-90d.html">thermodynamic-integration</a></div></td>
 <td>Matias Baldassin et al.</td>
 <td><a href="http://arxiv.org/abs/2609.25317">2609.25317</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.23564.html">Dual Role of Mobile Interstitials in Defect Kinetics: From Retardation to Acceleration</a></div><div class="paper-tags"><a href="free-energy-90d.html">free-energy</a> · <a href="thermodynamic-integration-90d.html">thermodynamic-integration</a></div></td>
-<td>Shihao Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2609.23564">2609.23564</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.23575.html">Multiscale Modeling of Ion Transport in Nanopores: Fitting Implicit-Water Radial Diffusion Profiles to Explicit-Water Molecular Dynamics</a></div><div class="paper-tags"><a href="monte-carlo-90d.html">monte-carlo</a></div></td>
-<td>Mónika Valiskó et al.</td>
-<td><a href="http://arxiv.org/abs/2609.23575">2609.23575</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.23620.html">Molecular dynamics simulations of DMSO-MeOH liquid mixtures. Effects of force fields on mixing properties</a></div></td>
-<td>M. Cruz-Sánchez et al.</td>
-<td><a href="http://arxiv.org/abs/2609.23620">2609.23620</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.23905.html">A Spatio-Temporal Generalisation of Green Kubo</a></div></td>
-<td>E. R. Smith et al.</td>
-<td><a href="http://arxiv.org/abs/2609.23905">2609.23905</a></td>
 </tr>
 </tbody></table>

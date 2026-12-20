@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.29391.html">Training Thermodynamic Language Models for Code by Semantic Mutational Learning</a></div><div class="paper-tags"><a href="protein-llm-360d.html">protein-llm</a></div></td>
+<td>Sai T. Reddy et al.</td>
+<td><a href="http://arxiv.org/abs/2612.29391">2612.29391</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-14</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22072.html">Boltzmann Is All You Need</a></div></td>
 <td>Sai T. Reddy</td>
@@ -1946,11 +1952,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21996.html">Interplay between electronic and phononic energy dissipation channels in the adsorption of CO on Cu(110)</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
 <td>Carmen A. Tachino et al.</td>
 <td><a href="http://arxiv.org/abs/2512.21996">2512.21996</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21301.html">Transcriptome-Conditioned Personalized De Novo Drug Generation for AML Using Metaheuristic Assembly and Target-Driven Filtering</a></div><div class="paper-tags"><a href="drug-discovery-360d.html">drug-discovery</a> · <a href="generative-model-360d.html">generative-model</a> · <a href="protein-ligand-360d.html">protein-ligand</a></div></td>
-<td>Abdullah G. Elafifi et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21301">2512.21301</a></td>
 </tr>
 </tbody></table>

@@ -17,6 +17,12 @@ current_window: 30d
 <tbody>
 <tr class="paper">
 <td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27756.html">A conditional flow matching model for heterogeneous catalyst design</a></div><div class="paper-tags"><a href="electrocatalysis-30d.html">electrocatalysis</a></div></td>
+<td>Dean M. Sweeney et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27756">2612.27756</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-17</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28720.html">Microscopic origin of contrasting molecular diffusion on atomically flat two-dimensional materials</a></div><div class="paper-tags"><a href="2d-materials-30d.html">2d-materials</a> · <a href="dft-30d.html">dft</a> · <a href="thermal-properties-30d.html">thermal-properties</a> · <a href="vdw-correction-30d.html">vdw-correction</a></div></td>
 <td>Noah J. Hourigan et al.</td>
 <td><a href="http://arxiv.org/abs/2612.28720">2612.28720</a></td>
@@ -164,11 +170,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.28324.html">MatHarness: Towards Long-Horizon Open-ended AutoResearch for Computational Materials Science</a></div><div class="paper-tags"><a href="dft-30d.html">dft</a> · <a href="materials-science-30d.html">materials-science</a></div></td>
 <td>Yanlin Fei et al.</td>
 <td><a href="http://arxiv.org/abs/2611.28324">2611.28324</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.25646.html">AdsNet: A Graph Neural Network for Direct Adsorption Energy Prediction</a></div><div class="paper-tags"><a href="dft-30d.html">dft</a> · <a href="gnn-30d.html">gnn</a> · <a href="mlip-30d.html">mlip</a></div></td>
-<td>Changzhi Ai et al.</td>
-<td><a href="http://arxiv.org/abs/2611.25646">2611.25646</a></td>
 </tr>
 </tbody></table>

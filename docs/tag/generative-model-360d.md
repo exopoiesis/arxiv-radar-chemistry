@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>generative-model — 360d</h1>
-  <span class="paper-count">466 papers</span>
+  <span class="paper-count">470 papers</span>
   <nav class="window-nav"><a href="generative-model-7d.html">7d</a> <a href="generative-model-30d.html">30d</a> <a href="generative-model-90d.html">90d</a> <strong>360d</strong> <a href="generative-model-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,10 +16,40 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.25694.html">Property-Aware Molecular Representation Learning for Inverse Molecular Design via Conditional Diffusion Prior VAEs</a></div><div class="paper-tags"><a href="molecular-generation-360d.html">molecular-generation</a> · <a href="molecular-representation-360d.html">molecular-representation</a></div></td>
+<td>Daiki Koge</td>
+<td><a href="http://arxiv.org/abs/2612.25694">2612.25694</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.25761.html">Multi-objective molecular inverse design through weighted and autonomous preference optimization</a></div></td>
+<td>Andrew Salij et al.</td>
+<td><a href="http://arxiv.org/abs/2612.25761">2612.25761</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24484.html">Learning Fermi surfaces from quasiparticle interference with conditional generative diffusion models</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="ab-initio-360d.html">ab-initio</a> · <a href="diffusion-model-360d.html">diffusion-model</a> · <a href="electronic-structure-360d.html">electronic-structure</a></div></td>
+<td>Greta Lupi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.24484">2612.24484</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22052.html">An Interpretable and Invertible Structure-Chemistry Distance for Crystals</a></div></td>
+<td>Rogério Almeida Gouvêa et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22052">2612.22052</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-14</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22296.html">CrystalGenBench: benchmarking crystal generative models for physically viable prototype discovery</a></div><div class="paper-tags"><a href="materials-discovery-360d.html">materials-discovery</a></div></td>
 <td>Ke-Xin Pang et al.</td>
 <td><a href="http://arxiv.org/abs/2612.22296">2612.22296</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23165.html">Trained classically, deployed on 100-qubit processors: quantum generative models for spin-ensemble thermometry</a></div></td>
+<td>Oleksandr Kyriienko</td>
+<td><a href="http://arxiv.org/abs/2612.23165">2612.23165</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-13</td>
@@ -2804,11 +2834,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22272.html">Human-Aligned Generative Perception: Bridging Psychophysics and Generative Models</a></div><div class="paper-tags"><a href="diffusion-model-360d.html">diffusion-model</a></div></td>
 <td>Antara Titikhsha et al.</td>
 <td><a href="http://arxiv.org/abs/2512.22272">2512.22272</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21301.html">Transcriptome-Conditioned Personalized De Novo Drug Generation for AML Using Metaheuristic Assembly and Target-Driven Filtering</a></div><div class="paper-tags"><a href="drug-discovery-360d.html">drug-discovery</a> · <a href="free-energy-360d.html">free-energy</a> · <a href="protein-ligand-360d.html">protein-ligand</a></div></td>
-<td>Abdullah G. Elafifi et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21301">2512.21301</a></td>
 </tr>
 </tbody></table>

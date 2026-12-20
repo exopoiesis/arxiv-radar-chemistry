@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>materials-discovery — 90d</h1>
-  <span class="paper-count">63 papers</span>
+  <span class="paper-count">67 papers</span>
   <nav class="window-nav"><a href="materials-discovery-7d.html">7d</a> <a href="materials-discovery-30d.html">30d</a> <strong>90d</strong> <a href="materials-discovery-360d.html">360d</a> <a href="materials-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,30 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28041.html">Don&#x27;t Put All Your Trust in One Bucket: Support-Preserving LLM-Guided Restarts for High-Dimensional Bayesian Optimization</a></div><div class="paper-tags"><a href="bayesian-optimization-90d.html">bayesian-optimization</a></div></td>
+<td>Yuxin Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.28041">2612.28041</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26436.html">FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation</a></div><div class="paper-tags"><a href="reinforcement-learning-90d.html">reinforcement-learning</a> · <a href="thermal-properties-90d.html">thermal-properties</a></div></td>
+<td>Jiahao Pi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.26436">2612.26436</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27172.html">Dynamical heterogeneity as quasiparticle spectroscopy</a></div></td>
+<td>Malte Bieringer et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27172">2612.27172</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23659.html">A compact physical representation for learning the Kohn-Sham potential</a></div><div class="paper-tags"><a href="dft-90d.html">dft</a></div></td>
+<td>Jialin Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.23659">2612.23659</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-14</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22296.html">CrystalGenBench: benchmarking crystal generative models for physically viable prototype discovery</a></div><div class="paper-tags"><a href="generative-model-90d.html">generative-model</a></div></td>

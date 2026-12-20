@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>quantum-chemistry — 360d</h1>
-  <span class="paper-count">322 papers</span>
+  <span class="paper-count">320 papers</span>
   <nav class="window-nav"><a href="quantum-chemistry-7d.html">7d</a> <a href="quantum-chemistry-30d.html">30d</a> <a href="quantum-chemistry-90d.html">90d</a> <strong>360d</strong> <a href="quantum-chemistry-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1934,17 +1934,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19778.html">Validation of Quantum Computing for Transition Metal Oxide-based Automotive Catalysis</a></div><div class="paper-tags"><a href="catalysis-360d.html">catalysis</a> · <a href="materials-science-360d.html">materials-science</a> · <a href="quantum-computing-360d.html">quantum-computing</a> · <a href="tmo-360d.html">tmo</a></div></td>
 <td>Yuntao Gu et al.</td>
 <td><a href="http://arxiv.org/abs/2512.19778">2512.19778</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21373.html">AInsteinBench: Benchmarking Coding Agents on Scientific Repositories</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="quantum-computing-360d.html">quantum-computing</a></div></td>
-<td>Titouan Duston et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21373">2512.21373</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21385.html">Hybrid digital-analog protocols for simulating quantum multi-body interactions</a></div></td>
-<td>Or Katz et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21385">2512.21385</a></td>
 </tr>
 </tbody></table>

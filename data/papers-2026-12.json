@@ -8025,6 +8025,32 @@
   ],
   "updated": "2026-12-08"
  },
+ "2612.13364": {
+  "abstract": "Molecular property optimization aims to improve selected properties of a lead molecule while preserving its desirable structural characteristics. Recent advances in molecular optimization and editing have improved the ability to generate molecules with desired properties, but accurately controlling the magnitude of property changes while preserving the input structure remains challenging. We propose RASE (Retrieval-Augmented Activation Steering for Molecular Editing), a framework for query-specific quantitative control over a frozen molecular editor. For each editing query, RASE retrieves relevant molecular editing pairs and uses them to adapt a lightweight variational steering module. A molecule-dependent representation and an explicit property-change condition are combined to generate a query-specific steering vector, which is injected into an intermediate hidden layer of the frozen backbone. This design enables explicit control over both the direction and magnitude of property changes without updating the molecular editor, and further supports compositional multi-property editing. Experiments on the Molecular Editing with Guided Action (MEGA) benchmark demonstrate that RASE improves property-change accuracy and editing success over the frozen molecular editor.",
+  "authors": [
+   "Yan Sun",
+   "Bochen Dong",
+   "Lianghong Chen",
+   "Pingzhao Hu"
+  ],
+  "categories": [
+   "q-bio.BM"
+  ],
+  "comment": null,
+  "first_author": "Yan Sun",
+  "pdf_url": "http://arxiv.org/pdf/2612.13364",
+  "primary_category": "q-bio.BM",
+  "published": "2026-12-08",
+  "tags": [
+   "molecular-generation",
+   "property-prediction"
+  ],
+  "title": "Retrieval-Augmented Activation Steering for Fine-Grained Molecule Editing",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-13"
+ },
  "2612.13390": {
   "abstract": "Metal chalcohalides are emerging as lead-free absorber materials for optoelectronic applications owing to their tunable band gaps and chemical stability. In mixed-cation systems such as CuBiSeCl$_2$, the stereo chemically active Bi$^{3+}$ lone pair and Cu$^{+}$ delocalisation make many local coordination environments energetically accessible, resulting in a complex and largely unexplored polymorph landscape. Here we combine symmetry-constrained random crystal structure prediction (CSP) using a foundation machine-learning interatomic potential with density functional theory validation to map this landscape for the recently synthesized CuBiSeCl$_2$. This framework recovers the experimental $Pnma$ phase and identifies eight previously unreported low-energy polymorphs within 100~meV/atom. Among these, the $Cmc2_1$ and $P2_12_12_1$ phases with direct, and indirect band gaps of 1.22 and 1.10~eV, respectively, with symmetry-allowed band-edge transitions, and optical absorption in the visible range, making them promising photovoltaic absorber candidates. The polar $P3m1$ phase shows sizable Rashba spin splitting at both the valence and conduction band edges, with sizeable $α_R = 1.71$~eV\\,Å at the VBM, suggesting potential for spintronic applications. These results demonstrate that machine-learning-accelerated structure prediction can efficiently uncover functional chalcohalide polymorphs for optoelectronic and spintronic applications.",
   "authors": [
@@ -11103,6 +11129,32 @@
   ],
   "updated": "2026-12-11"
  },
+ "2612.19115": {
+  "abstract": "Antimicrobial peptide design requires balancing goals such as activity, potency, toxicity-related properties and sequence diversity. Earlier computational work looked at methods like autoencoders, protein language models, diffusion-based generation and property-guided peptide optimization. This work combines those ideas in a framework that uses generation branches for different peptide lengths and ranks the resulting candidates according to several predicted properties. Peptides of 5-40 amino acids and 41-60 amino acids are handled separately. Candidate evaluation considers predicted activity, pMIC, hemolysis, sequence novelty and physicochemical properties. Selection is based on Pareto-based optimization, with an added rule that predicted hemolysis must not worsen compared to a defined baseline. This rule gives a way to pick candidates while balancing competing objectives. The antimicrobial peptide framework was tested through reconstruction analysis, comparisons with candidate populations, objective-space analysis, sequence novelty assessment and model-associated attribution. Across the two length groups the final population contained 1,000 computationally generated antimicrobial peptide candidates. Statistical analysis found differences in some antimicrobial peptide comparisons but the effect sizes were negligible. These results do not support a claim of improvement across all evaluated objectives. All biological properties reported were predicted computationally not measured. The antimicrobial peptide sequences should therefore be treated as candidates for investigation with independent-seed evaluation and experimental validation needed to confirm whether the antimicrobial peptide framework produces reliable improvements in antimicrobial activity, potency and safety-related properties.",
+  "authors": [
+   "Anshul Chaudhary",
+   "Abhishek Verma",
+   "Ritesh Maurya"
+  ],
+  "categories": [
+   "q-bio.BM",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "comment": "12 pages, 6 figures, 5 tables",
+  "first_author": "Anshul Chaudhary",
+  "pdf_url": "http://arxiv.org/pdf/2612.19115",
+  "primary_category": "q-bio.BM",
+  "published": "2026-12-02",
+  "tags": [
+   "protein-llm"
+  ],
+  "title": "DLAMP: Dual-Length Transformer-VAE and Latent Diffusion for Multi-Objective Antimicrobial Peptide Design",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-02"
+ },
  "2612.19149": {
   "abstract": "The excess energy and pressure of a strongly screened Yukawa fluid (screening parameter $κ$ in the range $5\\leq κ\\leq 12$) are calculated using molecular dynamics (MD) simulations. These results are used to verify the accuracy of the variational approach that uses the fluid of hard spheres as a reference system, and a relatively high precision of this method is documented. We also show that the energy and pressure cannot be described by the ion sphere model, which works well at weak screening. The Rosenfeld-Tarazona scaling for the thermal component of excess energy remains applicable but in a slightly modified form compared to the weak screening regime. The effective inverse-power-law exponent is determined. The excess entropy is evaluated from the variational approach and from the MD excess energy data, and a good agreement is demonstrated. These results can be of some interest in the context of complex plasmas and colloidal suspensions as well as for systems in the vicinity of soft-to-hard interaction crossover in general.",
   "authors": [
@@ -11200,6 +11252,35 @@
   "title": "An LLM Agentic Workflow for Building Martini 3 Coarse-Grained Models of Small and Drug-Like Molecules",
   "topics": [
    "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.19302": {
+  "abstract": "The interpretation of subsurface lithology and stratigraphic organisation from well logs is particularly challenging in data-limited offshore basins, where limited core availability restricts independent geological calibration. Noise-induced fluctuations can further obscure petrophysical patterns, complicating the identification of meaningful intervals through unsupervised analysis. This study examines the influence of frequency-domain signal conditioning on latent-space representation and geological characterisation using well-log measurements from Well C, Offshore Keta Basin. The methodology combines log-specific Fast Fourier Transform filtering, convolutional autoencoder-based representation learning, and K-means clustering to identify and organise multivariate petrophysical patterns. Filtering yielded estimated signal-to-noise ratio improvements of approximately 5-13 dB across the evaluated field logs. More significantly, clustering of the conditioned representations reduced depth-wise cluster transitions from 490 to 33 ($93.3\\%$), while increasing mean transition-zone width from 3.5 to 53.1 m. The resulting clusters exhibited distinguishable petrophysical signatures associated with sandy shale and carbonate-rich intervals, with the latter showing clearer vertical localisation. These changes indicate that signal conditioning materially affects cluster fragmentation and the vertical organisation of petrophysical responses. The findings demonstrate the potential of the proposed analytical approach for characterising well-log patterns in settings where core-based calibration is limited, while independent geological validation and assessment across additional wells remain necessary.",
+  "authors": [
+   "Hamdiya Adams",
+   "Theophilus Ansah-Narh",
+   "Daniel K. Asiedu",
+   "Bruce K. Banoeng-Yakubo",
+   "Thomas Armah",
+   "Joseph B. Tan- doh",
+   "Daniel Adjei"
+  ],
+  "categories": [
+   "physics.geo-ph",
+   "cs.AI",
+   "physics.app-ph",
+   "stat.AP"
+  ],
+  "comment": "26 pages, 16 figures, submitted for publication in Artificial Intelligence in Geosciences",
+  "first_author": "Hamdiya Adams",
+  "pdf_url": "http://arxiv.org/pdf/2612.19302",
+  "primary_category": "physics.geo-ph",
+  "published": "2026-12-11",
+  "tags": [],
+  "title": "Fast Fourier Transform-Based Denoising and Unsupervised Geological Interpretation of Well Logs: Stratigraphic and Facies Characterisation in Well C, Offshore Keta Basin",
+  "topics": [
+   "Generative Design & Molecule Optimization"
   ],
   "updated": "2026-12-11"
  },
@@ -11361,6 +11442,36 @@
   ],
   "updated": "2026-12-11"
  },
+ "2612.19554": {
+  "abstract": "Purpose: Virtual imaging trials require virtual patient populations that replicate the anatomical and body-size variability found in real populations. Traditional human modeling relies on a time-consuming process involving scan acquisition, organ segmentation and registration, and model refinement, making large-scale population expansion less feasible. The purpose of this study was to develop a scalable framework for creating whole-body virtual patient models using a conditional latent diffusion model (DukeGen-BMI). Methods and Materials: This study used a training dataset of 2500 whole-body CT patients selected to form a population with a wide range of heights and weights. The bodies were augmented using grid warps and converted into embeddings using a pretrained encoder. These patients were paired with a body-size metric that served as the condition for the latent diffusion model. Cross-attention and classifier-free guidance were utilized to improve adherence to this condition. The realism of the generated patients was characterized using two proposed metrics. CT simulation was performed on the generated patients to demonstrate the utility of body-size-controlled generation. Results: DukeGen-BMI enabled the generation of virtual patients with user-specified body mass characteristics. Using the proposed framework, the condition body mass index input and the actual virtual patient index output had a mean absolute percentage error of 7.66%. The Frechet distance between the synthetic and real patients using the encoder feature network was 5.3e-5, compared with 4.7e-4 using current state-of-the-art models. Conclusions: DukeGen-BMI provides a scalable approach for realistic generation of whole-body virtual patient models with controlled body sizes. This framework can improve virtual imaging populations by replicating the anatomical and body-size diversity of patient populations.",
+  "authors": [
+   "Cornelio Salvador III Salinas",
+   "Pengfei Guo",
+   "Can Zhao",
+   "Pooyan Sahbaee",
+   "Ehsan Abadi",
+   "Ehsan Samei",
+   "Daguang Xu",
+   "William P. Segars"
+  ],
+  "categories": [
+   "cs.CV",
+   "physics.med-ph"
+  ],
+  "comment": null,
+  "first_author": "Cornelio Salvador III Salinas",
+  "pdf_url": "http://arxiv.org/pdf/2612.19554",
+  "primary_category": "cs.CV",
+  "published": "2026-12-12",
+  "tags": [
+   "diffusion-model"
+  ],
+  "title": "Toward scalable virtual imaging trials: Synthesizing virtual patient populations using guided diffusion models informed by body size",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-12"
+ },
  "2612.19557": {
   "abstract": "We present AIMS-Matter, an AI agent that lets researchers use natural language to set up and run first-principles calculations. A large language model interprets user requests and plans workflows. AIMS-Matter then calls specialized tools to build atomic structures, prepare and check input files, manage cluster jobs, and analyze results. Researchers can use these tools individually or combine them in an end-to-end workflow. Currently, AIMS-Matter supports foundational electronic-structure calculations alongside three active research domains---catalysis, defects, and lattice dynamics. We illustrate these workflows with three examples: band-structure calculations for bulk silicon, hydrogen adsorption on Pt(111), and calculations of silicon phonons and lattice thermal conductivity. AIMS-Matter automates routine setup, execution, and analysis while allowing researchers to specify the physical model and trace reported results back to the underlying calculations. By connecting reusable tools for first-principles calculations, AIMS-Matter aims to serve as computational infrastructure for materials research.",
   "authors": [
@@ -11410,6 +11521,32 @@
   "title": "Encyclopedia Design for the Singularity: Finite Print Codices, Epistemic Telemetry, and External Benchmark Architecture for Machine-Speed Knowledge, Demonstrated on Index & Plate Volume I",
   "topics": [
    "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-12"
+ },
+ "2612.19636": {
+  "abstract": "Generating training data through surgical simulation provides an alternative to collecting data from real laparoscopic procedures. However, the visual domain gap between simulated and real surgical scenes limits the use of synthetic data for robotic learning. Existing image and video translation methods can improve visual realism, but maintaining temporal and geometric consistency while enabling real-time interaction remains challenging. We propose a sim-to-real framework that uses video diffusion for appearance initialization and Gaussian Splatting for real-time laparoscopic rendering. We adapt a video diffusion model to real laparoscopic videos and introduce four control branches for depth, edge, optical flow, and semantic segmentation. The generated multi-view observations are used to jointly optimize tissue-specific Gaussian representations, material properties, and illumination parameters. By binding Gaussians to the simulator meshes, the learned tissue appearance follows tissue deformation and changes in illumination without repeated diffusion inference. Our method improves the visual realism of the original simulator output and achieves the highest long-term point tracking accuracy among the seven evaluated methods. After 48 frames, 84.97% of continuously visible points are tracked within 3 pixels of their ground-truth positions on average (Percentage of Correct Keypoints, PCK@3px). COLMAP reconstruction from our rendered images achieves the lowest Chamfer distance to the ground truth anatomical surface. Our framework enables real-time interactive simulation at 17.57 and 30.28 frames per second (FPS) using one and four NVIDIA RTX A6000 GPUs, respectively. This framework provides a simulation environment for robotic learning with realistic visual observations and access to geometric ground truth. Our code will be made publicly available upon acceptance.",
+  "authors": [
+   "Xuanwei Chang",
+   "Fangjie Li",
+   "Ayberk Acar",
+   "Jie Ying Wu"
+  ],
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "23 pages, 7 figures, 4 tables",
+  "first_author": "Xuanwei Chang",
+  "pdf_url": "http://arxiv.org/pdf/2612.19636",
+  "primary_category": "cs.CV",
+  "published": "2026-12-12",
+  "tags": [
+   "diffusion-model",
+   "materials-science"
+  ],
+  "title": "LapDiGS: Real-Time Anatomy-Consistent Laparoscopic Simulation via Video Diffusion and Relightable Gaussian Splatting",
+  "topics": [
+   "Generative Design & Molecule Optimization"
   ],
   "updated": "2026-12-12"
  },
@@ -11529,6 +11666,7 @@
   ],
   "title": "Strong Impact of Interfacial Bonding on Thermal Transport across Si/GaN Heterointerfaces",
   "topics": [
+   "Generative Design & Molecule Optimization",
    "Quantum Chemistry & Force Fields"
   ],
   "updated": "2026-12-12"
@@ -11746,6 +11884,26 @@
   ],
   "updated": "2026-12-12"
  },
+ "2612.20237": {
+  "abstract": "Dirtflow generates and edits Minecraft structures from text and the surrounding blocks. The player selects a region and describes the desired change; the model produces valid game blocks within it and preserves the world outside it exactly. We adapt the pretrained 3D backbones of TRELLIS 1.0 to read block states and predict them directly, replacing its mesh and appearance decoders with a categorical readout. After training on Minecraft schematics using 6 L4 GPUs, the model generates recognizable houses and trees, completes partial structures, and adapts construction to existing terrain, but struggles with details and complex requests. In constructed tests, 53 of 96 generations make the required connections to existing blocks and preserve specified openings. Disabling the block-information channels in both stages reduces this to none. Material-stage conditioning also improves block choices during completion and repair. Our experiments trace some failures to the separation of geometry from materials and show continued gains in geometry reconstruction with more structure training.",
+  "authors": [
+   "Ivan Banny"
+  ],
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "28 pages, including 18 pages of supplementary material. Code: https://github.com/IvanBanny/dirtflow-v0",
+  "first_author": "Ivan Banny",
+  "pdf_url": "http://arxiv.org/pdf/2612.20237",
+  "primary_category": "cs.CV",
+  "published": "2026-12-12",
+  "tags": [],
+  "title": "Dirtflow: Adapting 3D Generative Models for Minecraft World Editing",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-12"
+ },
  "2612.20290": {
   "abstract": "Coarse-graining replaces groups of particles with single effective ones, making time and length scales accessible that fine-grained molecular dynamics simulations cannot reach. The effective interaction, however, is no longer conservative: modeling it requires a dissipative force and an associated random force by the fluctuation-dissipation relation. Machine-learned force fields that integrate physical laws offer great promise compared to pure black-box approaches in physically consistent modeling. Optimizing network parameters using iterative gradient descent algorithms (e.g., Adam) is, however, often computationally expensive and can lead to slow convergence. In this contribution, we build the dissipative DPD structure into a random feature graph network instead: the force is pairwise, acts along the line joining the two particles by construction, and splits into a conservative and a dissipative term. The hidden weights of the graph network are sampled at random from a data-dependent distribution, instead of using iterative optimization with gradient descent. This allows us to use a single linear system solve to train the final layer weights. We evaluate our framework on coarse-grained data generated with LAMMPS and report that training the same architecture with gradient descent is 3.9x worse on accuracy while being 630x slower. We further evaluate our method and report that it can reproduce the physics of the reference: its temperature, equilibrium structure, and short-time dynamics.",
   "authors": [
@@ -11802,6 +11960,7 @@
   "tags": [],
   "title": "UniDriveDreamer2: Geometry-Guided Dual-Stream Diffusion for Joint Driving Video and LiDAR Generation",
   "topics": [
+   "Generative Design & Molecule Optimization",
    "Protein & Biomolecules"
   ],
   "updated": "2026-12-13"
@@ -11935,6 +12094,7 @@
   ],
   "title": "Synthesizability-Guided Discrete Diffusion Model for Molecular Generation",
   "topics": [
+   "Generative Design & Molecule Optimization",
    "Reaction, Synthesis & Catalysis"
   ],
   "updated": "2026-12-13"
@@ -12520,6 +12680,34 @@
   ],
   "updated": "2026-12-14"
  },
+ "2612.21452": {
+  "abstract": "Generative sampling and probability density estimation are fundamental tasks in computational science and engineering. We develop a unified framework for both tasks when the target probability density function (PDF) is known up to a normalization constant or when only empirical samples are available. We formulate probability transport as an inverse problem governed by the continuity equation, with the target score as the terminal condition. This formulation eliminates the need to estimate the normalization constant in the first scenario or reconstruct the target PDF in the second. Physics-informed neural networks (PINNs) jointly learn the transport velocity field and the evolving log-density, enabling sample generation through the learned probability flow and direct density evaluation without numerical integration along transport trajectories. The terminal score formulation facilitates amortized sampling and density estimation for parameterized families without learning parameter-dependent normalization constants. Experiments on Gaussian mixtures and Boltzmann distributions demonstrate recovery of multimodal distributions and cross-dimensional dependencies, with improved recovery of low-probability modes compared with the tested normalizing flow models. Scientific applications include nonequilibrium molecular velocity generation and direct moment evaluation for direct simulation Monte Carlo (DSMC), as well as Bayesian posterior sampling in a high-dimensional latent space. Experiments on parameterized Boltzmann distributions demonstrate amortized sampling and density estimation using a single pre-trained model without parameter-specific retraining. These results demonstrate the potential of the framework to provide reusable and complementary particle-based and continuous-density representations of complex probability distributions for scientific computing.",
+  "authors": [
+   "Shuqi Cui",
+   "Lefeng Xie",
+   "Xiaoli Chen",
+   "Fei Fei",
+   "Tianbai Xiao",
+   "Deng Pan",
+   "Xuhui Meng"
+  ],
+  "categories": [
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Shuqi Cui",
+  "pdf_url": "http://arxiv.org/pdf/2612.21452",
+  "primary_category": "physics.comp-ph",
+  "published": "2026-12-14",
+  "tags": [
+   "monte-carlo"
+  ],
+  "title": "Learning probability flows from physics for density estimation and generative sampling",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-14"
+ },
  "2612.21760": {
   "abstract": "Single-step retrosynthesis predicts the reactants of a target product, and these predictions guide the expansion of candidate routes in computer-aided synthesis planning. Under limited search budgets, higher-ranked predictions are typically explored earlier, making top-1 accuracy particularly relevant. Graph-edit models, an important class of retrosynthesis methods, may generate the ground-truth reactants within the beam without ranking them first, revealing a generation-ranking gap. On USPTO-50K, a reproduced Graph2Edits baseline places the ground-truth reactants within its top-10 candidates for 90.4% of reactions, but ranks them first for only 55.1%. To investigate this gap, we examine three aspects of candidate ranking: trajectory scoring, prediction stability, and the mismatch between stepwise training and beam-level decoding. Based on these analyses, we propose FoRD, a ranking-aware training-and-decoding framework for graph-edit retrosynthesis. FoRD combines length-normalized decoding with a two-view training objective built on label-smoothed supervision and Focused R-Drop. Length normalization mitigates trajectory-length bias, while label smoothing regularizes per-step action prediction. Focused R-Drop focuses cross-view consistency on high-probability actions and the ground-truth edit, reinforces the ground-truth action, applies a local margin against its strongest alternative, and aligns gold-path scores across stochastic views. Experiments on USPTO-50K demonstrate top-1 improvements across multiple retrosynthesis backbones and competitive performance in both reaction-class-unknown and reaction-class-known settings, without relying on external chemical knowledge.",
   "authors": [
@@ -12651,6 +12839,31 @@
   "title": "Physics-Informed Machine Learning in Spintronics: From Modeling and Inverse Problems to Neuromorphic and Autonomous Systems",
   "topics": [
    "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.22052": {
+  "abstract": "Evaluating generative models of crystals relies on a distance between structures, but the learned featurisers give distances that cannot be decomposed and representations that cannot be inverted. The augmented average minimum distance (AAMD) framework adds chemistry, a lattice block, and a scale-shape decomposition to the average minimum distance (AMD) while keeping its exact invariances, and resolves every distance into named blocks. Among crystals sharing a formula with training crystals, its metric representation R detects copies with a ROC AUC of 0.93 against StructureMatcher, above the pointwise distance distribution (0.89) and the AMD (0.87), and varies linearly under strain, displacement, and substitution. A decoder reconstructs 64.9% of test crystals from the extended representation, 81.3% with coordinates retrieved from training crystals. One representation is both an interpretable distance and a decodable latent space, in which a flow-matching model generates crystals as a first demonstration.",
+  "authors": [
+   "Rogério Almeida Gouvêa",
+   "Anand Babu",
+   "Anfal Anjum",
+   "Gian-Marco Rignanese"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "Main text and Supplementary Information, 98 pages. Code: https://github.com/modl-uclouvain/xtaldist; data: https://doi.org/10.5281/zenodo.25093884",
+  "first_author": "Rogério Almeida Gouvêa",
+  "pdf_url": "http://arxiv.org/pdf/2612.22052",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-14",
+  "tags": [
+   "generative-model"
+  ],
+  "title": "An Interpretable and Invertible Structure-Chemistry Distance for Crystals",
+  "topics": [
+   "Generative Design & Molecule Optimization"
   ],
   "updated": "2026-12-14"
  },
@@ -12821,6 +13034,7 @@
   ],
   "title": "CrystalGenBench: benchmarking crystal generative models for physically viable prototype discovery",
   "topics": [
+   "Generative Design & Molecule Optimization",
    "Large Language Models & Materials"
   ],
   "updated": "2026-12-14"
@@ -12911,6 +13125,32 @@
    "Quantum Chemistry & Force Fields"
   ],
   "updated": "2026-12-11"
+ },
+ "2612.22590": {
+  "abstract": "Belousov--Zhabotinsky (BZ) gels are self-oscillating materials in which chemical waves drive the propagation of swollen regions. Pre-twisting allows this traveling swelling to generate local oscillatory rotation, but how twist is redistributed and whether the motion can produce net mechanical work remain unclear. Here, we address these questions using a minimal continuum model of a pre-twisted BZ gel. Finite element simulations with one-way coupling between a reaction--diffusion model and growth mechanics qualitatively reproduce the experimentally observed twist redistribution as a chemical wave travels along the gel. It also shows that swelling-induced softening can reverse the local twist response. A reduced analytical model yields a criterion for this reversal based on the competing effects of swelling-induced expansion and softening on torsional rigidity: swollen regions gain twist when softening dominates and lose twist when expansion dominates. Under the prescribed loading, torque depends primarily on local swelling, whereas rotation depends on the spatial distribution of swelling. These distinct responses produce a torque--rotation loop, enabling net mechanical work extraction over each cycle. These findings suggest that pre-strain, structural design, and boundary conditions can convert local isotropic material responses into directional motion and mechanical work, providing additional design freedom for soft actuators alongside the choice of responsive materials.",
+  "authors": [
+   "Shunsuke Kobayashi",
+   "Go Taguma",
+   "Yuhei Yamada",
+   "Shingo Maeda",
+   "Ryuichi Tarumi"
+  ],
+  "categories": [
+   "cond-mat.soft"
+  ],
+  "comment": null,
+  "first_author": "Shunsuke Kobayashi",
+  "pdf_url": "http://arxiv.org/pdf/2612.22590",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-14",
+  "tags": [
+   "diffusion-model"
+  ],
+  "title": "Twist Redistribution and Mechanical Work Driven by Traveling Growth in a Pre-Twisted Self-Oscillating Gel",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-14"
  },
  "2612.22643": {
   "abstract": "Relating the performance of permanent magnets to their microstructure typically relies on expensive micromagnetic simulations. We develop a graph neural network surrogate for an embedded Stoner-Wohlfarth reduced-order model (ESW). We train it on 1612 synthetic microstructures, represented as grain adjacency graphs. All have the material properties of Nd2Fe14B and a non-magnetic intergranular phase. Three independently trained models predict coercivity, maximum energy product, and the applied field at which each grain switches. For coercivity, an R^2 = 0.97 is achieved on the test set. Gradient-based saliency analysis identifies the magnetocrystalline easy-axis orientation as the dominant feature for all prediction targets. Consistent with this finding, the maximum energy product without the non-magnetic phase can be described by a function of the volume-weighted easy-axis orientation alone. The maximum energy product of the magnet follows by multiplying with the squared volume fraction of the magnetic grains. Coercivity, by contrast, depends strongly on the microstructure. On larger microstructures outside the training range, the coercivity model still reaches R^2 = 0.82. Predictive uncertainty is quantified using heteroscedastic variance estimation, Monte Carlo dropout, and deep ensembles. While both approaches give accurate predictions and reasonable uncertainty estimates within the training distribution, in our setup only deep ensembles reliably predict higher epistemic uncertainty for out-of-distribution microstructures. Finally, the surrogate is applied to grain structures whose grain-size distribution and easy-axis misalignment are not well covered by the training data. It qualitatively reproduces the grain-size dependence of coercivity predicted by the ESW and observed experimentally in sintered NdFeB magnets, but systematically overestimates the coercivity.",
@@ -13036,6 +13276,54 @@
   ],
   "updated": "2026-12-14"
  },
+ "2612.23165": {
+  "abstract": "We propose a quantum generative model that is trained efficiently in total variation distance on probability distributions of interacting spin ensembles. We consider the thermal state of an effective Hamiltonian dressed by a dynamical sequence that corresponds to an instantaneous quantum polynomial-time (IQP) circuit. We show that all spin occupations are learned to high accuracy through a closed-form relation, with guarantees for the full distribution. We demonstrate that datasets can be augmented by deploying the learned model on quantum processors at scale. Running circuits with up to $102$ superconducting qubits, we generate $10^6$ samples within about ten seconds of cloud runtime and recover all $102$ occupations to within $0.004$ in the root mean square. From the dynamics of $100$ interacting qubits we also learn $153$ couplings with a median error of $5\\%$. Classical samplers do not keep up at larger scale. For IQP graphs of degree $20$ on $100$ qubits we estimate that exact sampling of $10^4$ bitstrings takes $16$ years on an exascale computer, and spoofers fitted to low-order correlations stay at a total variation distance of $0.3$ from a $24$-qubit model at occupations of one percent. We propose applications in which a model learned with few shots from real molecular or spin ensembles generates larger synthetic datasets and predicts unmeasured correlations and rare collective events, from nuclear-spin thermometry to the characterization of defects.",
+  "authors": [
+   "Oleksandr Kyriienko"
+  ],
+  "categories": [
+   "quant-ph",
+   "cond-mat.dis-nn"
+  ],
+  "comment": "main text 5.5 pages + 5 figures; 28 pages of appendices + SM with many figures",
+  "first_author": "Oleksandr Kyriienko",
+  "pdf_url": "http://arxiv.org/pdf/2612.23165",
+  "primary_category": "quant-ph",
+  "published": "2026-12-14",
+  "tags": [
+   "generative-model"
+  ],
+  "title": "Trained classically, deployed on 100-qubit processors: quantum generative models for spin-ensemble thermometry",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.23533": {
+  "abstract": "Existing geometry foundation models carry priors from natural scenes that transfer poorly to the colon, but real colonoscopy video lacks the ground-truth labels needed to adapt them. We present SemiColon, a synthetic data pipeline that produces colonoscopy video with both realistic appearance and exact labels. First, we simulate endoscope trajectories through colon segments of CT colonography scans to produce exact depth and camera labels. Second, a video generation model conditioned on this depth produces clips with the appearance of real colonoscopy, but with only approximate geometry. Then, we fit surface materials to the generated frames and re-render each clip on the segmented geometry, giving the training images realistic appearance and exact geometry and material labels. We fine-tune the multi-view geometry model Déjà View on 25,000 SemiColon clips to obtain DV-Colon, which predicts depth, camera poses, relative albedo, and specular highlights from endoscopic video. DV-Colon reduces depth error by 46% relative to the strongest baseline on the C3VD phantom benchmark. On whole synthetic videos, DV-Colon's camera trajectory error is 11.9 mm, against 47.0 mm for the next best model. We further evaluate geometry by inverse rendering of synthetic deforming scenes, where DV-Colon's predictions recover tissue motion with an error of 1.2 mm, against 3.2 mm from VGGT-$Ω$'s predictions. Physically based synthetic data thus offers a practical route to geometry foundation models in domains without real labels.",
+  "authors": [
+   "Romain Hardy",
+   "Lucia Morris",
+   "Andrea Dunn Beltran",
+   "Todd A. Brenner",
+   "Tyler M. Berzin",
+   "Pranav Rajpurkar"
+  ],
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "24 pages, 11 figures, 14 tables",
+  "first_author": "Romain Hardy",
+  "pdf_url": "http://arxiv.org/pdf/2612.23533",
+  "primary_category": "cs.CV",
+  "published": "2026-12-15",
+  "tags": [],
+  "title": "SemiColon: Learning Colonoscopy Geometry and Materials from Rendered Supervision",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-15"
+ },
  "2612.23629": {
   "abstract": "Protein dynamics is central to understanding biological function, while atomistic molecular dynamics simulation is too costly to observe rare transitions across high free-energy barriers. Recent MD surrogates accelerate trajectory generation by learning ps-to-ns finite-lag transitions, but faster propagation alone does not solve rare-event sampling: their default rollouts remain dominated by common transitions, making rare conformational transitions difficult to observe. We introduce DuET-MD, a training-free inference-time framework for steering frozen iterative MD surrogates. DuET-MD couples two particle processes along distinct inference axes: the internal decoder steps of next-frame generation and the physical-time steps of trajectory evolution. Within each next-frame generation, inner particles use guidance and intermediate resampling to discover promising transitions before frame completion. Across physical time, an outer particle process uses the selected frame together with an estimated local normalizer to properly weight and resample competing trajectory prefixes. This enables path conditioning without retraining the surrogate. Across protein-folding and cryptic-pocket-opening tasks, DuET-MD increases the recovery of rare-transition candidates over default surrogate rollouts under matched decoder-sampling budgets. We further evaluate geometric validity and mechanistic ordering not encoded in the steering objective. DuET-MD thus extends accelerated MD surrogates from fast rollout to training-free rare-transition sampling.",
   "authors": [
@@ -13058,6 +13346,42 @@
   "title": "DuET-MD: Training-Free Rare-Event Steering for Frozen Molecular Dynamics Surrogates",
   "topics": [
    "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.23659": {
+  "abstract": "Developing universal materials models is central to AI-driven materials discovery, yet transferable learning of electronic structures across vast chemical and structural spaces remains a major challenge. Here we introduce a compact physical representation of the Kohn-Sham potential based on the resolution-of-identity (RI) method, reducing the data size by two orders of magnitude with negligible loss of accuracy. By integrating this representation with the deep-learning density functional theory Hamiltonian (DeepH) framework, we develop DeepH-RI and demonstrate highly accurate, efficient, and transferable electronic-structure learning for both density functional theory and density functional perturbation theory. Remarkably, DeepH-RI achieves state-of-the-art prediction accuracy on a chemically diverse dataset comprising tens of thousands of structures spanning more than 20 elements, yielding a Hamiltonian mean absolute error of only 0.18 meV. These results highlight the key role of physical representation design in advancing universal materials models.",
+  "authors": [
+   "Jialin Li",
+   "Zechen Tang",
+   "Yang Li",
+   "Yuxiang Wang",
+   "Boheng Zhao",
+   "Honggeng Tao",
+   "Zixu Wang",
+   "Ruijie Xue",
+   "Qiyu Zeng",
+   "Baochun Wu",
+   "Chen Si",
+   "Wenhui Duan",
+   "Yong Xu"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.chem-ph"
+  ],
+  "comment": null,
+  "first_author": "Jialin Li",
+  "pdf_url": "http://arxiv.org/pdf/2612.23659",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-15",
+  "tags": [
+   "dft",
+   "materials-discovery"
+  ],
+  "title": "A compact physical representation for learning the Kohn-Sham potential",
+  "topics": [
+   "Large Language Models & Materials"
   ],
   "updated": "2026-12-15"
  },
@@ -13141,6 +13465,114 @@
   ],
   "updated": "2026-12-15"
  },
+ "2612.24150": {
+  "abstract": "Parity-time symmetry and the Brewster effect provide distinct mechanisms for reflectionless wave control, yet their interplay in metasurfaces remains largely unexplored. Here, we propose parity-time symmetric Brewster metasurfaces that support exceptional points and diabolic points in the presence of material loss and gain. The interplay between loss and gain gives rise to exceptional points associated with unidirectional reflectionlessness and enhanced sensitivity to refractive-index perturbations. By contrast, Fabry-Perot resonance and the Brewster effect give rise to two distinct types of diabolic points, both exhibiting bidirectional reflectionlessness. Notably, the Brewster diabolic point remains pinned at the Brewster angle as the loss-gain strength varies, enabling robust low-leakage signal transmission with strongly suppressed fields between the metasurfaces. Our findings reveal distinct routes to scattering degeneracies through the interplay of parity-time symmetry and the Brewster effect, with potential applications in optical sensing and secure communication.",
+  "authors": [
+   "Baiyu Gan",
+   "Boyuan Chang",
+   "Xiangyi Duan",
+   "Jie Luo"
+  ],
+  "categories": [
+   "physics.optics",
+   "physics.app-ph"
+  ],
+  "comment": null,
+  "first_author": "Baiyu Gan",
+  "pdf_url": "http://arxiv.org/pdf/2612.24150",
+  "primary_category": "physics.optics",
+  "published": "2026-12-15",
+  "tags": [],
+  "title": "Parity-Time Symmetric Brewster Metasurfaces",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.24153": {
+  "abstract": "We show that any exponentially-tilted diffusion model trained on a joint distribution solves an entropy-regularized optimal transport (OT) problem with the data coupling as reference, which we denote ``data-regularized'' entropic OT problem. We show that our proposed solution is optimal with respect to shifted marginals and we derive its exact relation to the classical entropic OT plan through a mutual information identity. Thanks to the flexibility in choosing data couplings and cost functions, our framework readily applies across diverse domains in chemistry and biology that typically require computationally intensive OT or Schrödinger Bridge algorithms. Crucially, by training a single joint diffusion model with standard score matching, our approach avoids complex iterative training schemes while achieving near state-of-the-art performance on several challenging tasks: molecular detoxification (mapping toxic molecules to inactive counterparts), single-cell perturbation response prediction, and transition path sampling in molecular dynamics.",
+  "authors": [
+   "Marco Bertolini",
+   "Tuan Le",
+   "Djork-Arné Clevert"
+  ],
+  "categories": [
+   "cs.LG",
+   "math.ST"
+  ],
+  "comment": "16 pages, 8 figures",
+  "first_author": "Marco Bertolini",
+  "pdf_url": "http://arxiv.org/pdf/2612.24153",
+  "primary_category": "cs.LG",
+  "published": "2026-12-15",
+  "tags": [
+   "diffusion-model",
+   "molecular-dynamics"
+  ],
+  "title": "On Data-Regularized Entropic Optimal Transport and Exponentially-Tilted Joint Diffusion Models",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.24320": {
+  "abstract": "Room-temperature optical control of solid-state emitters is hindered by sub-picosecond phonon dephasing. We show that plasmonic nanocavities provide intense local fields for sub-picosecond gates bypassing this dephasing, while the severe cavity loss is evaded via far-detuned Raman control of a coupled $Λ$-type molecule. Under non-Markovian dynamics, smooth pulses at large detuning $Δ$ preserve virtual-state coherence against incoherent excitation, suppressing cavity loss as $Δ^{-3}$ per gate. Concurrently, the lossy cavity delivers nearly distortion-free pulses with $>10^3$ off-resonant intensity enhancement below damage thresholds. At $300\\text{ K}$, universal single-qubit fidelities reach $\\ge 0.995$ ($99.82\\%$ per-Clifford fidelity over $50$ gates).",
+  "authors": [
+   "Yue You",
+   "Xiao-Jing Du",
+   "Jun He",
+   "Zhong-Jian Yang"
+  ],
+  "categories": [
+   "quant-ph",
+   "physics.optics"
+  ],
+  "comment": "19 pages, 9 figures (6 pages, 4 figures in main text; 13 pages, 5 figures in Supplemental Material)",
+  "first_author": "Yue You",
+  "pdf_url": "http://arxiv.org/pdf/2612.24320",
+  "primary_category": "quant-ph",
+  "published": "2026-12-15",
+  "tags": [],
+  "title": "Sub-Picosecond Single-Qubit Raman Control in a Room-Temperature Plasmonic Nanocavity",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.24484": {
+  "abstract": "Quasiparticle-interference (QPI) imaging is a central strategy to probe the electronic structure of quantum materials, including weakly interacting and strongly correlated systems. While electronic structure dictates the QPI, extracting a Fermi surface from a QPI map remains an open challenge, since different electronic structures can lead to similar QPI patterns. Here we show that generative machine learning based on a conditional diffusion model trained by combining theoretical first-principles electronic structures and effective models enables inferring Fermi surfaces from experimental QPI maps. We first demonstrate the methodology in a square-lattice family of band structures, showing that our algorithm predicts the multiple solutions compatible with simulated QPI. We then demonstrate our method with experimental measurements of 1H-NbSe$_2$, showing that the predicted Fermi surfaces from experimental data follow the prediction from first-principles methods. Finally, we take a first step towards strongly correlated materials with experimental QPI of the monolayer Mott insulator 1T-TaSe$_2$, and analyze the prospects of using our methodology for learning the electronic dispersion of Hubbard bands. Our results establish generative models trained on theoretical simulations as a promising strategy to learn Fermi surfaces from QPI measurements, providing a starting point for machine-learning-enabled extraction of quasiparticle dispersions from STM measurements.",
+  "authors": [
+   "Greta Lupi",
+   "Kasper Vesala",
+   "Anouar Moustaj",
+   "Ziying Wang",
+   "Somesh C. Ganguli",
+   "Adolfo O. Fumega",
+   "Peter Liljeroth",
+   "Jose L. Lado"
+  ],
+  "categories": [
+   "cond-mat.str-el",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "24 pages, 14 figures. Code: https://github.com/GretaLupi/FermiDiffusion, data and trained models: https://doi.org/10.5281/zenodo.24284695",
+  "first_author": "Greta Lupi",
+  "pdf_url": "http://arxiv.org/pdf/2612.24484",
+  "primary_category": "cond-mat.str-el",
+  "published": "2026-12-15",
+  "tags": [
+   "2d-materials",
+   "ab-initio",
+   "diffusion-model",
+   "electronic-structure",
+   "generative-model"
+  ],
+  "title": "Learning Fermi surfaces from quasiparticle interference with conditional generative diffusion models",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-15"
+ },
  "2612.24545": {
   "abstract": "The coordinated motion of animal groups is commonly explained by models in which individuals explicitly align their direction of travel with nearby neighbours. That explanation emerged from a sequence of impactful models and became the default before individual interactions could be measured. High-resolution tracking revealed strong responses to neighbour position but no evidence of explicit alignment in several fish species. In parallel, models showed that position-based interactions can generate aligned groups without explicit alignment. A sustained attraction-based research programme extended this capacity from aligned groups to three-dimensional structure, internal rearrangement, bistability, spontaneous switching, and collective predator evasion. It also identified asynchronous updating, anticipation, intermittent locomotion, and asymmetric sensing as mechanisms that alter the effects of attraction. Recent marching locust experiments found responses to neighbour bearing rather than explicit alignment in a system historically used to support the alignment paradigm. Here I synthesise these developments into an attraction-based account. Attraction provides positional coupling, while the timing and geometry of perception, decision-making, and locomotion convert positional information into effective directional order. Alignment may remain useful as a coarse-grained description, but need not be the underlying behavioural rule. Attraction, which forms and sustains groups, may also be a key driver of collective motion.",
   "authors": [
@@ -13185,6 +13617,31 @@
   "title": "Let It Beat with EchoCVDiff: Cross-View Generation of Full-Cycle Echocardiographic Videos from an Arbitrary Frame",
   "topics": [
    "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.24609": {
+  "abstract": "Composed Image Retrieval (CIR) aims to retrieve target images from an image gallery by combining a reference image with a textual modifier describing desired semantic changes. While recent CIR approaches operate primarily in a shared multimodal embedding space to perform CIR tasks, this paper empirically investigates a generative single-modality formulation for cultural heritage collections. Using a CIR benchmark designed for Galleries, Libraries, Archives, and Museums (GLAM) collections, we evaluate the effectiveness of our pipeline that converts reference images and textual modifiers into unified natural language descriptions via generative Multimodal Large Language Models (MLLMs). The generated descriptions are subsequently encoded by state-of-the-art retrieval models, such as OpenCLIP, to perform image retrieval against images in the collection. In addition, we examine the role of structured collection metadata in improving retrieval performance. In particular, we incorporate auxiliary metadata fields, including hierarchical annotations of materials and object types, as complementary information to the MLLM generation process. Experimental results demonstrate that incorporating these metadata improves retrieval performance comparing with those of not using metadata and that translating the metadata into English also increases performance in general. Our findings highlight the importance of metadata and hierarchical abstraction for multimodal retrieval in digital heritage collections and demonstrate the potential of generative CIR pipelines to support more feature-rich, researcher-directed exploration of GLAM collections. To facilitate reproducibility and future research, we release our code at https://github.com/StevenXuf/MLLMBasedCIR4GLAM.",
+  "authors": [
+   "Fan Xu",
+   "Yahanaa Mathansingh",
+   "Luis A. Leiva"
+  ],
+  "categories": [
+   "cs.IR",
+   "cs.CV"
+  ],
+  "comment": null,
+  "first_author": "Fan Xu",
+  "pdf_url": "http://arxiv.org/pdf/2612.24609",
+  "primary_category": "cs.IR",
+  "published": "2026-12-15",
+  "tags": [
+   "multimodal-llm"
+  ],
+  "title": "Composed Image Retrieval for Cultural Heritage Collections through Query Reformulation with Generative Multimodal Large Language Models",
+  "topics": [
+   "Large Language Models & Materials"
   ],
   "updated": "2026-12-15"
  },
@@ -13239,6 +13696,28 @@
   ],
   "updated": "2026-12-15"
  },
+ "2612.25477": {
+  "abstract": "Large language models (LLMs) have demonstrated promising capabilities in legal knowledge and reasoning, yet their performance remains underexplored in low-resource languages and jurisdiction-specific legal systems like Bangla. To address this gap, we introduce BaLeQA (Bangla Legal Question Answering), the first large-scale, human-verified benchmark specifically designed to evaluate LLMs on Bangladeshi law. BaLeQA comprises 3,717 multiple-choice questions (MCQs) and 342 open-ended questions collected from Bangladesh Bar Council and Bangladesh Judicial Service examination materials, with lawyer-authored reference answers for the written questions. Beyond providing a benchmark for Bangla legal question answering, BaLeQA introduces a comprehensive evaluation setup that examines both answer selection and open-ended legal reasoning. For MCQs, we assess option dependence, positional sensitivity and prompt effects through controlled perturbations. For open-ended questions, we introduce a human-in-the-loop evaluation framework that assesses model responses using a lawyer-validated rubric. This distinguishes BaLeQA from benchmarks that assess only closed-form legal knowledge or rely on automated evaluation alone. Experiments across diverse model families show that GPT-6-Luna and Gemini-3.1-Flash-Lite achieve the strongest overall performance, while Bangla-legal-specialized models consistently underperform stronger general-purpose systems.",
+  "authors": [
+   "Shuchismita Anwar",
+   "Swakkhar Shatabda",
+   "Mousumi Akter"
+  ],
+  "categories": [
+   "cs.CL"
+  ],
+  "comment": "23 pages, 11 figures, including appendices",
+  "first_author": "Shuchismita Anwar",
+  "pdf_url": "http://arxiv.org/pdf/2612.25477",
+  "primary_category": "cs.CL",
+  "published": "2026-12-15",
+  "tags": [],
+  "title": "BaLeQA: A Benchmark for Bangla Legal Question Answering",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-15"
+ },
  "2612.25498": {
   "abstract": "Allostery allows a perturbation at one site to alter protein function at a distant site, but how propagation relates to the change in function remains poorly understood, and whether it follows one dominant pathway is unclear.   We revisit anisotropic thermal diffusion (ATD), a non-equilibrium molecular dynamics method tracking kinetic energy redistribution after heating one residue. Inspired by ATD, we construct residue networks from three types of information: force-field interaction energies, structural contacts, and protein language-model substitution responses from sequence alone. The graph Laplacian gives transient diffusion and, under specified boundary conditions, stationary flow.   In PSD95-PDZ3 the five-residue arrival order reported by ATD is largely retained, and for this readout depends mainly on which residues are connected rather than on precise interaction strengths. The arrival order is transient; the stationary flow on the same graph is distributed across the network, and no single route can carry a majority of it.   We compare the readouts with published measurements at three perturbation sites that also differ in networks and measurements. The positive correlation of the stationary potential with coupling free energies from double-mutant cycles reverses once spatial distance is accounted for when the source is the buried histidine ATD heated, and remains moderate when it is the ligand-contacting residues. With the distal helix as the source, the readouts add no detectable explanatory power for binding changes from deep mutational scanning across 46 residues, once four structural covariates are controlled.   Reproducing propagation does not establish a functional allosteric pathway: a fixed network describes how a perturbation spreads, not the change in structure, the redistribution over conformational states, or how such changes alter binding and activity.",
   "authors": [
@@ -13262,6 +13741,85 @@
    "Protein & Biomolecules"
   ],
   "updated": "2026-12-15"
+ },
+ "2612.25607": {
+  "abstract": "Interpreting a spectral induced polarization (SIP) experiment chains many computations, from spectral quality checks and relaxation fits to pore-fluid chemistry, transport and pore-scale models, that are usually run by hand with unrecorded defaults and exclusions. Large-language-model (LLM) agents could carry out such chains, but they can produce numbers that no tool computed. We describe a deployed cloud agent for SIP laboratory data built on one rule: the language model plans, calls tools and explains, and every number comes from a tool. The system comprises a web frontend, event-driven ingest that keeps raw data immutable and records provenance, a curated store, a ReAct agent with a code sandbox, three separately deployed tool services (characterization, mechanistic modeling with PHREEQC and OpenPNM, and literature retrieval over 1,652 documents) behind schema-validated contracts, and a self-hosted tracing stack that records every model and tool call. \"Undetermined\" is an allowed answer, and data exclusions are logged. We verify the system with 583 unit and contract tests, 131 mutation tests that each remove one guardrail, a synthetic column with known truth, and live regression on the deployment. We then validate it on open data against an independent published reactive-transport model, with data held out. For the ZnBr$_2$ injection of Strobel et al. (2025), the model built from the agent's tools reproduces the measured imaginary-conductivity change spectra over 0.1-50 Hz with root-mean-square errors of 0.076, 0.086 and 0.117 $μ$S/cm for the three electrode pairs, against 0.213, 0.236 and 0.149 for the published model; the errors are the same at frequencies left out of the fit, and the agent's model is also better in a flush window it never saw. Scientific agents should be held to the standard of scientific models: measured data, an independent reference and held-out evidence.",
+  "authors": [
+   "Chao Zeng"
+  ],
+  "categories": [
+   "physics.geo-ph"
+  ],
+  "comment": "19 pages, 9 figures, 3 tables. Code: https://github.com/ChaoZeng-pnnl/Geophysics-Agent",
+  "first_author": "Chao Zeng",
+  "pdf_url": "http://arxiv.org/pdf/2612.25607",
+  "primary_category": "physics.geo-ph",
+  "published": "2026-12-15",
+  "tags": [],
+  "title": "A cloud-based scientific agentic system for geophysics analysis",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.25694": {
+  "abstract": "Inverse molecular design using molecular generative models aims to generate molecular structures with desired molecular properties. Although existing molecular generative models through latent representation incorporate target property information into conditional generation, the effectiveness of incorporating the target property into latent representation learning remains largely unexplored. Here, we investigate the effectiveness of property-aware molecular latent representation learning for inverse molecular design by introducing a Conditional Diffusion Prior Variational Autoencoder (CDP-VAE). CDP-VAE replaces the conventional Gaussian prior with a property-conditioned diffusion prior and jointly optimizes the encoder, decoder, and conditional prior, thereby encouraging the latent representations to capture property-relevant information about molecular structures. Through comparisons with conventional conditional generative models and ablation models across six physicochemical and bioactivity-related properties, we demonstrate that CDP-VAE improves both conditional generation accuracy and distributional similarity to the test set. Furthermore, probing analyses using Gaussian process regression show that the target property varies more smoothly across the latent space learned by CDP-VAE than across those learned without target property information. These findings highlight the importance of explicitly incorporating target property information into latent representation learning and provide insights into the design of molecular representations for conditional molecular generation.",
+  "authors": [
+   "Daiki Koge"
+  ],
+  "categories": [
+   "cs.LG",
+   "stat.ML"
+  ],
+  "comment": null,
+  "first_author": "Daiki Koge",
+  "pdf_url": "http://arxiv.org/pdf/2612.25694",
+  "primary_category": "cs.LG",
+  "published": "2026-12-16",
+  "tags": [
+   "generative-model",
+   "molecular-generation",
+   "molecular-representation"
+  ],
+  "title": "Property-Aware Molecular Representation Learning for Inverse Molecular Design via Conditional Diffusion Prior VAEs",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-16"
+ },
+ "2612.25761": {
+  "abstract": "We introduce a framework for generative molecular inverse design that uses weighted preferences to balance competing properties. The weights control how molecular comparisons are combined for direct preference optimization, translating design priorities into a training signal. This allows the model to pursue several desired properties while limiting losses in one as another improves. We demonstrate that weighted preferences steer generated property distributions while mitigating the loss of molecular uniqueness associated with more restrictive objectives across drug-like molecules, carbon dioxide-binding compounds, and energetic materials systems. We further show that preference weights can be updated autonomously in response to specified property targets, allowing the balance between objectives to change during training. These results establish structured preference optimization as a powerful approach for translating multiobjective molecular design requirements into generative models and directing them to favor molecules with preferred combinations of properties.",
+  "authors": [
+   "Andrew Salij",
+   "Taylor A. Cole",
+   "Megan C. Davis",
+   "R. Seaton Ullberg",
+   "Ryan C. Fortenberry",
+   "Edward F. Holby",
+   "Christopher J. Snyder",
+   "Ivana Matanovic",
+   "Cristina Garcia Cardona",
+   "Wilton J. M. Kort-Kamp"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cond-mat.mtrl-sci",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Andrew Salij",
+  "pdf_url": "http://arxiv.org/pdf/2612.25761",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-16",
+  "tags": [
+   "generative-model"
+  ],
+  "title": "Multi-objective molecular inverse design through weighted and autonomous preference optimization",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-16"
  },
  "2612.25896": {
   "abstract": "Identifying critical points of nonequilibrium phase transitions from the spatiotemporal evolution of microscopic configurations is an important problem in statistical physics. In this work, we propose a hybrid neural network combining a one-dimensional convolutional neural network (CNN) with a Transformer to investigate absorbing-state phase transitions in the one-dimensional fixed-energy Manna model, the conserved threshold transfer process (CTTP), and the conserved lattice gas (CLG). The network takes sequences of raw configurations sampled at discrete time steps as input. A multiscale CNN extracts spatial features from individual configurations, while the Transformer captures temporal correlations among different stages of the dynamical evolution through a self-attention mechanism. By combining neural network predictions with finite-size scaling analysis, we obtain critical densities of $ζ_c=0.949564$ and $ζ_c=0.930219$ for the Manna and CTTP models, respectively. For the CLG model, the estimated pseudocritical densities remain close to the exact critical density of $ζ_c=0.5$. Furthermore, an analysis of the attention weights for the Manna model reveals that the network assigns greater attention to later stages of the evolution in the subcritical and near-critical regimes than in the supercritical regime. These results demonstrate the potential of jointly learning spatial structures and temporal correlations for identifying critical points of absorbing-state phase transitions.",
@@ -13287,6 +13845,47 @@
   ],
   "updated": "2026-12-16"
  },
+ "2612.25968": {
+  "abstract": "Unsupervised anomaly detection is critical in real-world applications where labels are scarce, and dimensionality reduction has been widely employed. However, compressing data into a latent space may discard diverse aspects of normality, and existing ensemble methods do not explicitly address normality missed by a single space. This paper presents LENS, a boosting-based ensemble framework that focuses subsequent latent spaces on data points with high reconstruction errors. LENS uses contribution-aware filtering to exclude points that dominate individual latent spaces and reliability-aware weighting to suppress points whose contributions are unstable across consecutive spaces. In comprehensive experiments on 57 datasets, LENS achieved higher average detection performance than the compared methods. It also trained in seconds and provided fast, memory-efficient inference by compressing its ensemble into a single interpretable scoring function whose inference cost is independent of ensemble size. The source code and supplementary material are available at https://myeongchun.github.io/LENS/.",
+  "authors": [
+   "Myeongchun Kim",
+   "Susik Yoon"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "Accepted to WSDM' 27",
+  "first_author": "Myeongchun Kim",
+  "pdf_url": "http://arxiv.org/pdf/2612.25968",
+  "primary_category": "cs.LG",
+  "published": "2026-12-16",
+  "tags": [],
+  "title": "LENS: Learning an Ensemble of Normality Subspaces for Unsupervised Anomaly Detection",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-16"
+ },
+ "2612.26205": {
+  "abstract": "From PINs to recovery passphrases for cryptocurrency wallets, there is a demand for keeping secret information offline, in physical form, as a supplementary means for emergencies. This paper proposes CipherFlute, a method that encodes secret information into the tube lengths of multiple whistles embedded in a 3D-printed everyday object and reads it out from the pitches produced when the whistles are blown. Because the code is expressed as shape, the material and color of the storage medium are largely unconstrained, and a wide range of filaments for common FDM 3D printers can be used. The embedded whistle unit can be printed without support material over a 270-degree range of orientations, from -135 to +135 degrees about its long axis when laid flat, so it can be placed to suit the shapes of various everyday objects. We release as a toolkit the CAD data of the whistle unit, the encoding and decoding code, procedural information for decoding without any electronic device, and a skill for large language model agents that embeds whistles into everyday objects. Using the toolkit, we present examples designed by an AI: embeddings into a card, a box, a bookend, a 3D-printer filament spool, and image tiles made by dividing a picture into a grid.",
+  "authors": [
+   "Kazutaka Kurihara"
+  ],
+  "categories": [
+   "cs.HC"
+  ],
+  "comment": "Author-prepared English translation of the paper presented at WISS 2026 (in Japanese; non-archival)",
+  "first_author": "Kazutaka Kurihara",
+  "pdf_url": "http://arxiv.org/pdf/2612.26205",
+  "primary_category": "cs.HC",
+  "published": "2026-12-16",
+  "tags": [],
+  "title": "CipherFlute: Embedding Secrets in Everyday Objects with 3D-Printed Whistles That Can Be Decoded Without Special Equipment",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-16"
+ },
  "2612.26339": {
   "abstract": "Generating diverse, renderable, and editable 3D assets from sparse observations of a single home remains challenging. Synthesized scenes often lack the explicit spatial structure needed for editing and reuse. We present PanoWorld 2.0, a framework that closes the loop between whole-house reconstruction and generation. At its core is PanoWorld-Inverse, a room-centric feed-forward network that jointly reconstructs a renderable 3D Gaussian scene and its explicit spatial structure from sparse posed panoramas. Sparse panoramas leave parts of the home unobserved, and occlusions across rooms can make feature associations ambiguous during multiview fusion. To address these challenges, we organize spatial reasoning around rooms, which link local objects to the overall architecture. Predicted Gaussian centers anchor reconstruction and semantic features in a multiscale voxel pyramid. Entity-specific queries retrieve evidence from this pyramid, and room-centric relation attention uses predicted geometry to guide information exchange between room queries and queries for building elements and scene contents. From the recovered structure, we assemble an untextured white model that can be edited with PanoWorld-Edit. Conditioned on the resulting geometry and style references, PanoWorld synthesizes multiple whole-house panorama sequences. PanoWorld-Inverse reconstructs each sequence into a distinct 3D asset that can guide further generation. We introduce a benchmark of 3,118 homes furnished by professional designers. On 500 held-out homes, our fine-tuned model achieves an input-view PSNR of 30.37 dB. At an IoU threshold of 0.50, F1 scores are 87.47%, 53.69%, and 23.56% for room regions, building elements, and scene contents, respectively. An eight-round study on ten homes reveals cumulative geometric drift, particularly for building elements and major furnishings.",
   "authors": [
@@ -13308,6 +13907,39 @@
   "title": "PanoWorld 2.0: Closing the Loop for Whole-House Reconstruction and Generation",
   "topics": [
    "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-16"
+ },
+ "2612.26436": {
+  "abstract": "Generating thermodynamically competitive crystals while retaining novelty remains a central challenge in materials discovery. To address this challenge, we present FieldForge, a flow-based training framework that unifies pretraining (PT), supervised fine-tuning (SFT), and reinforcement learning (RL) within a single crystal generator. Pretraining combines a Transformer supporting variable atom counts with flow matching, while respecting crystal geometry throughout the generative process. SFT then adapts the pretrained generative distribution through controlled data selection, preparing the generator for RL without introducing additional training structures. RL uses a GRPO-inspired critic-free policy update to refine the same velocity field using stability, novelty, and diversity rewards, with stability estimates provided by an interatomic potential. On the MP-20 track of LeMat-GenBench, the pretrained FieldForge model achieves state-of-the-art stable-unique-novel (SUN) and metastable-unique-novel (MSUN) rates, combining thermodynamic quality with uniqueness and novelty. SFT followed by RL further improves generation performance on both MP-20 and Alex-MP-20, demonstrating the effectiveness of the complete training framework. Generated crystals match 55 ICSD-linked Materials Project entries absent from MP-20. Property calculations identify three candidates with promising mechanical, dielectric, or electronic transport properties.",
+  "authors": [
+   "Jiahao Pi",
+   "Yijun Li",
+   "Shiqian Tan",
+   "Caiyuan Ye",
+   "Canhui Li",
+   "Hanyu Gao",
+   "Quansheng Wu",
+   "Chenlin Chai"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Jiahao Pi",
+  "pdf_url": "http://arxiv.org/pdf/2612.26436",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-16",
+  "tags": [
+   "materials-discovery",
+   "reinforcement-learning",
+   "thermal-properties"
+  ],
+  "title": "FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation",
+  "topics": [
+   "Large Language Models & Materials"
   ],
   "updated": "2026-12-16"
  },
@@ -13342,6 +13974,30 @@
   ],
   "updated": "2026-12-16"
  },
+ "2612.26888": {
+  "abstract": "Predicting the behavior of a trapped-ion quantum processor requires modeling not only the atomic dynamics, but also the timing and internal state evolution of the control system. While ARTIQ (Advanced Real-Time Infrastructure for Quantum physics) is a widely used control system, existing simulators of its programs treat control sequences functionally and omit real-time device-level states that can alter the fields delivered to the ions. Here, we present a hardware-accurate trapped-ion simulation stack that combines cycle-level emulation of compiled ARTIQ control programs with reusable physical models parameterized by independent apparatus calibrations. We validate this framework against hardware logic records and the signals from a single $^{171}$Yb$^{+}$ ion, reproducing Ramsey phase shifts across synthesizer frequency steps and resets, multilevel off-resonant light shifts, coherent rotation errors, and photon-count statistics in measurement-based feedback loops. We extend this program to sequence design on a simulated $^{40}$Ca$^{+}$ system, by using a detailed description of joint internal-motional gate dynamics to diagnose and compensate coherent light-shift errors in a Mølmer-Sørensen gate and simulate a complete seven-qubit Steane code error-correction round. We show that control decoherence channels and shelving errors dominate the logical failure probability over entangling-gate infidelities, and that a stochastic Pauli approximation underestimates the cost of omitting the program's phase corrections. Finally, by deploying large-language-model agents on the stack, we demonstrate a workflow for parallel, hardware-free experimental development and protocol verification.",
+  "authors": [
+   "Duanyang Wang",
+   "Lu Qi",
+   "Yuanheng Xie",
+   "Norbert M. Linke",
+   "Kenneth R. Brown"
+  ],
+  "categories": [
+   "quant-ph"
+  ],
+  "comment": "17 pages, 6 figures, including Supplemental Material",
+  "first_author": "Duanyang Wang",
+  "pdf_url": "http://arxiv.org/pdf/2612.26888",
+  "primary_category": "quant-ph",
+  "published": "2026-12-16",
+  "tags": [],
+  "title": "A trapped-ion simulation stack driven by timing-accurate ARTIQ emulation",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-16"
+ },
  "2612.27101": {
   "abstract": "An environment-aware charge assignment method, XP-ESP, is proposed to improve binding affinity ranking in congeneric series of small molecules binding to protein targets, which is suitable to derive relative binding free energies with alchemical transformations. Involved simulations are known to be sensitive to ligand charge assignment, yet improving electrostatic parameterization has not consistently improved predictions. We introduce a charge prediction model that has been trained on the Aquamarine dataset with QM-optimized drug-like molecules with conformations derived from an aqueous environment and using atomic embedding features. The method is applied to 14 ligand series, each binding to a different target, with 293 complexes in total. Binding affinity ranking is compared with the commonly used semi-empirical charge assignment method AM1-BCC. For five series a significant ranking improvement is observed, for four series a comparable performance was obtained, whereas for the remaining five systems ligand ranking power declined. A straightforward criterion based on ligand electron properties and bind pocket composition is presented that allows to determine a priori which charge set is most beneficial for which series. Overall, the results suggest that XP-ESP charges are complementary to AM1-BCC charges and can be used to improve affinity ranking of various series with negligible additional computational cost.",
   "authors": [
@@ -13367,6 +14023,32 @@
   ],
   "updated": "2026-12-16"
  },
+ "2612.27172": {
+  "abstract": "Dynamical heterogeneity, in which different regions of a system relax at different rates, is widely regarded as a hallmark of glass formation and incipient dynamical arrest. Here we present a fully microscopic model in which it is equilibrium quasiparticle density fluctuations alone -- in the absence of quenched disorder, metastability, incipient dynamical arrest or a broad hierarchy of microscopic relaxation times -- which generate the peak in the four-point dynamical susceptibility characteristic of dynamical heterogeneity. For the topological magnet known as spin ice, we obtain a simple yet quantitative theory, without freely adjustable parameters, of line shape and temperature dependence of this susceptibility: it reflects quasiparticle nature, density and relaxation time, and it distinguishes diffusive from subdiffusive quasiparticle motion. Our theory accounts for the recent experiments in the paradigmatic spin ice compound $\\mathrm{Dy_2Ti_2O_7}$. More broadly, we present dynamical heterogeneity as a practical signal of quasiparticle deconfinement -- a highly desirable goal in materials experiment and quantum simulations. Our results extend the role of higher-order dynamical observables as simple yet powerful diagnostics of quasiparticle nature and properties, and suggest their use in an AI-enabled systematic materials discovery programme.",
+  "authors": [
+   "Malte Bieringer",
+   "Gianluca Teza",
+   "Claudio Castelnovo",
+   "Roderich Moessner"
+  ],
+  "categories": [
+   "cond-mat.str-el",
+   "cond-mat.stat-mech"
+  ],
+  "comment": "14 pages, 8 figures",
+  "first_author": "Malte Bieringer",
+  "pdf_url": "http://arxiv.org/pdf/2612.27172",
+  "primary_category": "cond-mat.str-el",
+  "published": "2026-12-16",
+  "tags": [
+   "materials-discovery"
+  ],
+  "title": "Dynamical heterogeneity as quasiparticle spectroscopy",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-16"
+ },
  "2612.27193": {
   "abstract": "The entanglement cost of a bipartite state is the minimum rate of Bell pairs per copy needed to prepare many copies of it under a set of allowed operations. Considering local operations and classical communication (LOCC) and operations that completely preserve states with positive partial transpose (PPT), we prove that a correlated catalyst of arbitrary dimension can never improve the cost in the standard setting of asymptotically vanishing error. However, catalysis can help in the zero-error setting, for which we give a formula based on the concept of broadcast regularization. Surprisingly, for any full rank state, catalysis allows us to achieve dilution at the standard rate, but at zero error. Moreover, we prove an exponential strong converse for entanglement dilution. In particular, under LOCC, the fidelity vanishes exponentially below the regularized entanglement of formation. The effect of correlated catalysis is then to remove the strong converse, reducing the cost of achieving squared fidelity $0<f<1$ to a fraction $f$ of the ordinary cost. The results follow from a surprising connection between smoothed and broadcast regularizations of entanglement measures.",
   "authors": [
@@ -13387,6 +14069,32 @@
   "title": "All about entanglement cost",
   "topics": [
    "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-16"
+ },
+ "2612.27316": {
+  "abstract": "Silicon carbide (SiC) bonding is critical to the fabrication of advanced power and high-temperature electronics, yet predicting fracture at bonded SiC-SiC interfaces under repeated loading remains prohibitively expensive with molecular dynamics (MD). We develop a diffusion-based generative machine learning framework that predicts atomic-scale crack evolution in polycrystalline SiC-SiC bonded structures under cyclic tensile loading, conditioned solely on an image of the initial microstructure. A dataset of 100 MD models, comprising 10 grain structures each with 10 void placements, was simulated over four loading cycles between 0 and 0.12 strain. An image-processing tool was developed to convert atomic configurations into images that distinguish grains, grain boundaries and cracks. Trained on these images, the diffusion model generates all 17 frames of the loading history in a single pass. On held-out test models, it reproduces the opening of interfacial cracks at peak strain, their closure upon unloading and the progressive broadening of grain boundary regions over successive cycles, with an overall mean structural similarity index (SSIM) of approximately 0.77 and a mean squared error (MSE) of approximately 0.023 relative to MD. Prediction error is largest at peak-strain frames, where crack opening is greatest. These results demonstrate that generative diffusion models can serve as a rapid surrogate for atomistic simulation when screening microstructures of bonded wide-bandgap semiconductor interfaces.",
+  "authors": [
+   "Bryant Yuhao Liu",
+   "Shengfeng Yang"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cs.LG"
+  ],
+  "comment": "14 pages, 8 figures",
+  "first_author": "Bryant Yuhao Liu",
+  "pdf_url": "http://arxiv.org/pdf/2612.27316",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-16",
+  "tags": [
+   "band-gap",
+   "diffusion-model",
+   "molecular-dynamics"
+  ],
+  "title": "Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded Interfaces",
+  "topics": [
+   "Generative Design & Molecule Optimization"
   ],
   "updated": "2026-12-16"
  },
@@ -13418,6 +14126,31 @@
    "Protein & Biomolecules"
   ],
   "updated": "2026-12-12"
+ },
+ "2612.27644": {
+  "abstract": "We present a perspective on what digital twins are and how they can serve chemical engineering research, education, and outreach. We view a digital twin as a virtual replica of a physical system that provides an immersive experience of its behavior, as a flight simulator does for an aircraft, and that can be used offline or connected to online data. We outline the key interconnected elements of a digital twin: data, physics, decisions, visualization, and inference. We argue that visualization is a central element of a digital twin that enables a realistic, interactive, 3D rendering of the system that is driven by a physical model and by data; inference is also a key element, as this extends visualization to variables that cannot be observed (e.g., internal states). Because a twin integrates these elements in a single object that can be examined at several scales (e.g., from molecular to equipment and to process scales), it also fosters systems thinking and multi-scale thinking. We emphasize that the creation of digital twins has been greatly facilitated by the emergence of large language models, which make it easier to generate, orchestrate, and validate visual renderings, physical models, algorithms, and interfaces that a twin requires. This allows practitioners and students to build twins, but we highlight that verification via engineering judgment and data is key to enable realism and consistency. We also highlight the synergy between digital twins and video games, in order to emphasize how twins are powerful tools that enable education and outreach. We describe the concept, philosophy, and workflow that we used to design a collection of twins with a state-of-the-art language model that connect different chemical engineering concepts and that target different uses and audiences.",
+  "authors": [
+   "Victor M. Zavala",
+   "Angan Mukherjee",
+   "Joseph C. Flory"
+  ],
+  "categories": [
+   "eess.SY",
+   "cs.CY",
+   "cs.ET",
+   "cs.HC"
+  ],
+  "comment": null,
+  "first_author": "Victor M. Zavala",
+  "pdf_url": "http://arxiv.org/pdf/2612.27644",
+  "primary_category": "eess.SY",
+  "published": "2026-12-16",
+  "tags": [],
+  "title": "Digital Twins for Chemical Engineering Research, Education, and Outreach",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-16"
  },
  "2612.27676": {
   "abstract": "Inverse folding uses a target biomolecular structure to design sequences that can fold into it. In complexes, sequence design also needs to account for interactions between components. Here we present ComplexMPNN, a unified model for protein, RNA and DNA inverse folding. Its hierarchical encoder integrates structural and chemical information across the complex, and its coupled flow decoder refines sequences at selected positions. It can design individual chains or multiple components together and complete partially specified sequences. Across monomer and complex benchmarks, ComplexMPNN improves sequence recovery and refolding performance. Context analyses show that its predictions respond to partner sequences and local chemistry. Experimental tests identified rhodopsin designs with pigmentation indicating successful expression and zinc-finger designs with DNA-binding activity. By allowing interacting proteins and nucleic acids to be designed together, ComplexMPNN provides a basis for developing new protein-RNA and protein-DNA recognition pairs. Such pairs could support synthetic gene circuits in which individual regulators recognize distinct target sequences, allowing different genes to be controlled separately.",
@@ -13453,6 +14186,135 @@
   "title": "Scalable and universal biomolecular inverse folding with ComplexMPNN",
   "topics": [
    "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-17"
+ },
+ "2612.27756": {
+  "abstract": "Designing heterogeneous catalysts requires identifying stable materials with targeted adsorbate-surface interactions. Yet, the vast chemical design space is difficult to navigate with traditional experimental and computational approaches. We present GACE (Generative Adsorbate-Catalyst Engineer), a conditional flow matching model that generates adsorbate-catalyst structures with target binding energies. Trained on 460,000 adsorbate-catalyst pairs, GACE uses a transformer with adsorbate-catalyst cross-attention to achieve rapid generation with state-of-the-art validity, uniqueness, and novelty. Within a discovery pipeline that ensures valid, unique, and relaxed structures, GACE proposes 109 metastable and theoretically active palladium and platinum alloys for the hydrogen evolution reaction. These include known catalysts, such as platinum, and less-studied trimetallic alloys with reduced precious metal loading. For electrocatalytic nitrate reduction, an inpainting algorithm steers generation toward relevant elements, and GACE proposes 362 metastable and active candidates. This work extends generative modeling from a materials generator to a targeted inverse design pipeline, applicable to domain scientists.",
+  "authors": [
+   "Dean M. Sweeney",
+   "Weichi Yao",
+   "Varun Madhavan",
+   "Yixin Wang",
+   "Bryan R. Goldsmith"
+  ],
+  "categories": [
+   "physics.chem-ph"
+  ],
+  "comment": null,
+  "first_author": "Dean M. Sweeney",
+  "pdf_url": "http://arxiv.org/pdf/2612.27756",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-17",
+  "tags": [
+   "catalysis",
+   "electrocatalysis"
+  ],
+  "title": "A conditional flow matching model for heterogeneous catalyst design",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-17"
+ },
+ "2612.27896": {
+  "abstract": "Building a universal physical foundation model across fluid dynamics, solid mechanics, materials science, wave propagation, granular flow, and plasma physics remains difficult: physical inputs span heterogeneous spatial representations, dynamics couple multiscale interactions, and strict accuracy constraints compete with throughput. We present NOMUS-preview, a universal physical computation framework that combines a neural physics core with a multi-path numerical collaboration engine. The neural core has approximately 3B parameters with a hidden dimension of 2,048 across 24 hybrid layers. Six heterogeneous encoders map distinct input modalities into a unified physical latent space while preserving geometry and topology; four parallel branches (multiscale neural operators, spatial attention, selective temporal state space models, and physics coupling) advance the latent dynamics, followed by multiscale decoders, physics consistency modules, and residual and uncertainty heads. A two-stage physics-aware router schedules four computation paths, namely parameterized response reuse, direct neural inference, residual-driven local numerical refinement, and standalone numerical solving, supported by adaptive time integration and a multi-stream mixed-precision GPU runtime for full FP64 host delivery. We evaluate NOMUS-preview on a single consumer GPU across 11 benchmark families and 98 measured operating points. Under tight error control or improved accuracy relative to official baselines, NOMUS-preview achieves multi-fold to order-of-magnitude end-to-end speedups for forward simulation, sub-micrometer error convergence with complete decision agreement in inverse design, and matched DFT accuracy against strict independent references. Same-device measurements and cross-device references are reported under strictly separated protocols.",
+  "authors": [
+   "E. W.",
+   "Yi Tan",
+   "Mingzhi Ye",
+   "Yanhui Chen",
+   "Elsie Dai",
+   "Tongxu Lin",
+   "Shaobin Ling",
+   "Zhaorong Dai",
+   "Weijian Liu",
+   "Langqi Zhao",
+   "Wenyuan Li"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "Technical report. 22 pages, 7 figures. 98 benchmark operating points across 11 physical simulation families",
+  "first_author": "E. W.",
+  "pdf_url": "http://arxiv.org/pdf/2612.27896",
+  "primary_category": "cs.LG",
+  "published": "2026-12-17",
+  "tags": [
+   "dft",
+   "materials-science"
+  ],
+  "title": "NOMUS-preview, A Neural Operator Model for Universal Simulation",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-17"
+ },
+ "2612.27911": {
+  "abstract": "Artificial intelligence (AI) can now design crystals, plan syntheses, and run robotic experiments. Yet progress is still judged by accuracy and leaderboard rank, which do not show whether a new material has been discovered. What AI can learn and prove depends on the evidence its data contain. We review 130 datasets and benchmarks, classify them by task type, workflow stage, and data type, and score each for task intelligence and experimental orientation, finding the two almost unrelated ($r = 0.055$). Materials AI has become intelligent but unanchored: the most advanced tasks are judged by computational proxies, while rich experimental records are rarely used for decisions. Benchmarks have grown fast, but almost none sends its top-ranked candidates to the laboratory. A higher rank is therefore not yet proof of discovery. Most data also omit process conditions, failed attempts, uncertainty, and matched predictions and measurements, so they teach models to recommend but not to revise. The bottleneck is how data are organized, not how much data exist. We call for benchmarks that act as shared validation infrastructure and for data that record decisions and their outcomes. All assessments are available through DCAI4M.",
+  "authors": [
+   "Ludi Wang",
+   "Yang Gao",
+   "Pengfei Huang",
+   "Chengbo Li",
+   "Kaixiang Qiu",
+   "Xueqing Chen",
+   "Xin Guan",
+   "Yiqing Lu",
+   "Yuruo Tu",
+   "Zixuan Yuan",
+   "Yaxin Huang",
+   "Zihao Zhang",
+   "Bingzhi Chen",
+   "Nian Ran",
+   "Jian Xu",
+   "Bin Wang",
+   "Yanan Chen",
+   "Guixuan Wu",
+   "Jian Jiang",
+   "Jianjun Liu",
+   "Yi Du"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Ludi Wang",
+  "pdf_url": "http://arxiv.org/pdf/2612.27911",
+  "primary_category": "cs.AI",
+  "published": "2026-12-17",
+  "tags": [],
+  "title": "Intelligent but Unanchored: Rethinking Data and Benchmarks for AI-Driven Materials Discovery",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-17"
+ },
+ "2612.28041": {
+  "abstract": "High-dimensional scientific design is central to materials discovery and formulation optimization, but often permits only tens to hundreds of expensive evaluations, making it difficult to localize promising regions from sparse initial observations. Large language models (LLMs) can provide useful semantic guidance at this stage, but such guidance may be incomplete or misleading. We introduce Bucket-TRBO, a semantic-prior-guided restart framework that preserves support over the full search space while using LLMs to propose candidate regions rather than predict objective values or make direct optimization decisions. It combines LLM-guided bucket proposals, verified objective observations, and global exploration to adaptively select restart locations. LLM guidance is limited to selecting regions to explore at initialization and restart, while surrogate modeling, acquisition optimization, and trust-region adaptation remain grounded in objective observations. We show that global exploration guarantees a lower bound on hitting probability despite misleading guidance, while score-based reweighting can improve it under score-utility alignment. Experiments on five high-dimensional scientific composition-design benchmarks show that Bucket-TRBO improves both early-stage optimization efficiency and the final solution quality over the evaluated baselines. These results demonstrate that using LLM knowledge to guide regional exploration at initialization and restarts can improve the efficiency of high-dimensional Bayesian optimization.",
+  "authors": [
+   "Yuxin Li",
+   "Xinzhe Yuan",
+   "Jianshu Zhang",
+   "Nanyang Ye",
+   "Tianhang Zhou",
+   "Qinying Gu"
+  ],
+  "categories": [
+   "cs.LG",
+   "math.OC"
+  ],
+  "comment": "Accepted at AAAI 2027. 15 pages, 5 figures, 12 tables, including appendices. Yuxin Li and Xinzhe Yuan contributed equally to this work. Tianhang Zhou and Qinying Gu are the corresponding authors",
+  "first_author": "Yuxin Li",
+  "pdf_url": "http://arxiv.org/pdf/2612.28041",
+  "primary_category": "cs.LG",
+  "published": "2026-12-17",
+  "tags": [
+   "bayesian-optimization",
+   "materials-discovery"
+  ],
+  "title": "Don't Put All Your Trust in One Bucket: Support-Preserving LLM-Guided Restarts for High-Dimensional Bayesian Optimization",
+  "topics": [
+   "Large Language Models & Materials"
   ],
   "updated": "2026-12-17"
  },
@@ -13502,6 +14364,85 @@
   "title": "Mechanism or Memorisation? Stress-Testing Relational Generalisation in Drug-Target Interaction Prediction",
   "topics": [
    "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-17"
+ },
+ "2612.28288": {
+  "abstract": "Large language models (LLMs) are becoming central tools in scientific discovery. We present a chemically grounded agentic nuclear magnetic resonance (NMR) elucidation pipeline that assigns molecular connectivity from a formula and experimental 1D data ($^{1}\\text{H}$, $^{13}\\text{C}$), reducing errors by verifying each candidate via forward simulation, which single-pass solvers lack and spectral libraries cannot offer for novel compounds. It pairs physics-guided simulation with a modular Gemini agent and simulated 2D correlations (COSY, HSQC, HMBC, NOESY) to aid structure elucidation and verification. Forward simulation achieves 0.101-0.168 ppm non-labile $^{1}\\text{H}$ mean absolute error (MAE) across four datasets. On a 20-compound experimental inverse-problem benchmark designed to challenge the base agent, standalone models score 50.0%-80.0% exact match, reflecting frontier LLMs' growing capability in chemistry. Without web or database access, the agentic pipeline (operated by an Agents Team with Gemini 4 Argon) reaches 95.0% (19/20) Top-1 and 100.0% (20/20) Top-3 exact match (mean Morgan Tanimoto 0.98), nearly saturating the benchmark and demonstrating capabilities for frontier structure elucidation. A 2$\\times$2 ablation on Gemini 4 Argon suggests this lift requires both multi-agent reasoning and the NMR verifier (single agent with verifier 65.0%; Agents Team without verifier 35.0%). Deeper Search stress-tests ambiguous predictor-agent picks against 10.26$\\times$ more close contenders on average without changing Top-1 accuracy, and localized parity analysis separates isomers whose global shift errors differ by only 0.045-0.069 ppm ($^{1}\\text{H}$) and 0.15-0.28 ppm ($^{13}\\text{C}$). We release the reference specification, benchmark dataset, and Antigravity Teamwork guides in the Supplementary Information to regenerate and adapt a variant of the pipeline.",
+  "authors": [
+   "Hadi Tavassol",
+   "Wujing Xian",
+   "Eric First",
+   "Shashir Reddy",
+   "Vahab Mirrokni",
+   "MohammadHossein Bateni"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Hadi Tavassol",
+  "pdf_url": "http://arxiv.org/pdf/2612.28288",
+  "primary_category": "cs.AI",
+  "published": "2026-12-17",
+  "tags": [],
+  "title": "Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-17"
+ },
+ "2612.28622": {
+  "abstract": "A central goal of molecular foundation modeling is to jointly model chemical and biological space. However, existing molecular foundation models often retain class-specific representations and encoding schemes even in joint modeling, while scaling behavior under a unified chemical representation remains underexplored. We introduce MolToken, a molecular foundation model with unified graph tokenization across chemical and biological space. MolToken maps small molecules, peptides, proteins, DNA, and RNA into a unified atom-level graph space. Strictly reversible Frequency Dual Depth First Search (FDDFS) serialization and Byte Pair Encoding (BPE) yield a unified vocabulary for joint pre-training with a single autoregressive Transformer. BPE reduces the total length of FDDFS sequences by a factor of approximately 71.8, making atom-level modeling more tractable. We systematically compare joint and single-domain pre-training across model sizes and data scales. Within the evaluated range, compute-optimal model and data scales follow power laws, while optimal loss decreases approximately linearly with log compute. Out-of-sample experiments support loss prediction at substantially larger compute. Cross-domain comparisons reveal domain-dependent benefits and trade-offs of joint training and suggest that single-domain scaling cannot substitute for cross-domain data coverage. Downstream fine-tuning further demonstrates the adaptability of the unified pretrained backbone to molecular generation and design.",
+  "authors": [
+   "Shanyuan Cui",
+   "Zeyuan Guo",
+   "Enmao Diao",
+   "Xinhao Song",
+   "Chunchen Wang",
+   "Li Sun",
+   "Philip S. Yu",
+   "Chuan Shi"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Shanyuan Cui",
+  "pdf_url": "http://arxiv.org/pdf/2612.28622",
+  "primary_category": "cs.AI",
+  "published": "2026-12-17",
+  "tags": [
+   "molecular-generation"
+  ],
+  "title": "MolToken: Scaling a Molecular Foundation Model with Unified Graph Tokenization across Chemical and Biological Space",
+  "topics": [
+   "Generative Design & Molecule Optimization"
+  ],
+  "updated": "2026-12-17"
+ },
+ "2612.28679": {
+  "abstract": "A designed world, however beautiful, is still a script. Open-world games have mastered immersion through narrative, art, and music, yet their inhabitants remain bounded by authored conversations and relationship branches. Game players want more: randomness, free conversation and dynamic relationships. Large language models have begun to loosen the script, but between a model that talks and a character that lives, the distance is still wide. We present the Non-Player Character Bank (NPCBank), an ecosystem for crossing it. NPCBank Data grounds characters in source evidence and turns them into structured dialogue cases; NPCBank Web makes the resulting characters, evidence, and evaluation contracts open to inspection and annotation; and NPCBank Lab presents a demo game for testing interactions with model-based NPCs. NPCBank is based on a capability ontology, a contract-based case schema, and a construction agent that turns source material into character representations and dialogue cases. The first release contains 20,655 cases for 37 NPCs across seven games, covering 21 dialogue capabilities. Building on NPCBank, we formulate three challenges: supplied-state role-play, consumer-GPU inference, and long-horizon persistence. We find that models fail on different capabilities, consumer configurations expose distinct quality--memory and quality--latency trade-offs, and role-play remains fragile over long interactions. We release NPCBank as a foundation for building interactive characters across computational character modeling and game AI.",
+  "authors": [
+   "Xiao Zhang",
+   "Qianru Meng",
+   "Huiyuan Lai"
+  ],
+  "categories": [
+   "cs.AI",
+   "cs.CL",
+   "cs.GT",
+   "cs.HC"
+  ],
+  "comment": "Accepted by ICLR 2027. This is not the final version",
+  "first_author": "Xiao Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.28679",
+  "primary_category": "cs.AI",
+  "published": "2026-12-17",
+  "tags": [],
+  "title": "The Non-Player Character Bank",
+  "topics": [
+   "Large Language Models & Materials"
   ],
   "updated": "2026-12-17"
  },
@@ -13587,6 +14528,28 @@
   ],
   "updated": "2026-12-17"
  },
+ "2612.28797": {
+  "abstract": "Large language model (LLM) generated text is increasingly difficult to distinguish from human writing. However, many existing text watermarking schemes remain vulnerable to paraphrasing and other meaning-preserving transformations. To address this limitation, we propose, to the best of our knowledge, the first discourse-level watermarking framework grounded in Rhetorical Structure Theory (RST). Rather than relying on lexical choices, our approach exploits rhetorical relations and their hierarchical organisation as a carrier of watermarking signals.   We realise the approach as a prompt-based, black-box pipeline that requires no access to model internals and can be applied to off-the-shelf LLMs. We evaluate its effectiveness and robustness across multiple datasets and text generation settings. Experimental results demonstrate competitive detection performance prior to paraphrasing, with true positive rates of 97-99% at a false positive rate of 1%. Compared with PostMark, a strong black-box watermarking baseline, our approach improves robustness to paraphrasing by approximately 15 percentage points overall and 18 percentage points on the OpenGen dataset, without materially degrading output quality.   These findings identify discourse structure as a promising and largely unexplored dimension of text watermarking, opening new opportunities for reliable provenance verification of LLM-generated content in settings where rewriting is expected.",
+  "authors": [
+   "Charlie McMichael",
+   "Dmitri Roussinov",
+   "Serge Sharoff"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": "Published at ICNLP 2026. Author manuscript",
+  "first_author": "Charlie McMichael",
+  "pdf_url": "http://arxiv.org/pdf/2612.28797",
+  "primary_category": "cs.AI",
+  "published": "2026-12-17",
+  "tags": [],
+  "title": "Discourse-Level Watermarking using Rhetorical Structure Theory",
+  "topics": [
+   "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-17"
+ },
  "2612.28900": {
   "abstract": "Therapeutic antibody programmes increasingly demand more than high-affinity binding: antibodies that modulate difficult targets, distinguish closely related ones, and retain function in advanced formats such as bispecifics. Designing such antibodies computationally, from sequence alone, is a long-standing goal. With Latent-X3, we present a frontier AI model that represents a significant step towards the zero-shot design of therapeutic starting points. Antibodies designed by Latent-X3 act as GPCR agonists and antagonists and as ion-channel inhibitors. Designed antibodies to a KRAS G12V peptide-MHC complex enable T-cell-mediated killing of cells displaying the cancer-associated peptide at picomolar concentrations while sparing those displaying the wild-type peptide, which differs by only a single amino acid. Forty bispecific constructs assembled from independently designed binding regions engage both targets simultaneously across three bispecific architectures and without further optimization. These advances reflect Latent-X3's design precision and reliability, demonstrated further by selective binding across seven targets, three experimental structures matching the designed antibody complexes to atomic accuracy and a 100% target-level hit rate on 24 benchmark antigens. By advancing on frontier therapeutic challenges in one model, Latent-X3 constitutes the next step towards the computational design of human-ready molecules. The model is available at https://platform.latentlabs.com.",
   "authors": [
@@ -13627,6 +14590,33 @@
   "title": "Latent-X3: Antibody Design for Frontier Therapeutic Challenges",
   "topics": [
    "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-17"
+ },
+ "2612.29391": {
+  "abstract": "Code large language models (LLMs) learn single-sequence (one-body) distributions of syntactic plausibility, yet token likelihood cannot separate specification-satisfying programs from fluent hallucinations, just as protein language models score foldability without predicting antigen binding. Softmax attention has the form of the Boltzmann distribution and sequence negative log-probability has the form of a free energy: a convergence defining computational thermodynamics and prescribing Thermodynamic Language Models (TLMs) for pairwise (two-body) semantic specificity. Here we report codeTLM, coupling a frozen LLM (Qwen2.5-Coder-7B) with 40.2M trainable parameters (6.3M Global Pair Head, 6.3M Per-Test Head, and 27.6M Cross-Attention Decoder) trained in 99.8 GPU-hours by semantic mutational learning across 11,065 Python problems (verifier false-pass error <1%), 1.24M candidate programs, 78.2M single-token deep mutational scanning variants, and 12.9M combinatorial variants under cluster-disjoint splits. On held-out problems, codeTLM lifts same-generator pass-versus-fail accuracy from 56.8% (frozen cosine) and 50.3% (1-body log-likelihood ratio) to 65.2%, outperforming CLIP-, CLM-, JEPA-, and EBT-like objectives. Without execution (0.019 GPU-s/program), codeTLM lifts first-call solving from 20.0% to 56.2%, compounds top-5% enrichment 24.0-fold with two sample tests, prunes 43% of frontier LLM-judge calls without accuracy loss, and predicts single-token (AUROC 0.896) and multi-token (0.806) edit survival and broken tests (0.773). Trained on 6,222 problems, the decoder generates 95.1% non-copied solutions at 8.9-fold higher verified hits/GPU-s than Qwen-7B and scales without saturation, motivating a testable path toward frontier coding performance within ~$5 \\times 10^4$ GPU-hours.",
+  "authors": [
+   "Sai T. Reddy",
+   "Evangelos Stamkopoulos",
+   "Théo Schifferli",
+   "Thomas Bikias"
+  ],
+  "categories": [
+   "cs.AI",
+   "q-bio.BM"
+  ],
+  "comment": "Complete 1-to-1 bilingual code/molecular manuscript (Supplementary File S3) and code: [https://github.com/Reddy-BIIE-ETHZ/codeTLM](https://github.com/Reddy-BIIE-ETHZ/codeTLM) ; weights and 91.1M-variant benchmark: [https://huggingface.co/SFM-BIIE-ETHZ](https://huggingface.co/SFM-BIIE-ETHZ)",
+  "first_author": "Sai T. Reddy",
+  "pdf_url": "http://arxiv.org/pdf/2612.29391",
+  "primary_category": "cs.AI",
+  "published": "2026-12-17",
+  "tags": [
+   "free-energy",
+   "protein-llm"
+  ],
+  "title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
+  "topics": [
+   "Large Language Models & Materials"
   ],
   "updated": "2026-12-17"
  },

@@ -23,6 +23,12 @@ current_window: 360d
 </tr>
 <tr class="paper">
 <td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21452.html">Learning probability flows from physics for density estimation and generative sampling</a></div></td>
+<td>Shuqi Cui et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21452">2612.21452</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22643.html">Graph Neural Networks for Explainable and Uncertainty-Aware Design of Permanent-Magnet Microstructures</a></div><div class="paper-tags"><a href="gnn-360d.html">gnn</a> · <a href="materials-science-360d.html">materials-science</a></div></td>
 <td>Heisam Moustafa et al.</td>
 <td><a href="http://arxiv.org/abs/2612.22643">2612.22643</a></td>
@@ -1886,11 +1892,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21745.html">Concentration-Dependent Tungsten Effects on Short-Range Order and Deformation Behavior in Ni-W alloys</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
 <td>Shaozun Liu et al.</td>
 <td><a href="http://arxiv.org/abs/2512.21745">2512.21745</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21142.html">Thermodynamic sampling of materials using neutral-atom quantum computers</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="dft-360d.html">dft</a></div></td>
-<td>Bruno Camino et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21142">2512.21142</a></td>
 </tr>
 </tbody></table>

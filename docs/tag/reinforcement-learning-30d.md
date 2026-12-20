@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26436.html">FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation</a></div><div class="paper-tags"><a href="materials-discovery-30d.html">materials-discovery</a> · <a href="thermal-properties-30d.html">thermal-properties</a></div></td>
+<td>Jiahao Pi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.26436">2612.26436</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-14</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22238.html">Sumeru-4B: Pushing the Frontier of Scientific Reasoning at 4B Scale</a></div></td>
 <td>Shengji Tang et al.</td>
@@ -98,11 +104,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33417.html">Temporal Selective Exploration for Reinforcement Learning-Guided Continuous-Discrete Flow Matching in 3D Molecular Design</a></div><div class="paper-tags"><a href="drug-discovery-30d.html">drug-discovery</a> · <a href="molecular-generation-30d.html">molecular-generation</a></div></td>
 <td>Lianghong Chen et al.</td>
 <td><a href="http://arxiv.org/abs/2611.33417">2611.33417</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.25452.html">FamilySpace: From Emergent Chemical Semantics to Controllable Crystal Generation</a></div><div class="paper-tags"><a href="generative-model-30d.html">generative-model</a></div></td>
-<td>Haowei Hua et al.</td>
-<td><a href="http://arxiv.org/abs/2611.25452">2611.25452</a></td>
 </tr>
 </tbody></table>

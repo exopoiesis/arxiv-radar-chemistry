@@ -17,6 +17,12 @@ current_window: 360d
 <tbody>
 <tr class="paper">
 <td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27756.html">A conditional flow matching model for heterogeneous catalyst design</a></div><div class="paper-tags"><a href="electrocatalysis-360d.html">electrocatalysis</a></div></td>
+<td>Dean M. Sweeney et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27756">2612.27756</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-17</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28720.html">Microscopic origin of contrasting molecular diffusion on atomically flat two-dimensional materials</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="dft-360d.html">dft</a> · <a href="thermal-properties-360d.html">thermal-properties</a> · <a href="vdw-correction-360d.html">vdw-correction</a></div></td>
 <td>Noah J. Hourigan et al.</td>
 <td><a href="http://arxiv.org/abs/2612.28720">2612.28720</a></td>
@@ -1850,11 +1856,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19778.html">Validation of Quantum Computing for Transition Metal Oxide-based Automotive Catalysis</a></div><div class="paper-tags"><a href="materials-science-360d.html">materials-science</a> · <a href="quantum-chemistry-360d.html">quantum-chemistry</a> · <a href="quantum-computing-360d.html">quantum-computing</a> · <a href="tmo-360d.html">tmo</a></div></td>
 <td>Yuntao Gu et al.</td>
 <td><a href="http://arxiv.org/abs/2512.19778">2512.19778</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2508.21425.html">When Energy and Information Revolutions Meet 2D Janus</a></div><div class="paper-tags"><a href="magnetic-properties-360d.html">magnetic-properties</a></div></td>
-<td>Long Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2508.21425">2508.21425</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>materials-discovery — 30d</h1>
-  <span class="paper-count">19 papers</span>
+  <span class="paper-count">21 papers</span>
   <nav class="window-nav"><a href="materials-discovery-7d.html">7d</a> <strong>30d</strong> <a href="materials-discovery-90d.html">90d</a> <a href="materials-discovery-360d.html">360d</a> <a href="materials-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,30 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28041.html">Don&#x27;t Put All Your Trust in One Bucket: Support-Preserving LLM-Guided Restarts for High-Dimensional Bayesian Optimization</a></div><div class="paper-tags"><a href="bayesian-optimization-30d.html">bayesian-optimization</a></div></td>
+<td>Yuxin Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.28041">2612.28041</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.26436.html">FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation</a></div><div class="paper-tags"><a href="reinforcement-learning-30d.html">reinforcement-learning</a> · <a href="thermal-properties-30d.html">thermal-properties</a></div></td>
+<td>Jiahao Pi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.26436">2612.26436</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27172.html">Dynamical heterogeneity as quasiparticle spectroscopy</a></div></td>
+<td>Malte Bieringer et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27172">2612.27172</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23659.html">A compact physical representation for learning the Kohn-Sham potential</a></div><div class="paper-tags"><a href="dft-30d.html">dft</a></div></td>
+<td>Jialin Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.23659">2612.23659</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-14</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22296.html">CrystalGenBench: benchmarking crystal generative models for physically viable prototype discovery</a></div><div class="paper-tags"><a href="generative-model-30d.html">generative-model</a></div></td>
@@ -116,17 +140,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.27580.html">Designing Perovskites for Chemical Looping Hydrogen Production</a></div><div class="paper-tags"><a href="thermodynamic-integration-30d.html">thermodynamic-integration</a></div></td>
 <td>Ivana Staničić et al.</td>
 <td><a href="http://arxiv.org/abs/2611.27580">2611.27580</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.25779.html">Intelligent Imaging of Thermal Transport in Nanostructures</a></div><div class="paper-tags"><a href="materials-science-30d.html">materials-science</a> · <a href="thermal-properties-30d.html">thermal-properties</a></div></td>
-<td>Xin Qian et al.</td>
-<td><a href="http://arxiv.org/abs/2611.25779">2611.25779</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.26186.html">Reward misalignment as an opportunity for materials discovery</a></div><div class="paper-tags"><a href="diffusion-model-30d.html">diffusion-model</a></div></td>
-<td>Ryotaro Okabe et al.</td>
-<td><a href="http://arxiv.org/abs/2611.26186">2611.26186</a></td>
 </tr>
 </tbody></table>

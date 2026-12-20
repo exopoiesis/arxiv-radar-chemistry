@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 30d</h1>
-  <span class="paper-count">125 papers</span>
+  <span class="paper-count">121 papers</span>
   <nav class="window-nav"><a href="molecular-dynamics-7d.html">7d</a> <strong>30d</strong> <a href="molecular-dynamics-90d.html">90d</a> <a href="molecular-dynamics-360d.html">360d</a> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,10 +16,22 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27316.html">Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded Interfaces</a></div><div class="paper-tags"><a href="band-gap-30d.html">band-gap</a> · <a href="diffusion-model-30d.html">diffusion-model</a></div></td>
+<td>Bryant Yuhao Liu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27316">2612.27316</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-15</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23629.html">DuET-MD: Training-Free Rare-Event Steering for Frozen Molecular Dynamics Surrogates</a></div><div class="paper-tags"><a href="enhanced-sampling-30d.html">enhanced-sampling</a></div></td>
 <td>Sejin Na et al.</td>
 <td><a href="http://arxiv.org/abs/2612.23629">2612.23629</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-15</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24153.html">On Data-Regularized Entropic Optimal Transport and Exponentially-Tilted Joint Diffusion Models</a></div><div class="paper-tags"><a href="diffusion-model-30d.html">diffusion-model</a></div></td>
+<td>Marco Bertolini et al.</td>
+<td><a href="http://arxiv.org/abs/2612.24153">2612.24153</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-15</td>
@@ -728,41 +740,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.27924.html">BioEmu2: Scalable Emulation of Biomolecular Dynamics</a></div><div class="paper-tags"><a href="enhanced-sampling-30d.html">enhanced-sampling</a> · <a href="free-energy-30d.html">free-energy</a> · <a href="generative-model-30d.html">generative-model</a> · <a href="structure-prediction-30d.html">structure-prediction</a></div></td>
 <td>Michael Gastegger et al.</td>
 <td><a href="http://arxiv.org/abs/2611.27924">2611.27924</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.25375.html">Weakly coordinating anions and solvents break the conductivity-transference-solvation tradeoff</a></div><div class="paper-tags"><a href="battery-materials-30d.html">battery-materials</a> · <a href="thermal-properties-30d.html">thermal-properties</a></div></td>
-<td>Alex Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2611.25375">2611.25375</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.25836.html">Molecular Dynamics Simulation of the Solidification of AlCoCuFeNi High-Entropy Alloy Nanowire</a></div><div class="paper-tags"><a href="free-energy-30d.html">free-energy</a></div></td>
-<td>O. I. Kushnerov</td>
-<td><a href="http://arxiv.org/abs/2611.25836">2611.25836</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.25899.html">Light-particle emission in nucleon-induced fission of $^{235,238}$U at energies from 10 MeV to 1 GeV</a></div></td>
-<td>Fuchang Gu et al.</td>
-<td><a href="http://arxiv.org/abs/2611.25899">2611.25899</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.26533.html">Emergent Fatigue Dynamics from Foundational Interatomic Potentials</a></div><div class="paper-tags"><a href="dft-30d.html">dft</a> · <a href="mlip-30d.html">mlip</a></div></td>
-<td>Jingye Tan et al.</td>
-<td><a href="http://arxiv.org/abs/2611.26533">2611.26533</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.26724.html">Cavity-Controlled Hysteresis and Multilevel Molecular Switching in Hybrid Optomechanics</a></div></td>
-<td>Hugo Molinares et al.</td>
-<td><a href="http://arxiv.org/abs/2611.26724">2611.26724</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.26782.html">ChatAtom: A Multi-Agent LLM System for Molecular Dynamics Simulation and Visualization</a></div></td>
-<td>Trupti Mohanty et al.</td>
-<td><a href="http://arxiv.org/abs/2611.26782">2611.26782</a></td>
 </tr>
 </tbody></table>

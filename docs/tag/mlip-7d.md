@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>mlip — 7d</h1>
-  <span class="paper-count">3 papers</span>
+  <span class="paper-count">1 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="mlip-30d.html">30d</a> <a href="mlip-90d.html">90d</a> <a href="mlip-360d.html">360d</a> <a href="mlip-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -20,17 +20,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21778.html">Using machine learning to determine the effect of long-range electrostatics on the ferroelectric transition in BaTiO$_3$</a></div><div class="paper-tags"><a href="dft-7d.html">dft</a> · <a href="metadynamics-7d.html">metadynamics</a></div></td>
 <td>Mohamed Abdelilah Fadla et al.</td>
 <td><a href="http://arxiv.org/abs/2612.21778">2612.21778</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20905.html">Simulating Long Timescale Processes with a Force-Free Integrator</a></div></td>
-<td>Johannes Spies et al.</td>
-<td><a href="http://arxiv.org/abs/2612.20905">2612.20905</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21088.html">Wisevolve Potential Trainer: Sub-Hour Training of NEP and qNEP Models on a Single GPU</a></div><div class="paper-tags"><a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
-<td>Hekai Bu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.21088">2612.21088</a></td>
 </tr>
 </tbody></table>

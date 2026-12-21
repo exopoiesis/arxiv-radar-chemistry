@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>battery-materials — 30d</h1>
-  <span class="paper-count">22 papers</span>
+  <span class="paper-count">19 papers</span>
   <nav class="window-nav"><a href="battery-materials-7d.html">7d</a> <strong>30d</strong> <a href="battery-materials-90d.html">90d</a> <a href="battery-materials-360d.html">360d</a> <a href="battery-materials-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -128,23 +128,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.28452.html">A Covalent Bonding Network Using p-Block Elements to Stabilize Lithium-Rich Cathode Materials</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a></div></td>
 <td>Amelia Zhao et al.</td>
 <td><a href="http://arxiv.org/abs/2611.28452">2611.28452</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.27392.html">Hall effect in electrolyte solutions: Self-consistent Debye-Huckel-Onsager theory</a></div><div class="paper-tags"><a href="dft-30d.html">dft</a></div></td>
-<td>Yury Budkov et al.</td>
-<td><a href="http://arxiv.org/abs/2611.27392">2611.27392</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.27430.html">Conductivity of electrolyte solutions: Self-consistent Debye-Hückel-Onsager theory</a></div><div class="paper-tags"><a href="dft-30d.html">dft</a></div></td>
-<td>Yury Budkov et al.</td>
-<td><a href="http://arxiv.org/abs/2611.27430">2611.27430</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.27955.html">Molecular structure breaks universality in screening behavior of electrolyte solutions</a></div><div class="paper-tags"><a href="dft-30d.html">dft</a></div></td>
-<td>Anna T. Bui et al.</td>
-<td><a href="http://arxiv.org/abs/2611.27955">2611.27955</a></td>
 </tr>
 </tbody></table>

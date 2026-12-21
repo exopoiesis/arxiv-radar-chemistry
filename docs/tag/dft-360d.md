@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dft — 360d</h1>
-  <span class="paper-count">1992 papers</span>
+  <span class="paper-count">1987 papers</span>
   <nav class="window-nav"><a href="dft-7d.html">7d</a> <a href="dft-30d.html">30d</a> <a href="dft-90d.html">90d</a> <strong>360d</strong> <a href="dft-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -11936,35 +11936,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22369.html">A scanning probe microscopy approach for identifying defects in aluminum oxide</a></div><div class="paper-tags"><a href="electronic-structure-360d.html">electronic-structure</a></div></td>
 <td>Leah Tom et al.</td>
 <td><a href="http://arxiv.org/abs/2512.22369">2512.22369</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.09064.html">Theoretical evaluation of decay mode of $ {}^{229m} \mathrm{Th} $ in solid samples</a></div></td>
-<td>Ryotaro Masuda et al.</td>
-<td><a href="http://arxiv.org/abs/2507.09064">2507.09064</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21490.html">Thermal conductivities of monolayer graphene oxide from machine learning molecular dynamics simulations</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="thermal-properties-360d.html">thermal-properties</a></div></td>
-<td>Bohan Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21490">2512.21490</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21581.html">Account of the self-interaction energy correction in the first principles calculation of the fundamental absorption edge spectrum of LiCl</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
-<td>M. A. Bunin et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21581">2512.21581</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21636.html">Proximity-Induced Spin-Orbit Torque in Graphene on a Trigonal CrSBr Monolayer</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="ab-initio-360d.html">ab-initio</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
-<td>Maedeh Rassekh et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21636">2512.21636</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21666.html">Linear Foundation Model for Quantum Embedding: Data-Driven Compression of the Ghost Gutzwiller Variational Space</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
-<td>Samuele Giuli et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21666">2512.21666</a></td>
 </tr>
 </tbody></table>

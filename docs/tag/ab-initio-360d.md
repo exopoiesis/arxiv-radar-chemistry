@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>ab-initio — 360d</h1>
-  <span class="paper-count">1471 papers</span>
+  <span class="paper-count">1464 papers</span>
   <nav class="window-nav"><a href="ab-initio-7d.html">7d</a> <a href="ab-initio-30d.html">30d</a> <a href="ab-initio-90d.html">90d</a> <strong>360d</strong> <a href="ab-initio-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -8798,47 +8798,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21942.html">Multi-reference Trial State for Lattice Quantum Monte Carlo Simulations</a></div><div class="paper-tags"><a href="excited-states-360d.html">excited-states</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
 <td>Teng Wang et al.</td>
 <td><a href="http://arxiv.org/abs/2512.21942">2512.21942</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.03996.html">A general approximator for strong-field ionization rates</a></div></td>
-<td>Manoram Agarwal et al.</td>
-<td><a href="http://arxiv.org/abs/2507.03996">2507.03996</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21581.html">Account of the self-interaction energy correction in the first principles calculation of the fundamental absorption edge spectrum of LiCl</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
-<td>M. A. Bunin et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21581">2512.21581</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21636.html">Proximity-Induced Spin-Orbit Torque in Graphene on a Trigonal CrSBr Monolayer</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="dft-360d.html">dft</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
-<td>Maedeh Rassekh et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21636">2512.21636</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21666.html">Linear Foundation Model for Quantum Embedding: Data-Driven Compression of the Ghost Gutzwiller Variational Space</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
-<td>Samuele Giuli et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21666">2512.21666</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21745.html">Concentration-Dependent Tungsten Effects on Short-Range Order and Deformation Behavior in Ni-W alloys</a></div><div class="paper-tags"><a href="monte-carlo-360d.html">monte-carlo</a></div></td>
-<td>Shaozun Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21745">2512.21745</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21784.html">Unveiling the Thermoelectric Properties of Group III-Nitride Biphenylene Networks</a></div><div class="paper-tags"><a href="mlip-360d.html">mlip</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="thermal-properties-360d.html">thermal-properties</a></div></td>
-<td>Gözde Özbal Sargin et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21784">2512.21784</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23741.html">Quantization of Physical Interaction Strengths via Singular Moduli</a></div></td>
-<td>Prasoon Saurabh</td>
-<td><a href="http://arxiv.org/abs/2512.23741">2512.23741</a></td>
 </tr>
 </tbody></table>

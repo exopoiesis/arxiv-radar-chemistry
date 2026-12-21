@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>drug-discovery — 30d</h1>
-  <span class="paper-count">35 papers</span>
+  <span class="paper-count">32 papers</span>
   <nav class="window-nav"><a href="drug-discovery-7d.html">7d</a> <strong>30d</strong> <a href="drug-discovery-90d.html">90d</a> <a href="drug-discovery-360d.html">360d</a> <a href="drug-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -206,23 +206,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.28529.html">General-purpose language models are neurosymbolic reasoners able to annotate proteins from sequence</a></div><div class="paper-tags"><a href="protein-function-30d.html">protein-function</a> · <a href="protein-llm-30d.html">protein-llm</a></div></td>
 <td>Christopher J. Mungall et al.</td>
 <td><a href="http://arxiv.org/abs/2611.28529">2611.28529</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.25076.html">ShEPhERD-score: Fast, adaptable three-dimensional alignment of molecular features</a></div><div class="paper-tags"><a href="molecular-representation-30d.html">molecular-representation</a></div></td>
-<td>Nate Somers et al.</td>
-<td><a href="http://arxiv.org/abs/2611.25076">2611.25076</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.27015.html">Ruby: State-of-the-Art Potency Prediction across Discovery Regimes Using Learned Structural Representations</a></div><div class="paper-tags"><a href="protein-ligand-30d.html">protein-ligand</a> · <a href="thermodynamic-integration-30d.html">thermodynamic-integration</a></div></td>
-<td>Michael Atkin et al.</td>
-<td><a href="http://arxiv.org/abs/2611.27015">2611.27015</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.27162.html">Hierarchical Hybrid-Coordinate Flow Matching for Accurate and Physically Plausible Apo-to-Holo Protein Generation</a></div></td>
-<td>Minjong Kim et al.</td>
-<td><a href="http://arxiv.org/abs/2611.27162">2611.27162</a></td>
 </tr>
 </tbody></table>

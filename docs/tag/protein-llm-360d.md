@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>protein-llm — 360d</h1>
-  <span class="paper-count">103 papers</span>
+  <span class="paper-count">101 papers</span>
   <nav class="window-nav"><a href="protein-llm-7d.html">7d</a> <a href="protein-llm-30d.html">30d</a> <a href="protein-llm-90d.html">90d</a> <strong>360d</strong> <a href="protein-llm-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -620,17 +620,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23175.html">HELM-BERT: A Transformer for Medium-sized Peptide Property Prediction</a></div><div class="paper-tags"><a href="drug-discovery-360d.html">drug-discovery</a> · <a href="molecular-llm-360d.html">molecular-llm</a></div></td>
 <td>Seungeon Lee et al.</td>
 <td><a href="http://arxiv.org/abs/2512.23175">2512.23175</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2505.01433.html">Enhancing TCR-Peptide Interaction Prediction with Pretrained Language Models and Molecular Representations</a></div></td>
-<td>Cong Qi et al.</td>
-<td><a href="http://arxiv.org/abs/2505.01433">2505.01433</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22007.html">DuaDeep-SeqAffinity: Dual-Stream Deep Learning Framework for Sequence-Only Antigen-Antibody Affinity Prediction</a></div><div class="paper-tags"><a href="drug-discovery-360d.html">drug-discovery</a> · <a href="protein-ligand-360d.html">protein-ligand</a></div></td>
-<td>Aicha Boutorh et al.</td>
-<td><a href="http://arxiv.org/abs/2512.22007">2512.22007</a></td>
 </tr>
 </tbody></table>

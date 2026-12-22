@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>generative-model — 7d</h1>
-  <span class="paper-count">6 papers</span>
+  <span class="paper-count">3 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="generative-model-30d.html">30d</a> <a href="generative-model-90d.html">90d</a> <a href="generative-model-360d.html">360d</a> <a href="generative-model-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -32,23 +32,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24484.html">Learning Fermi surfaces from quasiparticle interference with conditional generative diffusion models</a></div><div class="paper-tags"><a href="2d-materials-7d.html">2d-materials</a> · <a href="ab-initio-7d.html">ab-initio</a> · <a href="diffusion-model-7d.html">diffusion-model</a> · <a href="electronic-structure-7d.html">electronic-structure</a></div></td>
 <td>Greta Lupi et al.</td>
 <td><a href="http://arxiv.org/abs/2612.24484">2612.24484</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22052.html">An Interpretable and Invertible Structure-Chemistry Distance for Crystals</a></div></td>
-<td>Rogério Almeida Gouvêa et al.</td>
-<td><a href="http://arxiv.org/abs/2612.22052">2612.22052</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22296.html">CrystalGenBench: benchmarking crystal generative models for physically viable prototype discovery</a></div><div class="paper-tags"><a href="materials-discovery-7d.html">materials-discovery</a></div></td>
-<td>Ke-Xin Pang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.22296">2612.22296</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23165.html">Trained classically, deployed on 100-qubit processors: quantum generative models for spin-ensemble thermometry</a></div></td>
-<td>Oleksandr Kyriienko</td>
-<td><a href="http://arxiv.org/abs/2612.23165">2612.23165</a></td>
 </tr>
 </tbody></table>

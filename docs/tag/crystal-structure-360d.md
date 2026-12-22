@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>crystal-structure — 360d</h1>
-  <span class="paper-count">245 papers</span>
+  <span class="paper-count">244 papers</span>
   <nav class="window-nav"><a href="crystal-structure-7d.html">7d</a> <a href="crystal-structure-30d.html">30d</a> <a href="crystal-structure-90d.html">90d</a> <strong>360d</strong> <a href="crystal-structure-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1478,11 +1478,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17703.html">Revisiting the Broken Symmetry Phase of Solid Hydrogen: A Neural Network Variational Monte Carlo Study</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="free-energy-360d.html">free-energy</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
 <td>Shengdu Chai et al.</td>
 <td><a href="http://arxiv.org/abs/2512.17703">2512.17703</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22321.html">Interface Modeling of Perovskite Polymer Heterostructures for Enhanced Charge Transfer Efficiency in Hybrid Photovoltaic Materials</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="electronic-structure-360d.html">electronic-structure</a></div></td>
-<td>Somayyeh Alidoust et al.</td>
-<td><a href="http://arxiv.org/abs/2512.22321">2512.22321</a></td>
 </tr>
 </tbody></table>

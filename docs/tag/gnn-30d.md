@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>gnn — 30d</h1>
-  <span class="paper-count">28 papers</span>
+  <span class="paper-count">27 papers</span>
   <nav class="window-nav"><a href="gnn-7d.html">7d</a> <strong>30d</strong> <a href="gnn-90d.html">90d</a> <a href="gnn-360d.html">360d</a> <a href="gnn-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -176,11 +176,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.29681.html">Towards Global Counterfactual-Based Self-Explainable Graph Neural Networks</a></div><div class="paper-tags"><a href="drug-discovery-30d.html">drug-discovery</a></div></td>
 <td>Wendy Zheng et al.</td>
 <td><a href="http://arxiv.org/abs/2611.29681">2611.29681</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.29055.html">Hypothesis Generation and Semantic Attribution in Inverse Perturbation Modeling</a></div></td>
-<td>Pascal Passigan et al.</td>
-<td><a href="http://arxiv.org/abs/2611.29055">2611.29055</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>diffusion-model — 360d</h1>
-  <span class="paper-count">411 papers</span>
+  <span class="paper-count">410 papers</span>
   <nav class="window-nav"><a href="diffusion-model-7d.html">7d</a> <a href="diffusion-model-30d.html">30d</a> <a href="diffusion-model-90d.html">90d</a> <strong>360d</strong> <a href="diffusion-model-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2474,11 +2474,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22421.html">Differentiable Inverse Modeling with Physics-Constrained Latent Diffusion for Heterogeneous Subsurface Parameter Fields</a></div></td>
 <td>Zihan Lin et al.</td>
 <td><a href="http://arxiv.org/abs/2512.22421">2512.22421</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22096.html">Yume-1.5: A Text-Controlled Interactive World Generation Model</a></div></td>
-<td>Xiaofeng Mao et al.</td>
-<td><a href="http://arxiv.org/abs/2512.22096">2512.22096</a></td>
 </tr>
 </tbody></table>

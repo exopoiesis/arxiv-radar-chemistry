@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>ab-initio — 360d</h1>
-  <span class="paper-count">1464 papers</span>
+  <span class="paper-count">1461 papers</span>
   <nav class="window-nav"><a href="ab-initio-7d.html">7d</a> <a href="ab-initio-30d.html">30d</a> <a href="ab-initio-90d.html">90d</a> <strong>360d</strong> <a href="ab-initio-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -8780,23 +8780,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22703.html">Minimal d-Band Model for the Optical Susceptibility of Non-Centrosymmetric Monolayer Transition Metal Dichalcogenides</a></div><div class="paper-tags"><a href="magnetic-properties-360d.html">magnetic-properties</a> · <a href="tmd-360d.html">tmd</a></div></td>
 <td>Angiolo Huamán</td>
 <td><a href="http://arxiv.org/abs/2512.22703">2512.22703</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14793.html">Be and Be-related impurities in diamond: density functional theory study</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
-<td>K. M. Etmimi et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14793">2512.14793</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21900.html">Nucleon momentum distributions of complex nuclei from inclusive electron scattering</a></div></td>
-<td>Tongqi Liang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21900">2512.21900</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21942.html">Multi-reference Trial State for Lattice Quantum Monte Carlo Simulations</a></div><div class="paper-tags"><a href="excited-states-360d.html">excited-states</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
-<td>Teng Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21942">2512.21942</a></td>
 </tr>
 </tbody></table>

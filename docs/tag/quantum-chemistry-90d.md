@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>quantum-chemistry — 90d</h1>
-  <span class="paper-count">63 papers</span>
+  <span class="paper-count">62 papers</span>
   <nav class="window-nav"><a href="quantum-chemistry-7d.html">7d</a> <a href="quantum-chemistry-30d.html">30d</a> <strong>90d</strong> <a href="quantum-chemistry-360d.html">360d</a> <a href="quantum-chemistry-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -386,11 +386,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.27750.html">Uncertainty prediction in composite quantum chemistry approaches</a></div></td>
 <td>Jakub Lang et al.</td>
 <td><a href="http://arxiv.org/abs/2609.27750">2609.27750</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.26859.html">Quantum Chemistry in a Novel Hybrid Dipolar Atom-Ion Mixture</a></div></td>
-<td>Claudia Galantini et al.</td>
-<td><a href="http://arxiv.org/abs/2609.26859">2609.26859</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>band-gap — 360d</h1>
-  <span class="paper-count">402 papers</span>
+  <span class="paper-count">399 papers</span>
   <nav class="window-nav"><a href="band-gap-7d.html">7d</a> <a href="band-gap-30d.html">30d</a> <a href="band-gap-90d.html">90d</a> <strong>360d</strong> <a href="band-gap-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2408,23 +2408,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23553.html">Defect Formation in NaI Crystals: A Novel Pathway to Dark Matter Detection</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
 <td>G. Angloher et al.</td>
 <td><a href="http://arxiv.org/abs/2512.23553">2512.23553</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07471.html">First principle study of electronic, magnetic and thermoelectric properties of Co$_2$YPb (Y = Tc, Ti, Zr and Hf) full Heusler: Application to embedded automotive systems</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="magnetic-properties-360d.html">magnetic-properties</a> · <a href="thermal-properties-360d.html">thermal-properties</a> · <a href="thermodynamic-integration-360d.html">thermodynamic-integration</a></div></td>
-<td>N. Saidi et al.</td>
-<td><a href="http://arxiv.org/abs/2512.07471">2512.07471</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14795.html">A computational study of thermoelectric conversion in the PbSe$_{x}$Te$_{1-x}$ semiconductor alloys</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
-<td>M. Kaid Slimane et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14795">2512.14795</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15822.html">Ab initio study of mechanical and functional properties of novel CaZnC and CaZnSi half-Heusler materials</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
-<td>P. K. Kamlesh et al.</td>
-<td><a href="http://arxiv.org/abs/2512.15822">2512.15822</a></td>
 </tr>
 </tbody></table>

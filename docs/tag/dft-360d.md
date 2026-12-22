@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dft — 360d</h1>
-  <span class="paper-count">1987 papers</span>
+  <span class="paper-count">1977 papers</span>
   <nav class="window-nav"><a href="dft-7d.html">7d</a> <a href="dft-30d.html">30d</a> <a href="dft-90d.html">90d</a> <strong>360d</strong> <a href="dft-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -11876,65 +11876,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22576.html">Tunable Electronic Correlations in 135-Kagome Metals</a></div><div class="paper-tags"><a href="thermodynamic-integration-360d.html">thermodynamic-integration</a></div></td>
 <td>Matteo Crispino et al.</td>
 <td><a href="http://arxiv.org/abs/2512.22576">2512.22576</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07471.html">First principle study of electronic, magnetic and thermoelectric properties of Co$_2$YPb (Y = Tc, Ti, Zr and Hf) full Heusler: Application to embedded automotive systems</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="magnetic-properties-360d.html">magnetic-properties</a> · <a href="thermal-properties-360d.html">thermal-properties</a> · <a href="thermodynamic-integration-360d.html">thermodynamic-integration</a></div></td>
-<td>N. Saidi et al.</td>
-<td><a href="http://arxiv.org/abs/2512.07471">2512.07471</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14793.html">Be and Be-related impurities in diamond: density functional theory study</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
-<td>K. M. Etmimi et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14793">2512.14793</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14795.html">A computational study of thermoelectric conversion in the PbSe$_{x}$Te$_{1-x}$ semiconductor alloys</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a></div></td>
-<td>M. Kaid Slimane et al.</td>
-<td><a href="http://arxiv.org/abs/2512.14795">2512.14795</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.15822.html">Ab initio study of mechanical and functional properties of novel CaZnC and CaZnSi half-Heusler materials</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a></div></td>
-<td>P. K. Kamlesh et al.</td>
-<td><a href="http://arxiv.org/abs/2512.15822">2512.15822</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21978.html">Tunable Magnetic and Topological Phases in EuMnXBi$_2$ (X=Mn, Fe, Co, Zn) Pnictides</a></div><div class="paper-tags"><a href="magnetic-properties-360d.html">magnetic-properties</a></div></td>
-<td>Deep Sagar et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21978">2512.21978</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21990.html">Multiscale filtration framework with nanoconfined phase behavior: Pore Network Modeling with Density Functional Theory calculations</a></div></td>
-<td>Irina Nesterova et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21990">2512.21990</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21994.html">CO$_2$ Dissociative Sticking on Cu(110)</a></div><div class="paper-tags"><a href="free-energy-360d.html">free-energy</a> · <a href="thermal-properties-360d.html">thermal-properties</a></div></td>
-<td>Federico J. Gonzalez et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21994">2512.21994</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21996.html">Interplay between electronic and phononic energy dissipation channels in the adsorption of CO on Cu(110)</a></div><div class="paper-tags"><a href="free-energy-360d.html">free-energy</a></div></td>
-<td>Carmen A. Tachino et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21996">2512.21996</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22321.html">Interface Modeling of Perovskite Polymer Heterostructures for Enhanced Charge Transfer Efficiency in Hybrid Photovoltaic Materials</a></div><div class="paper-tags"><a href="crystal-structure-360d.html">crystal-structure</a> · <a href="electronic-structure-360d.html">electronic-structure</a></div></td>
-<td>Somayyeh Alidoust et al.</td>
-<td><a href="http://arxiv.org/abs/2512.22321">2512.22321</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22369.html">A scanning probe microscopy approach for identifying defects in aluminum oxide</a></div><div class="paper-tags"><a href="electronic-structure-360d.html">electronic-structure</a></div></td>
-<td>Leah Tom et al.</td>
-<td><a href="http://arxiv.org/abs/2512.22369">2512.22369</a></td>
 </tr>
 </tbody></table>

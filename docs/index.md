@@ -5,15 +5,93 @@ title: "Chemistry arxiv-radar"
 
 # Chemistry arxiv-radar
 
-_Updated 2026-12-22._
+_Updated 2026-12-23._
 
-**16983** chemistry-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**17000** chemistry-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.37106.html">CatPaw: an agentic system for computational catalysis through graph engineering</a></div><div class="paper-tags"><a href="tag/ab-initio-30d.html">ab-initio</a> · <a href="tag/catalysis-30d.html">catalysis</a> · <a href="tag/dft-30d.html">dft</a></div></td>
+<td>Situo Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.37106">2612.37106</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.37132.html">Heralded Spontaneous Raman Spectroscopy</a></div></td>
+<td>Andrew A. Voitiv et al.</td>
+<td><a href="http://arxiv.org/abs/2612.37132">2612.37132</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.37572.html">Probing CO Adsorption on $Rh_{1}Co_{3}-ZSM-5$ Hydroformylation Catalysts using Quantum-Classical Computation</a></div><div class="paper-tags"><a href="tag/ab-initio-30d.html">ab-initio</a> · <a href="tag/catalysis-30d.html">catalysis</a> · <a href="tag/dft-30d.html">dft</a></div></td>
+<td>Christopher Lamb et al.</td>
+<td><a href="http://arxiv.org/abs/2612.37572">2612.37572</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.34323.html">ZymPro: Transition-Aware Generative Modeling of Enzymatic Reaction Processes</a></div><div class="paper-tags"><a href="tag/retrosynthesis-30d.html">retrosynthesis</a></div></td>
+<td>Chenao Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.34323">2612.34323</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.34792.html">Nonreciprocal travelling states lower dissipation in a thermodynamically consistent model of chemotactic active matter</a></div><div class="paper-tags"><a href="tag/catalysis-30d.html">catalysis</a> · <a href="tag/free-energy-30d.html">free-energy</a></div></td>
+<td>Uddhav Venkatesh et al.</td>
+<td><a href="http://arxiv.org/abs/2612.34792">2612.34792</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.35090.html">STR-Bamba: A Hybrid Encoder-Decoder Foundation Model Unifying Molecular String Representations</a></div><div class="paper-tags"><a href="tag/battery-materials-30d.html">battery-materials</a> · <a href="tag/chemical-llm-30d.html">chemical-llm</a> · <a href="tag/molecular-representation-30d.html">molecular-representation</a> · <a href="tag/property-prediction-30d.html">property-prediction</a></div></td>
+<td>Emilio Vital Brazil et al.</td>
+<td><a href="http://arxiv.org/abs/2612.35090">2612.35090</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.35924.html">Asterism: 3D Parallel Sparse Attention for Large-Scale Graph Transformers</a></div><div class="paper-tags"><a href="tag/gnn-30d.html">gnn</a></div></td>
+<td>Cunyang Wei et al.</td>
+<td><a href="http://arxiv.org/abs/2612.35924">2612.35924</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.35952.html">Geometric Deep Learning for Molecular Modelling and Design</a></div><div class="paper-tags"><a href="tag/gnn-30d.html">gnn</a> · <a href="tag/molecular-generation-30d.html">molecular-generation</a> · <a href="tag/molecular-representation-30d.html">molecular-representation</a></div></td>
+<td>Chaitanya K. Joshi</td>
+<td><a href="http://arxiv.org/abs/2612.35952">2612.35952</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-20</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.32820.html">Ensemble Learning Outperforms BioPathNet in Knowledge Graph-Based Gene Prediction for Progeroid Aging Models, Neurodegenerative, and Monogenic Metabolic Disorders</a></div><div class="paper-tags"><a href="tag/gnn-30d.html">gnn</a></div></td>
+<td>Abolfazl Alipour</td>
+<td><a href="http://arxiv.org/abs/2612.32820">2612.32820</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-19</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.32636.html">What Do Foundation Potentials Know About XANES and EXAFS?</a></div><div class="paper-tags"><a href="tag/gnn-30d.html">gnn</a> · <a href="tag/mlip-30d.html">mlip</a></div></td>
+<td>Xiangyu Yin et al.</td>
+<td><a href="http://arxiv.org/abs/2612.32636">2612.32636</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-19</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.32670.html">Multi-Agent Reinforcement Learning for MLIR Compiler Optimization</a></div><div class="paper-tags"><a href="tag/reinforcement-learning-30d.html">reinforcement-learning</a></div></td>
+<td>Prakanth Thilakaraj et al.</td>
+<td><a href="http://arxiv.org/abs/2612.32670">2612.32670</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.30008.html">Scalable Wannier Hamiltonian learning with long-range electrostatics for dynamically disordered materials</a></div><div class="paper-tags"><a href="tag/electronic-structure-30d.html">electronic-structure</a> · <a href="tag/gnn-30d.html">gnn</a> · <a href="tag/magnetic-properties-30d.html">magnetic-properties</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
+<td>Haobo Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.30008">2612.30008</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.30548.html">SynForge: Agentic AI-assisted Secured High-Level Synthesis for Integrated Circuits</a></div><div class="paper-tags"><a href="tag/retrosynthesis-30d.html">retrosynthesis</a></div></td>
+<td>Tishya Sarma Sarkar et al.</td>
+<td><a href="http://arxiv.org/abs/2612.30548">2612.30548</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-17</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.27676.html">Scalable and universal biomolecular inverse folding with ComplexMPNN</a></div></td>
@@ -100,6 +178,12 @@ _Updated 2026-12-22._
 </tr>
 <tr class="paper">
 <td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.28812.html">Discovering internal states for multi-scale constitutive modelling of granular materials</a></div><div class="paper-tags"><a href="tag/gnn-30d.html">gnn</a></div></td>
+<td>Yi Zhu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.28812">2612.28812</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-17</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.28900.html">Latent-X3: Antibody Design for Frontier Therapeutic Challenges</a></div></td>
 <td> Latent Labs Team et al.</td>
 <td><a href="http://arxiv.org/abs/2612.28900">2612.28900</a></td>
@@ -109,89 +193,5 @@ _Updated 2026-12-22._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.29391.html">Training Thermodynamic Language Models for Code by Semantic Mutational Learning</a></div><div class="paper-tags"><a href="tag/free-energy-30d.html">free-energy</a> · <a href="tag/protein-llm-30d.html">protein-llm</a></div></td>
 <td>Sai T. Reddy et al.</td>
 <td><a href="http://arxiv.org/abs/2612.29391">2612.29391</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.29416.html">Executable annotations of SAE features</a></div><div class="paper-tags"><a href="tag/protein-llm-30d.html">protein-llm</a></div></td>
-<td>Aditya N. Singh</td>
-<td><a href="http://arxiv.org/abs/2612.29416">2612.29416</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.25694.html">Property-Aware Molecular Representation Learning for Inverse Molecular Design via Conditional Diffusion Prior VAEs</a></div><div class="paper-tags"><a href="tag/generative-model-30d.html">generative-model</a> · <a href="tag/molecular-generation-30d.html">molecular-generation</a> · <a href="tag/molecular-representation-30d.html">molecular-representation</a></div></td>
-<td>Daiki Koge</td>
-<td><a href="http://arxiv.org/abs/2612.25694">2612.25694</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.25761.html">Multi-objective molecular inverse design through weighted and autonomous preference optimization</a></div><div class="paper-tags"><a href="tag/generative-model-30d.html">generative-model</a></div></td>
-<td>Andrew Salij et al.</td>
-<td><a href="http://arxiv.org/abs/2612.25761">2612.25761</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.25896.html">Learning spatiotemporal features of absorbing-state phase transitions with a CNN--Transformer network</a></div><div class="paper-tags"><a href="tag/phase-transition-30d.html">phase-transition</a></div></td>
-<td>Feng Gao et al.</td>
-<td><a href="http://arxiv.org/abs/2612.25896">2612.25896</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.25968.html">LENS: Learning an Ensemble of Normality Subspaces for Unsupervised Anomaly Detection</a></div></td>
-<td>Myeongchun Kim et al.</td>
-<td><a href="http://arxiv.org/abs/2612.25968">2612.25968</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.26205.html">CipherFlute: Embedding Secrets in Everyday Objects with 3D-Printed Whistles That Can Be Decoded Without Special Equipment</a></div></td>
-<td>Kazutaka Kurihara</td>
-<td><a href="http://arxiv.org/abs/2612.26205">2612.26205</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.26339.html">PanoWorld 2.0: Closing the Loop for Whole-House Reconstruction and Generation</a></div></td>
-<td>Jinrang Jia et al.</td>
-<td><a href="http://arxiv.org/abs/2612.26339">2612.26339</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.26436.html">FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation</a></div><div class="paper-tags"><a href="tag/materials-discovery-30d.html">materials-discovery</a> · <a href="tag/reinforcement-learning-30d.html">reinforcement-learning</a> · <a href="tag/thermal-properties-30d.html">thermal-properties</a></div></td>
-<td>Jiahao Pi et al.</td>
-<td><a href="http://arxiv.org/abs/2612.26436">2612.26436</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.26520.html">Electron-beam-controlled gas-liquid interface dynamics of water in confinement</a></div><div class="paper-tags"><a href="tag/catalysis-30d.html">catalysis</a></div></td>
-<td>Carina Hedrich et al.</td>
-<td><a href="http://arxiv.org/abs/2612.26520">2612.26520</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.26888.html">A trapped-ion simulation stack driven by timing-accurate ARTIQ emulation</a></div></td>
-<td>Duanyang Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.26888">2612.26888</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.27101.html">Environment-Aware Partial Charges for Relative Binding Free Energy Calculations</a></div><div class="paper-tags"><a href="tag/protein-ligand-30d.html">protein-ligand</a></div></td>
-<td>Mathias Hilfiker et al.</td>
-<td><a href="http://arxiv.org/abs/2612.27101">2612.27101</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.27172.html">Dynamical heterogeneity as quasiparticle spectroscopy</a></div><div class="paper-tags"><a href="tag/materials-discovery-30d.html">materials-discovery</a></div></td>
-<td>Malte Bieringer et al.</td>
-<td><a href="http://arxiv.org/abs/2612.27172">2612.27172</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.27193.html">All about entanglement cost</a></div><div class="paper-tags"><a href="tag/catalysis-30d.html">catalysis</a></div></td>
-<td>Marco Parentin et al.</td>
-<td><a href="http://arxiv.org/abs/2612.27193">2612.27193</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.27316.html">Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded Interfaces</a></div><div class="paper-tags"><a href="tag/band-gap-30d.html">band-gap</a> · <a href="tag/diffusion-model-30d.html">diffusion-model</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
-<td>Bryant Yuhao Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.27316">2612.27316</a></td>
 </tr>
 </tbody></table>

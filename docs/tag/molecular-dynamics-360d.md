@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30008.html">Scalable Wannier Hamiltonian learning with long-range electrostatics for dynamically disordered materials</a></div><div class="paper-tags"><a href="electronic-structure-360d.html">electronic-structure</a> · <a href="gnn-360d.html">gnn</a> · <a href="magnetic-properties-360d.html">magnetic-properties</a></div></td>
+<td>Haobo Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.30008">2612.30008</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-16</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27316.html">Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded Interfaces</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="diffusion-model-360d.html">diffusion-model</a></div></td>
 <td>Bryant Yuhao Liu et al.</td>
@@ -9272,11 +9278,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23063.html">A Simple and Efficient Non-DFT-Based Machine Learning Interatomic Potential to Simulate Titanium MXenes</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="dft-360d.html">dft</a> · <a href="mlip-360d.html">mlip</a></div></td>
 <td>Luis F. V. Thomazini et al.</td>
 <td><a href="http://arxiv.org/abs/2512.23063">2512.23063</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22573.html">Unravelling 2,4-D -- biochar interactions by molecular dynamics: adsorption modes and surface functionalities</a></div></td>
-<td>Rosie Wood et al.</td>
-<td><a href="http://arxiv.org/abs/2512.22573">2512.22573</a></td>
 </tr>
 </tbody></table>

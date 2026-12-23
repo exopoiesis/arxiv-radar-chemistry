@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>dft — 30d</h1>
-  <span class="paper-count">151 papers</span>
+  <span class="paper-count">150 papers</span>
   <nav class="window-nav"><a href="dft-7d.html">7d</a> <strong>30d</strong> <a href="dft-90d.html">90d</a> <a href="dft-360d.html">360d</a> <a href="dft-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37106.html">CatPaw: an agentic system for computational catalysis through graph engineering</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="catalysis-30d.html">catalysis</a></div></td>
+<td>Situo Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.37106">2612.37106</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37572.html">Probing CO Adsorption on $Rh_{1}Co_{3}-ZSM-5$ Hydroformylation Catalysts using Quantum-Classical Computation</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="catalysis-30d.html">catalysis</a></div></td>
+<td>Christopher Lamb et al.</td>
+<td><a href="http://arxiv.org/abs/2612.37572">2612.37572</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-17</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27896.html">NOMUS-preview, A Neural Operator Model for Universal Simulation</a></div><div class="paper-tags"><a href="materials-science-30d.html">materials-science</a></div></td>
@@ -902,23 +914,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.31672.html">Photocatalytic Water Splitting in GeC/ReS$_2$ van der Waals Heterostructures</a></div><div class="paper-tags"><a href="2d-materials-30d.html">2d-materials</a> · <a href="ab-initio-30d.html">ab-initio</a> · <a href="band-gap-30d.html">band-gap</a> · <a href="free-energy-30d.html">free-energy</a> · <a href="photocatalysis-30d.html">photocatalysis</a> · <a href="vdw-correction-30d.html">vdw-correction</a></div></td>
 <td>Parisa Beyranvand et al.</td>
 <td><a href="http://arxiv.org/abs/2611.31672">2611.31672</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.29132.html">DeepDOSReasoner: Physics-Grounded Reasoning for Density-of-States Prediction and Materials Discovery</a></div><div class="paper-tags"><a href="materials-discovery-30d.html">materials-discovery</a></div></td>
-<td>Yingheng Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2611.29132">2611.29132</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.29349.html">Graph Neural Networks for Accurate Quasiparticle Energy Levels in Large Supercells of Transition Metal Dichalcogenides</a></div><div class="paper-tags"><a href="2d-materials-30d.html">2d-materials</a> · <a href="band-gap-30d.html">band-gap</a> · <a href="bayesian-optimization-30d.html">bayesian-optimization</a> · <a href="electronic-structure-30d.html">electronic-structure</a> · <a href="gnn-30d.html">gnn</a> · <a href="materials-science-30d.html">materials-science</a></div></td>
-<td>Rafael R. Del Grande et al.</td>
-<td><a href="http://arxiv.org/abs/2611.29349">2611.29349</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.29414.html">Nonempirical Determination of the Optimal TAO-DFT Fictitious Temperature for Molecular Systems in the Lowest Singlet State</a></div></td>
-<td>Bing-Ying Li et al.</td>
-<td><a href="http://arxiv.org/abs/2611.29414">2611.29414</a></td>
 </tr>
 </tbody></table>

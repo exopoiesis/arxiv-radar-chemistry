@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35090.html">STR-Bamba: A Hybrid Encoder-Decoder Foundation Model Unifying Molecular String Representations</a></div><div class="paper-tags"><a href="chemical-llm-360d.html">chemical-llm</a> · <a href="molecular-representation-360d.html">molecular-representation</a> · <a href="property-prediction-360d.html">property-prediction</a></div></td>
+<td>Emilio Vital Brazil et al.</td>
+<td><a href="http://arxiv.org/abs/2612.35090">2612.35090</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-12</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20012.html">Benchmarking Charge-Aware Neuroevolution Potentials for Reactive Molecular Dynamics at Graphite-Electrolyte Interfaces</a></div><div class="paper-tags"><a href="mlip-360d.html">mlip</a></div></td>
 <td>Daniil S. Alekseev et al.</td>
@@ -1196,11 +1202,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23120.html">Compositional and Oxygen-Vacancy Effects on Phase Stability and Electronic Properties in Ceria-Based Lanthanide High-Entropy Oxides</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="dft-360d.html">dft</a></div></td>
 <td>Mary Kathleen Caucci et al.</td>
 <td><a href="http://arxiv.org/abs/2512.23120">2512.23120</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22680.html">From Electrochemical Energy Storage to Next-Generation Intelligent Battery Technologies for Electric Vehicles: A Survey</a></div></td>
-<td>Abderaouf Bahi et al.</td>
-<td><a href="http://arxiv.org/abs/2512.22680">2512.22680</a></td>
 </tr>
 </tbody></table>

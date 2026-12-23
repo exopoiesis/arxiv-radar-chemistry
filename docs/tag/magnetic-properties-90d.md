@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30008.html">Scalable Wannier Hamiltonian learning with long-range electrostatics for dynamically disordered materials</a></div><div class="paper-tags"><a href="electronic-structure-90d.html">electronic-structure</a> · <a href="gnn-90d.html">gnn</a> · <a href="molecular-dynamics-90d.html">molecular-dynamics</a></div></td>
+<td>Haobo Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.30008">2612.30008</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-13</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20971.html">Floquet states resolved: band, orbital, and layer character from real-time TDDFT</a></div><div class="paper-tags"><a href="2d-materials-90d.html">2d-materials</a> · <a href="ab-initio-90d.html">ab-initio</a> · <a href="dft-90d.html">dft</a></div></td>
 <td>Benshu Fan et al.</td>
@@ -434,11 +440,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.29459.html">Library of carbon nanotube junctions: data-driven insights into structure-magnetotransport relationships</a></div><div class="paper-tags"><a href="molecular-dynamics-90d.html">molecular-dynamics</a></div></td>
 <td>Juan Alberto Canché-Martín et al.</td>
 <td><a href="http://arxiv.org/abs/2609.29459">2609.29459</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.28829.html">Simulation of ultracold plasma expansion in homogeneous magnetic field</a></div><div class="paper-tags"><a href="molecular-dynamics-90d.html">molecular-dynamics</a></div></td>
-<td>E. V. Vikhrov et al.</td>
-<td><a href="http://arxiv.org/abs/2609.28829">2609.28829</a></td>
 </tr>
 </tbody></table>

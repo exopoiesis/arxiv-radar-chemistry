@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>mlip — 30d</h1>
-  <span class="paper-count">51 papers</span>
+  <span class="paper-count">50 papers</span>
   <nav class="window-nav"><a href="mlip-7d.html">7d</a> <strong>30d</strong> <a href="mlip-90d.html">90d</a> <a href="mlip-360d.html">360d</a> <a href="mlip-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-19</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.32636.html">What Do Foundation Potentials Know About XANES and EXAFS?</a></div><div class="paper-tags"><a href="gnn-30d.html">gnn</a></div></td>
+<td>Xiangyu Yin et al.</td>
+<td><a href="http://arxiv.org/abs/2612.32636">2612.32636</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-14</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21778.html">Using machine learning to determine the effect of long-range electrostatics on the ferroelectric transition in BaTiO$_3$</a></div><div class="paper-tags"><a href="dft-30d.html">dft</a> · <a href="metadynamics-30d.html">metadynamics</a></div></td>
@@ -308,17 +314,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.30917.html">Molecular Pawns on a Surface Chessboard: Computational Investigation of Nanographenes with Atomistic Methods</a></div><div class="paper-tags"><a href="dft-30d.html">dft</a> · <a href="electronic-structure-30d.html">electronic-structure</a> · <a href="magnetic-properties-30d.html">magnetic-properties</a></div></td>
 <td>Antonio Lorenzo Mariano et al.</td>
 <td><a href="http://arxiv.org/abs/2611.30917">2611.30917</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.25178.html">The phase diagram of fluid hydrogen near melting from machine-learned interatomic potentials trained on quantum Monte Carlo</a></div><div class="paper-tags"><a href="molecular-dynamics-30d.html">molecular-dynamics</a> · <a href="monte-carlo-30d.html">monte-carlo</a> · <a href="phase-transition-30d.html">phase-transition</a></div></td>
-<td>Shubhang Goswami et al.</td>
-<td><a href="http://arxiv.org/abs/2611.25178">2611.25178</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.29574.html">MagPot: A magnetoelastic potential generator for molecular dynamics simulations</a></div><div class="paper-tags"><a href="materials-science-30d.html">materials-science</a> · <a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
-<td>P. Nieves et al.</td>
-<td><a href="http://arxiv.org/abs/2611.29574">2611.29574</a></td>
 </tr>
 </tbody></table>

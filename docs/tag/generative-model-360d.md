@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>generative-model — 360d</h1>
-  <span class="paper-count">468 papers</span>
+  <span class="paper-count">466 papers</span>
   <nav class="window-nav"><a href="generative-model-7d.html">7d</a> <a href="generative-model-30d.html">30d</a> <a href="generative-model-90d.html">90d</a> <strong>360d</strong> <a href="generative-model-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2810,17 +2810,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.00683.html">Testing the spin-bath view of self-attention: A Hamiltonian analysis of GPT-2 Transformer</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
 <td>Satadeep Bhattacharjee et al.</td>
 <td><a href="http://arxiv.org/abs/2507.00683">2507.00683</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21227.html">PhononBench:A Large-Scale Phonon-Based Benchmark for Dynamical Stability in Crystal Generation</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
-<td>Xiao-Qi Han et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21227">2512.21227</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22597.html">Energy-Guided Flow Matching Enables Few-Step Conformer Generation and Ground-State Identification</a></div></td>
-<td>Guikun Xu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.22597">2512.22597</a></td>
 </tr>
 </tbody></table>

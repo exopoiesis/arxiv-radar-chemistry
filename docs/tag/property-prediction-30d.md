@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35090.html">STR-Bamba: A Hybrid Encoder-Decoder Foundation Model Unifying Molecular String Representations</a></div><div class="paper-tags"><a href="battery-materials-30d.html">battery-materials</a> · <a href="chemical-llm-30d.html">chemical-llm</a> · <a href="molecular-representation-30d.html">molecular-representation</a></div></td>
+<td>Emilio Vital Brazil et al.</td>
+<td><a href="http://arxiv.org/abs/2612.35090">2612.35090</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-13</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13364.html">Retrieval-Augmented Activation Steering for Fine-Grained Molecule Editing</a></div><div class="paper-tags"><a href="molecular-generation-30d.html">molecular-generation</a></div></td>
 <td>Yan Sun et al.</td>
@@ -146,11 +152,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.32568.html">Representation and Model Contributions on Small Molecular Benchmarks: Controlled Comparisons and External Evaluation</a></div><div class="paper-tags"><a href="free-energy-30d.html">free-energy</a> · <a href="molecular-representation-30d.html">molecular-representation</a></div></td>
 <td>Nora A. M. A. Talkhan et al.</td>
 <td><a href="http://arxiv.org/abs/2611.32568">2611.32568</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.29779.html">Constrained Diffusion from Binary Evaluations via Learned Doob h-Functions</a></div><div class="paper-tags"><a href="diffusion-model-30d.html">diffusion-model</a></div></td>
-<td>Ssaumya Kammal Jaiswal et al.</td>
-<td><a href="http://arxiv.org/abs/2611.29779">2611.29779</a></td>
 </tr>
 </tbody></table>

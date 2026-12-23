@@ -13299,6 +13299,36 @@
   ],
   "updated": "2026-12-14"
  },
+ "2612.23354": {
+  "abstract": "Predicting the bulk thermomechanical response of polycrystalline ceramics is critical for engineering applications in high-temperature environments. The effective response of a polycrystal is influenced by the anisotropic elasticity and heat conduction within its grains, and the thermal resistance of its grain boundaries. Direct microstructure-resolving simulations of polycrystals are computationally expensive and do not provide a functional dependence of the response on the microstructure or applied loading. Motivated by these deficiencies, graph neural networks (GNN) have emerged as efficient surrogates for such simulations. However, existing GNN approaches do not exploit the symmetry of the constituent crystals, which must therefore be learned from the data at the expense of data efficiency. Further, there is no guarantee of invariance under the appropriate symmetry group. In this work, we propose and compare strategies for incorporating relevant symmetries into GNN surrogates of polycrystals through several inductive and observation biases. Using the variational principles of elasticity and heat conduction, we decompose the polycrystal response into contributions of the individual grains and grain boundaries, and use these as the predictive targets. We demonstrate our approach on cubic and hexagonal polycrystalline silicon carbide, a standard high-temperature ceramic. Models with symmetry as an inductive bias outperform those that learn it from data augmentation, particularly in the low-data regime. Though they are trained only on the local contributions, the surrogates recover the effective stiffness and conductivity tensors to within 1.5% of direct simulation on average. Our framework makes it feasible to explore various tasks that would be prohibitively expensive with direct simulation.",
+  "authors": [
+   "Julian Schmid",
+   "Aaditya Rau",
+   "Teddy Koker",
+   "Spencer Wyant",
+   "Raúl Radovitzky",
+   "Tess Smidt",
+   "Ryley McConkey"
+  ],
+  "categories": [
+   "physics.comp-ph",
+   "cond-mat.mtrl-sci",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Julian Schmid",
+  "pdf_url": "http://arxiv.org/pdf/2612.23354",
+  "primary_category": "physics.comp-ph",
+  "published": "2026-12-14",
+  "tags": [
+   "gnn"
+  ],
+  "title": "Accelerated thermomechanics of polycrystals with symmetry-aware machine learning",
+  "topics": [
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-14"
+ },
  "2612.23533": {
   "abstract": "Existing geometry foundation models carry priors from natural scenes that transfer poorly to the colon, but real colonoscopy video lacks the ground-truth labels needed to adapt them. We present SemiColon, a synthetic data pipeline that produces colonoscopy video with both realistic appearance and exact labels. First, we simulate endoscope trajectories through colon segments of CT colonography scans to produce exact depth and camera labels. Second, a video generation model conditioned on this depth produces clips with the appearance of real colonoscopy, but with only approximate geometry. Then, we fit surface materials to the generated frames and re-render each clip on the segmented geometry, giving the training images realistic appearance and exact geometry and material labels. We fine-tune the multi-view geometry model Déjà View on 25,000 SemiColon clips to obtain DV-Colon, which predicts depth, camera poses, relative albedo, and specular highlights from endoscopic video. DV-Colon reduces depth error by 46% relative to the strongest baseline on the C3VD phantom benchmark. On whole synthetic videos, DV-Colon's camera trajectory error is 11.9 mm, against 47.0 mm for the next best model. We further evaluate geometry by inverse rendering of synthetic deforming scenes, where DV-Colon's predictions recover tissue motion with an error of 1.2 mm, against 3.2 mm from VGGT-$Ω$'s predictions. Physically based synthetic data thus offers a practical route to geometry foundation models in domains without real labels.",
   "authors": [
@@ -13696,6 +13726,33 @@
   ],
   "updated": "2026-12-15"
  },
+ "2612.24899": {
+  "abstract": "Polycrystalline materials derive many of their properties from networks of interacting grain boundaries that evolve during processing. Although models and theories of grain growth have advanced considerably, it remains difficult to determine which features of real grain-boundary networks control their evolution. Here we train a graph neural network with topology-aware physical constraints directly on four-dimensional (three-dimensional space- and time-resolved) synchrotron diffraction contrast x-ray tomography data comprising more than 20,000 tracked grain boundaries to predict whether individual boundaries persist, appear, or disappear upon annealing. The model correctly classifies over 84% of topological events and transfers successfully to new experimental conditions. Analysis of the trained model reveals that the fate of a boundary is governed by network environment rather than by boundary properties alone. Comparison with phase-field simulations further identifies which descriptors are missing from current grain-growth models, providing a roadmap for incorporating experimentally-observed network effects into predictive theories of microstructure evolution.",
+  "authors": [
+   "V. S. Venkatesh",
+   "Y. Zhang",
+   "W. Ludwig",
+   "P. Staublin",
+   "K. Thornton",
+   "A. J. Shahani"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "39 pages, 18 figures",
+  "first_author": "V. S. Venkatesh",
+  "pdf_url": "http://arxiv.org/pdf/2612.24899",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-15",
+  "tags": [
+   "gnn"
+  ],
+  "title": "The fate of a grain boundary is governed by its network environment",
+  "topics": [
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-15"
+ },
  "2612.25477": {
   "abstract": "Large language models (LLMs) have demonstrated promising capabilities in legal knowledge and reasoning, yet their performance remains underexplored in low-resource languages and jurisdiction-specific legal systems like Bangla. To address this gap, we introduce BaLeQA (Bangla Legal Question Answering), the first large-scale, human-verified benchmark specifically designed to evaluate LLMs on Bangladeshi law. BaLeQA comprises 3,717 multiple-choice questions (MCQs) and 342 open-ended questions collected from Bangladesh Bar Council and Bangladesh Judicial Service examination materials, with lawyer-authored reference answers for the written questions. Beyond providing a benchmark for Bangla legal question answering, BaLeQA introduces a comprehensive evaluation setup that examines both answer selection and open-ended legal reasoning. For MCQs, we assess option dependence, positional sensitivity and prompt effects through controlled perturbations. For open-ended questions, we introduce a human-in-the-loop evaluation framework that assesses model responses using a lawyer-validated rubric. This distinguishes BaLeQA from benchmarks that assess only closed-form legal knowledge or rely on automated evaluation alone. Experiments across diverse model families show that GPT-6-Luna and Gemini-3.1-Flash-Lite achieve the strongest overall performance, while Bangla-legal-specialized models consistently underperform stronger general-purpose systems.",
   "authors": [
@@ -13783,7 +13840,8 @@
   ],
   "title": "Property-Aware Molecular Representation Learning for Inverse Molecular Design via Conditional Diffusion Prior VAEs",
   "topics": [
-   "Generative Design & Molecule Optimization"
+   "Generative Design & Molecule Optimization",
+   "Molecular Representation & Learning"
   ],
   "updated": "2026-12-16"
  },
@@ -13995,6 +14053,29 @@
   "title": "A trapped-ion simulation stack driven by timing-accurate ARTIQ emulation",
   "topics": [
    "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-16"
+ },
+ "2612.27006": {
+  "abstract": "Modern SO(3)- and SE(3)-equivariant graph neural networks compute high-order spherical-tensor features ($l \\ge 2$) in hidden layers, yet rigid-pose decoders on globally pooled descriptors typically project onto first-order vectors ($l=1$ Kabsch/SVD or 6D Gram-Schmidt). We analyze this interface via the second-order rotation Gram matrix $M_{ab}(v^{(l)}) = (L_a v^{(l)})^\\top (L_b v^{(l)})$ of real SO(3) irreps. Linear $l=1$ readouts cannot access $l \\ge 2$ channels (Schur's lemma), while the Riemannian Gauss-Newton Hessian of multi-order alignment equals the weighted Gram matrix $H(R) = R H_0 R^\\top$, enabling a constant-Hessian body-frame solver. Single-channel real irreps stratify across $l=1$ (mandatory blind axis), $l=2$ (Frobenius constancy on $S^4$, motivating $-\\log\\det M$ conditioning), and $l=3,4$, where anticoherent harmonics achieve exact isotropy ($κ=1$). We introduce MOGN, a lightweight decoding head (+64 to +612 parameters) combining Gauss-Newton implicit differentiation, $O_{24}$ multi-start screening, and zero-retraining O(3) parity chirality. On QM9 rotation recovery, MOGN (50.1% Direct, 55.7% $+O_{24}$ $<5^\\circ$) outperforms seven $l=1$ controls ($\\le 12.5$%) and transfers across TFN, Equiformer-3D, and MACE. On unseen-Pfam LOBSTER 2024 cross-scaffold ligand overlay, switching only the rotation head lifts pure-neural ComboTanimoto from 0.617 ($47.9^\\circ$) to 0.816 ($19.2^\\circ$). Warm-starting smooth SE(3) refinement beats Open3DALIGN on 95.0% of flexible $K=10$ pairs ($Δ\\mathrm{Combo}=+0.081$) and matches 24-start ROCS-Grad-24 with 3-4x fewer starts per conformer (at higher per-pair latency). Without retraining, dual-branch O(3) parity reaches 99.93% mirror-inversion accuracy on 253 chiral PDB ligands (72.7% cross-scaffold enantiomer preference).",
+  "authors": [
+   "Simin Huo",
+   "Ning Li"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Simin Huo",
+  "pdf_url": "http://arxiv.org/pdf/2612.27006",
+  "primary_category": "cs.LG",
+  "published": "2026-12-16",
+  "tags": [
+   "gnn"
+  ],
+  "title": "Multi-Order SO(3) Rotation Gram Geometry and Differentiable Riemannian Gauss-Newton Decoding for 3D Molecular Alignment and Ligand Overlay",
+  "topics": [
+   "Molecular Representation & Learning"
   ],
   "updated": "2026-12-16"
  },
@@ -14363,6 +14444,7 @@
   ],
   "title": "Mechanism or Memorisation? Stress-Testing Relational Generalisation in Drug-Target Interaction Prediction",
   "topics": [
+   "Molecular Representation & Learning",
    "Protein & Biomolecules"
   ],
   "updated": "2026-12-17"
@@ -14524,6 +14606,7 @@
   ],
   "title": "A Foundation Model for Small-Molecule Annotation from Tandem Mass Spectra",
   "topics": [
+   "Molecular Representation & Learning",
    "Protein & Biomolecules"
   ],
   "updated": "2026-12-17"
@@ -14547,6 +14630,30 @@
   "title": "Discourse-Level Watermarking using Rhetorical Structure Theory",
   "topics": [
    "Large Language Models & Materials"
+  ],
+  "updated": "2026-12-17"
+ },
+ "2612.28812": {
+  "abstract": "Constitutive modelling of soils remains a fundamental challenge in geomechanics, largely owing to the difficulty of linking evolving microstructures to macroscopic observations and identifying the underlying internal state and its evolution laws. To bridge this gap, we propose a new paradigm for data- and physics-driven cross-scale constitutive modelling, termed Granular Contact-Graph Latent Evolution (GraCoLE), integrating graph neural networks, symbolic regression and continuum thermodynamics. GraCoLE learns low-dimensional internal variables from particle contact graphs generated by discrete element simulations and jointly discovers their evolution laws and explicit free-energy functions. By separating constitutive discovery from material calibration, particle-scale structural information is embedded in constitutive equations that can subsequently be calibrated using macroscopic measurements alone. Application to Karlsruhe fine sand reveals that six internal variables suffice to represent the internal-state evolution in each of the investigated drained and undrained models, capturing recoverable and cumulative state changes while exhibiting distinct mechanical roles. The resulting models accurately predict stress responses under diverse loading conditions. Finite-element implementation further demonstrates their effectiveness in homogeneous and nonuniform boundary-value problems, reproducing measured specimen responses and yielding load-settlement behaviour and strain fields comparable to those of SANISAND. GraCoLE extends the role of artificial intelligence from learning macroscopic material responses to discovering their underlying constitutive laws, opening a new avenue for connecting particle-scale structural evolution with engineering-scale mechanical prediction.",
+  "authors": [
+   "Yi Zhu",
+   "Su Chen",
+   "Xiaojun Li"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Yi Zhu",
+  "pdf_url": "http://arxiv.org/pdf/2612.28812",
+  "primary_category": "cs.LG",
+  "published": "2026-12-17",
+  "tags": [
+   "gnn"
+  ],
+  "title": "Discovering internal states for multi-scale constitutive modelling of granular materials",
+  "topics": [
+   "Molecular Representation & Learning"
   ],
   "updated": "2026-12-17"
  },
@@ -14643,5 +14750,351 @@
    "Protein & Biomolecules"
   ],
   "updated": "2026-12-17"
+ },
+ "2612.30008": {
+  "abstract": "Machine-learned electronic Hamiltonians enable large-scale electronic-structure simulations, but achieving both accuracy and scalability in dynamically disordered bulk materials remains challenging. Here, we develop a scalable computational framework using methylammonium lead iodide (MAPbI$_3$) as an example. By combining a Wannier Hamiltonian model with a machine-learned interatomic potential, this framework enables molecular dynamics simulations and Hamiltonian prediction for systems exceeding one million atoms. We design a graph neural network that integrates local atomic environments and long-range electrostatics, achieving accurate Hamiltonian predictions across supercells of different sizes and shapes. Our results demonstrate that long-range electrostatic interactions are critical for accurately predicting the electronic structure of dynamically disordered materials such as MAPbI$_3$ supercells. We further calculate electronic band gaps and optical absorption spectra at a finite temperature with spin-orbit coupling. It illustrates the potential of our approach to investigating structure-property relationships in dynamically disordered materials.",
+  "authors": [
+   "Haobo Wang",
+   "Fan Zheng"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Haobo Wang",
+  "pdf_url": "http://arxiv.org/pdf/2612.30008",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-18",
+  "tags": [
+   "electronic-structure",
+   "gnn",
+   "magnetic-properties",
+   "molecular-dynamics"
+  ],
+  "title": "Scalable Wannier Hamiltonian learning with long-range electrostatics for dynamically disordered materials",
+  "topics": [
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-18"
+ },
+ "2612.30548": {
+  "abstract": "AI-driven chip design is reshaping electronic design automation (EDA). As Moores Law slows and 3D stacking and chiplet architectures gain traction, AI-enabled toolchains are expected to automate more of the design flow, leaving manual input to specialized tasks. Recent advances in large language models (LLMs) have accelerated hardware-design automation, especially hardware description language (HDL) generation. Yet the key challenge extends beyond code generation: designs must also be reliable, synthesizable, and secure. In cryptographic circuits, even small implementation differences can introduce unintended information leakage through side channels, including in designs intended to be protected. We present an AI-powered EDA framework that generates synthesized gate-level netlists for complex hardware designs. While most existing AI-driven tools focus on behavioral HDL generation, our framework addresses the synthesis stage. To our knowledge, it is the first to generate both generic gate-level and technology-mapped netlists targeting contemporary open-source process design kits (PDKs). Few existing tools address security-aware design, and generated HDL may still contain vulnerabilities. Our framework generates masking-enabled netlists using a retrieval-augmented generation (RAG) knowledge base and a multi-agent pipeline. Specialized agents handle security-primitive selection, synthesis planning, and technology mapping, while the knowledge base supplies security templates and implementation constraints. An iterative generate-check-refine workflow validates candidate netlists for structural correctness, masking compliance, and technology compatibility before finalization. This approach helps reduce hallucinations and enables the generation of synthesis-ready secure hardware.",
+  "authors": [
+   "Tishya Sarma Sarkar",
+   "Upasana Mandal",
+   "Sarani Bhattacharya",
+   "Debdeep Mukhopadhyay"
+  ],
+  "categories": [
+   "cs.CR",
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Tishya Sarma Sarkar",
+  "pdf_url": "http://arxiv.org/pdf/2612.30548",
+  "primary_category": "cs.CR",
+  "published": "2026-12-18",
+  "tags": [
+   "retrosynthesis"
+  ],
+  "title": "SynForge: Agentic AI-assisted Secured High-Level Synthesis for Integrated Circuits",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-18"
+ },
+ "2612.32636": {
+  "abstract": "Foundation interatomic potentials are becoming a unified representation of atomic structure, but what they capture remains unclear. X-ray absorption spectroscopy (XAS) can offer a direct test of what these models learn. The near-edge region (XANES) of XAS is sensitive to local chemical environment, while the extended fine structure (EXAFS) depends on precise interatomic geometry. In this study, we train one multilayer perceptron (MLP) per region to predict simulated K-edge XANES and EXAFS of eight transition metals from frozen features of three foundation potentials, neighbor distances around each absorber atom, and multiple-scattering paths. With these inputs, all MLPs outperform a graph neural network trained from scratch, reducing XANES errors by 10 to 15% and EXAFS errors by 19 to 22%. Ablation studies show that shell-averaged features describe local chemistry but not precise geometry, and EXAFS requires explicit distances and paths. Most of what the features add comes from the potentials' architecture rather than pretraining. Pretraining gives a 5 to 9% gain on XANES near the absorption edge and adds little to EXAFS. Finally, we demonstrate how the trained models can be used by recovering bond and lattice distortions in a hematite example.",
+  "authors": [
+   "Xiangyu Yin",
+   "Nina Andrejevic",
+   "Juanjuan Huang",
+   "Shelly Kelly",
+   "Mathew Cherukara"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cs.LG",
+   "physics.chem-ph"
+  ],
+  "comment": null,
+  "first_author": "Xiangyu Yin",
+  "pdf_url": "http://arxiv.org/pdf/2612.32636",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-19",
+  "tags": [
+   "gnn",
+   "mlip"
+  ],
+  "title": "What Do Foundation Potentials Know About XANES and EXAFS?",
+  "topics": [
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-19"
+ },
+ "2612.32670": {
+  "abstract": "Machine learning-guided compiler optimization has gained increasing attention as an alternative to manually designed heuristics for exploring larger and hardware-dependent optimization spaces. While reinforcement learning (RL) has been explored for individual compiler optimization problems, existing approaches largely formulate optimization decisions independently or within a single optimization space. In this paper, we introduce MARLIR, a new cooperative multi-agent reinforcement learning (MARL) formulation of compiler auto-tuning for MLIR-based compiler pipelines. MARLIR represents the compiler intermediate representation as a graph that captures control-flow and data-flow and uses a GNN to extract its features, which is then used by reinforcement learning agents to predict compiler optimization configurations. Different agent policies can be used for different classes of optimization problems, while a shared critic uses information from the wider program to guide training. The predicted configurations are applied through the compiler's existing transformation mechanisms and then compiled and executed. The measured execution time then directs the reward for training agents. The formulation supports multiple sequential optimization levels, specifically targeting MLIR's lowering pipeline. MARLIR is instantiated in the IREE compiler for tile-configuration prediction of contraction and convolution operations. Separate policies predict structure of the tiles for these operation classes, which are then materialized as IREE transform-dialect tuning specifications. Evaluation on machine learning workloads including AlexNet, VGG16, and ResNet18 demonstrates an end-to-end runtime improvement of up to 2.05x and 1.82x over IREE's baseline compiler configuration on CPUs and GPUs.",
+  "authors": [
+   "Prakanth Thilakaraj",
+   "Gihan R. Mudalige"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.DC"
+  ],
+  "comment": null,
+  "first_author": "Prakanth Thilakaraj",
+  "pdf_url": "http://arxiv.org/pdf/2612.32670",
+  "primary_category": "cs.LG",
+  "published": "2026-12-19",
+  "tags": [
+   "reinforcement-learning"
+  ],
+  "title": "Multi-Agent Reinforcement Learning for MLIR Compiler Optimization",
+  "topics": [
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-19"
+ },
+ "2612.32820": {
+  "abstract": "Biomedical knowledge graphs rank candidate disease genes, yet random edge splits can inflate performance through memorization, gene popularity, and information leakage. Such evaluations measure profile completion rather than prediction for an unseen disease. We evaluated gene ranking under disease holdout, withholding each target disease, close relatives, and related labels from training while retaining phenotype context. The primary cohort comprised segmental progeroid aging models, neurodegenerative disorders, and monogenic metabolic disorders. We compared BioPathNet, a Neural Bellman-Ford graph neural network that uses path-based reasoning, with gene degree, personalized PageRank, their equal percentile-rank consensus, and a target-label-free ensemble combining gradient boosting, matrix factorization, and phenotype-similarity voting. The ensemble outperformed BioPathNet and recovered withheld genes near the top most strongly in most disease groups, whereas BioPathNet outperformed degree and PageRank alone but performed comparably to their consensus. In seen-disease completion, BioPathNet achieved the best average ranking, although supervision counting matched its top-ten recovery and recovery of later-reported genes remained near zero for every method. Reanalysis of published splits showed diseases described as unseen remained in training supervision in most areas, and a simple disease-similarity rule beat published BioPathNet in cardiovascular drug ranking and nearly tied it in adrenal ranking. Our results suggest that the ensemble may provide a strong first-line approach for unseen diseases, under an hour on a CPU in checked runs versus about a day of GPU training for one BioPathNet seed on the primary cohort. Results support phenotype-guided transfer first for unseen diseases, graph models for completion, and disease-level holdout with simple baselines before discovery claims.",
+  "authors": [
+   "Abolfazl Alipour"
+  ],
+  "categories": [
+   "q-bio.GN",
+   "q-bio.QM"
+  ],
+  "comment": null,
+  "first_author": "Abolfazl Alipour",
+  "pdf_url": "http://arxiv.org/pdf/2612.32820",
+  "primary_category": "q-bio.GN",
+  "published": "2026-12-20",
+  "tags": [
+   "gnn"
+  ],
+  "title": "Ensemble Learning Outperforms BioPathNet in Knowledge Graph-Based Gene Prediction for Progeroid Aging Models, Neurodegenerative, and Monogenic Metabolic Disorders",
+  "topics": [
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-20"
+ },
+ "2612.34323": {
+  "abstract": "Enzymatic reactions are fundamental to biological processes and underpin a wide range of biotechnological applications. During these reactions, transition states represent key molecular configurations that reflect enzyme-specific catalytic environments, which lower the activation barriers to product formation. However, despite extensive research on enzymatic reaction prediction, transition states remain underexplored in generative modeling, leaving unclear how they can support reaction prediction. Thus, we introduce ZymPro for generative modeling of enzymatic reaction processes through explicit transition-state geometry generation. ZymPro employs energy-based process supervision from computational reaction paths and introduces a novel process-corrected diffusion that refines denoising predictions toward the computational transition-state references. The learned process knowledge is then transferred to product generation and enzyme compatibility ranking. Extensive experiments demonstrate that ZymPro achieves strong performance in enzyme compatibility ranking for unseen reaction rules and high accuracy in product generation for unseen products. The code is available at https://github.com/Ao-LiChen/ZymPro.",
+  "authors": [
+   "Chenao Li",
+   "Xubo Zhang",
+   "Yaochi Guo",
+   "Yuliang Yan",
+   "Shuo Yan",
+   "Enyan Dai"
+  ],
+  "categories": [
+   "cs.AI",
+   "q-bio.QM"
+  ],
+  "comment": null,
+  "first_author": "Chenao Li",
+  "pdf_url": "http://arxiv.org/pdf/2612.34323",
+  "primary_category": "cs.AI",
+  "published": "2026-12-21",
+  "tags": [
+   "retrosynthesis"
+  ],
+  "title": "ZymPro: Transition-Aware Generative Modeling of Enzymatic Reaction Processes",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-21"
+ },
+ "2612.34792": {
+  "abstract": "Continuum theories of nonreciprocal active matter, such as the nonreciprocal Cahn-Hilliard model, are typically formulated phenomenologically, and their irreversibility can only be quantified through the informational entropy production of the coarse-grained fields. Here we introduce a fully thermodynamically consistent continuum model of two catalytically active species (enzymes) that interconvert a substrate and a product, with all transport fluxes following from an ideal mixing free energy and a symmetric Onsager matrix, and all reactions obeying local detailed balance with respect to a chemostatted fuel. The only source of activity is the chemical potential difference $Δμ$ that drives catalysis. We show that, upon eliminating the substrate and product, the model reduces at long wavelengths to a nonreciprocal two-field theory whose instability criterion coincides with known minimal models of chemically interacting particles in an appropriate limit, and whose nonreciprocal coupling is proportional to $\\tanh(Δμ/2)$. Because the theory is fully thermodynamically consistent, we can compute the total entropy production, resolved in space and into transport and reaction contributions. We find that the drift bifurcation from static to travelling states, which is a critical exceptional point, systematically lowers the total dissipation. At the same bifurcation, the informational entropy production of the coarse-grained enzyme fields rises from zero but remains a negligible fraction of the total entropy production. The reduction in entropy production is of chemical origin: chase-and-run motion separates the two enzymes and slows the catalytic cycle that powers the system. Our work thus shows that irreversibility measured on the active fields and the true thermodynamic cost of activity can respond in opposite directions to the emergence of collective motion.",
+  "authors": [
+   "Uddhav Venkatesh",
+   "Jaime Agudo-Canalejo"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.stat-mech"
+  ],
+  "comment": null,
+  "first_author": "Uddhav Venkatesh",
+  "pdf_url": "http://arxiv.org/pdf/2612.34792",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-21",
+  "tags": [
+   "catalysis",
+   "free-energy"
+  ],
+  "title": "Nonreciprocal travelling states lower dissipation in a thermodynamically consistent model of chemotactic active matter",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-21"
+ },
+ "2612.35090": {
+  "abstract": "Most chemical language models are trained on a single textual molecular representation using self-supervised learning over large unlabeled corpora. Relying on one representation may lose structural or semantic information captured by other formats and may limit generalization across molecular encodings. To address this, we incorporate multiple textual representations, including SMILES, SELFIES, molecular formula, IUPAC name, InChI, serialized polymer graph (SPG), and electrolyte formulations, in a unified vocabulary to harness the strengths of each format. We introduce STR-Bamba, a large encoder-decoder chemical foundation model based on the Bamba architecture, a hybrid of Transformer and Mamba-2 layers, designed to support multi-representational inputs. The model is pre-trained BERT-style on 588 million samples, a corpus of approximately 29 billion molecular tokens. It serves as a foundation for chemical language research, supporting molecular property prediction, classification, and translation between representations. Studies of the multimodal latent space indicate cross-representation alignment and show how different textual encodings of the same molecule converge toward a unified semantic representation. This shared space may give deeper insight into molecular structure, enhance generalization, and support a broad range of downstream applications. Code for training, fine-tuning, and inference is available at https://github.com/PUC-Behring-AI/materials/tree/main/models/str_bamba and model weights at https://huggingface.co/pbai/materials.str-bamba",
+  "authors": [
+   "Emilio Vital Brazil",
+   "Victor Y. Shirasuna",
+   "Eduardo Soares",
+   "Nathaniel Park",
+   "Dmitry Zubarev",
+   "Vidushi Sharma",
+   "Indra Priyadarsini",
+   "Renato Cerqueira"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": "19 pages (10 main + 9 supplementary), 4 figures, 24 tables. Accepted at the AI for Accelerated Materials Design (AI4Mat) Workshop, NeurIPS 2025. Code: https://github.com/PUC-Behring-AI/materials/tree/main/models/str_bamba ; weights: https://huggingface.co/pbai/materials.str-bamba",
+  "first_author": "Emilio Vital Brazil",
+  "pdf_url": "http://arxiv.org/pdf/2612.35090",
+  "primary_category": "cs.AI",
+  "published": "2026-12-21",
+  "tags": [
+   "battery-materials",
+   "chemical-llm",
+   "molecular-representation",
+   "property-prediction"
+  ],
+  "title": "STR-Bamba: A Hybrid Encoder-Decoder Foundation Model Unifying Molecular String Representations",
+  "topics": [
+   "Property Prediction & ADMET"
+  ],
+  "updated": "2026-12-21"
+ },
+ "2612.35924": {
+  "abstract": "Graph transformers (GTs) have emerged as a promising graph neural network approach to learn from graph data. GTs allow nodes to attend directly to other nodes, and have improved the state of the art in various areas of science from weather forecasting to molecular and materials modeling. However, full-graph GT training on graphs with millions of nodes exceeds the memory capacity and practical runtime limits of a single GPU. Existing distributed GT systems rely on suboptimal parallel strategies and kernels, and they fail to scale to large GPU counts. We present Asterism, a new library for training GTs, which tackles these challenges and scales to graphs with billions of edges and millions of nodes, on over a thousand GPUs. We employ a custom 3D hybrid parallel approach in Asterism to parallelize training. To improve computational efficiency, we develop fused graph attention kernels for graphs that are highly sparse and have highly uneven node degrees. Furthermore, we introduce a performance model to predict the best strategy and configuration at any scale. We evaluate Asterism on Perlmutter, where it runs up to 3.7x faster than the parallel strategies of prior work. Our strong scaling results further demonstrate its parallel efficiency.",
+  "authors": [
+   "Cunyang Wei",
+   "Abhinav Bhatele"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.DC"
+  ],
+  "comment": null,
+  "first_author": "Cunyang Wei",
+  "pdf_url": "http://arxiv.org/pdf/2612.35924",
+  "primary_category": "cs.LG",
+  "published": "2026-12-21",
+  "tags": [
+   "gnn"
+  ],
+  "title": "Asterism: 3D Parallel Sparse Attention for Large-Scale Graph Transformers",
+  "topics": [
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-21"
+ },
+ "2612.35952": {
+  "abstract": "Molecules are the foundations of biological life and physical materials. Computational modelling of molecular behaviour remains a grand challenge as molecules span a spectrum of complexity: from periodic crystals to non-periodic biomolecules; from small drug-like molecules to massive proteins; and from data-rich to data-scarce domains. Despite this diversity, all molecular systems share fundamental building blocks: atoms and their interactions in 3D space governed by physical laws. This thesis develops Geometric Deep Learning models that leverage these shared principles to advance molecular modelling. The first part establishes unified foundations for molecular representation learning and generative modelling. I introduce the Geometric Weisfeiler-Leman Test (GWL), a mathematical framework that characterizes the expressive power of invariant and equivariant Graph Neural Networks, and offers mechanistic insights into how they distinguish 3D molecular structures. Building on these insights, I introduce the All-atom Diffusion Transformer (ADiT), a unified generative architecture that models both periodic crystals and non-periodic molecules. ADiT shows that joint training across diverse datasets enables scaling capabilities analogous to large language models, achieving state-of-the-art performance across molecular generation benchmarks. The second part introduces gRNAde, a structure-conditioned RNA language model for inverse design that addresses the limited data and inherent flexibility of RNA molecules. Validated through wet lab experiments, gRNAde outperforms physics-based methods and achieves human expert-level accuracy in pseudoknotted RNA design while remaining fully automated and scalable. Most notably, gRNAde generates functional RNA enzymes that are evolutionarily distant from known sequences, opening new avenues for designing RNA structures with programmable functions.",
+  "authors": [
+   "Chaitanya K. Joshi"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "comment": "PhD thesis, University of Cambridge, 2026. 196 pages. Also available at https://doi.org/10.17863/CAM.128675",
+  "first_author": "Chaitanya K. Joshi",
+  "pdf_url": "http://arxiv.org/pdf/2612.35952",
+  "primary_category": "cs.LG",
+  "published": "2026-12-21",
+  "tags": [
+   "gnn",
+   "molecular-generation",
+   "molecular-representation"
+  ],
+  "title": "Geometric Deep Learning for Molecular Modelling and Design",
+  "topics": [
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-21"
+ },
+ "2612.37106": {
+  "abstract": "Catalysis research increasingly employs density functional theory to uncover atomistic mechanisms and accelerate catalyst discovery, yet translating scientific questions into reliable computational studies still requires substantial expertise and manual coordination. Here we introduce CatPaw, an autonomous multi-agent system for end-to-end computational studies in catalysis. CatPaw integrates 30 scientific and computational tools that support structure modeling, first-principles computation, validation, and analysis. Its hierarchical architecture organizes each study as an executable directed acyclic graph, coordinates dependent calculations through staged validation, and distills prior outcomes, failures, and recovery strategies into reusable memory. To evaluate these capabilities, we introduce CatBench, an expert-curated benchmark comprising 72 tasks spanning structural optimization, electronic characterization, and reaction modeling. Evaluation on CatBench demonstrates that CatPaw consistently outperforms existing agent frameworks across diverse computational tasks in scientific accuracy and task completion. Two case studies in heterogeneous catalysis further assess CatPaw's ability to address scientific questions concerning defect-induced electron localization and surface reaction mechanisms. Together, these capabilities establish CatPaw as a practical agentic infrastructure for augmenting chemists and accelerating reliable catalyst discovery.",
+  "authors": [
+   "Situo Zhang",
+   "Xuanze Lin",
+   "Lu Chen",
+   "Xianyang Zhang",
+   "Zichen Zhu",
+   "Hanqi Li",
+   "Bo Chen",
+   "Xueqing Gong",
+   "Yuqiang Li",
+   "Xin Chen",
+   "Kai Yu"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Situo Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.37106",
+  "primary_category": "cs.AI",
+  "published": "2026-12-22",
+  "tags": [
+   "ab-initio",
+   "catalysis",
+   "dft"
+  ],
+  "title": "CatPaw: an agentic system for computational catalysis through graph engineering",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.37132": {
+  "abstract": "Spontaneous Raman spectroscopy is a label-free and minimally-invasive modality of optical microscopy for the molecular fingerprinting and chemical analysis of materials. The strengths of spontaneous Raman are in its experimental simplicity and material non-intrusiveness, which also comes with weaknesses in low signal levels and susceptibility to parasitic background sources. Typically, coherent Raman effects and techniques are employed to overcome this signal limitation but at the cost of experimental complexity and, often, loss of chemical quantitation--the quantitative determination of relative chemical concentrations. In this work, we show how the intrinsic quantum correlations in spontaneous Raman scattering can be exploited to enhance the chemical and quantitative capabilities of Raman spectroscopy, using commercial single-photon detectors and common structured-light technologies. By heralding spectrally-resolved Stokes photons with their correlated antiStokes photons, originating from shared quanta of molecular vibrations under a single-beam laser excitation, we demonstrate chemical-specific and noise-suppressed spontaneous Raman spectroscopy. Our results establish these spontaneous Raman correlations as a promising resource for applications in robust chemical imaging and microspectroscopy.",
+  "authors": [
+   "Andrew A. Voitiv",
+   "Hilton B. de Aguiar"
+  ],
+  "categories": [
+   "physics.optics"
+  ],
+  "comment": null,
+  "first_author": "Andrew A. Voitiv",
+  "pdf_url": "http://arxiv.org/pdf/2612.37132",
+  "primary_category": "physics.optics",
+  "published": "2026-12-22",
+  "tags": [],
+  "title": "Heralded Spontaneous Raman Spectroscopy",
+  "topics": [
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.37572": {
+  "abstract": "Design of high-performance catalysts requires accurate modeling of complex catalytic behavior at an atomic level, which remains challenging for traditional classical methods like density functional theory and ab-initio numerical techniques. Hybrid quantum-classical algorithms provide a complementary route for tackling this problem. Here, we present a quantum-classical workflow for the analysis of catalytic processes on current noisy quantum hardware. The workflow is benchmarked by computation of the carbon monoxide (CO) binding energy on $Rh_{1}Co_{3}-ZSM-5$, an effective descriptor to probe the hydroformylation behaviors. This calculation entails consistent basis and energy treatments with balanced active-space selection across the isolated CO, the catalyst, and the combined system. Specifically, density functional theory calculations truncate the realistic $Rh_{1}Co_{3}-ZSM-5$ catalyst to the $Rh_{1}Co_{3}$ cluster, which dominantly contributes to the CO binding energy. Classical wavefunction calculations of the truncated system assess the Gaussian-basis model and evaluate the CO binding with ghost-basis counterpoise corrections. Density-difference analysis and coupled-cluster natural orbitals then guide the construction of reduced Hamiltonians suitable for current quantum hardware. The resulting Hamiltonians are analyzed using a hybrid quantum-classical algorithm relying on the Euler-Cartan circuit ansatz. The CO binding energy computed on $\\texttt{ibm_phoenix}$ is found to deviate by only 0.24 eV from the classical complete active-space configuration interaction reference for the same reduced Hamiltonians. This workflow connects a realistic catalyst model to a quantum-hardware calculation, providing a framework for tackling more complex catalysis problems that lie beyond the reach of modern-day classical computers.",
+  "authors": [
+   "Christopher Lamb",
+   "Tianyou Mou",
+   "Layla Hormozi",
+   "Robert M. Konik",
+   "Ping Liu",
+   "Ananda Roy"
+  ],
+  "categories": [
+   "quant-ph"
+  ],
+  "comment": "10 pages, 10 figures",
+  "first_author": "Christopher Lamb",
+  "pdf_url": "http://arxiv.org/pdf/2612.37572",
+  "primary_category": "quant-ph",
+  "published": "2026-12-22",
+  "tags": [
+   "ab-initio",
+   "catalysis",
+   "dft"
+  ],
+  "title": "Probing CO Adsorption on $Rh_{1}Co_{3}-ZSM-5$ Hydroformylation Catalysts using Quantum-Classical Computation",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-22"
  }
 }

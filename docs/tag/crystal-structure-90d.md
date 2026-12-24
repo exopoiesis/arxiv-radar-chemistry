@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>crystal-structure — 90d</h1>
-  <span class="paper-count">60 papers</span>
+  <span class="paper-count">61 papers</span>
   <nav class="window-nav"><a href="crystal-structure-7d.html">7d</a> <a href="crystal-structure-30d.html">30d</a> <strong>90d</strong> <a href="crystal-structure-360d.html">360d</a> <a href="crystal-structure-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-20</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33361.html">Staged Crystal Generation for Structure Prediction and Bandgap-Guided Discovery</a></div><div class="paper-tags"><a href="ab-initio-90d.html">ab-initio</a> · <a href="band-gap-90d.html">band-gap</a> · <a href="materials-discovery-90d.html">materials-discovery</a> · <a href="structure-prediction-90d.html">structure-prediction</a></div></td>
+<td>Jiaqi Wan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.33361">2612.33361</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-12</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27570.html">Learning Shared Crystal-Language Representations through Progressive Alignment</a></div><div class="paper-tags"><a href="property-prediction-90d.html">property-prediction</a></div></td>

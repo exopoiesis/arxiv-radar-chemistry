@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39698.html">What Does Domain Knowledge Add to a Small Protein Language Model?</a></div></td>
+<td>Ramayanam Naga Achyuth et al.</td>
+<td><a href="http://arxiv.org/abs/2612.39698">2612.39698</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-17</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28687.html">EnzymeForge: Enzyme Function Prediction Under Entry-Disjoint Evaluation</a></div></td>
 <td>Han Le Hoang Ngoc et al.</td>
@@ -164,11 +170,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.37675.html">LEMON-ZEST: Evolution-Informed Tokenization for Efficient Protein Language Modeling</a></div></td>
 <td>Biswajit Banerjee et al.</td>
 <td><a href="http://arxiv.org/abs/2609.37675">2609.37675</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.28921.html">PFArena: Benchmarking Language Models for Protein Modification</a></div></td>
-<td>Yawen Ouyang et al.</td>
-<td><a href="http://arxiv.org/abs/2609.28921">2609.28921</a></td>
 </tr>
 </tbody></table>

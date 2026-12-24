@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dft — 360d</h1>
-  <span class="paper-count">1977 papers</span>
+  <span class="paper-count">1974 papers</span>
   <nav class="window-nav"><a href="dft-7d.html">7d</a> <a href="dft-30d.html">30d</a> <a href="dft-90d.html">90d</a> <strong>360d</strong> <a href="dft-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38099.html">Proximity-induced superconductivity in the thin-film hybrid nickelate La$_7$Ni$_5$O$_{17}$</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="band-gap-360d.html">band-gap</a> · <a href="electronic-structure-360d.html">electronic-structure</a></div></td>
+<td>Cui-Qun Chen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.38099">2612.38099</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-22</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37106.html">CatPaw: an agentic system for computational catalysis through graph engineering</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="catalysis-360d.html">catalysis</a></div></td>
@@ -11852,29 +11858,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23840.html">Learning Density Functionals to Bridge Particle and Continuum Scales</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
 <td>Edoardo Monti et al.</td>
 <td><a href="http://arxiv.org/abs/2512.23840">2512.23840</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17703.html">Revisiting the Broken Symmetry Phase of Solid Hydrogen: A Neural Network Variational Monte Carlo Study</a></div><div class="paper-tags"><a href="crystal-structure-360d.html">crystal-structure</a> · <a href="free-energy-360d.html">free-energy</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
-<td>Shengdu Chai et al.</td>
-<td><a href="http://arxiv.org/abs/2512.17703">2512.17703</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22934.html">Fast and accurate Fe-H machine-learning interatomic potential for elucidating hydrogen embrittlement mechanisms</a></div><div class="paper-tags"><a href="mlip-360d.html">mlip</a></div></td>
-<td>Kazuma Ito</td>
-<td><a href="http://arxiv.org/abs/2512.22934">2512.22934</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23063.html">A Simple and Efficient Non-DFT-Based Machine Learning Interatomic Potential to Simulate Titanium MXenes</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="mlip-360d.html">mlip</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Luis F. V. Thomazini et al.</td>
-<td><a href="http://arxiv.org/abs/2512.23063">2512.23063</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23120.html">Compositional and Oxygen-Vacancy Effects on Phase Stability and Electronic Properties in Ceria-Based Lanthanide High-Entropy Oxides</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="battery-materials-360d.html">battery-materials</a></div></td>
-<td>Mary Kathleen Caucci et al.</td>
-<td><a href="http://arxiv.org/abs/2512.23120">2512.23120</a></td>
 </tr>
 </tbody></table>

@@ -14751,6 +14751,28 @@
   ],
   "updated": "2026-12-17"
  },
+ "2612.29825": {
+  "abstract": "The pressure-induced $α$(hcp)$\\rightarrowω\\rightarrowβ$(bcc) sequence of zirconium is well established from X-ray diffraction, which probes the average lattice. Here, we follow the local structure and bond-stretching dynamics of the Zr-Zr pairs across the whole sequence by Zr K-edge EXAFS, from 10 to 295 K at ambient pressure and from 2 to 50 GPa at 295 K in a neon-loaded diamond-anvil cell with nano-polycrystalline anvils. At ambient pressure, the first and second shells behave as correlated Einstein oscillators with $θ_E$ = 195(2) and 149(7) K, respectively. Under compression, we anchor the EXAFS geometry to the X-ray equation of state and use the mean-square relative displacement $σ^2$ as a probe of the bond stiffness. Three regimes appear: (i) in $α$-Zr, the bonds soften above $\\approx$6 GPa; at 13.8 GPa, before $ω$ is detectable, the mean first-shell bond is 2.3% longer than the lattice predicts and the distance distribution is non-Gaussian, a local precursor of the martensitic transition; (ii) in $ω$-Zr, the bond Einstein temperature is nearly pressure independent [$γ_E$ = -0.6(7)], far below the thermodynamic Grüneisen parameter; (iii) in $β$-Zr, the bonds stiffen strongly [$γ_E$ = 1.8(7) for the 8 nearest and $\\approx$3.5 for the 6 next-nearest neighbors]. An embedded-atom potential fails to stabilize $ω$ and $β$, whereas the universal machine-learned potential MACE-MPA-0, after correction of its phonon softening, stabilizes all three phases, gives the right magnitude of $σ^2$ and the sign, but not the size, of the $α$ softening, and misses the $ω$ anomaly. These results give a bond-level picture of the phase sequence that diffraction alone does not resolve.",
+  "authors": [
+   "J. E. F. S. Rodrigues",
+   "T. Irifune",
+   "M. M. Ferrer"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "7 pages, 4 figures",
+  "first_author": "J. E. F. S. Rodrigues",
+  "pdf_url": "http://arxiv.org/pdf/2612.29825",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-18",
+  "tags": [],
+  "title": "Bond-resolved lattice dynamics across the $α\\rightarrowω\\rightarrowβ$ structural transitions of zirconium probed by EXAFS",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-18"
+ },
  "2612.30008": {
   "abstract": "Machine-learned electronic Hamiltonians enable large-scale electronic-structure simulations, but achieving both accuracy and scalability in dynamically disordered bulk materials remains challenging. Here, we develop a scalable computational framework using methylammonium lead iodide (MAPbI$_3$) as an example. By combining a Wannier Hamiltonian model with a machine-learned interatomic potential, this framework enables molecular dynamics simulations and Hamiltonian prediction for systems exceeding one million atoms. We design a graph neural network that integrates local atomic environments and long-range electrostatics, achieving accurate Hamiltonian predictions across supercells of different sizes and shapes. Our results demonstrate that long-range electrostatic interactions are critical for accurately predicting the electronic structure of dynamically disordered materials such as MAPbI$_3$ supercells. We further calculate electronic band gaps and optical absorption spectra at a finite temperature with spin-orbit coupling. It illustrates the potential of our approach to investigating structure-property relationships in dynamically disordered materials.",
   "authors": [
@@ -14774,6 +14796,30 @@
   "title": "Scalable Wannier Hamiltonian learning with long-range electrostatics for dynamically disordered materials",
   "topics": [
    "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-18"
+ },
+ "2612.30479": {
+  "abstract": "Topological band theory has largely been organized around stable and fragile topology, as captured by K-theory and topological quantum chemistry. Recently proposed delicate and multigap topological phases lie beyond these frameworks: they depend on the number of bands and need not obstruct symmetric localized Wannier functions. These phases underlie striking phenomena, including quantized optical shift responses, non-abelian braiding of band nodes, and multifold band degeneracies, yet a general classification across symmetry classes has been lacking. Here, we compute the homotopy classification of single-gap and multigap band structures with a fixed number of bands in spatial dimensions zero to four. The symmetries considered are time reversal and particle-hole symmetry, each combined with space inversion, and chiral symmetry. Because these symmetries act locally in momentum space, the problem can be solved with long exact sequences of homotopy groups. We find that the topological charges comprise kernel-type charges, carried by individual groups of bands, and quotient-type charges, carried by the system as a whole. These form a direct product in two to four dimensions but can combine inseparably in one dimension. In one dimension, they give the charges of band degeneracies, whose composition governs their braiding, and are non-abelian in exactly two symmetry classes. We determine how both types of charge change when additional gaps are opened and identify the phases that obstruct further gap opening. Notably, in three-dimensional class CI, opening a gap can change the classification from $\\mathbb{Z}_2$ to $\\mathbb{Z}_4$, the only finite cyclic charge other than $\\mathbb{Z}_2$ that we find. Our results extend the classification of band topology in these symmetry classes beyond the stable and fragile single-gap phases.",
+  "authors": [
+   "Hyeongmuk Lim",
+   "Tomáš Bzdušek",
+   "Bohm-Jung Yang"
+  ],
+  "categories": [
+   "cond-mat.mes-hall"
+  ],
+  "comment": "58 pages, 3 figures",
+  "first_author": "Hyeongmuk Lim",
+  "pdf_url": "http://arxiv.org/pdf/2612.30479",
+  "primary_category": "cond-mat.mes-hall",
+  "published": "2026-12-18",
+  "tags": [
+   "quantum-chemistry"
+  ],
+  "title": "Classification of delicate and multigap topological bands protected by momentum-preserving symmetries",
+  "topics": [
+   "Protein & Biomolecules"
   ],
   "updated": "2026-12-18"
  },
@@ -14803,6 +14849,65 @@
   ],
   "updated": "2026-12-18"
  },
+ "2612.31214": {
+  "abstract": "We present a JWST/NIRCam imaging study of near-IR Br$α$, [Fe II], H$_2$, and PAH emission from the much-scrutinized multipolar planetary nebula (PN) NGC 2440. The images reveal, in vivid detail, the main structural components of NGC 2440. These components consist of a molecule- and dust-rich core region, featuring a fragmented equatorial torus and orthogonal lobes traced by H$_2$ and PAH emission; two main (wide and narrow) lobe pairs, the wide lobe pair featuring energetic, [Fe II]-bright shocks, and the narrow lobe pair evidently carved by fast-moving, molecule- and dust-rich bullets (knots) at the lobe tips; and a surrounding, spherical, H$_2$- and PAH-emitting halo, with superimposed, large-scale, equatorially directed outflow. We propose a sequence of mass loss events that likely describe NGC 2440's ongoing structural evolution, beginning with formation of the halo and large-scale equatorial outflow, followed by ejection of the torus and inner lobe system, and, finally, formation of the two prominent lobe pairs via fast, collimated outflows. The severe misalignments of these system elements make obvious that this sequence has involved profound changes in outflow orientation. NGC 2440 thus joins the list of well-studied, dusty, molecule-rich bipolar/multipolar PNe whose rapidly evolving, jet-carved structures implicate the gravitational influence of an interacting companion star whose presence has yet to be revealed, either directly or indirectly.",
+  "authors": [
+   "Joel H. Kastner",
+   "Paula Moraga Baez",
+   "Rodolfo Montez",
+   "Anika Kumar",
+   "Ryan W. Butler",
+   "Bruce Balick",
+   "Mikako Matsuura",
+   "Jeyhan Kartaltepe"
+  ],
+  "categories": [
+   "astro-ph.GA",
+   "astro-ph.SR"
+  ],
+  "comment": "23 pages, 10 figures; accepted for publication in The Astrophysical Journal",
+  "first_author": "Joel H. Kastner",
+  "pdf_url": "http://arxiv.org/pdf/2612.31214",
+  "primary_category": "astro-ph.GA",
+  "published": "2026-12-18",
+  "tags": [],
+  "title": "The anatomy of the multipolar planetary nebula NGC 2440: a JWST/NIRCam imaging study",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-18"
+ },
+ "2612.32021": {
+  "abstract": "AI-driven protein design increasingly relies on multi-stage workflows in which backbones and sequences pass among generative models, inverse-folding tools, structure predictors, shared infrastructure, and collaborators. These intermediate artifacts encode fold-level design intent and can seed candidate libraries, making them valuable biomolecular assets. Yet exchanging them in explicit backbone or sequence form exposes the underlying asset's identity and design intent. We introduce protein steganography, a protein-native representation layer that packages a structural or sequence payload inside a cover-like backbone. It carries a sensitive, reusable protein design asset through subtle geometric modulation while preserving the carrier's global appearance and the recovered payload's biological utility. We propose ProHider, which parameterizes this channel through an asymmetric retrieve--write--read mechanism. Geo-Fusion retrieves secret token semantics and structural pair relations; AP-Injector uses cover-derived atom features and typed geometric biases to write the fused payload as atom-specific coordinate codes; and modality-specific revealers recover a backbone or sequence from stego geometry. On CAMEO and CASP benchmarks, ProHider reduces average cover--stego RMSD and secret--recovery RMSD by 59.4% and 47.4%, respectively, relative to the strongest baseline. ProteinMPNN--AlphaFold3 refolding and downstream evaluations further show that recovered structures retain fold-level design intent and biological semantics. These results position protein steganography as a new representation primitive for low-visibility exchange in AI-driven protein design workflows.",
+  "authors": [
+   "Lixin Chen",
+   "Jiale Zhou",
+   "Xun Lin",
+   "Zhenchao Tang",
+   "Yidong Song",
+   "Yizhong Liu",
+   "Zitong Yu",
+   "Yefeng Zheng"
+  ],
+  "categories": [
+   "cs.AI",
+   "q-bio.BM"
+  ],
+  "comment": "14 pages, 6 figures. Accepted by KDD 2027 AI4Sciences Track Cycle 1",
+  "first_author": "Lixin Chen",
+  "pdf_url": "http://arxiv.org/pdf/2612.32021",
+  "primary_category": "cs.AI",
+  "published": "2026-12-19",
+  "tags": [
+   "generative-model",
+   "protein-structure"
+  ],
+  "title": "A Fold Within a Fold: Protecting Sensitive Biomolecular Designs via Protein Steganography",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-19"
+ },
  "2612.32636": {
   "abstract": "Foundation interatomic potentials are becoming a unified representation of atomic structure, but what they capture remains unclear. X-ray absorption spectroscopy (XAS) can offer a direct test of what these models learn. The near-edge region (XANES) of XAS is sensitive to local chemical environment, while the extended fine structure (EXAFS) depends on precise interatomic geometry. In this study, we train one multilayer perceptron (MLP) per region to predict simulated K-edge XANES and EXAFS of eight transition metals from frozen features of three foundation potentials, neighbor distances around each absorber atom, and multiple-scattering paths. With these inputs, all MLPs outperform a graph neural network trained from scratch, reducing XANES errors by 10 to 15% and EXAFS errors by 19 to 22%. Ablation studies show that shell-averaged features describe local chemistry but not precise geometry, and EXAFS requires explicit distances and paths. Most of what the features add comes from the potentials' architecture rather than pretraining. Pretraining gives a 5 to 9% gain on XANES near the absorption edge and adds little to EXAFS. Finally, we demonstrate how the trained models can be used by recovering bond and lattice distortions in a hematite example.",
   "authors": [
@@ -14829,6 +14934,43 @@
   "title": "What Do Foundation Potentials Know About XANES and EXAFS?",
   "topics": [
    "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-19"
+ },
+ "2612.32659": {
+  "abstract": "Magnetic resonance imaging (MRI) plays a central role in the detection and characterisation of immune-mediated inflammation across inflammatory diseases. However, current approaches rely heavily on conventional MRI sequences such as short tau inversion recovery (STIR), which provide a composite signal influenced not only by the imaging `target' - active inflammation - but also by `non-target' chronic inflammatory lesions including fat metaplasia, sclerosis and erosion, as well as physiological marrow variation and biomechanical stress. Similarly, conventional $T_1$-weighted imaging is used to detect structural lesions such as fat metaplasia, but assessment is again confounded by multiple non-target processes. These issues limit our ability to detect and characterise both active inflammation and structural damage. Although there are several quantitative MRI (qMRI) approaches that enable more specific characterisation of each process, these are currently impractical for clinical use. There is a need for a clinically practical method that can better isolate and characterise the contributions of inflammation and structural damage, and thus improve disease assessment in clinical practice.   To address this problem, we propose MOSAIC (Multiparametric Oedema- and damage-Sensitive Assessment using Chemical shift-encoded MRI), a framework that provides an interpretable way to disentangle and characterise multiple overlapping inflammatory processes. The framework incorporates (i) a simplified, generalisable CSE-MRI acquisition suitable for routine clinical imaging, with an acquisition time of approximately 5 minutes, (ii) integrated generation and display of co-registered qualitative and quantitative images, including water-sensitive and fat-sensitive contrasts, and (iii) a simple, reproducible approach to deploying this method on any modern scanner.",
+  "authors": [
+   "Katharina J Beck",
+   "Imogen Thrussell",
+   "Louis Dwyer-Hemmings",
+   "Jungwoo Kang",
+   "Rand Basha",
+   "Franscisco Torrealdea",
+   "Stephen Wastling",
+   "Jay Patel",
+   "Alison Gillingham",
+   "Frankie S Palmer",
+   "Vanessa Morris",
+   "Alexis Jones",
+   "Madhura Castelino",
+   "Saurabh Singh",
+   "Margaret A Hall-Craggs",
+   "Jon Packham",
+   "Alan Bainbridge",
+   "Timothy JP Bray"
+  ],
+  "categories": [
+   "physics.med-ph"
+  ],
+  "comment": null,
+  "first_author": "Katharina J Beck",
+  "pdf_url": "http://arxiv.org/pdf/2612.32659",
+  "primary_category": "physics.med-ph",
+  "published": "2026-12-19",
+  "tags": [],
+  "title": "MOSAIC: An integrated framework for multiparametric, oedema- and damage-sensitive assessment using chemical shift-encoded MRI",
+  "topics": [
+   "Protein & Biomolecules"
   ],
   "updated": "2026-12-19"
  },
@@ -14879,6 +15021,96 @@
   ],
   "updated": "2026-12-20"
  },
+ "2612.32949": {
+  "abstract": "Distinguishing malignant from nonmalignant cells in hepatocellular carcinoma is challenging because their gene expression profiles can overlap. We developed HepSIFT, a resource and expression classifier based on 478,148 cells from 22 tumour and adjacent liver sample pairs across five studies. We defined 22,393 malignant reference cells using RNA-derived clonal evidence, tissue origin and lineage criteria. Of these, 62.5% had mixed-lineage annotations. In the external validation cohort (GSE282701), the classifier distinguished malignant references from other tumour lineages with a pooled area under the receiver operating characteristic curve of 0.991. Patient-averaged recall was 98.4% in the five patients with malignant references. We separately used 17 paired expression profiles to rank compounds by transcriptional reversal. Tegaserod ranked second among 740 eligible structures. Sorafenib ranked fourth after a post hoc substitution of one HepG2 profile and 219th under uniform aggregation. In an earlier RNA sequencing experiment, tegaserod opposed patient differences in E2F targets, the G2M checkpoint and the unfolded protein response. Glycolysis and protein secretion changed in the same direction as in tumours. These results support classification of the defined references and suggest a selective transcriptional response to tegaserod.",
+  "authors": [
+   "Zihao Zhu†",
+   "Xin Cao†",
+   "Xinyue Guan",
+   "Haoxuan Zhang",
+   "Yuehan Wang",
+   "John Y. -J. Shyy",
+   "Yang-Chi-Dung Lin",
+   "Hsi-Yuan Huang",
+   "Hsien-Da Huang"
+  ],
+  "categories": [
+   "cs.CE"
+  ],
+  "comment": "19 pages, 6 figures",
+  "first_author": "Zihao Zhu†",
+  "pdf_url": "http://arxiv.org/pdf/2612.32949",
+  "primary_category": "cs.CE",
+  "published": "2026-12-20",
+  "tags": [],
+  "title": "HepSIFT links clonal evidence in hepatocellular carcinoma to single-cell classification and drug-associated expression changes",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-20"
+ },
+ "2612.33361": {
+  "abstract": "Crystal structure prediction and property-guided materials discovery rely on generating plausible crystal candidates, yet chemical composition, lattice parameters, and atomic coordinates have distinct representations and conditional dependencies. Monolithic sequence models require large parameter counts and struggle to propagate structural conditions accurately across variables. Here we present StageCrystal, a staged framework that decouples crystal generation into conditionally linked composition, lattice, and fractional-coordinate modules, using feature-wise linear modulation (FiLM) and cross-attention to unify crystal structure prediction and bandgap-guided design. Given composition alone, StageCrystal (about 65 M parameters, under one-third the size of 200 M-scale autoregressive baselines) exceeds an 80% match rate across 20 candidates on MP-20, outperforming 200 M-scale counterparts. For 3.0 eV wide-bandgap discovery, StageCrystal (about 42 M parameters) achieves a 6.3% overall yield of stability-, novelty-, and first-principles-verified target candidates. Ablations confirm that lattice FiLM conditioning and coordinate cross-attention drive these gains, establishing dependency-aware modular decoupling as a compact paradigm for crystal generation.",
+  "authors": [
+   "Jiaqi Wan",
+   "Zhennan Zhang",
+   "Haoting Zhang",
+   "Junjie Wang",
+   "Jian Sun"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cs.LG",
+   "physics.comp-ph"
+  ],
+  "comment": "35 pages (including Supplementary Information), 5 figures (3 main, 2 supplementary), 11 tables (3 main, 8 supplementary)",
+  "first_author": "Jiaqi Wan",
+  "pdf_url": "http://arxiv.org/pdf/2612.33361",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-20",
+  "tags": [
+   "ab-initio",
+   "band-gap",
+   "crystal-structure",
+   "materials-discovery",
+   "structure-prediction"
+  ],
+  "title": "Staged Crystal Generation for Structure Prediction and Bandgap-Guided Discovery",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-20"
+ },
+ "2612.33788": {
+  "abstract": "Improving pretrained all-atom protein generators toward downstream biophysical objectives remains challenging. Reinforcement-based post-training can adapt the generator but is expensive for long denoising trajectories, while inference-time search improves candidate quality without updating the model. We introduce Search-Augmented Reinforcement Post-Training (SARP), which combines trajectory-free endpoint-based reinforcement with temporary supervision on high-reward endpoints discovered through reward-guided search. Across small-molecule binder, enzyme-design, and DNA-binder design tasks, SARP improves design quality under standard sampling. In small-molecule binder design, SARP decreases binding energy by up to 14.6 REU and RF3 min-iPAE by up to 2.2 Å relative to the pretrained model in the standard benchmark and also generalizes to five more held-out ligand targets. Across five enzyme targets, SARP produces 42.2 unique successes per 100 designs, compared with 11.2 for the pretrained model and 35.6 for DGPO. On three held-out DNA-binding targets, SARP achieves the best average min-iPAE, DNA-aligned backbone RMSD threshold pass rate, and ipTM, increasing the unique pass rate to 8.33%, compared with 3.33% for the pretrained model and 6% for DGPO. Independent AlphaFold3 cross-evaluation supports the original design-task improvements. Gradient analysis reveals increasing conflict between search supervision and reinforcement, motivating adaptive supervision schedules. Overall, SARP provides an effective post-training framework for all-atom protein generation without additional inference-time search.",
+  "authors": [
+   "Yanjing Li",
+   "Shayaan Uddin",
+   "Kieran Didi",
+   "Maxwell W. Kazman",
+   "Nathaniel Corley",
+   "Rafael I. Brent",
+   "Rohith Krishna",
+   "Fanglei Xue",
+   "Hanqi Feng",
+   "David Baker"
+  ],
+  "categories": [
+   "cs.LG",
+   "q-bio.BM"
+  ],
+  "comment": null,
+  "first_author": "Yanjing Li",
+  "pdf_url": "http://arxiv.org/pdf/2612.33788",
+  "primary_category": "cs.LG",
+  "published": "2026-12-21",
+  "tags": [],
+  "title": "Online Search-Augmented Reinforcement Post-Training for All-Atom Protein Design",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-21"
+ },
  "2612.34323": {
   "abstract": "Enzymatic reactions are fundamental to biological processes and underpin a wide range of biotechnological applications. During these reactions, transition states represent key molecular configurations that reflect enzyme-specific catalytic environments, which lower the activation barriers to product formation. However, despite extensive research on enzymatic reaction prediction, transition states remain underexplored in generative modeling, leaving unclear how they can support reaction prediction. Thus, we introduce ZymPro for generative modeling of enzymatic reaction processes through explicit transition-state geometry generation. ZymPro employs energy-based process supervision from computational reaction paths and introduces a novel process-corrected diffusion that refines denoising predictions toward the computational transition-state references. The learned process knowledge is then transferred to product generation and enzyme compatibility ranking. Extensive experiments demonstrate that ZymPro achieves strong performance in enzyme compatibility ranking for unseen reaction rules and high accuracy in product generation for unseen products. The code is available at https://github.com/Ao-LiChen/ZymPro.",
   "authors": [
@@ -14907,6 +15139,61 @@
   ],
   "updated": "2026-12-21"
  },
+ "2612.34441": {
+  "abstract": "Sliding ferroelectrics, formed by combining the nonpolar two-dimensional (2D) monolayers in specific interlayer stacking sequences, exhibit sliding ferroelectricity with unique functionality and application potential. For their practical applications as minimized electronic devices, sliding ferroelectric materials with ultrafast polarization switching responses are highly desirable. Revealing the electric field driven polarization switching dynamics of sliding ferroelectrics requires deciphering the complex domain wall (DW) configurations and exploring how DW motion mediates the polarizations switching. In this work, the electric field driven polarization switching dynamics in the hexagonal CdI2 bilayer, a newly identified and experimentally synthesized 2D sliding ferroelectric material, have been investigated by combining first principles calculations and large-scale molecular dynamics (MD) simulations based on the Deep Potential (DP). The tensorial nature of off-diagonal Born effective charge (BEC) components and deterministic role of DW motion induced polarization switching have been demonstrated for the CdI2 bilayer: formation of a lower symmetry DW structure acts as the intermediate that converts the vertical electric field into the net sliding driving force. Owing to the superlubric motion of DW, a high DW velocity is predicted for the CdI2 bilayer, whose upper limit is governed by the group velocity of transverse acoustic (TA) phonon mode. On the basis of general symmetry analysis and coherent phonon wave-packet model, a practical guideline has been proposed for exploring sliding ferroelectrics with ultrafast DW velocity and device response speed.",
+  "authors": [
+   "Jiawei Song",
+   "Fengfeng Ye",
+   "Gaoyang Gou"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Jiawei Song",
+  "pdf_url": "http://arxiv.org/pdf/2612.34441",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-21",
+  "tags": [
+   "2d-materials",
+   "ab-initio",
+   "molecular-dynamics"
+  ],
+  "title": "Polarization switching kinetics and domain wall motion dynamics in new sliding ferroelectric material CdI2",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-21"
+ },
+ "2612.34632": {
+  "abstract": "The exponential growth of the conformational search space makes protein structure prediction a promising candidate for quantum advantage. However, quantum optimisation of lattice protein models faces two challenges: (1) the fraction of self-avoiding conformations shrinks rapidly with chain length, falling below 5\\% at 13 residues on the tetrahedral lattice, and (2) standard mixing operators ignore the self-avoidance constraint, therefore spreading probability across infeasible conformations. We propose a novel anchored quantum walk optimisation algorithm (AQWOA), a two-stage framework that separates feasible-state preparation from energy optimisation. In the first stage, the original quantum walk optimisation algorithm (QWOA) prepares a sequence-independent anchor state concentrated on self-avoiding conformations, reaching total feasible probabilities of at least 98.8\\% for chains of 5-13 residues. In the second stage, this anchor state serves both as a warm start and as the basis of a novel anchor mixer that keeps the search largely within the feasible subspace. Across 300 sequences of 6-11 residues, AQWOA keeps the mean feasible probability above 91\\% and, at 11 residues, raises the mean ground-state probability from 0.02\\% to 17.5\\% relative to standard QWOA, a gain that neither component achieves alone. AQWOA provides a general framework for quantum optimisation of constrained combinatorial problems.",
+  "authors": [
+   "Kang Xu",
+   "Mathieu Roget",
+   "Kaushika De Silva",
+   "Cedric Damour",
+   "Yusen Wu",
+   "Frederic Cadet",
+   "Jingbo B. Wang"
+  ],
+  "categories": [
+   "quant-ph"
+  ],
+  "comment": null,
+  "first_author": "Kang Xu",
+  "pdf_url": "http://arxiv.org/pdf/2612.34632",
+  "primary_category": "quant-ph",
+  "published": "2026-12-21",
+  "tags": [
+   "protein-structure",
+   "structure-prediction"
+  ],
+  "title": "Two-Stage Quantum-Walk Algorithm for Constrained Combinatorial Optimization: Protein Folding on a Tetrahedral Lattice",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-21"
+ },
  "2612.34792": {
   "abstract": "Continuum theories of nonreciprocal active matter, such as the nonreciprocal Cahn-Hilliard model, are typically formulated phenomenologically, and their irreversibility can only be quantified through the informational entropy production of the coarse-grained fields. Here we introduce a fully thermodynamically consistent continuum model of two catalytically active species (enzymes) that interconvert a substrate and a product, with all transport fluxes following from an ideal mixing free energy and a symmetric Onsager matrix, and all reactions obeying local detailed balance with respect to a chemostatted fuel. The only source of activity is the chemical potential difference $Δμ$ that drives catalysis. We show that, upon eliminating the substrate and product, the model reduces at long wavelengths to a nonreciprocal two-field theory whose instability criterion coincides with known minimal models of chemically interacting particles in an appropriate limit, and whose nonreciprocal coupling is proportional to $\\tanh(Δμ/2)$. Because the theory is fully thermodynamically consistent, we can compute the total entropy production, resolved in space and into transport and reaction contributions. We find that the drift bifurcation from static to travelling states, which is a critical exceptional point, systematically lowers the total dissipation. At the same bifurcation, the informational entropy production of the coarse-grained enzyme fields rises from zero but remains a negligible fraction of the total entropy production. The reduction in entropy production is of chemical origin: chase-and-run motion separates the two enzymes and slows the catalytic cycle that powers the system. Our work thus shows that irreversibility measured on the active fields and the true thermodynamic cost of activity can respond in opposite directions to the emergence of collective motion.",
   "authors": [
@@ -14929,6 +15216,30 @@
   "title": "Nonreciprocal travelling states lower dissipation in a thermodynamically consistent model of chemotactic active matter",
   "topics": [
    "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-21"
+ },
+ "2612.35070": {
+  "abstract": "Molecular communications (MC) is a bio-inspired communication method based on using molecules to encode, transmit, and receive information. In practice, MC channel conditions and transmission parameters are time-varying, whereas MC receivers, particularly those based on biosensors, typically employ ligand receptors with fixed binding affinity and kinetics for a single operating condition. Consequently, as received concentrations and intersymbol interference (ISI) vary, fixed receptors can be driven into saturation or low-sensitivity regimes and remain occupied across consecutive symbols due to slow unbinding. In this paper, we investigate a biosensor-based realization of the receptor-tuning adaptive receiver (RTAR) with single-stranded DNA receptors (probes) immobilized on a gold electrode, where receptor affinity and hybridization kinetics are modulated by the electrode potential. We develop an analytical model coupling advection-diffusion transport, non-equilibrium binding, and double-layer electrostatics, and derive the receptor dissociation constant that centers the dynamic range on received concentrations, the required electrode potential, and the bit error rate (BER). For demonstration, we consider run-time reductions in flow velocity and symbol interval, validating the model via particle-based stochastic simulations. In both cases, RTAR roughly halves the BER in threshold-based detection, while reducing it by up to an order of magnitude when detection is supported by decision feedback.",
+  "authors": [
+   "Berke Sevindik",
+   "Eren Akyol",
+   "Murat Kuscu"
+  ],
+  "categories": [
+   "cs.ET"
+  ],
+  "comment": null,
+  "first_author": "Berke Sevindik",
+  "pdf_url": "http://arxiv.org/pdf/2612.35070",
+  "primary_category": "cs.ET",
+  "published": "2026-12-21",
+  "tags": [
+   "protein-ligand"
+  ],
+  "title": "Adaptive Molecular Communication Receivers With Electrically Tunable DNA Receptors",
+  "topics": [
+   "Protein & Biomolecules"
   ],
   "updated": "2026-12-21"
  },
@@ -14961,6 +15272,86 @@
   "title": "STR-Bamba: A Hybrid Encoder-Decoder Foundation Model Unifying Molecular String Representations",
   "topics": [
    "Property Prediction & ADMET"
+  ],
+  "updated": "2026-12-21"
+ },
+ "2612.35206": {
+  "abstract": "We extend a geometric formalism developed for icosahedral aggregates to provide a unified description of shell construction and assembly across several structural families. Individual shells are obtained by cutting and folding nets from two-dimensional lattices, and shell sequences within each family are represented by paths on the corresponding lattice. The approach is generalized to decahedral, octahedral, tetrahedral, rhombic dodecahedral, and cubic geometries. It recovers standard packing sequences as special cases and accommodates generalized shell architectures, with atomic species, nearest-neighbor distances, and truncations specified separately for each shell. The formalism is implemented in the AtomClusterForge software, which also groups symmetry-equivalent atomic sites to support subsequent chemical decoration preserving the cluster symmetry. In addition, we present complementary geometric methods that do not rely on shell-by-shell assembly. These methods generate asymmetric singly twinned clusters, fivefold twins with separately controlled sectors, asymmetric FCC truncated octahedra, and BCC-FCC core-shell architectures with independent truncations of the core and FCC pyramids. These constructions provide reference structures and initial configurations for atomistic simulations, enabling systematic investigation of cluster architecture, composition, and asymmetry. The resulting structural models can also support the interpretation of transmission electron microscopy images and inform the design of new nanomaterials.",
+  "authors": [
+   "Silvia Fasce",
+   "Mattia Piero Rossi",
+   "Diana Nelli",
+   "Riccardo Ferrando"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cond-mat.mes-hall"
+  ],
+  "comment": null,
+  "first_author": "Silvia Fasce",
+  "pdf_url": "http://arxiv.org/pdf/2612.35206",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-21",
+  "tags": [
+   "materials-science"
+  ],
+  "title": "Geometric construction of atomic clusters: a unified shell formalism implemented in AtomClusterForge",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-21"
+ },
+ "2612.35351": {
+  "abstract": "Accurate ground-state energies of strongly correlated molecules are often out of reach for classical methods and remain costly for fault-tolerant quantum algorithms. Reducing these costs is therefore essential for practical applications. The contextual subspace (CS) method projects a Hamiltonian onto a smaller subspace, lowering the resources needed to solve it on both classical and quantum hardware. The method has so far been developed for near-term quantum hardware. Here we extend it to the fault-tolerant setting, where it reduces the cost of block encodings and complements existing resource-reduction techniques. Cytochrome P450 is a natural application testbed, having been broadly adopted for assessing the circuit costs of quantum algorithms on future fault-tolerant hardware, with a sequence of works optimizing its resource estimates through low-rank Hamiltonian factorization and symmetry shifting that provide published figures against which to compare. We show that the CS method is compatible with heatbath CI and CCSD, and use these solvers to benchmark the quality of CS energies for active spaces of up to 101 spatial orbitals; we find the energy within a target active space can be matched by compressing a larger parent space below the size of the target, reducing the number of qubits needed. We apply block-invariant symmetry shifting to the CS Hamiltonians to further reduce the l1-norm, with an analysis of CS spectral ranges. Finally, we introduce contextual subspace double factorization (CS-DF), which exploits the block structure that stabilizers impose on the electron repulsion integrals. We estimate the resources required for qubitized phase estimation and show that, at matched energy, CS-DF requires fewer Toffoli gates and logical qubits than comparable double factorizations of the 58 spatial orbital model.",
+  "authors": [
+   "Tim Weaving",
+   "Alexis Ralli",
+   "Peter J. Love",
+   "Peter V. Coveney",
+   "Gian-Luca R. Anselmetti",
+   "Matthias Degroote",
+   "Nikolaj Moll",
+   "Raffaele Santagati",
+   "Michael Streif"
+  ],
+  "categories": [
+   "quant-ph"
+  ],
+  "comment": null,
+  "first_author": "Tim Weaving",
+  "pdf_url": "http://arxiv.org/pdf/2612.35351",
+  "primary_category": "quant-ph",
+  "published": "2026-12-21",
+  "tags": [],
+  "title": "Fault-Tolerant Quantum Chemistry in Contextual Subspaces",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-21"
+ },
+ "2612.35893": {
+  "abstract": "Filament seismology usually infers a filament's magnetic structure from a single oscillation at one epoch. Here we show that repeated coronal jets can turn it into a monitoring probe. Using GONG H$α$ and SDO/AIA observations, we analyse ten large-amplitude longitudinal oscillations (LALOs) triggered in one quiescent filament by ten jets during 2011 November 23-29. All jets entered at the southern footpoint and ran along the spine, whereas the filament material oscillated at 19-30 degrees to the spine, along magnetic dips inclined to it. Since successive jets were separated by more than three damping times, each oscillation probes the filament independently. Nine periods lie within 0.95-1.12 h, implying dip radii of curvature of 93-135 Mm and minimum field strengths of 17-21 G, showing that the supporting dips persisted for about six days despite repeated perturbations. The only exception, oscillation 8 (1.40 h; radius of curvature about 235 Mm), occurred when a new segment bent the filament into an L shape, and we attribute it to a transient, local reconfiguration of the dips. A single oscillation can thus misrepresent a filament's magnetic structure, whereas jet-triggered sequences provide a baseline for identifying real magnetic changes. Combined with automated detection, they could enable continuous monitoring of filament magnetic structure.",
+  "authors": [
+   "Song Tan",
+   "Alexander Warmuth",
+   "Yuandeng Shen",
+   "Frédéric Schuller",
+   "Yue Fang",
+   "Xinping Zhou"
+  ],
+  "categories": [
+   "astro-ph.SR",
+   "astro-ph.IM"
+  ],
+  "comment": "Accepted by MNRAS Letters; 8 pages, 3 figures + supplementary material. Third paper of our jet-filament interaction trilogy (Paper I: doi:10.1093/mnrasl/slac069; Paper II: doi:10.1093/mnras/stad295)",
+  "first_author": "Song Tan",
+  "pdf_url": "http://arxiv.org/pdf/2612.35893",
+  "primary_category": "astro-ph.SR",
+  "published": "2026-12-21",
+  "tags": [],
+  "title": "From snapshots to monitoring: jet after jet turns filament oscillations into a repeatable seismological probe",
+  "topics": [
+   "Protein & Biomolecules"
   ],
   "updated": "2026-12-21"
  },
@@ -15009,9 +15400,81 @@
   ],
   "title": "Geometric Deep Learning for Molecular Modelling and Design",
   "topics": [
-   "Molecular Representation & Learning"
+   "Molecular Representation & Learning",
+   "Protein & Biomolecules"
   ],
   "updated": "2026-12-21"
+ },
+ "2612.36133": {
+  "abstract": "NILES is a language that represents an implemented circuit as aligned token sequences, analogous to SMILES for molecular graphs. Each sequence is a traversal with branch delimiters for fan-out and paired markers for reconvergent loops, and aligned tracks carry relative pointers, logic function, electrical characterization, and physical implementation. A single grammar describes the inside of a standard cell, a routed net, and a connected netlist subgraph, so transformers can read circuit structure and physics from the same aligned sequence, with no separate graph encoder. NILESformer is a foundation model for circuits built from three such transformers: cell2vec, net2vec, and netlist2vec encode the three levels, where netlist2vec composes the cell and interconnect states into a contextual representation of the subgraph. Trained on an optimized design and controlled perturbations evaluated with a commercial place-and-route tool, NILESformer jointly learns two capabilities: a prior over the cell variants that the place-and-route flow selects and a differentiable predictor of timing, power, leakage, and area. As a first demonstration, it sizes the cells of a subgraph with masked discrete diffusion, which resolves their variant tokens step by step: the prior proposes likely choices and the predictor steers them toward the optimum of the sizing objective, replacing candidate-by-candidate tool analysis without enumerating every combination of cell variants. On unseen stages of an industrial 7 nm block, NILESformer achieves sub-picosecond timing accuracy (0.29 ps median error) and, when used as a differentiable simulator, finds the global optimum of its sizing objective on 98% of enumerable subgraphs and processes 666 subgraph-sizing calls per second on four A100 GPUs. Inside a commercial place-and-route tool, NILESformer repairs 67-71% of stages whose timing limits are tightened by 10%.",
+  "authors": [
+   "Arash Hassibi",
+   "Pouria Mistani",
+   "Soheil Nazar Shahsavani"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "comment": "33 pages, 19 figures, 13 tables",
+  "first_author": "Arash Hassibi",
+  "pdf_url": "http://arxiv.org/pdf/2612.36133",
+  "primary_category": "cs.LG",
+  "published": "2026-12-22",
+  "tags": [],
+  "title": "NILES: A Circuit Language for Foundation Models in Generative Physical Design",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.36352": {
+  "abstract": "Assuming an equivariant generalization of the Segal--Stolz--Teichner (SST) conjecture, we determine the torsion classes in Topological Modular Forms (TMFs) represented by certain chiral fermionic CFTs. An embedding of $SU(2)_k$ in the current algebra gives an equivariant lift of the TMF class. Under suitable conditions, the Euler long exact sequence allows us to take successive preimages of multiples of this lift until the flavor anomaly vanishes and the forgetful map becomes an isomorphism. Divisibility constraints on the flavored Ramond spectrum can then determine the order of the ordinary TMF class represented by the CFT.   To demonstrate the power of our approach, we consider the range $0\\leq c_L\\leq24$, using the classification of self-dual chiral fermionic CFTs and the known kernels $A_{-n}\\subsetπ_{-n}\\mathrm{TMF}$ of the primary invariant, where $n=2c_L$. Of the twelve degrees with nontrivial $A_{-n}$, we obtain complete results for $n=28,30,31,32,35,36,37,39,45$. In some degrees, we need to supplement this approach with obstructions to equivariant lifts, the ring structure of TMF, and the secondary invariant. We recover the torsion classes first identified in the context of heterotic strings~\\cite{Kaidi:2023tqo,Kaidi:2024cbx,Tachikawa:2024ucm}. As an example of our new results, we find that the $c_L=18$ lattice theory $V_{A_9^2}$ represents the generator of $A_{-36}\\cong\\mathbb Z/2$, while $V_{D_6^3}$ represents the trivial class.",
+  "authors": [
+   "Hao Y. Zhang"
+  ],
+  "categories": [
+   "hep-th",
+   "math.AT"
+  ],
+  "comment": "44 pages + Appendices, 5 tables",
+  "first_author": "Hao Y. Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.36352",
+  "primary_category": "hep-th",
+  "published": "2026-12-22",
+  "tags": [],
+  "title": "From Chiral Fermionic CFTs to TMF Torsions",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.36403": {
+  "abstract": "Atomic-resolution scanning transmission electron microscopy (STEM) images often suffer from coupled degradations, including electron counting fluctuations, detector anomalies, and scan distortions. STEM image restoration requires suppressing these degradations while preserving atomic-column positions and intensities. Although specialized restoration models can address different degradation types, their effects may overlap, and each restoration step changes the image state, making fixed tool execution sequences difficult to adapt to complex mixed-degradation conditions. To address this challenge, we propose STEM-AIR, an adaptive STEM image restoration framework that dynamically coordinates specialized tools through domain-specific degradation perception and execution feedback. Specifically, we construct a paired benchmark dataset covering seven degradation types and four practical mixed-degradation scenarios to train a library of scenario-specific restoration tools. We adapt a vision-language quality assessment model to assess restoration needs in STEM images through domain-specific instruction fine-tuning and incorporate no-reference metrics for complementary feedback. Guided by real-time observations and prior tool skills, STEM-AIR dynamically adjusts tool invocation sequences and termination decisions through rolling planning, candidate result selection, reflection, and rollback. Experiments show that STEM-AIR outperforms existing restoration methods on most evaluated metrics across four degradation scenarios and improves overall Top-1 accuracy in downstream crystal-structure template retrieval by 2.48\\% compared with an existing STEM-to-structure pipeline.",
+  "authors": [
+   "Haoming Tong",
+   "Jin Xie",
+   "Ronghua Xu",
+   "Jing Nie",
+   "Yu Zhang",
+   "Jiale Cao",
+   "Yanwei Pang"
+  ],
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": null,
+  "first_author": "Haoming Tong",
+  "pdf_url": "http://arxiv.org/pdf/2612.36403",
+  "primary_category": "cs.CV",
+  "published": "2026-12-22",
+  "tags": [],
+  "title": "Material-Informed Agentic Framework for Unified STEM Image Restoration",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-22"
  },
  "2612.37106": {
   "abstract": "Catalysis research increasingly employs density functional theory to uncover atomistic mechanisms and accelerate catalyst discovery, yet translating scientific questions into reliable computational studies still requires substantial expertise and manual coordination. Here we introduce CatPaw, an autonomous multi-agent system for end-to-end computational studies in catalysis. CatPaw integrates 30 scientific and computational tools that support structure modeling, first-principles computation, validation, and analysis. Its hierarchical architecture organizes each study as an executable directed acyclic graph, coordinates dependent calculations through staged validation, and distills prior outcomes, failures, and recovery strategies into reusable memory. To evaluate these capabilities, we introduce CatBench, an expert-curated benchmark comprising 72 tasks spanning structural optimization, electronic characterization, and reaction modeling. Evaluation on CatBench demonstrates that CatPaw consistently outperforms existing agent frameworks across diverse computational tasks in scientific accuracy and task completion. Two case studies in heterogeneous catalysis further assess CatPaw's ability to address scientific questions concerning defect-induced electron localization and surface reaction mechanisms. Together, these capabilities establish CatPaw as a practical agentic infrastructure for augmenting chemists and accelerating reliable catalyst discovery.",
@@ -15068,6 +15531,120 @@
   ],
   "updated": "2026-12-22"
  },
+ "2612.37228": {
+  "abstract": "Generative text-to-video synthesis has achieved striking visual realism, yet current models still struggle to ensure that scene geometry supports the requested interaction and that the resulting motion follows physical laws. Faithfully modeling the world requires understanding not only visual appearance, but also object geometry and material properties, physical states and interactions, and the causal dynamics that govern how these states evolve -- knowledge that is difficult to acquire implicitly from even massive collections of video data. We present an agentic framework that addresses these challenges by constructing, validating, and simulating an explicit physical world before synthesizing its appearance. Given a text prompt, our agent constructs a structured and executable scene whose geometry, materials, physical roles, and simulation parameters expose the variables governing the requested event. Simulation then turns these coupled choices into observable consequences, including rigid-body contact, deformation, and fluid motion, enabling a vision-language controller to assess the simulated outcome and revise the scene through validated edits and re-execution. This closed loop progressively aligns the constructed world with the intended event. Once a rollout is accepted, verified geometric priors are rendered from the simulated sequence, supplying aligned depth, contour, and material controls for a pretrained video model. This combines simulated dynamics with generative appearance synthesis without additional model training. Experiments across diverse physical scenarios show improved physical fidelity over direct text-to-video generation and ablated variants.",
+  "authors": [
+   "Ziyi Liu",
+   "Bingrui Gong",
+   "Yizao Tang",
+   "Xuxuan He",
+   "Jingrui Xing",
+   "Baoquan Chen",
+   "Xingyu Ni",
+   "Mengyu Chu"
+  ],
+  "categories": [
+   "cs.AI",
+   "cs.GR"
+  ],
+  "comment": "59 pages, 31 figures, 24 tables. Project page: https://generative-physics.github.io/world-before-pixels/",
+  "first_author": "Ziyi Liu",
+  "pdf_url": "http://arxiv.org/pdf/2612.37228",
+  "primary_category": "cs.AI",
+  "published": "2026-12-22",
+  "tags": [
+   "materials-science"
+  ],
+  "title": "World Before Pixels: Agentic Physical Simulation for Text-to-Video Synthesis",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.37372": {
+  "abstract": "Scientific program synthesis requires translating physical descriptions into executable sequences of numerical operations. A substantial part of this process involves resolving implementation choices that are constrained by the physical quantities and computational procedures involved. Here we introduce PANSci, a physics-aware neuro-symbolic framework that combines language-model reasoning with type-directed symbolic search. The language model proposes a program structure and alternative implementations, while symbolic synthesis resolves physically compatible arguments, evaluates candidate programs and provides execution diagnostics for subsequent repair. Across five scientific domains, PANSci more than tripled the fraction of successful runs, from 22% to 68%, while reducing completion-token expenditure per accepted program by 89\\% under a common token budget. Across seven combustion calculations and three language models, PANSci maintained similar aggregate acceptance rates while reducing completion-token expenditure by 71-74% under the tested budgets. Reconstructing the candidate spaces revealed that 14 of 17 unsuccessful searches exhausted all available implementations. Furthermore, in 57% of successful runs involving multiple candidate executions, the first numerical result already satisfied all reference tests. These findings demonstrate that physical constraints and symbolic enumeration can substantially improve the efficiency of scientific program synthesis, even when numerical errors provide little guidance towards a correct implementation.",
+  "authors": [
+   "Vansh Sharma",
+   "Zheng Guo",
+   "Xinyu Wang",
+   "Venkat Raman"
+  ],
+  "categories": [
+   "cs.SC",
+   "cs.AI",
+   "cs.CL",
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Vansh Sharma",
+  "pdf_url": "http://arxiv.org/pdf/2612.37372",
+  "primary_category": "cs.SC",
+  "published": "2026-12-22",
+  "tags": [],
+  "title": "PANSci: Physics-Aware Neuro-Symbolic Program Synthesis for Computational Science",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.37480": {
+  "abstract": "Most modern generative protein design methods rely on neural networks. Can new proteins instead be generated directly from data? Diffusion models offer a natural setting for non-parametric generation: recurring local geometry in proteins can guide denoising across scales without copying training structures. We introduce OracleDiff, a family of protein diffusion models that constructs an approximate denoiser from known structures. At each step, OracleDiff retrieves and averages fragments across unrelated proteins to assemble new structures. Without training, OracleDiff generates designable, novel, and diverse backbones competitive with trained models, while sampling a chain takes seconds on a CPU. The same framework extends without retraining to motif scaffolding, unseen topologies from sketches, and all-atom sequence and side-chain design. Explicit retrieval also yields approximate likelihoods and energies for ranking structures and sequences. Generating directly from data also provides an interpretable probe of protein space, showing where retrieval memorizes training structures and where it generalizes.",
+  "authors": [
+   "Wujie Wang",
+   "Junhao Xiong",
+   "Liam Bai",
+   "Rian Kormos",
+   "John Ingraham",
+   "Gevorg Grigoryan"
+  ],
+  "categories": [
+   "cs.LG",
+   "q-bio.BM",
+   "stat.ML"
+  ],
+  "comment": null,
+  "first_author": "Wujie Wang",
+  "pdf_url": "http://arxiv.org/pdf/2612.37480",
+  "primary_category": "cs.LG",
+  "published": "2026-12-22",
+  "tags": [
+   "diffusion-model",
+   "protein-structure"
+  ],
+  "title": "Non-parametric diffusion models for proteins",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.37496": {
+  "abstract": "Molecules are naturally represented as graphs, making graph neural networks well suited for virtual screening. However, scaling graph-bandit methods to millions of molecules remains computationally challenging. Graph neural network phased elimination (GNN-PE) is theoretically grounded but repeatedly retrains its model and rescans the entire candidate pool for uncertainty-based exploration and confidence-based elimination. We introduce ScaleGNN-PE, which makes phased-elimination graph bandits practical at scale through two complementary compressions. Parameter-space compression reuses model parameters across episodes through warm-start fine-tuning, with optional parameter-efficient adaptation to reduce uncertainty-feature storage. Graph-domain compression replaces exhaustive pool scans with representatives selected via matrix-free pivoted Cholesky factorization. Together, they preserve GNN-PE's phased exploration--elimination structure while reducing redundant computation. We evaluate ScaleGNN-PE on QM9, ZINC, and million-scale screening tasks for a SARS-CoV-2 target (3CLPro) and two cancer targets (RTCB and 6T2W). On million-molecule libraries, ScaleGNN-PE reduces peak screening GPU memory by approximately $2\\times$ with full fine-tuning and $330\\times$ with last-layer tuning relative to Gaussian process (GP) baselines. Including preprocessing, 300 screening rounds take 6.9--9.2\\,min, achieving $1.4$--$1.8\\times$ speedups over GNN-SS and $2.6$--$3.5\\times$ over GP baselines. Within 300\\,s of screening on 3CLPro, full fine-tuning recovers 72.1 distinct top-5\\% molecules on average, compared with 48.9 for GNN-SS and 4.5 for the best GP baseline using frozen GNN embeddings. ScaleGNN-PE remains feasible at scales where GNN-PE and GNN-UCB exhaust GPU memory, enabling phased-elimination graph bandits for million-molecule virtual screening.",
+  "authors": [
+   "Zakaria Shams Siam",
+   "Yongchan Hong",
+   "Vsevolod Katritch",
+   "Yan Liu",
+   "Jian Kang",
+   "Chong Liu"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Zakaria Shams Siam",
+  "pdf_url": "http://arxiv.org/pdf/2612.37496",
+  "primary_category": "cs.LG",
+  "published": "2026-12-22",
+  "tags": [
+   "drug-discovery",
+   "gnn"
+  ],
+  "title": "Scaling Graph Neural Bandits to Million-Molecule Virtual Screening",
+  "topics": [
+   "Property Prediction & ADMET"
+  ],
+  "updated": "2026-12-22"
+ },
  "2612.37572": {
   "abstract": "Design of high-performance catalysts requires accurate modeling of complex catalytic behavior at an atomic level, which remains challenging for traditional classical methods like density functional theory and ab-initio numerical techniques. Hybrid quantum-classical algorithms provide a complementary route for tackling this problem. Here, we present a quantum-classical workflow for the analysis of catalytic processes on current noisy quantum hardware. The workflow is benchmarked by computation of the carbon monoxide (CO) binding energy on $Rh_{1}Co_{3}-ZSM-5$, an effective descriptor to probe the hydroformylation behaviors. This calculation entails consistent basis and energy treatments with balanced active-space selection across the isolated CO, the catalyst, and the combined system. Specifically, density functional theory calculations truncate the realistic $Rh_{1}Co_{3}-ZSM-5$ catalyst to the $Rh_{1}Co_{3}$ cluster, which dominantly contributes to the CO binding energy. Classical wavefunction calculations of the truncated system assess the Gaussian-basis model and evaluate the CO binding with ghost-basis counterpoise corrections. Density-difference analysis and coupled-cluster natural orbitals then guide the construction of reduced Hamiltonians suitable for current quantum hardware. The resulting Hamiltonians are analyzed using a hybrid quantum-classical algorithm relying on the Euler-Cartan circuit ansatz. The CO binding energy computed on $\\texttt{ibm_phoenix}$ is found to deviate by only 0.24 eV from the classical complete active-space configuration interaction reference for the same reduced Hamiltonians. This workflow connects a realistic catalyst model to a quantum-hardware calculation, providing a framework for tackling more complex catalysis problems that lie beyond the reach of modern-day classical computers.",
   "authors": [
@@ -15096,5 +15673,190 @@
    "Reaction, Synthesis & Catalysis"
   ],
   "updated": "2026-12-22"
+ },
+ "2612.38099": {
+  "abstract": "The discovery of superconductivity in hybrid Ruddlesden--Popper (RP) nickelates provides a route to disentangling the roles of layer sequence, charge transfer, and interlayer coupling in unconventional superconductivity. Here, we investigate the electronic structure and pairing mechanism of thin-film La$_7$Ni$_5$O$_{17}$, a bilayer-trilayer (2323) hybrid RP nickelate, using density-functional theory (DFT) calculations and random-phase approximation (RPA). The DFT-calculated band structure can be separated into two weakly coupled sets of sub-bands derived from the bilayer and trilayer subsystems. The bilayer-derived $γ^{\\rm II}$ band crosses the Fermi energy, whereas the trilayer-derived one remains below it. The resulting Fermi surface contains seven pockets, including three predominantly from the bilayer subsystem and four from trilayer subsystem. Ten-orbital model reveals an intersubsystem charge transfer of approximately 0.1 electrons from the bilayer to the trilayer subsystem, leaving the bilayer subsystem hole-doped. RPA calculation yields a bilayer-dominated $s^{\\pm}$ pairing symmetry, while the trilayer subsystem acquires a finite superconducting gap through proximity-like induced pairing response but does not support a comparable intrinsic pairing instability. Our results identify the bilayer subsystem as the primary source of pairing in the 2323 phase, while the metallic trilayer subsystem modifies the superconducting state through charge redistribution and proximity-induced superconductivity.",
+  "authors": [
+   "Cui-Qun Chen",
+   "Ming Zhang",
+   "Fan Yang",
+   "Dao-Xin Yao"
+  ],
+  "categories": [
+   "cond-mat.supr-con",
+   "cond-mat.str-el"
+  ],
+  "comment": null,
+  "first_author": "Cui-Qun Chen",
+  "pdf_url": "http://arxiv.org/pdf/2612.38099",
+  "primary_category": "cond-mat.supr-con",
+  "published": "2026-12-23",
+  "tags": [
+   "2d-materials",
+   "band-gap",
+   "dft",
+   "electronic-structure"
+  ],
+  "title": "Proximity-induced superconductivity in the thin-film hybrid nickelate La$_7$Ni$_5$O$_{17}$",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.38435": {
+  "abstract": "Artificial intelligence tools for de novo protein design are revolutionizing biology. As generation of proteins with diverse functions continues to advance, dual-use concerns of this technology for bypassing biosecurity screening become increasingly relevant. These concerns motivate methods for assessing the provenance of protein sequences. Statistical watermarking, the main approach to provenance, requires cooperation during development of the generator model and is ineffective against the widespread open source ecosystem of design tools. Therefore, we present ALIBI, a post-hoc screening ensemble model which detects AI-generated proteins from sequence alone. ALIBI exhibits cross-model generalization. Trained against a set of ProteinMPNN, ESM-IF, ProtGPT2 and EvoDiff sequences, it flags 98.8% and 97.5% of held-out ProteinMPNN and ESM-IF designs respectively at a 1% False Positive Rate (FPR), and 90.5% and 76.0% at a 0.1% FPR. We achieve AUROC > 0.998 across all model families except EvoDiff (0.959 and 0.968). ALIBI then generalizes without further training to other MPNN-family models (100% of SolubleMPNN designs, 100% of LigandMPNN designs), de novo backbone generation (100% of ProteinMPNN-redesigned RFdiffusion3 backbones and 98.2% of RFdiffusion3's default sequences) and to Frame2seq (96.5% of designs). At a 0.1% FPR, ALIBI flags 95% of post-2022 PDB proteins marked as designed without annotated design method (63 of 66) and none of 225 natural controls. Candidate sequences that evade ALIBI are less designable: 23.5% of unflagged candidates on de novo backbones keep the designed fold, against 66.4% of flagged ones. We anticipate that post-hoc detection will become an increasingly important complement to existing biosecurity screening methods.",
+  "authors": [
+   "Jonathan R. Ouyang"
+  ],
+  "categories": [
+   "q-bio.BM",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Jonathan R. Ouyang",
+  "pdf_url": "http://arxiv.org/pdf/2612.38435",
+  "primary_category": "q-bio.BM",
+  "published": "2026-12-23",
+  "tags": [
+   "drug-discovery",
+   "gnn",
+   "protein-structure"
+  ],
+  "title": "Post-hoc detection of AI-generated proteins from sequence alone",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.38615": {
+  "abstract": "Stripped-envelope supernovae (SNe) provide important probes of the mass-loss histories of massive stars before core collapse. We present optical photometric and spectroscopic observations of SN\\,2025ztn, a type IIb supernova (SN\\,IIb) discovered shortly after explosion in the galaxy UGCA~023, with temporal coverage extending to $\\sim$120~days after explosion. No distinct optical shock-cooling component is identified in the available early-time data. The $g$-band light curve exhibits a rapid rise, reaching a peak absolute magnitude of about -17.58~mag in $14.72\\pm1.61$~days. This rise time is substantially shorter than the optical rise times of approximately 20~days commonly observed in many well-studied SNe\\,IIb. Based on the optical pseudo-bolometric light curve constructed from the multi-band photometry, SN\\,2025ztn reached a peak luminosity of $L_{\\rm peak}=(1.67\\pm0.19)\\times10^{42}\\,\\rm {erg\\,s^{-1}}$. An Arnett-like fit to the blackbody-corrected bolometric light curve yields a synthesised $^{56}{\\rm Ni}$ mass of $M_{\\rm Ni}=0.14\\pm0.01\\,M_\\odot$, an ejecta mass of $M_{\\rm ej}=1.4\\pm0.3\\,M_\\odot$, and a kinetic energy of $E_{\\rm K}=(0.4\\pm0.1)\\times10^{51}\\,$erg. These results place SN\\,2025ztn among the low-ejecta-mass and low-energy members of the SN\\,IIb population. The spectra show an early transition from hydrogen-dominated to helium-dominated features, broadly similar to the evolution seen in the prototypical SN\\,2008ax and the well-studied SN\\,2020acat. The oxygen mass and the [O~\\textsc{i}]/[Ca~\\textsc{ii}] flux ratio suggest an initial zero-age main-sequence mass of approximately $15$--$18~M_\\odot$. The combination of a rapid blue-band rise, low ejecta mass, and well-sampled early spectral evolution makes SN\\,2025ztn a useful reference object for connecting the early photometric timescales of SNe\\,IIb with the structure of their strongly stripped progenitors.",
+  "authors": [
+   "Xinjie Luo",
+   "Luhan Li",
+   "Jianguo Wang",
+   "Yufeng Fan",
+   "Dengkai Jiang",
+   "Bo Wang"
+  ],
+  "categories": [
+   "astro-ph.HE",
+   "astro-ph.GA",
+   "astro-ph.SR"
+  ],
+  "comment": null,
+  "first_author": "Xinjie Luo",
+  "pdf_url": "http://arxiv.org/pdf/2612.38615",
+  "primary_category": "astro-ph.HE",
+  "published": "2026-12-23",
+  "tags": [],
+  "title": "SN 2025ztn: A rapidly rising type IIb supernova with a low ejecta mass",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.39023": {
+  "abstract": "Magnetic resonance imaging (MRI) and histopathology capture different features of gliomas. We investigated whether combining them improves prediction of molecular status and survival. We developed RPG to predict isocitrate dehydrogenase (IDH) mutation status, 1p/19q codeletion in patients with an IDH mutation, and overall survival (OS). A cross-scale adapter combines patch morphology with surrounding tissue structure. Each endpoint has a learned query that pools features from whole-slide images and four MRI sequences. We evaluated RPG in 1,848 patients using five-fold cross-validation with two random seeds in one development cohort and testing in three held-out cohorts. RPG had the highest mean score among four fusion methods for each endpoint in all four cohorts. In the External-1 cohort, the mean area under the precision-recall curve (PR-AUC) was 0.8587 for IDH and 0.7858 for 1p/19q. Harrell's C-index for OS averaged 0.6731. With paired inputs, joint training yielded higher mean scores than single-task training for all three endpoints in every cohort. Under joint training, the bimodal model achieved higher mean IDH PR-AUC than either unimodal model in all four cohorts.",
+  "authors": [
+   "Bokai Zhao",
+   "Yiyang Zhang",
+   "Zihao Yin",
+   "Ming Song",
+   "Zhenyu Zhang",
+   "Tianzi Jiang"
+  ],
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "9 pages, 1 figure, 2 tables",
+  "first_author": "Bokai Zhao",
+  "pdf_url": "http://arxiv.org/pdf/2612.39023",
+  "primary_category": "cs.CV",
+  "published": "2026-12-23",
+  "tags": [],
+  "title": "Radiology-Pathology Fusion for Multi-Task Glioma Characterization",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.39413": {
+  "abstract": "Drug discovery benefits from computational methods that connect molecular structure with target binding, biological activity, and safety-related properties to support compound screening and prioritization. Topological methods have demonstrated utility for these tasks. However, many existing approaches rely on single-parameter filtrations, which impose a single ordering on the data and can limit the joint exploration of complementary molecular attributes. We develop a multiparameter persistent topological Laplacian (MPTL) framework that integrates complementary attributes through a multiparameter filtration to construct molecular fingerprints. These fingerprints combine harmonic information with non-harmonic spectral summaries and can be paired with conventional machine learning models. We evaluate MPTL on protein--ligand binding-affinity prediction using CASF-2007, CASF-2013, and CASF-2016 and on molecular classification tasks relevant to drug discovery using six Open Graph Benchmark (OGB) datasets. MPTL achieves Pearson correlations of 0.826, 0.788, and 0.834 on the three CASF benchmarks, respectively. Among the selected external baselines, it achieves the highest mean ROC-AUC on three of six classification datasets, the lowest average deviation from the best result per dataset, and the lowest average rank. Ablation studies show consistent benefits from multiparameter filtrations and additional gains from non-harmonic features on most evaluated datasets.",
+  "authors": [
+   "Md Joshem Uddin",
+   "Kaiyue He",
+   "Guo-Wei Wei"
+  ],
+  "categories": [
+   "cs.LG",
+   "q-bio.MN"
+  ],
+  "comment": null,
+  "first_author": "Md Joshem Uddin",
+  "pdf_url": "http://arxiv.org/pdf/2612.39413",
+  "primary_category": "cs.LG",
+  "published": "2026-12-23",
+  "tags": [
+   "drug-discovery",
+   "molecular-representation",
+   "protein-ligand"
+  ],
+  "title": "Multiparameter Persistent Topological Laplacians for Drug Discovery",
+  "topics": [
+   "Property Prediction & ADMET",
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.39648": {
+  "abstract": "Protein--ligand binding affinity depends on the spatial arrangement of atoms at the binding interface. At a fixed distance threshold, distinct arrangements can yield the same contact graph. We develop the persistent local sheaf Laplacian (PLSL) to capture the geometry and topology of atom-centered neighborhoods across scales. At each simplex, the local sheaf Laplacian is unitarily equivalent, up to a degree shift, to the Laplacian of the induced sheaf on its augmented link. Inverse-distance weights in the restriction maps allow the positive spectrum to distinguish geometrically distinct neighborhoods with identical contacts. For two thresholds, the PLSL kernel is naturally isomorphic to the space of local sheaf cohomology classes at the smaller threshold that extend to the larger one. We also construct local harmonic sheaves that recover global sheaf cohomology when local cohomology is concentrated in a single degree. To predict protein--ligand binding affinity, we pool local spectral statistics across atoms at each threshold, separately for the complex and the isolated ligand. A gradient-boosted tree regressor using these local sheaf spectral (LSS) descriptors achieves Pearson correlations of 0.820, 0.800, and 0.843 on PDBbind-v2007, v2013, and v2016, respectively. On ATOM3D, the correlations are 0.626 on LBA30 and 0.796 on LBA60. Averaging LSS predictions with those of a sequence-based model improves correlation and reduces root-mean-square error on all three PDBbind benchmarks and LBA60 but worsens both metrics on LBA30.",
+  "authors": [
+   "Jian Liu",
+   "Xiugui Liu",
+   "Hongsong Feng"
+  ],
+  "categories": [
+   "q-bio.BM"
+  ],
+  "comment": null,
+  "first_author": "Jian Liu",
+  "pdf_url": "http://arxiv.org/pdf/2612.39648",
+  "primary_category": "q-bio.BM",
+  "published": "2026-12-23",
+  "tags": [
+   "protein-ligand"
+  ],
+  "title": "Local sheaf spectral analysis of protein-ligand binding energies",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.39698": {
+  "abstract": "Protein language models (pLMs) learn from sequences alone, while much of what is known about proteins is held in curated resources such as the Gene Ontology (GO) and UniProt. Adding such knowledge is common; what it adds is often unclear. We give a formal account that separates knowledge computed from the sequence, knowledge from independent evidence and knowledge that shares its source with the labels, and that predicts a different pattern of gains for each. We tested these patterns on ESM-2 (8M parameters) and a k-mer encoder, with three knowledge sources (a GO graph, UniProt sequence features and biophysical descriptors) and four tasks (membrane versus soluble localisation, enzyme commission (EC) numbers, protein abundance and secondary structure). With ESM-2, no source gave a gain larger than the variation between random seeds on EC numbers, abundance or secondary structure, and GO did not help localisation. On EC numbers the same GO branch multiplied the k-mer encoder's area under the precision-recall curve by 3.6, yet left it far below ESM-2. On localisation, UniProt features raised the weighted F1 score from 92.5 to 96.9 with ESM-2 and from 78.3 to 98.8 with the k-mer encoder. Removing the curated subcellular location, the field the labels were derived from, and keeping every other input took ESM-2 to 91.8, below the sequence-only model, and the k-mer encoder to 87.7, still 9.4 points above sequence alone, a gain from inputs we did not remove one at a time. An untrained rule on one UniProt annotation reached 91.3% accuracy, against 92.5% for sequence alone. What knowledge adds therefore depends on its provenance and on what the encoder can already compute. We recommend knowledge-only baselines, removal of label-derived fields and a statement of provenance for every input.",
+  "authors": [
+   "Ramayanam Naga Achyuth",
+   "Hitaeshi Sehgal",
+   "Tirtharaj Dash",
+   "Nilanjana Maji"
+  ],
+  "categories": [
+   "q-bio.QM",
+   "cs.LG"
+  ],
+  "comment": "24 pages, 5 figures, 11 tables, 1 appendix. Code and data: https://github.com/MAHI-Group/small-plm",
+  "first_author": "Ramayanam Naga Achyuth",
+  "pdf_url": "http://arxiv.org/pdf/2612.39698",
+  "primary_category": "q-bio.QM",
+  "published": "2026-12-23",
+  "tags": [
+   "protein-llm"
+  ],
+  "title": "What Does Domain Knowledge Add to a Small Protein Language Model?",
+  "topics": [
+   "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-23"
  }
 }

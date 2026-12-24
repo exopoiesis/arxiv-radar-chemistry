@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-19</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.32021.html">A Fold Within a Fold: Protecting Sensitive Biomolecular Designs via Protein Steganography</a></div><div class="paper-tags"><a href="protein-structure-90d.html">protein-structure</a></div></td>
+<td>Lixin Chen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.32021">2612.32021</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-16</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.25694.html">Property-Aware Molecular Representation Learning for Inverse Molecular Design via Conditional Diffusion Prior VAEs</a></div><div class="paper-tags"><a href="molecular-generation-90d.html">molecular-generation</a> · <a href="molecular-representation-90d.html">molecular-representation</a></div></td>
 <td>Daiki Koge</td>
@@ -776,11 +782,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.32073.html">Reinforcement learning amortizes transition-state physics into one-step flow models</a></div><div class="paper-tags"><a href="dft-90d.html">dft</a></div></td>
 <td>Yunyang Li et al.</td>
 <td><a href="http://arxiv.org/abs/2609.32073">2609.32073</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.29344.html">Combining physical models with dynamically acquired experimental information for the optimization of multicomponent NASICON fast ionic conductors in a self-driving laboratory</a></div><div class="paper-tags"><a href="battery-materials-90d.html">battery-materials</a> · <a href="materials-discovery-90d.html">materials-discovery</a></div></td>
-<td>Bernardus Rendy et al.</td>
-<td><a href="http://arxiv.org/abs/2609.29344">2609.29344</a></td>
 </tr>
 </tbody></table>

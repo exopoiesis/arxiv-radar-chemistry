@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>gnn — 360d</h1>
-  <span class="paper-count">354 papers</span>
+  <span class="paper-count">356 papers</span>
   <nav class="window-nav"><a href="gnn-7d.html">7d</a> <a href="gnn-30d.html">30d</a> <a href="gnn-90d.html">90d</a> <strong>360d</strong> <a href="gnn-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38435.html">Post-hoc detection of AI-generated proteins from sequence alone</a></div><div class="paper-tags"><a href="drug-discovery-360d.html">drug-discovery</a> · <a href="protein-structure-360d.html">protein-structure</a></div></td>
+<td>Jonathan R. Ouyang</td>
+<td><a href="http://arxiv.org/abs/2612.38435">2612.38435</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37496.html">Scaling Graph Neural Bandits to Million-Molecule Virtual Screening</a></div><div class="paper-tags"><a href="drug-discovery-360d.html">drug-discovery</a></div></td>
+<td>Zakaria Shams Siam et al.</td>
+<td><a href="http://arxiv.org/abs/2612.37496">2612.37496</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-21</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35924.html">Asterism: 3D Parallel Sparse Attention for Large-Scale Graph Transformers</a></div></td>

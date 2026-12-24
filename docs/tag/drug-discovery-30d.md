@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>drug-discovery — 30d</h1>
-  <span class="paper-count">30 papers</span>
+  <span class="paper-count">31 papers</span>
   <nav class="window-nav"><a href="drug-discovery-7d.html">7d</a> <strong>30d</strong> <a href="drug-discovery-90d.html">90d</a> <a href="drug-discovery-360d.html">360d</a> <a href="drug-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,24 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38435.html">Post-hoc detection of AI-generated proteins from sequence alone</a></div><div class="paper-tags"><a href="gnn-30d.html">gnn</a> · <a href="protein-structure-30d.html">protein-structure</a></div></td>
+<td>Jonathan R. Ouyang</td>
+<td><a href="http://arxiv.org/abs/2612.38435">2612.38435</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39413.html">Multiparameter Persistent Topological Laplacians for Drug Discovery</a></div><div class="paper-tags"><a href="molecular-representation-30d.html">molecular-representation</a> · <a href="protein-ligand-30d.html">protein-ligand</a></div></td>
+<td>Md Joshem Uddin et al.</td>
+<td><a href="http://arxiv.org/abs/2612.39413">2612.39413</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37496.html">Scaling Graph Neural Bandits to Million-Molecule Virtual Screening</a></div><div class="paper-tags"><a href="gnn-30d.html">gnn</a></div></td>
+<td>Zakaria Shams Siam et al.</td>
+<td><a href="http://arxiv.org/abs/2612.37496">2612.37496</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-15</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24693.html">Local path spectral learning for protein-ligand binding affinity prediction</a></div><div class="paper-tags"><a href="molecular-representation-30d.html">molecular-representation</a> · <a href="protein-ligand-30d.html">protein-ligand</a></div></td>
@@ -182,17 +200,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33417.html">Temporal Selective Exploration for Reinforcement Learning-Guided Continuous-Discrete Flow Matching in 3D Molecular Design</a></div><div class="paper-tags"><a href="molecular-generation-30d.html">molecular-generation</a> · <a href="reinforcement-learning-30d.html">reinforcement-learning</a></div></td>
 <td>Lianghong Chen et al.</td>
 <td><a href="http://arxiv.org/abs/2611.33417">2611.33417</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.29935.html">GABIF: An Adaptive Guided Graph Denoising Framework for Antibody Conditional Inverse Folding</a></div><div class="paper-tags"><a href="diffusion-model-30d.html">diffusion-model</a> · <a href="generative-model-30d.html">generative-model</a> · <a href="protein-ligand-30d.html">protein-ligand</a> · <a href="protein-structure-30d.html">protein-structure</a></div></td>
-<td>Mingwei Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2611.29935">2611.29935</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.30028.html">Quantum Amplitude Estimation for Ligand and Pose Index Retrieval</a></div></td>
-<td>Pei-Kun Yang</td>
-<td><a href="http://arxiv.org/abs/2611.30028">2611.30028</a></td>
 </tr>
 </tbody></table>

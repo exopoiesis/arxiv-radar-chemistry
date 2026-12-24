@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>materials-science — 360d</h1>
-  <span class="paper-count">305 papers</span>
+  <span class="paper-count">306 papers</span>
   <nav class="window-nav"><a href="materials-science-7d.html">7d</a> <a href="materials-science-30d.html">30d</a> <a href="materials-science-90d.html">90d</a> <strong>360d</strong> <a href="materials-science-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37228.html">World Before Pixels: Agentic Physical Simulation for Text-to-Video Synthesis</a></div></td>
+<td>Ziyi Liu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.37228">2612.37228</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35206.html">Geometric construction of atomic clusters: a unified shell formalism implemented in AtomClusterForge</a></div></td>
+<td>Silvia Fasce et al.</td>
+<td><a href="http://arxiv.org/abs/2612.35206">2612.35206</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-17</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27896.html">NOMUS-preview, A Neural Operator Model for Universal Simulation</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
@@ -1838,11 +1850,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00886.html">A Chemically Grounded Evaluation Framework for Generative Models in Materials Discovery</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="generative-model-360d.html">generative-model</a> · <a href="materials-discovery-360d.html">materials-discovery</a></div></td>
 <td>Elohan Veillon et al.</td>
 <td><a href="http://arxiv.org/abs/2601.00886">2601.00886</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23024.html">With Great Context Comes Great Prediction Power: Classifying Objects via Geo-Semantic Scene Graphs</a></div><div class="paper-tags"><a href="multimodal-llm-360d.html">multimodal-llm</a></div></td>
-<td>Ciprian Constantinescu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.23024">2512.23024</a></td>
 </tr>
 </tbody></table>

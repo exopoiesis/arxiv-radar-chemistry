@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>protein-structure — all</h1>
-  <span class="paper-count">506 papers</span>
+  <span class="paper-count">510 papers</span>
   <nav class="window-nav"><a href="protein-structure-7d.html">7d</a> <a href="protein-structure-30d.html">30d</a> <a href="protein-structure-90d.html">90d</a> <a href="protein-structure-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,30 @@ current_window: all
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38435.html">Post-hoc detection of AI-generated proteins from sequence alone</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="gnn-all.html">gnn</a></div></td>
+<td>Jonathan R. Ouyang</td>
+<td><a href="http://arxiv.org/abs/2612.38435">2612.38435</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37480.html">Non-parametric diffusion models for proteins</a></div><div class="paper-tags"><a href="diffusion-model-all.html">diffusion-model</a></div></td>
+<td>Wujie Wang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.37480">2612.37480</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.34632.html">Two-Stage Quantum-Walk Algorithm for Constrained Combinatorial Optimization: Protein Folding on a Tetrahedral Lattice</a></div><div class="paper-tags"><a href="structure-prediction-all.html">structure-prediction</a></div></td>
+<td>Kang Xu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.34632">2612.34632</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-19</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.32021.html">A Fold Within a Fold: Protecting Sensitive Biomolecular Designs via Protein Steganography</a></div><div class="paper-tags"><a href="generative-model-all.html">generative-model</a></div></td>
+<td>Lixin Chen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.32021">2612.32021</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-14</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21346.html">Benchmarking large language models for antibody binding prediction with BaGround</a></div></td>

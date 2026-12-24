@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>generative-model — 30d</h1>
-  <span class="paper-count">43 papers</span>
+  <span class="paper-count">41 papers</span>
   <nav class="window-nav"><a href="generative-model-7d.html">7d</a> <strong>30d</strong> <a href="generative-model-90d.html">90d</a> <a href="generative-model-360d.html">360d</a> <a href="generative-model-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-19</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.32021.html">A Fold Within a Fold: Protecting Sensitive Biomolecular Designs via Protein Steganography</a></div><div class="paper-tags"><a href="protein-structure-30d.html">protein-structure</a></div></td>
+<td>Lixin Chen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.32021">2612.32021</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-16</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.25694.html">Property-Aware Molecular Representation Learning for Inverse Molecular Design via Conditional Diffusion Prior VAEs</a></div><div class="paper-tags"><a href="molecular-generation-30d.html">molecular-generation</a> · <a href="molecular-representation-30d.html">molecular-representation</a></div></td>
@@ -254,23 +260,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33226.html">Shower Shapes and Data-Driven Simulation Studies using a Highly Granular Crystal ECAL</a></div></td>
 <td>Jack Rolph et al.</td>
 <td><a href="http://arxiv.org/abs/2611.33226">2611.33226</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.29935.html">GABIF: An Adaptive Guided Graph Denoising Framework for Antibody Conditional Inverse Folding</a></div><div class="paper-tags"><a href="diffusion-model-30d.html">diffusion-model</a> · <a href="drug-discovery-30d.html">drug-discovery</a> · <a href="protein-ligand-30d.html">protein-ligand</a> · <a href="protein-structure-30d.html">protein-structure</a></div></td>
-<td>Mingwei Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2611.29935">2611.29935</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.30062.html">What Do Co-Folding Models Learn? Insights from Enhanced Transition Path Sampling</a></div><div class="paper-tags"><a href="monte-carlo-30d.html">monte-carlo</a> · <a href="structure-prediction-30d.html">structure-prediction</a></div></td>
-<td>Muhammad R. Hasyim</td>
-<td><a href="http://arxiv.org/abs/2611.30062">2611.30062</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35022.html">Scalable and Accurate Generative Sampling of Molecular Equilibrium Ensembles</a></div><div class="paper-tags"><a href="free-energy-30d.html">free-energy</a></div></td>
-<td>Jiajun He et al.</td>
-<td><a href="http://arxiv.org/abs/2611.35022">2611.35022</a></td>
 </tr>
 </tbody></table>

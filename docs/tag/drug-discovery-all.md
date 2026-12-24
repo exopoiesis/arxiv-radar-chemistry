@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>drug-discovery — all</h1>
-  <span class="paper-count">1043 papers</span>
+  <span class="paper-count">1046 papers</span>
   <nav class="window-nav"><a href="drug-discovery-7d.html">7d</a> <a href="drug-discovery-30d.html">30d</a> <a href="drug-discovery-90d.html">90d</a> <a href="drug-discovery-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,24 @@ current_window: all
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38435.html">Post-hoc detection of AI-generated proteins from sequence alone</a></div><div class="paper-tags"><a href="gnn-all.html">gnn</a> · <a href="protein-structure-all.html">protein-structure</a></div></td>
+<td>Jonathan R. Ouyang</td>
+<td><a href="http://arxiv.org/abs/2612.38435">2612.38435</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39413.html">Multiparameter Persistent Topological Laplacians for Drug Discovery</a></div><div class="paper-tags"><a href="molecular-representation-all.html">molecular-representation</a> · <a href="protein-ligand-all.html">protein-ligand</a></div></td>
+<td>Md Joshem Uddin et al.</td>
+<td><a href="http://arxiv.org/abs/2612.39413">2612.39413</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37496.html">Scaling Graph Neural Bandits to Million-Molecule Virtual Screening</a></div><div class="paper-tags"><a href="gnn-all.html">gnn</a></div></td>
+<td>Zakaria Shams Siam et al.</td>
+<td><a href="http://arxiv.org/abs/2612.37496">2612.37496</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-15</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24693.html">Local path spectral learning for protein-ligand binding affinity prediction</a></div><div class="paper-tags"><a href="molecular-representation-all.html">molecular-representation</a> · <a href="protein-ligand-all.html">protein-ligand</a></div></td>

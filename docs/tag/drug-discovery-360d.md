@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>drug-discovery — 360d</h1>
-  <span class="paper-count">449 papers</span>
+  <span class="paper-count">450 papers</span>
   <nav class="window-nav"><a href="drug-discovery-7d.html">7d</a> <a href="drug-discovery-30d.html">30d</a> <a href="drug-discovery-90d.html">90d</a> <strong>360d</strong> <a href="drug-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,24 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38435.html">Post-hoc detection of AI-generated proteins from sequence alone</a></div><div class="paper-tags"><a href="gnn-360d.html">gnn</a> · <a href="protein-structure-360d.html">protein-structure</a></div></td>
+<td>Jonathan R. Ouyang</td>
+<td><a href="http://arxiv.org/abs/2612.38435">2612.38435</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39413.html">Multiparameter Persistent Topological Laplacians for Drug Discovery</a></div><div class="paper-tags"><a href="molecular-representation-360d.html">molecular-representation</a> · <a href="protein-ligand-360d.html">protein-ligand</a></div></td>
+<td>Md Joshem Uddin et al.</td>
+<td><a href="http://arxiv.org/abs/2612.39413">2612.39413</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37496.html">Scaling Graph Neural Bandits to Million-Molecule Virtual Screening</a></div><div class="paper-tags"><a href="gnn-360d.html">gnn</a></div></td>
+<td>Zakaria Shams Siam et al.</td>
+<td><a href="http://arxiv.org/abs/2612.37496">2612.37496</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-15</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.24693.html">Local path spectral learning for protein-ligand binding affinity prediction</a></div><div class="paper-tags"><a href="molecular-representation-360d.html">molecular-representation</a> · <a href="protein-ligand-360d.html">protein-ligand</a></div></td>
@@ -2696,17 +2714,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23175.html">HELM-BERT: A Transformer for Medium-sized Peptide Property Prediction</a></div><div class="paper-tags"><a href="molecular-llm-360d.html">molecular-llm</a> · <a href="protein-llm-360d.html">protein-llm</a></div></td>
 <td>Seungeon Lee et al.</td>
 <td><a href="http://arxiv.org/abs/2512.23175">2512.23175</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22738.html">Harnessing Large Language Models for Biomedical Named Entity Recognition</a></div></td>
-<td>Jian Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2512.22738">2512.22738</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23080.html">QSAR-Guided Generative Framework for the Discovery of Synthetically Viable Odorants</a></div><div class="paper-tags"><a href="chemical-space-360d.html">chemical-space</a></div></td>
-<td>Tim C. Pearce et al.</td>
-<td><a href="http://arxiv.org/abs/2512.23080">2512.23080</a></td>
 </tr>
 </tbody></table>

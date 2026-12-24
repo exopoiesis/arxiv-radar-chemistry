@@ -16,6 +16,12 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39413.html">Multiparameter Persistent Topological Laplacians for Drug Discovery</a></div><div class="paper-tags"><a href="drug-discovery-7d.html">drug-discovery</a> · <a href="protein-ligand-7d.html">protein-ligand</a></div></td>
+<td>Md Joshem Uddin et al.</td>
+<td><a href="http://arxiv.org/abs/2612.39413">2612.39413</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-21</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35090.html">STR-Bamba: A Hybrid Encoder-Decoder Foundation Model Unifying Molecular String Representations</a></div><div class="paper-tags"><a href="battery-materials-7d.html">battery-materials</a> · <a href="chemical-llm-7d.html">chemical-llm</a> · <a href="property-prediction-7d.html">property-prediction</a></div></td>
 <td>Emilio Vital Brazil et al.</td>
@@ -38,11 +44,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28738.html">A Foundation Model for Small-Molecule Annotation from Tandem Mass Spectra</a></div></td>
 <td>Xujun Che et al.</td>
 <td><a href="http://arxiv.org/abs/2612.28738">2612.28738</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.25694.html">Property-Aware Molecular Representation Learning for Inverse Molecular Design via Conditional Diffusion Prior VAEs</a></div><div class="paper-tags"><a href="generative-model-7d.html">generative-model</a> · <a href="molecular-generation-7d.html">molecular-generation</a></div></td>
-<td>Daiki Koge</td>
-<td><a href="http://arxiv.org/abs/2612.25694">2612.25694</a></td>
 </tr>
 </tbody></table>

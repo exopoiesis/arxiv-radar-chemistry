@@ -15703,6 +15703,33 @@
   ],
   "updated": "2026-12-23"
  },
+ "2612.38193": {
+  "abstract": "Water-oxide interfaces are central to a wide range of physicochemical processes, including heterogeneous catalysis, electrochemistry, and corrosion. Computational modellings plays a critical role in understanding the atomistic mechanisms of these processes, particularly in light of recent advances in machine-learned interatomic potentials and atomistic foundation models. However, most existing foundation models focus predominantly on bulk inorganic materials, molecular systems, and solid surfaces \\emph{in vacuo}. Because water-oxide interfaces lie at the intersection of quantum chemistry and condensed matter physics, their complexity has left them underrepresented in existing training sets. Here, we present the initial release of a consistently curated \\emph{ab initio} molecular dynamics database of water-oxide interfaces. It encompasses diverse oxide chemistries, aqueous environments, and two exchange-correlation approximations. We combine the database with unsupervised machine-learning approaches to systematically identify how these factors jointly affect interfacial water structure. Continued expansion of the database will help bridge the configurational and chemical gaps between existing inorganic and molecular datasets, supporting the development of foundation models for materials chemistry.",
+  "authors": [
+   "Jack Yang"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.chem-ph"
+  ],
+  "comment": "24 pages, 18 figures",
+  "first_author": "Jack Yang",
+  "pdf_url": "http://arxiv.org/pdf/2612.38193",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-23",
+  "tags": [
+   "ab-initio",
+   "catalysis",
+   "mlip",
+   "molecular-dynamics",
+   "quantum-chemistry"
+  ],
+  "title": "Water-Oxide Interfaces: The Role of Surface Chemistry, pH Environments and Density Functionals from \\emph{Ab initio} Molecular Dynamics",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-23"
+ },
  "2612.38435": {
   "abstract": "Artificial intelligence tools for de novo protein design are revolutionizing biology. As generation of proteins with diverse functions continues to advance, dual-use concerns of this technology for bypassing biosecurity screening become increasingly relevant. These concerns motivate methods for assessing the provenance of protein sequences. Statistical watermarking, the main approach to provenance, requires cooperation during development of the generator model and is ineffective against the widespread open source ecosystem of design tools. Therefore, we present ALIBI, a post-hoc screening ensemble model which detects AI-generated proteins from sequence alone. ALIBI exhibits cross-model generalization. Trained against a set of ProteinMPNN, ESM-IF, ProtGPT2 and EvoDiff sequences, it flags 98.8% and 97.5% of held-out ProteinMPNN and ESM-IF designs respectively at a 1% False Positive Rate (FPR), and 90.5% and 76.0% at a 0.1% FPR. We achieve AUROC > 0.998 across all model families except EvoDiff (0.959 and 0.968). ALIBI then generalizes without further training to other MPNN-family models (100% of SolubleMPNN designs, 100% of LigandMPNN designs), de novo backbone generation (100% of ProteinMPNN-redesigned RFdiffusion3 backbones and 98.2% of RFdiffusion3's default sequences) and to Frame2seq (96.5% of designs). At a 0.1% FPR, ALIBI flags 95% of post-2022 PDB proteins marked as designed without annotated design method (63 of 66) and none of 225 natural controls. Candidate sequences that evade ALIBI are less designable: 23.5% of unflagged candidates on de novo backbones keep the designed fold, against 66.4% of flagged ones. We anticipate that post-hoc detection will become an increasingly important complement to existing biosecurity screening methods.",
   "authors": [
@@ -15755,6 +15782,54 @@
    "Protein & Biomolecules"
   ],
   "updated": "2026-12-23"
+ },
+ "2612.38832": {
+  "abstract": "We develop a three-dimensional reactive two-temperature gas-kinetic scheme (R2T-GKS) for hypersonic flows in thermochemical nonequilibrium. The scheme couples finite-rate air chemistry, vibrational relaxation and species transport. The finite-volume update advances the mass and momentum of each of five neutral species and two mixture energies, total and vibrational--electronic. Moments of reconstructed species distributions give the interface fluxes, including the enthalpy carried by diffusion. We derive the interspecies drag coefficients from binary diffusivities to recover Stefan--Maxwell diffusion in smooth, nonreacting flows with fast mechanical relaxation. A catalytic kinetic wall boundary condition redistributes the incident mass among the emitted species according to the prescribed catalytic efficiencies while conserving each element. The incident and emitted distributions also yield the wall heat flux. We verify the source terms in a homogeneous reactor. In a smooth periodic diffusion test on 128 cells, the diffusion fluxes differ from an independent Stefan--Maxwell solution by 0.163% in the relative $L_2$ norm. In a linearized steady diffusion test with constant drag, the corrected interface flux removes a uniform bias in the species mass flux. For the HEG 627 cylinder, full catalysis increases near-stagnation heating by 10.85% relative to a non-catalytic wall. For the ELECTRE blunt cone, we compare the predicted wall heat flux with flight measurements and the bow-shock stand-off distance with published numerical results. For Apollo AS-202, the mean absolute difference from the flight medians at 19 calorimeters is 1.67 $\\mathrm{kW/m^2}$ over a measured range of 1.22--43.74 $\\mathrm{kW/m^2}$. Local afterbody heating remains sensitive to mesh resolution and iteration history.",
+  "authors": [
+   "Xingjian Gao",
+   "Xing Ji"
+  ],
+  "categories": [
+   "physics.flu-dyn"
+  ],
+  "comment": "45 pages, 21 figures",
+  "first_author": "Xingjian Gao",
+  "pdf_url": "http://arxiv.org/pdf/2612.38832",
+  "primary_category": "physics.flu-dyn",
+  "published": "2026-12-23",
+  "tags": [
+   "catalysis"
+  ],
+  "title": "A three-dimensional gas-kinetic scheme for hypersonic flows in thermochemical nonequilibrium",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.38860": {
+  "abstract": "In AI, general methods that scale with compute overtake hand-coded rules, a pattern known as the Bitter Lesson. For language-model agents, this suggests that minimal shells with basic tools may overtake specialized software harnesses as models improve. We test this in retrosynthesis, planning chemical syntheses backwards from a target molecule to purchasable starting materials, where a model has no fast local check for whether a reaction works. We compare Freehand, a minimal shell with Python, RDKit and stock lookup, and Freehand+MLP, which adds a single-step reaction predictor, against zero-tool prompting, classical search and two specialized harnesses, AND-OR Tree Search (AOT*) and template-guided route repair (RetroGraft). We evaluate all planners on URSA-expert-2026 (100 novel, unsynthesized drug-like molecules with no published routes) and compare both Freehand variants, RetroGraft and classical search on 100 known compounds. We score routes after planning and check selected first routes with two independent forward reaction predictors. On novel targets, both Freehand variants beat AOT* by 16 to 29 percentage points on plausible first routes (Solv-2@1) with GPT-6.1 Sol and GPT-6.3 Astra at about one quarter of AOT*'s estimated API cost. Both score at least as high as RetroGraft with shorter routes and, in most comparisons, preserve stereochemistry better and score higher on forward checks. On known compounds, Freehand+MLP beats RetroGraft by 16 points on Sol and 18 on Astra. On 10 of 100 novel targets, AOT* discarded a passing Astra route for a failing one, while RetroGraft's verifier accepted 89% of failing Freehand routes. At medium reasoning effort, the strongest Freehand+MLP runs also match the best non-LLM synthesis planner, local RetroChimera-Retro* (26.0% Solv-2@1 and 44.7% @10), and at high effort Astra Freehand+MLP reaches 32% and 54%.",
+  "authors": [
+   "Alejandro Flores Sepúlveda",
+   "Jean-Louis Reymond"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "q-bio.QM"
+  ],
+  "comment": "14 pages, 5 figures",
+  "first_author": "Alejandro Flores Sepúlveda",
+  "pdf_url": "http://arxiv.org/pdf/2612.38860",
+  "primary_category": "cs.LG",
+  "published": "2026-12-23",
+  "tags": [
+   "retrosynthesis"
+  ],
+  "title": "The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-24"
  },
  "2612.39023": {
   "abstract": "Magnetic resonance imaging (MRI) and histopathology capture different features of gliomas. We investigated whether combining them improves prediction of molecular status and survival. We developed RPG to predict isocitrate dehydrogenase (IDH) mutation status, 1p/19q codeletion in patients with an IDH mutation, and overall survival (OS). A cross-scale adapter combines patch morphology with surrounding tissue structure. Each endpoint has a learned query that pools features from whole-slide images and four MRI sequences. We evaluated RPG in 1,848 patients using five-fold cross-validation with two random seeds in one development cohort and testing in three held-out cohorts. RPG had the highest mean score among four fusion methods for each endpoint in all four cohorts. In the External-1 cohort, the mean area under the precision-recall curve (PR-AUC) was 0.8587 for IDH and 0.7858 for 1p/19q. Harrell's C-index for OS averaged 0.6731. With paired inputs, joint training yielded higher mean scores than single-task training for all three endpoints in every cohort. Under joint training, the bimodal model achieved higher mean IDH PR-AUC than either unimodal model in all four cohorts.",
@@ -15809,6 +15884,62 @@
   ],
   "updated": "2026-12-23"
  },
+ "2612.39421": {
+  "abstract": "Chiral materials with strong chiroptical and electronic responses are of considerable interest for applications in sensing, spintronics, photonics, quantum technologies, and asymmetric catalysis. Meniscus-guided deposition, a scalable coating process, produces chiral fiber assemblies across biological, polymer, and nanocrystal systems and has yielded exceptionally strong chiroptical responses in nanocrystal films, but no unifying theory explains how the chirality emerges, which limits rational design. Here, we develop a predictive model for controlling chirality formation during the meniscus- guided deposition of fibrous magic-size clusters. We establish a quantitative relationship linking the geometric chirality of the deposited film to fiber orientation, fluid vorticity, and deposition rate. The model is first validated against a previously established deposition process and is then used to design a modified blade-coating geometry that produces uniform homochiral domains as large as 70 mm2, a record for bottom-up approaches, with g-factors up to 0.15. Because the underlying physical principles are general, we expect the framework to extend to a broad class of energetically degenerate chromophore systems composed of fiber-like building blocks or assemblies, providing a pathway toward the predictive and scalable manufacturing of highly chiral materials.",
+  "authors": [
+   "River B. Carson",
+   "W. Cade Reinberger",
+   "Hantao Li",
+   "James Fang",
+   "Reilly P. Lynch",
+   "Thomas J. Ugras",
+   "Kam C. Ng",
+   "Steven J. Weinstein",
+   "Richard D. Robinson"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cond-mat.mes-hall",
+   "cond-mat.soft",
+   "physics.app-ph",
+   "physics.flu-dyn"
+  ],
+  "comment": "Main text 20 pages, 4 figures; full text 96 pages, 45 figures",
+  "first_author": "River B. Carson",
+  "pdf_url": "http://arxiv.org/pdf/2612.39421",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-23",
+  "tags": [
+   "catalysis"
+  ],
+  "title": "Predictive Design of Chirality through Fluid Flow Induced Fiber Twisting",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.39574": {
+  "abstract": "Planar and 3D quantum processors combine mid-circuit measurement, classical feedforward, heralded post-selection, and coherent superpositions of shallow circuits, including linear combinations of unitaries (LCU) and branch-controlled operations, to overcome static light-cone limits. Existing invariants fail in this regime: bipartite von Neumann entropy loses monotonicity under post-selection, spatial Schmidt-rank cuts blow up on multi-orientation superpositions, non-planar cuts saturate at depth $D=1$, and tensor ranks or quantum functionals miss Euclidean distance beyond $n=3$ and are discontinuous in norm. Building on Euclidean and arithmetic tensor geometry (OpenAI, 2026), we derive a Euclidean spectral fidelity law: any $K$-branch post-selected LCU approximating a shared-label target $Y$ obeys $F \\le \\sum_{μ=1}^{K} 2^{-(w(Y)-\\mathcal{P}_d(T_μ))/Δ(P)}$, governed by the convex-hull mean width $Δ(P)$ ($O(\\sqrt{n})$ in 2D, $O(n^{1/3})$ in 3D) and invariant under joint-fidelity Bell/GHZ catalysis. This forces exponential process-fidelity decay in 2D cross-quadrant routing ($F_{\\mathrm{ent}} \\le 0.432$ on $4\\times 4$ qubits; $8.5\\times 10^{-27}$ on $30\\times 30$) and exponential state-fidelity decay in 3D 4-GHZ webs ($3.3\\times 10^{-11}$ on $12^3$ qubits). For CSS codes, parity-check spectral weights yield adaptive-LCU preparation bounds separating logical-zero $X$-stabilizer states of Bivariate Bicycle qLDPC codes (up to $2.91\\times$ matched folded toric codes, persisting under 2D simulated-annealing layouts) and four finite hypergraph-product instances from $O(1)$ local surface and toric codes. In the coordinate-free setting, variational $\\mathbb{R}^d$ embeddings certify single-copy fidelity ceilings for qudit plaquette-RVB states ($N \\ge 6$) and a 12-site 3D icosahedral construction beating both $2/π$ and all 2047 bipartitions.",
+  "authors": [
+   "Xiang Rao"
+  ],
+  "categories": [
+   "cs.CC"
+  ],
+  "comment": null,
+  "first_author": "Xiang Rao",
+  "pdf_url": "http://arxiv.org/pdf/2612.39574",
+  "primary_category": "cs.CC",
+  "published": "2026-12-23",
+  "tags": [
+   "catalysis"
+  ],
+  "title": "Euclidean tensor geometry bounds fidelity of post-selected circuits",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-23"
+ },
  "2612.39648": {
   "abstract": "Protein--ligand binding affinity depends on the spatial arrangement of atoms at the binding interface. At a fixed distance threshold, distinct arrangements can yield the same contact graph. We develop the persistent local sheaf Laplacian (PLSL) to capture the geometry and topology of atom-centered neighborhoods across scales. At each simplex, the local sheaf Laplacian is unitarily equivalent, up to a degree shift, to the Laplacian of the induced sheaf on its augmented link. Inverse-distance weights in the restriction maps allow the positive spectrum to distinguish geometrically distinct neighborhoods with identical contacts. For two thresholds, the PLSL kernel is naturally isomorphic to the space of local sheaf cohomology classes at the smaller threshold that extend to the larger one. We also construct local harmonic sheaves that recover global sheaf cohomology when local cohomology is concentrated in a single degree. To predict protein--ligand binding affinity, we pool local spectral statistics across atoms at each threshold, separately for the complex and the isolated ligand. A gradient-boosted tree regressor using these local sheaf spectral (LSS) descriptors achieves Pearson correlations of 0.820, 0.800, and 0.843 on PDBbind-v2007, v2013, and v2016, respectively. On ATOM3D, the correlations are 0.626 on LBA30 and 0.796 on LBA60. Averaging LSS predictions with those of a sequence-based model improves correlation and reduces root-mean-square error on all three PDBbind benchmarks and LBA60 but worsens both metrics on LBA30.",
   "authors": [
@@ -15858,5 +15989,110 @@
    "Protein & Biomolecules"
   ],
   "updated": "2026-12-23"
+ },
+ "2612.39951": {
+  "abstract": "When several algorithms fit the data, does weight decay decide which one training learns? In bilinear networks each hidden unit computes one product, making any zero-error network an explicit algorithm such as 8-product schoolbook or 7-product Strassen matrix multiplication. Inspired by physical chemistry, we study matrix, algebra, group, and $SO(3)$ operators, showing how weight decay and dynamics jointly select an algorithm via thermodynamics, kinetics, and catalysis. Thermodynamically, saving multiplications often requires larger cancelling weights, so standard $L_2$ decay favors schoolbook matrix multiplication, whereas deeper per-unit factorization favors fewer products beyond an exact crossover proved across all 7-product $2\\times 2$ schemes. Kinetically, continuous training overrides this preference in both directions. We prove for all $n\\times n$ matrices that schoolbook rules remain local minima at every width, trapping nearby gradient flow and empirically locking in Adam even when fast schemes cost less. Conversely, small-initialization gradient descent grows units sequentially and escapes via a saddle-plateau timing race even when $L_2$ decay prefers schoolbook, yet curvature walls and multi-step plateaus stall it on targets like $3\\times 3$ matrices. Drawing on crystal vacancies, deleting one unit, refitting on the unchanged loss, and keeping the step only if the objective drops crosses this barrier when fewer products cost less, recovering Strassen and 23-product $3\\times 3$ schemes without presetting rank. Extended to $SO(3)$-equivariant layers up to $l\\le 4$, this matches proved lower bounds on five paths, cuts layer products by 37% to 47%, and speeds up matched compiled PyTorch layers by $1.6\\times$ to $3.2\\times$ on GH200 GPUs.",
+  "authors": [
+   "Wenkai Han"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "62 pages (9 pages main text), 8 figures Code and certified SO(3) factor matrices: https://github.com/wenkaihan-n/fast-so3",
+  "first_author": "Wenkai Han",
+  "pdf_url": "http://arxiv.org/pdf/2612.39951",
+  "primary_category": "cs.LG",
+  "published": "2026-12-23",
+  "tags": [
+   "catalysis"
+  ],
+  "title": "When Does Gradient Descent Find the Fastest Algorithm? Energy, Dynamics, and Catalysis",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.39970": {
+  "abstract": "Whether applied to enzymes or electrochemistry, catalysts must allocate their active sites between substrate binding and product release. In chemical engineering, the Sabatier principle describes limits to reaction rates that arise because of tradeoffs between accumulating bound intermediates and releasing bound products. Recent research showed that driving catalysts out of steady-state, e.g., via an oscillating voltage at a reactive surface, can greatly increase turnover, but models of this 'dynamic catalysis'' typically describe bulk chemical reactors. Drawing inspiration from stochastic models of kinetic proofreading by enzymes, we show that microscopic catalysts can also perform dynamic catalysis. We develop a model of a stochastic catalyst that achieves turnover enhancement without external oscillatory drive. Turnover enhancement is instead linked to random, uncoordinated conformational transitions of the catalyst. Such catalysts can expend biochemical energy, e.g., as ATP, to improve turnover well above steady-state limits. We further observe a speed-energy tradeoff whereby dynamic operation increases turnover, but at the inevitable cost of increased dissipation via ''futile cycling.'' Such linkage of turnover enhancement to futile cycling could explain the loose coupling between energy expenditure and mechanical work that has been observed for some motor proteins. Since kinetic proofreading couples energy expenditure to improved catalytic selectivity, we investigated the selectivity of dynamic catalysts. We show that dynamic catalysts expend energy to gain speed but cannot exceed equilibrium limits on selectivity, which is the opposite of kinetic proofreading.",
+  "authors": [
+   "James B Wang",
+   "Akshit Goyal",
+   "Avi I. Flamholz"
+  ],
+  "categories": [
+   "q-bio.MN",
+   "cond-mat.dis-nn",
+   "cond-mat.stat-mech",
+   "physics.chem-ph"
+  ],
+  "comment": "23 pages, 6 figures",
+  "first_author": "James B Wang",
+  "pdf_url": "http://arxiv.org/pdf/2612.39970",
+  "primary_category": "q-bio.MN",
+  "published": "2026-12-23",
+  "tags": [
+   "catalysis"
+  ],
+  "title": "Dynamic catalysis is the opposite of kinetic proofreading",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.41023": {
+  "abstract": "Chemical organization theory refers to sets of species that warrant their own maintenance. Here, it is employed to characterize the behavioural complexity of chemical reaction networks (CRN) through persistent subspaces (PS). We developed a framework and a tool to quantify the CRN's complexity as the maximum number of PSs over all possible inflow species under flow conditions. We show that PSs defined by at least one non-trivial organization are always stoichiometrically autocatalytic. Abstract and known CRNs analyzed with this approach showed a PS-complexity bounded to the total number of autocatalytic cores (AC) inside a network, regardless of their size. Simple weakly-reversible and self-replicators CRNs reach the expected lowest and highest PS-complexities, respectively. Instead, a CRN involving mutual catalysis reduces its PS-complexity by enabling higher-order organizations through ACs interactions. This is shown in the prebiotic Oro's adenine synthesis, where HCN and formamidine generate at most second-order PSs through three ACs activated by NH3.",
+  "authors": [
+   "Deza Amistas",
+   "Irma Lozada-Chávez",
+   "Richard Golnik",
+   "Christoph Flamm",
+   "Bashar Ibrahim",
+   "Peter Dittrich"
+  ],
+  "categories": [
+   "q-bio.MN"
+  ],
+  "comment": "Research article; 36 pages, 1 table and 11 figures in Main article text; 18 pages and 3 tables in Supplementary Material",
+  "first_author": "Deza Amistas",
+  "pdf_url": "http://arxiv.org/pdf/2612.41023",
+  "primary_category": "q-bio.MN",
+  "published": "2026-12-24",
+  "tags": [
+   "catalysis"
+  ],
+  "title": "Autocatalytic persistent subspaces as drivers of complexity in chemical flow networks",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-24"
+ },
+ "2612.41179": {
+  "abstract": "High resolution imaging of materials reactions in a gas environment is a powerful tool for understanding the atomic level details of processes ranging from catalysis and corrosion to semiconductor processing. Environmental scanning transmission electron microscopy (ESTEM) with secondary electron (SE) imaging tracks the evolution of surface features with precision, but operates only at low gas pressures. Here we describe and demonstrate a \"semi-open\" gas cell design that enables simultaneous SE and STEM imaging at pressures approaching atmospheric. By delivering gas close to a sample placed directly beneath a small aperture, we achieve an enhancement in pressure estimated at five orders of magnitude at the sample position compared to the far-field pressure in the microscope column, assessed through a combination of simulations and gas flow measurements. For hematite reduction in hydrogen and magnetite oxidation in oxygen, we observe phenomena that do not occur at lower pressures. We suggest that the extended pressure range reaches transformations that are inaccessible to conventional low-pressure ETEM, offering a detailed visualization of processes under environments that more closely replicate real-world conditions.",
+  "authors": [
+   "Hanglong Wu",
+   "Prabhat K. Jandhyala",
+   "Paul A. Miller",
+   "Andrzej Żak",
+   "Yeji Kim",
+   "Polina Anikeeva",
+   "Stas Dogel",
+   "Frances M. Ross"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Hanglong Wu",
+  "pdf_url": "http://arxiv.org/pdf/2612.41179",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-24",
+  "tags": [
+   "catalysis"
+  ],
+  "title": "Secondary electron imaging of materials reactions at elevated pressure by transmission electron microscopy using a semi-open gas cell",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-24"
  }
 }

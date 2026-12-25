@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dft — 360d</h1>
-  <span class="paper-count">1974 papers</span>
+  <span class="paper-count">1968 papers</span>
   <nav class="window-nav"><a href="dft-7d.html">7d</a> <a href="dft-30d.html">30d</a> <a href="dft-90d.html">90d</a> <strong>360d</strong> <a href="dft-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -11822,41 +11822,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24220.html">Non-Euclidean interfaces decode the continuous landscape of graphene-induced surface reconstructions</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a></div></td>
 <td>Li-Qun Shen et al.</td>
 <td><a href="http://arxiv.org/abs/2512.24220">2512.24220</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21265.html">Adhesion Energy of Phosphorene on Different Pristine and Oxidized Metallic Substrates</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="electronic-structure-360d.html">electronic-structure</a></div></td>
-<td>Matteo Vezzelli et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21265">2512.21265</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23187.html">Anisotropic Photostriction and Strain-modulated Carrier Lifetimes in Orthorhombic Semiconductors</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="excited-states-360d.html">excited-states</a></div></td>
-<td>Jianxin Yu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.23187">2512.23187</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23277.html">Observation of robust one-dimensional edge channels in a three-dimensional quantum spin Hall insulator</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a></div></td>
-<td>Shuikang Yu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.23277">2512.23277</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23553.html">Defect Formation in NaI Crystals: A Novel Pathway to Dark Matter Detection</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>G. Angloher et al.</td>
-<td><a href="http://arxiv.org/abs/2512.23553">2512.23553</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23630.html">Strain-tuned structural, electronic, and superconducting properties of thin-film La$_3$Ni$_2$O$_7$</a></div><div class="paper-tags"><a href="electronic-structure-360d.html">electronic-structure</a></div></td>
-<td>Sreekar Bheemavarapu</td>
-<td><a href="http://arxiv.org/abs/2512.23630">2512.23630</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23840.html">Learning Density Functionals to Bridge Particle and Continuum Scales</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
-<td>Edoardo Monti et al.</td>
-<td><a href="http://arxiv.org/abs/2512.23840">2512.23840</a></td>
 </tr>
 </tbody></table>

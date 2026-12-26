@@ -5,9 +5,9 @@ title: "Chemistry arxiv-radar"
 
 # Chemistry arxiv-radar
 
-_Updated 2026-12-25._
+_Updated 2026-12-26._
 
-**17037** chemistry-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**17039** chemistry-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
@@ -33,6 +33,12 @@ _Updated 2026-12-25._
 <td><a href="http://arxiv.org/abs/2612.41179">2612.41179</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.41232.html">Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations</a></div><div class="paper-tags"><a href="tag/ab-initio-30d.html">ab-initio</a> · <a href="tag/band-gap-30d.html">band-gap</a> · <a href="tag/gnn-30d.html">gnn</a></div></td>
+<td>Yomn Alkabakibi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.41232">2612.41232</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-23</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.38099.html">Proximity-induced superconductivity in the thin-film hybrid nickelate La$_7$Ni$_5$O$_{17}$</a></div><div class="paper-tags"><a href="tag/2d-materials-30d.html">2d-materials</a> · <a href="tag/band-gap-30d.html">band-gap</a> · <a href="tag/dft-30d.html">dft</a> · <a href="tag/electronic-structure-30d.html">electronic-structure</a></div></td>
 <td>Cui-Qun Chen et al.</td>
@@ -49,6 +55,12 @@ _Updated 2026-12-25._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.38435.html">Post-hoc detection of AI-generated proteins from sequence alone</a></div><div class="paper-tags"><a href="tag/drug-discovery-30d.html">drug-discovery</a> · <a href="tag/gnn-30d.html">gnn</a> · <a href="tag/protein-structure-30d.html">protein-structure</a></div></td>
 <td>Jonathan R. Ouyang</td>
 <td><a href="http://arxiv.org/abs/2612.38435">2612.38435</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.38605.html">Magnetic structure prediction with E(3)-equivariant graph neural networks</a></div><div class="paper-tags"><a href="tag/ab-initio-30d.html">ab-initio</a> · <a href="tag/dft-30d.html">dft</a> · <a href="tag/gnn-30d.html">gnn</a> · <a href="tag/structure-prediction-30d.html">structure-prediction</a></div></td>
+<td>Jiefeng Ye et al.</td>
+<td><a href="http://arxiv.org/abs/2612.38605">2612.38605</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-23</td>
@@ -181,17 +193,5 @@ _Updated 2026-12-25._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.34323.html">ZymPro: Transition-Aware Generative Modeling of Enzymatic Reaction Processes</a></div><div class="paper-tags"><a href="tag/retrosynthesis-30d.html">retrosynthesis</a></div></td>
 <td>Chenao Li et al.</td>
 <td><a href="http://arxiv.org/abs/2612.34323">2612.34323</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.34441.html">Polarization switching kinetics and domain wall motion dynamics in new sliding ferroelectric material CdI2</a></div><div class="paper-tags"><a href="tag/2d-materials-30d.html">2d-materials</a> · <a href="tag/ab-initio-30d.html">ab-initio</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
-<td>Jiawei Song et al.</td>
-<td><a href="http://arxiv.org/abs/2612.34441">2612.34441</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.34632.html">Two-Stage Quantum-Walk Algorithm for Constrained Combinatorial Optimization: Protein Folding on a Tetrahedral Lattice</a></div><div class="paper-tags"><a href="tag/protein-structure-30d.html">protein-structure</a> · <a href="tag/structure-prediction-30d.html">structure-prediction</a></div></td>
-<td>Kang Xu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.34632">2612.34632</a></td>
 </tr>
 </tbody></table>

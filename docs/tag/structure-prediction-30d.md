@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38605.html">Magnetic structure prediction with E(3)-equivariant graph neural networks</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="dft-30d.html">dft</a> · <a href="gnn-30d.html">gnn</a></div></td>
+<td>Jiefeng Ye et al.</td>
+<td><a href="http://arxiv.org/abs/2612.38605">2612.38605</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-21</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.34632.html">Two-Stage Quantum-Walk Algorithm for Constrained Combinatorial Optimization: Protein Folding on a Tetrahedral Lattice</a></div><div class="paper-tags"><a href="protein-structure-30d.html">protein-structure</a></div></td>
 <td>Kang Xu et al.</td>
@@ -92,11 +98,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03485.html">LiPNOF: A Predicted Mixed-Anion Deep-Ultraviolet Nonlinear Optical Material</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="band-gap-30d.html">band-gap</a> · <a href="crystal-structure-30d.html">crystal-structure</a></div></td>
 <td>Polina Yu. Cherezova et al.</td>
 <td><a href="http://arxiv.org/abs/2612.03485">2612.03485</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35048.html">Generative reasoning emulating expert curation moves protein functional annotation beyond pattern matching at scale</a></div><div class="paper-tags"><a href="protein-function-30d.html">protein-function</a></div></td>
-<td>Yumou Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2611.35048">2611.35048</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>quantum-chemistry — 360d</h1>
-  <span class="paper-count">319 papers</span>
+  <span class="paper-count">318 papers</span>
   <nav class="window-nav"><a href="quantum-chemistry-7d.html">7d</a> <a href="quantum-chemistry-30d.html">30d</a> <a href="quantum-chemistry-90d.html">90d</a> <strong>360d</strong> <a href="quantum-chemistry-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1922,11 +1922,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.13534.html">Quantum algorithm for solving generalized eigenvalue problems with application to the Schrödinger equation</a></div><div class="paper-tags"><a href="excited-states-360d.html">excited-states</a> · <a href="materials-science-360d.html">materials-science</a></div></td>
 <td>Grzegorz Rajchel-Mieldzioć et al.</td>
 <td><a href="http://arxiv.org/abs/2506.13534">2506.13534</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24308.html">Quantum Computing, Ising Formulation, and the Traveling Salesman Problem</a></div><div class="paper-tags"><a href="quantum-computing-360d.html">quantum-computing</a></div></td>
-<td>Omer Gurevich et al.</td>
-<td><a href="http://arxiv.org/abs/2512.24308">2512.24308</a></td>
 </tr>
 </tbody></table>

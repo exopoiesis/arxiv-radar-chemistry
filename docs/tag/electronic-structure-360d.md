@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>electronic-structure — 360d</h1>
-  <span class="paper-count">452 papers</span>
+  <span class="paper-count">448 papers</span>
   <nav class="window-nav"><a href="electronic-structure-7d.html">7d</a> <a href="electronic-structure-30d.html">30d</a> <a href="electronic-structure-90d.html">90d</a> <strong>360d</strong> <a href="electronic-structure-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2702,29 +2702,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24989.html">Best Practices for Modelling Electrides</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="catalysis-360d.html">catalysis</a></div></td>
 <td>Lee A. Burton</td>
 <td><a href="http://arxiv.org/abs/2512.24989">2512.24989</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.18183.html">First-Principles Study of the Fermi Surface Topology of CeCu$_{2}$Si$_{2}$</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
-<td>Roxanne M. Tutchton et al.</td>
-<td><a href="http://arxiv.org/abs/2412.18183">2412.18183</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23904.html">Competing Antiferromagnetic Phases in Multiferroic Wurtzite Transition-Metal Chalcogenides</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="dft-360d.html">dft</a> · <a href="magnetic-properties-360d.html">magnetic-properties</a></div></td>
-<td>Himanshu Mavani et al.</td>
-<td><a href="http://arxiv.org/abs/2512.23904">2512.23904</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23963.html">Correlated 5f electronic states and phase stability in americium under high pressure: Insights from DFT+DMFT calculations</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="dft-360d.html">dft</a> · <a href="phase-transition-360d.html">phase-transition</a></div></td>
-<td>Haiyan Lu</td>
-<td><a href="http://arxiv.org/abs/2512.23963">2512.23963</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24219.html">Increased Covalence and V-center mediated Dark Fenton-Like Reactions in V-doped TiO2: Mechanisms of Enhanced Charge-Transfer</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="dft-360d.html">dft</a> · <a href="thermodynamic-integration-360d.html">thermodynamic-integration</a></div></td>
-<td>Manju Kumari et al.</td>
-<td><a href="http://arxiv.org/abs/2512.24219">2512.24219</a></td>
 </tr>
 </tbody></table>

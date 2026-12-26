@@ -16,10 +16,22 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.41232.html">Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations</a></div><div class="paper-tags"><a href="ab-initio-90d.html">ab-initio</a> · <a href="band-gap-90d.html">band-gap</a></div></td>
+<td>Yomn Alkabakibi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.41232">2612.41232</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-23</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38435.html">Post-hoc detection of AI-generated proteins from sequence alone</a></div><div class="paper-tags"><a href="drug-discovery-90d.html">drug-discovery</a> · <a href="protein-structure-90d.html">protein-structure</a></div></td>
 <td>Jonathan R. Ouyang</td>
 <td><a href="http://arxiv.org/abs/2612.38435">2612.38435</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38605.html">Magnetic structure prediction with E(3)-equivariant graph neural networks</a></div><div class="paper-tags"><a href="ab-initio-90d.html">ab-initio</a> · <a href="dft-90d.html">dft</a> · <a href="structure-prediction-90d.html">structure-prediction</a></div></td>
+<td>Jiefeng Ye et al.</td>
+<td><a href="http://arxiv.org/abs/2612.38605">2612.38605</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-22</td>
@@ -524,17 +536,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.36208.html">Representable but Unlearned: Encoding Rank and the Interaction-Prediction Floor</a></div></td>
 <td>Zahra Khodagholi et al.</td>
 <td><a href="http://arxiv.org/abs/2609.36208">2609.36208</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.32436.html">Controllable GNN Explanations via Multi-Metric Preference Selection</a></div></td>
-<td>Rachit Verma et al.</td>
-<td><a href="http://arxiv.org/abs/2609.32436">2609.32436</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.32858.html">Improved Learning of Molecular Energetics Through an Electron-Wise Joint Charge Density and Energy Objective</a></div><div class="paper-tags"><a href="molecular-representation-90d.html">molecular-representation</a></div></td>
-<td>Vadim Ionas et al.</td>
-<td><a href="http://arxiv.org/abs/2609.32858">2609.32858</a></td>
 </tr>
 </tbody></table>

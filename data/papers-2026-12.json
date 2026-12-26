@@ -15641,6 +15641,7 @@
   ],
   "title": "Scaling Graph Neural Bandits to Million-Molecule Virtual Screening",
   "topics": [
+   "Molecular Representation & Learning",
    "Property Prediction & ADMET"
   ],
   "updated": "2026-12-22"
@@ -15752,7 +15753,37 @@
   ],
   "title": "Post-hoc detection of AI-generated proteins from sequence alone",
   "topics": [
+   "Molecular Representation & Learning",
    "Protein & Biomolecules"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.38605": {
+  "abstract": "Atomic-scale spin arrangements in crystals underpin diverse emergent quantum phenomena and spintronic functionalities. Predicting magnetic configurations remains challenging owing to the vast space of possible spin orientations, while experimental constraints leave most magnetic structures undetermined. Recent approaches to magnetic structure prediction typically combine symmetry-guided candidate enumeration with first-principles energy screening, a strategy that remains computationally demanding and has limited applicability to low-symmetry systems. Here we present an E(3)-equivariant graph neural network that directly predicts atom-resolved magnetic configurations from crystal structures alone. The network learns local geometric representations through self-supervised pretraining on a large dataset of crystal structures from the Materials Project and is subsequently fine-tuned on approximately 2,500 magnetic structures from MAGNDATA to predict atomic magnetic moments as axial vectors. High-throughput density functional theory (DFT) calculations demonstrate the energetic viability and fidelity of the predicted magnetic configurations. The resulting DFT-converged states further enable iterative model refinement, improving predictive accuracy. Finally, large-scale predictions reveal a rich landscape of spin arrangements and facilitate the exploration of emergent physical properties. Our work establishes a scalable and iterative framework for predicting complex magnetic structures and accelerating the discovery of functional magnetic materials.",
+  "authors": [
+   "Jiefeng Ye",
+   "Haotian Liu",
+   "Yongping Zheng",
+   "Zhigao Huang",
+   "Jian-Min Zhang"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "Version 1 was submitted on December 23, 2026",
+  "first_author": "Jiefeng Ye",
+  "pdf_url": "http://arxiv.org/pdf/2612.38605",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-23",
+  "tags": [
+   "ab-initio",
+   "dft",
+   "gnn",
+   "structure-prediction"
+  ],
+  "title": "Magnetic structure prediction with E(3)-equivariant graph neural networks",
+  "topics": [
+   "Molecular Representation & Learning"
   ],
   "updated": "2026-12-23"
  },
@@ -15879,6 +15910,7 @@
   ],
   "title": "Multiparameter Persistent Topological Laplacians for Drug Discovery",
   "topics": [
+   "Molecular Representation & Learning",
    "Property Prediction & ADMET",
    "Protein & Biomolecules"
   ],
@@ -16092,6 +16124,33 @@
   "title": "Secondary electron imaging of materials reactions at elevated pressure by transmission electron microscopy using a semi-open gas cell",
   "topics": [
    "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-24"
+ },
+ "2612.41232": {
+  "abstract": "Functional second-order nonlinear optical (NLO) crystals require a delicate balance of multiple, often competing properties. While a large second-harmonic generation (SHG) coefficient and a wide band gap are fundamental requirements, practical NLO performance also depends critically on refractive index, birefringence and phase-matchability, as well as thermal stability. Achieving an optimal combination of these interdependent properties remains a significant challenge, further compounded by the computational cost of evaluating them from first principles. An eleven-member ensemble of Atomistic Line Graph Neural Network (ALIGNN) models, trained to predict the Kurtz-Perry (KP) coefficient, is used to screen the Alexandria database, and every prediction carries a confidence measure from the spread of the ensemble. The 67,619 stable non-centrosymmetric structures were divided into non-cubic and cubic subsets, and three ranks of Pareto fronts of predicted coefficient against band gap were built over the full and the high-confidence set of each. Crystal structures that overlap between the ensemble's training set and the fronts are reproduced to the ensemble's reported accuracy. Experimentally measured NLO crystals recovered by the fronts, including CdGeAs2, LiB3O5 and Ga4PbS7, are predicted close to their measured coefficients, and for materials whose SHG response had been computed before, such as LiHgPS4, Mg(AlTe2)2 and the nitride NaNbN2, the calculations add the HSE06 band gaps and birefringences that decide their usefulness. First-principles calculations confirm 23 front members never studied for SHG as promising infrared and ultraviolet NLO materials, among them the nitride Na2HfWN4 (HSE06 gap 3.79 eV, 0.76 x AgGaS2), Be(GaS2)2 (3.00 eV, 1.17 x AgGaS2), the tellurides In2HgTe4 and Cd(Ga3Te5)2 (1.39 and 1.31 eV, 11.9 and 8.6 x AgGaS2) and the oxyfluoride Na3NbOF6 (6.07 eV, 1.2 x KDP).",
+  "authors": [
+   "Yomn Alkabakibi",
+   "Abudukadi Tudi",
+   "Artem R. Oganov"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.optics"
+  ],
+  "comment": "21 pages, 3 figures, 3 tables, 64 references",
+  "first_author": "Yomn Alkabakibi",
+  "pdf_url": "http://arxiv.org/pdf/2612.41232",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-24",
+  "tags": [
+   "ab-initio",
+   "band-gap",
+   "gnn"
+  ],
+  "title": "Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations",
+  "topics": [
+   "Molecular Representation & Learning"
   ],
   "updated": "2026-12-24"
  }

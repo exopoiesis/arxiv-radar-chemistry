@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>2d-materials — 360d</h1>
-  <span class="paper-count">494 papers</span>
+  <span class="paper-count">492 papers</span>
   <nav class="window-nav"><a href="2d-materials-7d.html">7d</a> <a href="2d-materials-30d.html">30d</a> <a href="2d-materials-90d.html">90d</a> <strong>360d</strong> <a href="2d-materials-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2966,17 +2966,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00931.html">AI-Guided Computational Design of a Room-Temperature, Ambient- Pressure Superconductor Candidate: Grokene</a></div><div class="paper-tags"><a href="materials-discovery-360d.html">materials-discovery</a> · <a href="thermal-properties-360d.html">thermal-properties</a></div></td>
 <td>DEARDAO DeSci Collaborative Team et al.</td>
 <td><a href="http://arxiv.org/abs/2601.00931">2601.00931</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.11437.html">Investigation of resistive switching in Au/MoS2/Au using Reactive Molecular Dynamics and ab-initio quantum transport calculations</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Ashutosh Krishna Amaram et al.</td>
-<td><a href="http://arxiv.org/abs/2407.11437">2407.11437</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24220.html">Non-Euclidean interfaces decode the continuous landscape of graphene-induced surface reconstructions</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
-<td>Li-Qun Shen et al.</td>
-<td><a href="http://arxiv.org/abs/2512.24220">2512.24220</a></td>
 </tr>
 </tbody></table>

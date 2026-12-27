@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 90d</h1>
-  <span class="paper-count">369 papers</span>
+  <span class="paper-count">367 papers</span>
   <nav class="window-nav"><a href="molecular-dynamics-7d.html">7d</a> <a href="molecular-dynamics-30d.html">30d</a> <strong>90d</strong> <a href="molecular-dynamics-360d.html">360d</a> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2216,17 +2216,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.35380.html">Pressure-induced s,p-d electron redistribution accompanies structural transformation in amorphous Zr-Cu alloy under compression</a></div><div class="paper-tags"><a href="dft-90d.html">dft</a></div></td>
 <td>P. Dziegielewski et al.</td>
 <td><a href="http://arxiv.org/abs/2609.35380">2609.35380</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.33793.html">Charge Regulation Mediated Interaction of Amphoteric Nanoparticle Surfaces</a></div><div class="paper-tags"><a href="battery-materials-90d.html">battery-materials</a> · <a href="monte-carlo-90d.html">monte-carlo</a></div></td>
-<td>Saurav Tyagi et al.</td>
-<td><a href="http://arxiv.org/abs/2609.33793">2609.33793</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.33804.html">MinkowskiPE: Minkowski Positional Encoding for Spatiotemporal Perception</a></div></td>
-<td>Yuhao Li et al.</td>
-<td><a href="http://arxiv.org/abs/2609.33804">2609.33804</a></td>
 </tr>
 </tbody></table>

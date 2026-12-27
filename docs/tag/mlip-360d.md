@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>mlip — 360d</h1>
-  <span class="paper-count">585 papers</span>
+  <span class="paper-count">583 papers</span>
   <nav class="window-nav"><a href="mlip-7d.html">7d</a> <a href="mlip-30d.html">30d</a> <a href="mlip-90d.html">90d</a> <strong>360d</strong> <a href="mlip-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3512,17 +3512,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01135.html">Ion Clustering Regulated by Extreme Nanoconfinement Enables Mechanosensitive Nanochannels</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
 <td>Ke Zhou</td>
 <td><a href="http://arxiv.org/abs/2601.01135">2601.01135</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24816.html">Upscaling from ab initio atomistic simulations to electrode scale: The case of manganese hexacyanoferrate, a cathode material for Na-ion batteries</a></div><div class="paper-tags"><a href="battery-materials-360d.html">battery-materials</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
-<td>Yuan-Chi Yang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.24816">2512.24816</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24849.html">SSCHA-based evolutionary crystal structure prediction at finite temperatures with account for quantum nuclear motion</a></div><div class="paper-tags"><a href="crystal-structure-360d.html">crystal-structure</a> · <a href="structure-prediction-360d.html">structure-prediction</a></div></td>
-<td>Daniil Poletaev et al.</td>
-<td><a href="http://arxiv.org/abs/2512.24849">2512.24849</a></td>
 </tr>
 </tbody></table>

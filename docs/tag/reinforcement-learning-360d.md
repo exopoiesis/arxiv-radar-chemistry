@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>reinforcement-learning — 360d</h1>
-  <span class="paper-count">173 papers</span>
+  <span class="paper-count">171 papers</span>
   <nav class="window-nav"><a href="reinforcement-learning-7d.html">7d</a> <a href="reinforcement-learning-30d.html">30d</a> <a href="reinforcement-learning-90d.html">90d</a> <strong>360d</strong> <a href="reinforcement-learning-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1040,17 +1040,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01690.html">All-Optical Deep Learning with Quantum Nonlinearity</a></div></td>
 <td>Qingyi Zhou et al.</td>
 <td><a href="http://arxiv.org/abs/2601.01690">2601.01690</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.07919.html">Feedback Descent: Open-Ended Text Optimization via Pairwise Comparison</a></div></td>
-<td>Yoonho Lee et al.</td>
-<td><a href="http://arxiv.org/abs/2511.07919">2511.07919</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00087.html">Reinforcement learning with timed constraints for robotics motion planning</a></div></td>
-<td>Zhaoan Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2601.00087">2601.00087</a></td>
 </tr>
 </tbody></table>

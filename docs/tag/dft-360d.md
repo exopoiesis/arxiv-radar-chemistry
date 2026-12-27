@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dft — 360d</h1>
-  <span class="paper-count">1962 papers</span>
+  <span class="paper-count">1959 papers</span>
   <nav class="window-nav"><a href="dft-7d.html">7d</a> <a href="dft-30d.html">30d</a> <a href="dft-90d.html">90d</a> <strong>360d</strong> <a href="dft-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -11768,23 +11768,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2404.16761.html">Hydrogen storage in pristine and Janus transition-metal dichalcogenide monolayers: electronic origins, coverage effects, and finite-temperature stability</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="band-gap-360d.html">band-gap</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="tmd-360d.html">tmd</a></div></td>
 <td>Flavio Bento de Oliveira et al.</td>
 <td><a href="http://arxiv.org/abs/2404.16761">2404.16761</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.21727.html">Electric-Field-Induced Tautomerism in Metal-Free Benziporphyrins Enables Aromaticity-Controlled Conductance Switching</a></div><div class="paper-tags"><a href="electronic-structure-360d.html">electronic-structure</a></div></td>
-<td>Yenni P. Ortiz et al.</td>
-<td><a href="http://arxiv.org/abs/2511.21727">2511.21727</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24668.html">Disentangle Intertwined Interactions in Correlated Charge Density Wave with Magnetic Impurities</a></div></td>
-<td>J. W. Park et al.</td>
-<td><a href="http://arxiv.org/abs/2512.24668">2512.24668</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00886.html">A Chemically Grounded Evaluation Framework for Generative Models in Materials Discovery</a></div><div class="paper-tags"><a href="generative-model-360d.html">generative-model</a> · <a href="materials-discovery-360d.html">materials-discovery</a> · <a href="materials-science-360d.html">materials-science</a></div></td>
-<td>Elohan Veillon et al.</td>
-<td><a href="http://arxiv.org/abs/2601.00886">2601.00886</a></td>
 </tr>
 </tbody></table>

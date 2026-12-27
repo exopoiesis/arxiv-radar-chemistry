@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>catalysis — 30d</h1>
-  <span class="paper-count">34 papers</span>
+  <span class="paper-count">30 papers</span>
   <nav class="window-nav"><a href="catalysis-7d.html">7d</a> <strong>30d</strong> <a href="catalysis-90d.html">90d</a> <a href="catalysis-360d.html">360d</a> <a href="catalysis-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -194,29 +194,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04710.html">Size and composition dependent structure of alloy nano-catalysts</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="mlip-30d.html">mlip</a> · <a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
 <td>Lorenzo Russotto et al.</td>
 <td><a href="http://arxiv.org/abs/2612.04710">2612.04710</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35346.html">Okada Mochizuki buffering lattices and strain invasion in epidemic reaction networks</a></div></td>
-<td>Florin Avram</td>
-<td><a href="http://arxiv.org/abs/2611.35346">2611.35346</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35504.html">Learning Physically Meaningful and Actionable Key Geometries via Multimodal Information Bottlenecks for Molecule--Surface System Discovery</a></div><div class="paper-tags"><a href="property-prediction-30d.html">property-prediction</a></div></td>
-<td>Zhenzhong Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2611.35504">2611.35504</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35536.html">Distilling Geometric Knowledge into Textual Representations via Modality Transformation for Efficient Catalytic Configuration Identification</a></div><div class="paper-tags"><a href="dft-30d.html">dft</a></div></td>
-<td>Zhenzhong Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2611.35536">2611.35536</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36367.html">Agentic Inference of Adsorbate Configurations on Catalyst Surfaces from Vibrational Spectra</a></div><div class="paper-tags"><a href="bayesian-optimization-30d.html">bayesian-optimization</a> · <a href="electrocatalysis-30d.html">electrocatalysis</a> · <a href="mlip-30d.html">mlip</a></div></td>
-<td>Dong Hyeon Mok et al.</td>
-<td><a href="http://arxiv.org/abs/2611.36367">2611.36367</a></td>
 </tr>
 </tbody></table>

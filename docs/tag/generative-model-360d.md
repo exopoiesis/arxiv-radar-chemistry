@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>generative-model — 360d</h1>
-  <span class="paper-count">466 papers</span>
+  <span class="paper-count">465 papers</span>
   <nav class="window-nav"><a href="generative-model-7d.html">7d</a> <a href="generative-model-30d.html">30d</a> <a href="generative-model-90d.html">90d</a> <strong>360d</strong> <a href="generative-model-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2804,11 +2804,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2503.17286.html">Offline Model-Based Optimization: Comprehensive Review</a></div></td>
 <td>Minsu Kim et al.</td>
 <td><a href="http://arxiv.org/abs/2503.17286">2503.17286</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00886.html">A Chemically Grounded Evaluation Framework for Generative Models in Materials Discovery</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="materials-discovery-360d.html">materials-discovery</a> · <a href="materials-science-360d.html">materials-science</a></div></td>
-<td>Elohan Veillon et al.</td>
-<td><a href="http://arxiv.org/abs/2601.00886">2601.00886</a></td>
 </tr>
 </tbody></table>

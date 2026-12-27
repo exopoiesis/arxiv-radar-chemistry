@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>gnn — 360d</h1>
-  <span class="paper-count">356 papers</span>
+  <span class="paper-count">354 papers</span>
   <nav class="window-nav"><a href="gnn-7d.html">7d</a> <a href="gnn-30d.html">30d</a> <a href="gnn-90d.html">90d</a> <strong>360d</strong> <a href="gnn-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2138,17 +2138,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01123.html">Learning from Historical Activations in Graph Neural Networks</a></div></td>
 <td>Yaniv Galron et al.</td>
 <td><a href="http://arxiv.org/abs/2601.01123">2601.01123</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22251.html">Interpretable Perturbation Modeling Through Biomedical Knowledge Graphs</a></div></td>
-<td>Pascal Passigan et al.</td>
-<td><a href="http://arxiv.org/abs/2512.22251">2512.22251</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00133.html">In context learning Foundation models for Materials Property Prediction with Small datasets</a></div><div class="paper-tags"><a href="materials-discovery-360d.html">materials-discovery</a> · <a href="property-prediction-360d.html">property-prediction</a> · <a href="thermal-properties-360d.html">thermal-properties</a></div></td>
-<td>Qinyang Li et al.</td>
-<td><a href="http://arxiv.org/abs/2601.00133">2601.00133</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>property-prediction — 360d</h1>
-  <span class="paper-count">232 papers</span>
+  <span class="paper-count">231 papers</span>
   <nav class="window-nav"><a href="property-prediction-7d.html">7d</a> <a href="property-prediction-30d.html">30d</a> <a href="property-prediction-90d.html">90d</a> <strong>360d</strong> <a href="property-prediction-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1400,11 +1400,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03284.html">AI-Guided Discovery of Novel Ionic Liquid Solvents for Industrial CO2 Capture</a></div></td>
 <td>Davide Garbelotto et al.</td>
 <td><a href="http://arxiv.org/abs/2601.03284">2601.03284</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00133.html">In context learning Foundation models for Materials Property Prediction with Small datasets</a></div><div class="paper-tags"><a href="gnn-360d.html">gnn</a> · <a href="materials-discovery-360d.html">materials-discovery</a> · <a href="thermal-properties-360d.html">thermal-properties</a></div></td>
-<td>Qinyang Li et al.</td>
-<td><a href="http://arxiv.org/abs/2601.00133">2601.00133</a></td>
 </tr>
 </tbody></table>

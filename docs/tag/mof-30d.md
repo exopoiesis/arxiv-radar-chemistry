@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>mof — 30d</h1>
-  <span class="paper-count">9 papers</span>
+  <span class="paper-count">8 papers</span>
   <nav class="window-nav"><a href="mof-7d.html">7d</a> <strong>30d</strong> <a href="mof-90d.html">90d</a> <a href="mof-360d.html">360d</a> <a href="mof-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -62,11 +62,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05566.html">Fine-tuning universal machine-learning interatomic potentials for adsorption isotherms</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="dft-30d.html">dft</a> · <a href="mlip-30d.html">mlip</a> · <a href="monte-carlo-30d.html">monte-carlo</a></div></td>
 <td>Nancy Semwal et al.</td>
 <td><a href="http://arxiv.org/abs/2612.05566">2612.05566</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35743.html">Coarse-to-Fine MOF Generation with Periodic U-DiT and Verifier-Guided Linker Editing</a></div></td>
-<td>Yuhan Li et al.</td>
-<td><a href="http://arxiv.org/abs/2611.35743">2611.35743</a></td>
 </tr>
 </tbody></table>

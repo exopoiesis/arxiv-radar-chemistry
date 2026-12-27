@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 360d</h1>
-  <span class="paper-count">1534 papers</span>
+  <span class="paper-count">1530 papers</span>
   <nav class="window-nav"><a href="molecular-dynamics-7d.html">7d</a> <a href="molecular-dynamics-30d.html">30d</a> <a href="molecular-dynamics-90d.html">90d</a> <strong>360d</strong> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -9194,29 +9194,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00492.html">Thermal History-Dependent Coalescence Mechanisms and Sintering Dynamics in Al-6.8%Cu Nanopowders</a></div></td>
 <td>Amirhossein Abedini et al.</td>
 <td><a href="http://arxiv.org/abs/2601.00492">2601.00492</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.04175.html">Dynamic breaking of axial symmetry of acoustic waves in crystals as the origin of nonlinear elasticity and chaos: Analytical model and MD simulations</a></div></td>
-<td>Zbigniew Kozioł</td>
-<td><a href="http://arxiv.org/abs/2510.04175">2510.04175</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24816.html">Upscaling from ab initio atomistic simulations to electrode scale: The case of manganese hexacyanoferrate, a cathode material for Na-ion batteries</a></div><div class="paper-tags"><a href="battery-materials-360d.html">battery-materials</a> · <a href="mlip-360d.html">mlip</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
-<td>Yuan-Chi Yang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.24816">2512.24816</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.25031.html">Fractal conduction pathways governing ionic transport in a glass</a></div></td>
-<td>J. L. Iguain et al.</td>
-<td><a href="http://arxiv.org/abs/2512.25031">2512.25031</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00889.html">FANoS: Friction-Adaptive Nosé--Hoover Symplectic Momentum for Stiff Objectives</a></div></td>
-<td>Nalin Dhiman</td>
-<td><a href="http://arxiv.org/abs/2601.00889">2601.00889</a></td>
 </tr>
 </tbody></table>

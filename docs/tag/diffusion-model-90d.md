@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>diffusion-model — 90d</h1>
-  <span class="paper-count">98 papers</span>
+  <span class="paper-count">95 papers</span>
   <nav class="window-nav"><a href="diffusion-model-7d.html">7d</a> <a href="diffusion-model-30d.html">30d</a> <strong>90d</strong> <a href="diffusion-model-360d.html">360d</a> <a href="diffusion-model-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -584,23 +584,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.37854.html">Combined photoluminescence and electrical characterization of valley photovoltaic devices explained with an equivalent circuit</a></div></td>
 <td>Daixi Xia et al.</td>
 <td><a href="http://arxiv.org/abs/2609.37854">2609.37854</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.34934.html">TaoTex: Boosting Texture Detail Fidelity for Native 3D Material Generation</a></div></td>
-<td>Xiuchao Wu et al.</td>
-<td><a href="http://arxiv.org/abs/2609.34934">2609.34934</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.35166.html">Learning to Re-Draft: A Variational Stackelberg Game for Discrete Diffusion</a></div></td>
-<td>Dmitrii Moor et al.</td>
-<td><a href="http://arxiv.org/abs/2609.35166">2609.35166</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.35499.html">Physics-Guided Conditional Diffusion Model for Rare Event Synthesis and Diagnosis for the Water-Gas Shift Reaction</a></div><div class="paper-tags"><a href="catalysis-90d.html">catalysis</a></div></td>
-<td>Md Abrar Rafid Siddique et al.</td>
-<td><a href="http://arxiv.org/abs/2609.35499">2609.35499</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>diffusion-model — 360d</h1>
-  <span class="paper-count">408 papers</span>
+  <span class="paper-count">407 papers</span>
   <nav class="window-nav"><a href="diffusion-model-7d.html">7d</a> <a href="diffusion-model-30d.html">30d</a> <a href="diffusion-model-90d.html">90d</a> <strong>360d</strong> <a href="diffusion-model-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2456,11 +2456,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02219.html">Beam-Brainstorm: A Generative Site-Specific Beamforming Approach</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
 <td>Zihao Zhou et al.</td>
 <td><a href="http://arxiv.org/abs/2601.02219">2601.02219</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00504.html">MotionPhysics: Learnable Motion Distillation for Text-Guided Simulation</a></div><div class="paper-tags"><a href="multimodal-llm-360d.html">multimodal-llm</a></div></td>
-<td>Miaowei Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2601.00504">2601.00504</a></td>
 </tr>
 </tbody></table>

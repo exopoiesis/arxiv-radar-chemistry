@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>diffusion-model — 30d</h1>
-  <span class="paper-count">24 papers</span>
+  <span class="paper-count">23 papers</span>
   <nav class="window-nav"><a href="diffusion-model-7d.html">7d</a> <strong>30d</strong> <a href="diffusion-model-90d.html">90d</a> <a href="diffusion-model-360d.html">360d</a> <a href="diffusion-model-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -152,11 +152,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02346.html">Learned Handed Frames for Chirality-Aware Equivariant Molecular Diffusion</a></div></td>
 <td>Chengyi Zhang et al.</td>
 <td><a href="http://arxiv.org/abs/2612.02346">2612.02346</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37798.html">Let It Glow: Controllable Emissification of Non-Emissive Textured 3D Assets with Video Diffusion Priors</a></div><div class="paper-tags"><a href="multimodal-llm-30d.html">multimodal-llm</a></div></td>
-<td>Zhiyuan Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2611.37798">2611.37798</a></td>
 </tr>
 </tbody></table>

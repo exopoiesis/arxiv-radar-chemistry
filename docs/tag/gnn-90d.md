@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>gnn — 90d</h1>
-  <span class="paper-count">87 papers</span>
+  <span class="paper-count">83 papers</span>
   <nav class="window-nav"><a href="gnn-7d.html">7d</a> <a href="gnn-30d.html">30d</a> <strong>90d</strong> <a href="gnn-360d.html">360d</a> <a href="gnn-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -512,29 +512,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.37058.html">Linear-Scaling Quantum Transport from Machine-Learning Density Functional Theory Hamiltonians</a></div><div class="paper-tags"><a href="ab-initio-90d.html">ab-initio</a> · <a href="dft-90d.html">dft</a></div></td>
 <td>Bang Liu et al.</td>
 <td><a href="http://arxiv.org/abs/2609.37058">2609.37058</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.34904.html">Reference-Tail Trust:Certified Probability Floors for Learned Updates Inside a Deployed Network</a></div></td>
-<td>Abdolvahab Khalili Sadaghiani et al.</td>
-<td><a href="http://arxiv.org/abs/2609.34904">2609.34904</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.35274.html">Multi-Attractor GNNs: Set-Valued Expressivity Beyond Unique Equilibria</a></div></td>
-<td>Jialin Liu</td>
-<td><a href="http://arxiv.org/abs/2609.35274">2609.35274</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.36084.html">Measuring trainable degrees of freedom in materials graph neural networks: a random-subspace intrinsic dimension analysis</a></div><div class="paper-tags"><a href="property-prediction-90d.html">property-prediction</a></div></td>
-<td>Shehroz Ahmad Shoaib et al.</td>
-<td><a href="http://arxiv.org/abs/2609.36084">2609.36084</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.36208.html">Representable but Unlearned: Encoding Rank and the Interaction-Prediction Floor</a></div></td>
-<td>Zahra Khodagholi et al.</td>
-<td><a href="http://arxiv.org/abs/2609.36208">2609.36208</a></td>
 </tr>
 </tbody></table>

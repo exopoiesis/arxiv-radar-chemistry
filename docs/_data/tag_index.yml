@@ -11,16 +11,16 @@
   count: 80
   total: 3004
   group: methods
-- name: gnn
-  count: 38
-  total: 776
-  group: architectures
 - name: mlip
-  count: 37
+  count: 36
   total: 1089
   group: methods
+- name: gnn
+  count: 35
+  total: 776
+  group: architectures
 - name: generative-model
-  count: 36
+  count: 34
   total: 897
   group: architectures
 - name: catalysis
@@ -31,20 +31,20 @@
   count: 30
   total: 911
   group: methods
-- name: drug-discovery
-  count: 28
-  total: 1046
-  group: tasks
 - name: 2d-materials
   count: 27
   total: 1121
   group: domain
+- name: drug-discovery
+  count: 27
+  total: 1046
+  group: tasks
 - name: band-gap
   count: 24
   total: 900
   group: properties
 - name: diffusion-model
-  count: 24
+  count: 23
   total: 815
   group: architectures
 - name: magnetic-properties
@@ -52,7 +52,7 @@
   total: 731
   group: properties
 - name: property-prediction
-  count: 20
+  count: 19
   total: 461
   group: tasks
 - name: protein-structure
@@ -103,14 +103,14 @@
   count: 12
   total: 302
   group: specialized
-- name: reinforcement-learning
-  count: 12
-  total: 275
-  group: specialized
 - name: quantum-chemistry
   count: 11
   total: 689
   group: methods
+- name: reinforcement-learning
+  count: 11
+  total: 275
+  group: specialized
 - name: retrosynthesis
   count: 11
   total: 164
@@ -135,10 +135,6 @@
   count: 6
   total: 211
   group: specialized
-- name: multimodal-llm
-  count: 6
-  total: 146
-  group: llm
 - name: vdw-correction
   count: 6
   total: 310
@@ -147,6 +143,10 @@
   count: 5
   total: 247
   group: methods
+- name: multimodal-llm
+  count: 5
+  total: 146
+  group: llm
 - name: thermodynamic-integration
   count: 5
   total: 260

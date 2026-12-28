@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>ab-initio — 360d</h1>
-  <span class="paper-count">1452 papers</span>
+  <span class="paper-count">1449 papers</span>
   <nav class="window-nav"><a href="ab-initio-7d.html">7d</a> <a href="ab-initio-30d.html">30d</a> <a href="ab-initio-90d.html">90d</a> <strong>360d</strong> <a href="ab-initio-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -8708,23 +8708,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00591.html">Coordination-driven magic numbers in protonated argon clusters</a></div><div class="paper-tags"><a href="free-energy-360d.html">free-energy</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
 <td>Saajid Chowdhury et al.</td>
 <td><a href="http://arxiv.org/abs/2601.00591">2601.00591</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2404.16761.html">Hydrogen storage in pristine and Janus transition-metal dichalcogenide monolayers: electronic origins, coverage effects, and finite-temperature stability</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="dft-360d.html">dft</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="tmd-360d.html">tmd</a></div></td>
-<td>Flavio Bento de Oliveira et al.</td>
-<td><a href="http://arxiv.org/abs/2404.16761">2404.16761</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00145.html">Machine-learned potential for amorphous Indium-Tin-Oxide alloys</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Shuaiyang Guo et al.</td>
-<td><a href="http://arxiv.org/abs/2601.00145">2601.00145</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00315.html">Toward $\textit{Ab Initio}$ Quantum Simulations of Atomic Nuclei Using Noisy Qubits</a></div><div class="paper-tags"><a href="quantum-computing-360d.html">quantum-computing</a></div></td>
-<td>Chongji Jiang et al.</td>
-<td><a href="http://arxiv.org/abs/2601.00315">2601.00315</a></td>
 </tr>
 </tbody></table>

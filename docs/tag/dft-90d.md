@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>dft — 90d</h1>
-  <span class="paper-count">446 papers</span>
+  <span class="paper-count">439 papers</span>
   <nav class="window-nav"><a href="dft-7d.html">7d</a> <a href="dft-30d.html">30d</a> <strong>90d</strong> <a href="dft-360d.html">360d</a> <a href="dft-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2648,47 +2648,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.38125.html">How Thermodynamically Accessible are Quaternary Mixed-Metal Chalcohalides?</a></div></td>
 <td>Pascal Henkel et al.</td>
 <td><a href="http://arxiv.org/abs/2609.38125">2609.38125</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.34164.html">Basis Functions for Time-Dependent Kohn-Sham Inversion</a></div></td>
-<td>Paul M. Zimmerman et al.</td>
-<td><a href="http://arxiv.org/abs/2609.34164">2609.34164</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.34194.html">Machine-learned Laplacian-level density functional from exact exchange-correlation potentials and energies</a></div></td>
-<td>Arghadwip Paul et al.</td>
-<td><a href="http://arxiv.org/abs/2609.34194">2609.34194</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.34477.html">Electronic and topological properties of Ce-based honeycomb ferromagnet Ce$_2$Zn$_6$Ge$_3$</a></div><div class="paper-tags"><a href="band-gap-90d.html">band-gap</a> · <a href="magnetic-properties-90d.html">magnetic-properties</a></div></td>
-<td>Yanen Huang et al.</td>
-<td><a href="http://arxiv.org/abs/2609.34477">2609.34477</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.35346.html">Machine-learning-guided exploration of domain walls in the hybrid improper ferroelectric Ca3Ti2O7</a></div><div class="paper-tags"><a href="mlip-90d.html">mlip</a></div></td>
-<td>Ida C. Skogvoll et al.</td>
-<td><a href="http://arxiv.org/abs/2609.35346">2609.35346</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.35380.html">Pressure-induced s,p-d electron redistribution accompanies structural transformation in amorphous Zr-Cu alloy under compression</a></div><div class="paper-tags"><a href="molecular-dynamics-90d.html">molecular-dynamics</a></div></td>
-<td>P. Dziegielewski et al.</td>
-<td><a href="http://arxiv.org/abs/2609.35380">2609.35380</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.35572.html">Density functional perturbation theory of meta-generalized gradient approximations using algorithmic differentiation</a></div></td>
-<td>Bruno Ploumhans et al.</td>
-<td><a href="http://arxiv.org/abs/2609.35572">2609.35572</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.35925.html">Photoelectron and electron microscopy investigation of laboratory grown Mg-silicate space dust analogues</a></div></td>
-<td>Steffen Friis Holleufer et al.</td>
-<td><a href="http://arxiv.org/abs/2609.35925">2609.35925</a></td>
 </tr>
 </tbody></table>

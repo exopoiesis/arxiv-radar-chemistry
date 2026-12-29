@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>gnn — 360d</h1>
-  <span class="paper-count">354 papers</span>
+  <span class="paper-count">355 papers</span>
   <nav class="window-nav"><a href="gnn-7d.html">7d</a> <a href="gnn-30d.html">30d</a> <a href="gnn-90d.html">90d</a> <strong>360d</strong> <a href="gnn-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -218,6 +218,12 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06177.html">ExCellRep: Explicit Cellular Representations for Biologically Grounded Molecular Prediction from Histology</a></div></td>
 <td>Bangxu Tian et al.</td>
 <td><a href="http://arxiv.org/abs/2612.06177">2612.06177</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.43776.html">Efficient Histopathology Representation Learning for Spatial Gene Expression Prediction</a></div></td>
+<td>Srihith Chennareddy et al.</td>
+<td><a href="http://arxiv.org/abs/2612.43776">2612.43776</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-01</td>

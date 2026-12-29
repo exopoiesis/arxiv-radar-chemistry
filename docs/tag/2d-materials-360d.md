@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>2d-materials — 360d</h1>
-  <span class="paper-count">492 papers</span>
+  <span class="paper-count">490 papers</span>
   <nav class="window-nav"><a href="2d-materials-7d.html">7d</a> <a href="2d-materials-30d.html">30d</a> <a href="2d-materials-90d.html">90d</a> <strong>360d</strong> <a href="2d-materials-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2954,17 +2954,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.08194.html">Electronic structures and superconductivity in Nd-doped La$_3$Ni$_2$O$_7$</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
 <td>Cui-Qun Chen et al.</td>
 <td><a href="http://arxiv.org/abs/2510.08194">2510.08194</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.04602.html">Coulomb drag driven electron-hole bifluidity in doped graphene</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="thermal-properties-360d.html">thermal-properties</a></div></td>
-<td>Dwaipayan Paul et al.</td>
-<td><a href="http://arxiv.org/abs/2512.04602">2512.04602</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00931.html">AI-Guided Computational Design of a Room-Temperature, Ambient- Pressure Superconductor Candidate: Grokene</a></div><div class="paper-tags"><a href="materials-discovery-360d.html">materials-discovery</a> · <a href="thermal-properties-360d.html">thermal-properties</a></div></td>
-<td>DEARDAO DeSci Collaborative Team et al.</td>
-<td><a href="http://arxiv.org/abs/2601.00931">2601.00931</a></td>
 </tr>
 </tbody></table>

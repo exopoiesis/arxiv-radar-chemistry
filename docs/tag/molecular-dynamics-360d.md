@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 360d</h1>
-  <span class="paper-count">1525 papers</span>
+  <span class="paper-count">1522 papers</span>
   <nav class="window-nav"><a href="molecular-dynamics-7d.html">7d</a> <a href="molecular-dynamics-30d.html">30d</a> <a href="molecular-dynamics-90d.html">90d</a> <strong>360d</strong> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -9146,23 +9146,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01185.html">AutoPot: Automated and massively parallelized construction of Machine-Learning Potentials</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="active-learning-360d.html">active-learning</a></div></td>
 <td>Max Hodapp et al.</td>
 <td><a href="http://arxiv.org/abs/2601.01185">2601.01185</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00576.html">Computational Modeling of Exciton-bath Hamiltonians for LH2 and LH3 Complexes of Purple Photosynthetic Bacteria at Room Temperature</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="excited-states-360d.html">excited-states</a></div></td>
-<td>Daniel Montemayor et al.</td>
-<td><a href="http://arxiv.org/abs/2601.00576">2601.00576</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00618.html">Quantifying the uncertainty of molecular dynamics simulations : Good-Turing statistics revisited</a></div></td>
-<td>Vasiliki Tsampazi et al.</td>
-<td><a href="http://arxiv.org/abs/2601.00618">2601.00618</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00619.html">High-Temperature Deformation Behavior of Co-Free Non-Equiatomic CrMnFeNi Alloy</a></div></td>
-<td>F. J. Dominguez-Gutierrez et al.</td>
-<td><a href="http://arxiv.org/abs/2601.00619">2601.00619</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dft — 360d</h1>
-  <span class="paper-count">1958 papers</span>
+  <span class="paper-count">1955 papers</span>
   <nav class="window-nav"><a href="dft-7d.html">7d</a> <a href="dft-30d.html">30d</a> <a href="dft-90d.html">90d</a> <strong>360d</strong> <a href="dft-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -11744,23 +11744,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01261.html">Structural, Bonding, and Optical Properties of B$_{18}$Ca$_2$ Clusters: Double-Ring Forms</a></div></td>
 <td>P. L. Rodríguez-Kessler</td>
 <td><a href="http://arxiv.org/abs/2601.01261">2601.01261</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2508.20556.html">Accurate Screening of Functional Materials with Machine-Learning Potential and Transfer-Learned Regressions: Heusler Alloy Benchmark</a></div></td>
-<td>Enda Xiao et al.</td>
-<td><a href="http://arxiv.org/abs/2508.20556">2508.20556</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00576.html">Computational Modeling of Exciton-bath Hamiltonians for LH2 and LH3 Complexes of Purple Photosynthetic Bacteria at Room Temperature</a></div><div class="paper-tags"><a href="excited-states-360d.html">excited-states</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Daniel Montemayor et al.</td>
-<td><a href="http://arxiv.org/abs/2601.00576">2601.00576</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00740.html">Electronic-Entropy-Driven Solid-Solid Phase Transitions in Elemental Metals</a></div><div class="paper-tags"><a href="phase-transition-360d.html">phase-transition</a> · <a href="thermodynamic-integration-360d.html">thermodynamic-integration</a></div></td>
-<td>S. Azadi et al.</td>
-<td><a href="http://arxiv.org/abs/2601.00740">2601.00740</a></td>
 </tr>
 </tbody></table>

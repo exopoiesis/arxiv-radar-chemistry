@@ -5,15 +5,21 @@ title: "Chemistry arxiv-radar"
 
 # Chemistry arxiv-radar
 
-_Updated 2026-12-28._
+_Updated 2026-12-29._
 
-**17039** chemistry-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**17041** chemistry-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-25</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.41916.html">Learn Only What Helps: Task-Prioritized Distillation from Heterogeneous Teachers for 2D Molecular Property Prediction</a></div><div class="paper-tags"><a href="tag/molecular-representation-30d.html">molecular-representation</a> · <a href="tag/property-prediction-30d.html">property-prediction</a></div></td>
+<td>Yujie Zhong et al.</td>
+<td><a href="http://arxiv.org/abs/2612.41916">2612.41916</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-24</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.38860.html">The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses</a></div><div class="paper-tags"><a href="tag/retrosynthesis-30d.html">retrosynthesis</a></div></td>
@@ -187,11 +193,5 @@ _Updated 2026-12-28._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.33788.html">Online Search-Augmented Reinforcement Post-Training for All-Atom Protein Design</a></div></td>
 <td>Yanjing Li et al.</td>
 <td><a href="http://arxiv.org/abs/2612.33788">2612.33788</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.34323.html">ZymPro: Transition-Aware Generative Modeling of Enzymatic Reaction Processes</a></div><div class="paper-tags"><a href="tag/retrosynthesis-30d.html">retrosynthesis</a></div></td>
-<td>Chenao Li et al.</td>
-<td><a href="http://arxiv.org/abs/2612.34323">2612.34323</a></td>
 </tr>
 </tbody></table>

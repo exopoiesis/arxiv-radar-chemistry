@@ -16153,5 +16153,57 @@
    "Molecular Representation & Learning"
   ],
   "updated": "2026-12-24"
+ },
+ "2612.41916": {
+  "abstract": "Accurate molecular property prediction (MPP) can benefit from heterogeneous molecular representations that encode complementary structural and chemical information. Yet obtaining such representations often requires additional molecular views or computations that are costly or impractical for large-scale screening. Knowledge distillation (KD) provides a natural way to transfer such supervision to a 2D graph student during training while retaining efficient 2D-only inference. However, existing multi-teacher KD methods largely focus on how to combine supervision from multiple teachers, but overlook whether a given teacher signal helps the downstream objective at a given student update. We argue that this is particularly significant for heterogeneous molecular teachers: differences in gradient magnitude can cause some teachers to dominate the shared update, while directional disagreement can make even a properly scaled teacher interfere with task descent. To address this challenge, we propose First-Order Routing of Teacher Expertise (FORTE), which reframes heterogeneous distillation as a task-prioritized routing problem rather than a teacher aggregation problem. Instead of assigning supervision to all available teachers, FORTE uses the downstream task gradient to determine both whether a teacher update is admissible and how strongly it should influence the student. Compatible teachers are routed through and a null route abstains when none qualifies, yielding an auxiliary update that is both aligned with and bounded by the task gradient. Theoretically, we show that, under the stated assumptions, FORTE improves the convergence bounds for the supervised downstream objective over conventional teacher aggregation, yielding a smaller sufficient iteration budget. Experimental results over a wide range of benchmarks show consistent improvements in both classification and regression.",
+  "authors": [
+   "Yujie Zhong",
+   "Zhiyong Yang",
+   "Shilong Bao",
+   "Zitai Wang",
+   "Qianqian Xu",
+   "Qingming Huang"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "ICLR2027",
+  "first_author": "Yujie Zhong",
+  "pdf_url": "http://arxiv.org/pdf/2612.41916",
+  "primary_category": "cs.LG",
+  "published": "2026-12-25",
+  "tags": [
+   "molecular-representation",
+   "property-prediction"
+  ],
+  "title": "Learn Only What Helps: Task-Prioritized Distillation from Heterogeneous Teachers for 2D Molecular Property Prediction",
+  "topics": [
+   "Property Prediction & ADMET"
+  ],
+  "updated": "2026-12-25"
+ },
+ "2612.43776": {
+  "abstract": "Spatial Transcriptomics (ST) enables spatially resolved molecular characterization of tissue but remain resource intensive compared to Hematoxylin and Eosin (H&E)-stained histology. Predicting spatial gene expression directly from Whole Slide Images (WSIs) offers a scalable alternative to molecular assays. However, existing models are computationally expensive and lack spatial context within the tumor microenvironment (TME). We propose ePathST, a lightweight model for Efficient Histopathology Representation Learning for Spatial Gene Expression Prediction. ePathST is a 3.39 million-parameter ConvNeXt V2-Atto student distilled from 1.1 billion-parameter H-Optimus-0 using patient-disjoint CPTAC WSIs across breast, colorectal, and kidney cancer cohorts. We created a scale-aware PNA-based graph neural network (GNN) that integrates local, mesoscopic, and macroscopic tissue context to predict spatial gene expression beyond patch-level morphology. Across HEST-1K, ePathST achieves an average Pearson correlation coefficient (PCC) of 0.3687, retaining almost 94% performance of billion-parameter state of the art pathology foundation models (PFMs) with 215x smaller parameter size and 533x less compute per WSI. Further, ePathST achieves a new compute-performance Pareto frontier. External evaluation on independent TCGA cohorts, comprising over 31 million tissue patches, demonstrated significant positive molecular correlations across the HVG50 genes, including CD3E in BRCA (rho = 0.47). Combined clinical and ePathST predicted gene expression risk scores were associated with COAD progression and KIRC mortality, providing spatial molecular features for prognostic modeling in precision oncology. Overall, ePathST provides an efficient and scalable model for gene expression prediction from routine histology with significantly fewer computational resources.",
+  "authors": [
+   "Srihith Chennareddy",
+   "Alisa Yurovsky"
+  ],
+  "categories": [
+   "q-bio.QM",
+   "cs.CV"
+  ],
+  "comment": null,
+  "first_author": "Srihith Chennareddy",
+  "pdf_url": "http://arxiv.org/pdf/2612.43776",
+  "primary_category": "q-bio.QM",
+  "published": "2026-12-02",
+  "tags": [
+   "gnn"
+  ],
+  "title": "Efficient Histopathology Representation Learning for Spatial Gene Expression Prediction",
+  "topics": [
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-02"
  }
 }

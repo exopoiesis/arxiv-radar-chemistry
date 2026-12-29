@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>protein-llm — 90d</h1>
-  <span class="paper-count">26 papers</span>
+  <span class="paper-count">25 papers</span>
   <nav class="window-nav"><a href="protein-llm-7d.html">7d</a> <a href="protein-llm-30d.html">30d</a> <strong>90d</strong> <a href="protein-llm-360d.html">360d</a> <a href="protein-llm-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -164,11 +164,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.02189.html">Generative modeling of intrinsically disordered protein regions by reinforcing sparse autoencoder features</a></div><div class="paper-tags"><a href="protein-structure-90d.html">protein-structure</a> · <a href="reinforcement-learning-90d.html">reinforcement-learning</a></div></td>
 <td>Jason X. Liu et al.</td>
 <td><a href="http://arxiv.org/abs/2610.02189">2610.02189</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.37675.html">LEMON-ZEST: Evolution-Informed Tokenization for Efficient Protein Language Modeling</a></div></td>
-<td>Biswajit Banerjee et al.</td>
-<td><a href="http://arxiv.org/abs/2609.37675">2609.37675</a></td>
 </tr>
 </tbody></table>

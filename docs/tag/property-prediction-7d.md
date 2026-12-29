@@ -16,9 +16,9 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35090.html">STR-Bamba: A Hybrid Encoder-Decoder Foundation Model Unifying Molecular String Representations</a></div><div class="paper-tags"><a href="battery-materials-7d.html">battery-materials</a> · <a href="chemical-llm-7d.html">chemical-llm</a> · <a href="molecular-representation-7d.html">molecular-representation</a></div></td>
-<td>Emilio Vital Brazil et al.</td>
-<td><a href="http://arxiv.org/abs/2612.35090">2612.35090</a></td>
+<td>2026-12-25</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.41916.html">Learn Only What Helps: Task-Prioritized Distillation from Heterogeneous Teachers for 2D Molecular Property Prediction</a></div><div class="paper-tags"><a href="molecular-representation-7d.html">molecular-representation</a></div></td>
+<td>Yujie Zhong et al.</td>
+<td><a href="http://arxiv.org/abs/2612.41916">2612.41916</a></td>
 </tr>
 </tbody></table>

@@ -11,14 +11,14 @@
   count: 80
   total: 3004
   group: methods
+- name: gnn
+  count: 36
+  total: 777
+  group: architectures
 - name: mlip
   count: 36
   total: 1089
   group: methods
-- name: gnn
-  count: 35
-  total: 776
-  group: architectures
 - name: generative-model
   count: 34
   total: 897
@@ -52,8 +52,8 @@
   total: 731
   group: properties
 - name: property-prediction
-  count: 19
-  total: 461
+  count: 20
+  total: 462
   group: tasks
 - name: protein-structure
   count: 19
@@ -87,6 +87,10 @@
   count: 13
   total: 263
   group: tasks
+- name: molecular-representation
+  count: 13
+  total: 303
+  group: specialized
 - name: protein-ligand
   count: 13
   total: 318
@@ -99,10 +103,6 @@
   count: 12
   total: 651
   group: properties
-- name: molecular-representation
-  count: 12
-  total: 302
-  group: specialized
 - name: quantum-chemistry
   count: 11
   total: 689

@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>diffusion-model — 90d</h1>
-  <span class="paper-count">95 papers</span>
+  <span class="paper-count">91 papers</span>
   <nav class="window-nav"><a href="diffusion-model-7d.html">7d</a> <a href="diffusion-model-30d.html">30d</a> <strong>90d</strong> <a href="diffusion-model-360d.html">360d</a> <a href="diffusion-model-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -560,29 +560,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.01933.html">Error-Corrected Inference-Time Scaling for Imperfect Diffusion Models</a></div><div class="paper-tags"><a href="monte-carlo-90d.html">monte-carlo</a></div></td>
 <td>Zuokai Wen et al.</td>
 <td><a href="http://arxiv.org/abs/2610.01933">2610.01933</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.37414.html">Leveraging secondary-structure information for accurate nucleic acid structure prediction with OFoldNA</a></div><div class="paper-tags"><a href="structure-prediction-90d.html">structure-prediction</a></div></td>
-<td> Valhalla Team</td>
-<td><a href="http://arxiv.org/abs/2609.37414">2609.37414</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.37654.html">Texture Space Material Diffusion</a></div></td>
-<td>Jacob Munkberg et al.</td>
-<td><a href="http://arxiv.org/abs/2609.37654">2609.37654</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.37758.html">Assessment of subgrid scale mixing models used in LES at high pressures</a></div></td>
-<td>Neelakantan Padmanabhan et al.</td>
-<td><a href="http://arxiv.org/abs/2609.37758">2609.37758</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.37854.html">Combined photoluminescence and electrical characterization of valley photovoltaic devices explained with an equivalent circuit</a></div></td>
-<td>Daixi Xia et al.</td>
-<td><a href="http://arxiv.org/abs/2609.37854">2609.37854</a></td>
 </tr>
 </tbody></table>

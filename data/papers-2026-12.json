@@ -16182,6 +16182,55 @@
   ],
   "updated": "2026-12-25"
  },
+ "2612.42784": {
+  "abstract": "Bimodal porous catalyst supports combine large pores for rapid reactant transport with smaller pores providing extensive reactive surface area. How this balance affects the choice of pore architecture depends on the reaction conditions and the criterion used to assess performance. We compare three experimentally inspired architectures using particle-based simulations with variable surface reactivity. Their ranking in reaction rate per total volume changes with reactivity: the hexagonal macropore structure performs best over an intermediate range, whereas the other architectures achieve higher rates at low reactivity. By contrast, the hexagonal structure gives the highest computed rate per solid volume at the sampled reaction probabilities. Spatial concentration and reaction profiles reveal differences in reactant penetration and the distribution of surface reactions. The results demonstrate that selecting a bimodal catalyst support requires considering both surface reactivity and whether the objective is high volumetric productivity or efficient use of support material.",
+  "authors": [
+   "Sebastian Mühlbauer",
+   "Severin Strobl",
+   "William T. Funkenbusch",
+   "Thorsten Pöschel"
+  ],
+  "categories": [
+   "cond-mat.soft"
+  ],
+  "comment": "12 pages, 12 Figures",
+  "first_author": "Sebastian Mühlbauer",
+  "pdf_url": "http://arxiv.org/pdf/2612.42784",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-26",
+  "tags": [
+   "catalysis"
+  ],
+  "title": "Reaction-dependent performance of bimodal catalyst supports",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-26"
+ },
+ "2612.42873": {
+  "abstract": "This article summarises eight years of experience in the Collaborative Research Centre CRC/TRR 247 \"Heterogeneous Oxidation Catalysis in the Liquid Phase\", which comprises 24 projects from six institutions. We describe the transition from the original RDMS of the first funding period, which became unavailable after a cyberattack in 2022, to a dedicated, self-operated infrastructure based on the open-source system MatInf. We discuss infrastructure resilience and backup, a scientific data model based on typed objects and links, the deep integration of 15 experimental data types in 37 formats, and the embedding of RDM into researchers' daily work. Our main observation is that technical capabilities, and even embedding into workflows, do not guarantee systematic use; the system is adopted most strongly where working with data is an operationally necessary step, for example when samples are registered and handed over between groups. We distinguish three levels of success of a data science infrastructure (INF) project - technical capability of the platform, its configuration and embedding into research workflows, and organisational adoption - and show that each level rests on the levels below but does not guarantee the next one. We formulate lessons and mistakes to avoid as a practical guide for leaders of INF projects and laboratories, and show that structured and linked data are the foundation for AI-driven research.",
+  "authors": [
+   "Victor Dudarev",
+   "Alfred Ludwig"
+  ],
+  "categories": [
+   "cs.DL",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "30 pages, 9 figures, 4 tables",
+  "first_author": "Victor Dudarev",
+  "pdf_url": "http://arxiv.org/pdf/2612.42873",
+  "primary_category": "cs.DL",
+  "published": "2026-12-26",
+  "tags": [
+   "catalysis"
+  ],
+  "title": "Building a Sustainable Research Data Management Infrastructure: Lessons Learned from a Large Interdisciplinary Materials Science Consortium",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-26"
+ },
  "2612.43776": {
   "abstract": "Spatial Transcriptomics (ST) enables spatially resolved molecular characterization of tissue but remain resource intensive compared to Hematoxylin and Eosin (H&E)-stained histology. Predicting spatial gene expression directly from Whole Slide Images (WSIs) offers a scalable alternative to molecular assays. However, existing models are computationally expensive and lack spatial context within the tumor microenvironment (TME). We propose ePathST, a lightweight model for Efficient Histopathology Representation Learning for Spatial Gene Expression Prediction. ePathST is a 3.39 million-parameter ConvNeXt V2-Atto student distilled from 1.1 billion-parameter H-Optimus-0 using patient-disjoint CPTAC WSIs across breast, colorectal, and kidney cancer cohorts. We created a scale-aware PNA-based graph neural network (GNN) that integrates local, mesoscopic, and macroscopic tissue context to predict spatial gene expression beyond patch-level morphology. Across HEST-1K, ePathST achieves an average Pearson correlation coefficient (PCC) of 0.3687, retaining almost 94% performance of billion-parameter state of the art pathology foundation models (PFMs) with 215x smaller parameter size and 533x less compute per WSI. Further, ePathST achieves a new compute-performance Pareto frontier. External evaluation on independent TCGA cohorts, comprising over 31 million tissue patches, demonstrated significant positive molecular correlations across the HVG50 genes, including CD3E in BRCA (rho = 0.47). Combined clinical and ePathST predicted gene expression risk scores were associated with COAD progression and KIRC mortality, providing spatial molecular features for prognostic modeling in precision oncology. Overall, ePathST provides an efficient and scalable model for gene expression prediction from routine histology with significantly fewer computational resources.",
   "authors": [
@@ -16205,5 +16254,222 @@
    "Molecular Representation & Learning"
   ],
   "updated": "2026-12-02"
+ },
+ "2612.44381": {
+  "abstract": "Conformal risk control is a distribution-free framework for calibrating prediction sets with finite-sample control of expected loss. However, standard methods use a global threshold and may not adapt to heterogeneity in the covariates. We propose localized conformal risk control (LCRC), which uses a pairwise localizer to estimate conditional risk from covariate-proximate observations. To control the unobserved test loss, we develop two complementary procedures. The candidate-completed construction evaluates a loss curve for each candidate response, which necessitates traversal of the response space. To avoid this burden, we also develop a candidate-free two-envelope rule: a lower loss envelope certifies a common local-risk tolerance, whereas an upper envelope supplies a deployment threshold. Together, these procedures extend Guan's localized conformal prediction from zero-one miscoverage to general bounded monotone losses. Using center-symmetrized localization, both procedures retain finite-sample marginal validity, and under regularity conditions, yield prediction sets whose conditional risk converges to the target level $α$. On disease-causing gene prioritization and protein-family retrieval, domain-specific localizers yield substantially smaller prediction sets than benchmark methods while achieving the target risk.",
+  "authors": [
+   "Jeongwoo Son",
+   "Haeun Moon"
+  ],
+  "categories": [
+   "stat.ME"
+  ],
+  "comment": null,
+  "first_author": "Jeongwoo Son",
+  "pdf_url": "http://arxiv.org/pdf/2612.44381",
+  "primary_category": "stat.ME",
+  "published": "2026-12-28",
+  "tags": [],
+  "title": "Localized Conformal Risk Control",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-28"
+ },
+ "2612.44689": {
+  "abstract": "The success of enhanced sampling depends critically on the choice of collective variables, which, for chemical and catalytic reactions, are commonly built on geometric descriptors that track bond breaking/formation and interactions with the active site. For heterogeneous catalysis, where reactivity is often governed by redistribution of the electron density between the surface and the adsorbates, changes in atomic partial charges can provide a physically motivated measure of reaction progress. Here, we introduce charge-based collective variables built from the predictions of a multitask MACE model, providing both the interatomic potential and the collective variable within a single differentiable framework. We test this approach on two catalytic systems. First, we investigate nitrogen dissociation on Fe(111), where the adsorbate charge drives reversible adsorption and dissociation while concentrating exploration near the reactive free-energy valley, thereby improving reweighting efficiency. We then examine ammonia decomposition on a bimetallic iron-cobalt surface, demonstrating that a charge-based collective variable can drive all three consecutive dehydrogenation steps across distinct local environments. These results demonstrate how learned electronic descriptors can guide the sampling of catalytic reactions without requiring prior specification of the active site.",
+  "authors": [
+   "Simone Perego",
+   "Jintu Zhang",
+   "Tingjun Hou",
+   "Michele Parrinello",
+   "Luigi Bonati"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Simone Perego",
+  "pdf_url": "http://arxiv.org/pdf/2612.44689",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-28",
+  "tags": [
+   "catalysis",
+   "enhanced-sampling"
+  ],
+  "title": "Charge-Based Collective Variables for Enhanced Sampling of Reactive Processes",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-28"
+ },
+ "2612.44748": {
+  "abstract": "Self-evolving AI agents are reshaping scientific discovery by automating hypothesis generation, code synthesis and experimentation, yet remain largely confined to domains with deterministic verifiers or static tool orchestration. Enzymatic catalysis poses a harder frontier, spanning twelve orders of magnitude from sub-angstrom electron rearrangements and mutant kinetics to isoform selectivity and multistep metabolism: no single architecture fits every physical regime, and unconstrained autonomous search systematically overfits dataset artifacts. Here we present ZYMA, a falsification-driven, self-evolving modeling framework that treats representations and model designs as falsifiable hypotheses. Under strict blind-test isolation, every candidate must survive adversarial out-of-distribution stress tests across unseen scaffolds, low-homology enzymes, unseen enzyme families and cross-study splits, promoting only compact generalizable solutions while archiving refuted shortcuts in negative memory. Over 832 autonomous generations (>5,200 episodes; 240 falsifications), ZYMA outperforms domain baselines on 32 of 34 multi-scale benchmarks, surpasses greedy autonomous search on unseen chemistry, and reveals how each physical scale selects distinct inductive biases. Transferred zero-shot across 46,893 labelled external entities and 511,582 human metabolites, ZYMA localizes orphan pockets strictly from sequence beyond evolutionary conservation, sharpens parent-conditioned environmental MS/MS screening without regression, and stratifies clinical CYP liabilities across chemical mechanisms.",
+  "authors": [
+   "Yu Wang",
+   "Hao Li",
+   "Gongbo Zhang",
+   "Jingjie Zhang",
+   "Liuzhenghao Lv",
+   "Shenyao Peng",
+   "Yutian Liu",
+   "Li Yuan",
+   "Yuyang Liu",
+   "Yonghong Tian"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": "40 pages, 5 main figures, 5 Extended Data figures; Supplementary Information (41 pages) included as ancillary file. Code and open platform: https://github.com/wangyu-sd/ZYMA",
+  "first_author": "Yu Wang",
+  "pdf_url": "http://arxiv.org/pdf/2612.44748",
+  "primary_category": "cs.AI",
+  "published": "2026-12-28",
+  "tags": [
+   "catalysis"
+  ],
+  "title": "ZYMA: falsification-driven self-evolving modeling across multi-scale biocatalysis",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-28"
+ },
+ "2612.45395": {
+  "abstract": "The Fermi surface controls the transport, thermodynamic, superconducting, and topological properties of metals, yet it is known experimentally for only a few hundred of them. We present Fermisurf, a database, open-source tools, and machine-learning models for Fermi surfaces. The database, FermisurfDB, contains 123,214 per-band Fermi surfaces for 39,966 metals computed from JARVIS-DFT, with the density of states, plasma energy, Fermi velocity, electron or hole character, de Haas-van Alphen (dHvA) orbits with band masses, and sheet topology of every metal. For 43 dHvA orbits of 8 elements and 7 compounds the median deviation from experiment is 5%. Fermi-surface topology follows crystal symmetry, and open sheets go with stronger electron-phonon coupling, largely through a higher density of states. An atomistic line graph neural network (ALIGNN) predicts the density of states, plasma energy, and Fermi velocity from the structure with errors two to three times below their spread. The code is available at https://github.com/atomgptlab/fermisurf, and the database and an interactive app at https://atomgpt.org/fermisurf.",
+  "authors": [
+   "Seojun Kwon",
+   "Kamal Choudhary"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Seojun Kwon",
+  "pdf_url": "http://arxiv.org/pdf/2612.45395",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-26",
+  "tags": [
+   "dft",
+   "gnn"
+  ],
+  "title": "Fermisurf: A Large-Scale First-Principles Database, Open-Source Tools, and Machine-Learning Models for Fermi Surfaces",
+  "topics": [
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-26"
+ },
+ "2612.45780": {
+  "abstract": "Cold-start protein--protein interaction (PPI) prediction supports functional characterization of newly discovered proteins and the investigation of host--pathogen mechanisms. The central difficulty is to model similarities between unseen and known proteins, yet existing methods capture these cross-protein relationships only implicitly and therefore fail to fully exploit potentially transferable association information when PPI records are sparse or absent. To address this issue, we develop a Similarity-Aware Association Learning Framework (SALF) with two complementary designs: (1) a graph neural network encoder learns complementary protein representations by adaptively aggregating multimodal knowledge graphs; (2) a similarity-guided association retrieval module identifies related training proteins from their shared biomedical neighbors and conditionally incorporates the available interaction evidence into the neural prediction. These designs explicitly model similarities between unseen and known proteins and exploit latent association information beyond sparse or unavailable PPI neighborhoods. Experiments on two human PPI datasets show that SALF consistently achieves superior overall performance over six representative baselines across both cold-start tasks.",
+  "authors": [
+   "Wenbo Zhang",
+   "Qingxu Xian"
+  ],
+  "categories": [
+   "q-bio.QM",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Wenbo Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.45780",
+  "primary_category": "q-bio.QM",
+  "published": "2026-12-29",
+  "tags": [
+   "gnn"
+  ],
+  "title": "SALF: A Similarity-Aware Association Learning Framework for Cold-Start Protein--Protein Interaction Prediction",
+  "topics": [
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-29"
+ },
+ "2612.45937": {
+  "abstract": "Organic chemistry is inherently a comparative science: reactivity is understood less from single outcomes than from how alternatives perform under a shared context. Screening tables preserve this structure by fixing a reaction while measuring competing conditions, including zero-yield failures, yet this rich source of empirical contrast remains largely untapped by AI. To bridge this gap, we introduce RxnScope, a four-task benchmark reconstructed exclusively from journal articles published in 2026, linking reactions directly to their screening tables. Evaluation reveals a fundamental divide: while leading models largely recover structure-constrained atomic correspondence, product prediction, retrosynthesis, and condition recommendation remain substantially open. To harness the predictive power of these empirical contrasts, we develop SCORank, which treats condition recommendation as contextual ranking. Rather than relying on fixed reagent vocabularies, SCORank prioritises candidates from any open-ended list. Across open-weight models, screening supervision outweighs parameter scale, enabling a compact model to match proprietary frontier models in top-three recommendations and outperform specialist predictors in accuracy and coverage. Ultimately, screening tables make the literature's experimental priorities directly learnable, pointing toward a new paradigm for data-efficient chemical discovery.",
+  "authors": [
+   "Lingli Ge",
+   "Fangyuan Li",
+   "Wei Liu",
+   "Pingsen Shi",
+   "Zi Wang",
+   "Hao Wei",
+   "Jiang Wu",
+   "Yuqiang Li"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "48 pages, 8 figures and 20 supplementary tables. Supplementary Information starts on page 22",
+  "first_author": "Lingli Ge",
+  "pdf_url": "http://arxiv.org/pdf/2612.45937",
+  "primary_category": "cs.LG",
+  "published": "2026-12-29",
+  "tags": [
+   "retrosynthesis"
+  ],
+  "title": "Screening tables as supervision: a contemporary reaction benchmark and data-efficient condition recommendation",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-29"
+ },
+ "2612.46201": {
+  "abstract": "{Graph neural networks that represent atoms as nodes can accurately describe soft matter systems, but their computational cost often imposes a trade-off between predictive accuracy and system size. Here we present EquiCG, an equivariant coarse-grained architecture for molecular systems. Each rigid or semi-rigid group of atoms, such as a molecule, a building block or a polymer fragment, is represented as a single grain. An atomistic graph neural network encodes the internal structure of each grain, and the resulting atomic features are pooled into tensor-valued grain embeddings. Message passing is then performed between grains using these tensor embeddings. We evaluate EquiCG across three tasks, including property prediction for molecular crystals, interatomic potential development for molecular liquids, polymers and amorphous and crystalline organic materials, and diffusion-model-based structure generation for metal--organic frameworks. Across all these tasks, EquiCG matches or outperforms state-of-the-art models with about 10--50 times fewer parameters.",
+  "authors": [
+   "Jingwoong Chae",
+   "Gihyeon Jeon",
+   "Sungwoo Kang"
+  ],
+  "categories": [
+   "cond-mat.soft"
+  ],
+  "comment": null,
+  "first_author": "Jingwoong Chae",
+  "pdf_url": "http://arxiv.org/pdf/2612.46201",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-29",
+  "tags": [
+   "gnn",
+   "property-prediction"
+  ],
+  "title": "Universal coarse-grained models with equivariant tensor embeddings",
+  "topics": [
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-29"
+ },
+ "2612.47067": {
+  "abstract": "Predicting the superconducting transition temperature Tc with machine learning is a central topic in condensed-matter physics and materials science. Two limitations are the reliability of experimental training labels and how materials are represented. We audit a widely used SuperCon-derived dataset, where Tc = 0 can mean either that no transition was observed down to the experimental limit or that no Tc was reported. We resolve 3,236 of 3,966 such entries. In cross-validation grouped by chemical system on the same 7,935 verified compounds, label curation lowers mean squared logarithmic error by about a third across three feature sets and five models, including three graph neural networks. We also develop 51 physics-informed magnetic, electronic, and structural (PIMES) features encoding carrier doping relative to the undoped parent, active-site geometry, magnetic impurities, local magnetism, and the density of states at the Fermi level. We estimate the latter from available Materials Project data for the parent without new first-principles calculations. With curated labels, composition plus PIMES gives the lowest error among the three XGBoost representations at every training size tested. Adding PIMES lowers mean test error by 1.4-8.5% across two tree ensembles and three graph neural networks, including pretrained models. These results demonstrate the importance of reliable experimental labels and compact physics-informed descriptors for predicting Tc",
+  "authors": [
+   "Akilan Ramasamy",
+   "Leonardo Matone",
+   "Jorge Vega Bazantes",
+   "Huibo Cao",
+   "Daniel B. Straus",
+   "Aron Culotta",
+   "Jianwei Sun",
+   "Ruiqi Zhang"
+  ],
+  "categories": [
+   "cond-mat.supr-con",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Akilan Ramasamy",
+  "pdf_url": "http://arxiv.org/pdf/2612.47067",
+  "primary_category": "cond-mat.supr-con",
+  "published": "2026-12-29",
+  "tags": [
+   "ab-initio",
+   "band-gap",
+   "gnn",
+   "magnetic-properties",
+   "materials-science"
+  ],
+  "title": "How Training Labels and Physical Descriptors Shape Predictions of Superconducting Transition Temperatures",
+  "topics": [
+   "Molecular Representation & Learning"
+  ],
+  "updated": "2026-12-29"
  }
 }

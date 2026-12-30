@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>ab-initio — 360d</h1>
-  <span class="paper-count">1447 papers</span>
+  <span class="paper-count">1446 papers</span>
   <nav class="window-nav"><a href="ab-initio-7d.html">7d</a> <a href="ab-initio-30d.html">30d</a> <a href="ab-initio-90d.html">90d</a> <strong>360d</strong> <a href="ab-initio-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-29</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.47067.html">How Training Labels and Physical Descriptors Shape Predictions of Superconducting Transition Temperatures</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="gnn-360d.html">gnn</a> · <a href="magnetic-properties-360d.html">magnetic-properties</a> · <a href="materials-science-360d.html">materials-science</a></div></td>
+<td>Akilan Ramasamy et al.</td>
+<td><a href="http://arxiv.org/abs/2612.47067">2612.47067</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-24</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.41232.html">Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="gnn-360d.html">gnn</a></div></td>
@@ -8684,17 +8690,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.12874.html">Sign-Problem-Free Nuclear Quantum Monte Carlo Simulation</a></div><div class="paper-tags"><a href="magnetic-properties-360d.html">magnetic-properties</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
 <td>Zhong-Wang Niu et al.</td>
 <td><a href="http://arxiv.org/abs/2506.12874">2506.12874</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01135.html">Ion Clustering Regulated by Extreme Nanoconfinement Enables Mechanosensitive Nanochannels</a></div><div class="paper-tags"><a href="mlip-360d.html">mlip</a></div></td>
-<td>Ke Zhou</td>
-<td><a href="http://arxiv.org/abs/2601.01135">2601.01135</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01185.html">AutoPot: Automated and massively parallelized construction of Machine-Learning Potentials</a></div><div class="paper-tags"><a href="active-learning-360d.html">active-learning</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Max Hodapp et al.</td>
-<td><a href="http://arxiv.org/abs/2601.01185">2601.01185</a></td>
 </tr>
 </tbody></table>

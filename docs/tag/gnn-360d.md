@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>gnn — 360d</h1>
-  <span class="paper-count">355 papers</span>
+  <span class="paper-count">356 papers</span>
   <nav class="window-nav"><a href="gnn-7d.html">7d</a> <a href="gnn-30d.html">30d</a> <a href="gnn-90d.html">90d</a> <strong>360d</strong> <a href="gnn-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,30 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-29</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.45780.html">SALF: A Similarity-Aware Association Learning Framework for Cold-Start Protein--Protein Interaction Prediction</a></div></td>
+<td>Wenbo Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.45780">2612.45780</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-29</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.46201.html">Universal coarse-grained models with equivariant tensor embeddings</a></div><div class="paper-tags"><a href="property-prediction-360d.html">property-prediction</a></div></td>
+<td>Jingwoong Chae et al.</td>
+<td><a href="http://arxiv.org/abs/2612.46201">2612.46201</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-29</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.47067.html">How Training Labels and Physical Descriptors Shape Predictions of Superconducting Transition Temperatures</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="band-gap-360d.html">band-gap</a> · <a href="magnetic-properties-360d.html">magnetic-properties</a> · <a href="materials-science-360d.html">materials-science</a></div></td>
+<td>Akilan Ramasamy et al.</td>
+<td><a href="http://arxiv.org/abs/2612.47067">2612.47067</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.45395.html">Fermisurf: A Large-Scale First-Principles Database, Open-Source Tools, and Machine-Learning Models for Fermi Surfaces</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
+<td>Seojun Kwon et al.</td>
+<td><a href="http://arxiv.org/abs/2612.45395">2612.45395</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-24</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.41232.html">Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="band-gap-360d.html">band-gap</a></div></td>
@@ -2126,23 +2150,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.25061.html">Melting curve of correlated iron at Earth&#x27;s core conditions from machine-learned DFT+DMFT</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="dft-360d.html">dft</a></div></td>
 <td>Rishi Rao et al.</td>
 <td><a href="http://arxiv.org/abs/2512.25061">2512.25061</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2505.10726.html">Learning Repetition-Invariant Representations for Polymer Informatics</a></div></td>
-<td>Yihan Zhu et al.</td>
-<td><a href="http://arxiv.org/abs/2505.10726">2505.10726</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.22096.html">Dynamic Graph Neural Networks for Physiological Based Pharmacokinetic Modeling: A Novel Data Driven Approach to Drug Concentration Prediction</a></div></td>
-<td>Su Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2510.22096">2510.22096</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01123.html">Learning from Historical Activations in Graph Neural Networks</a></div></td>
-<td>Yaniv Galron et al.</td>
-<td><a href="http://arxiv.org/abs/2601.01123">2601.01123</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>mlip — 360d</h1>
-  <span class="paper-count">583 papers</span>
+  <span class="paper-count">581 papers</span>
   <nav class="window-nav"><a href="mlip-7d.html">7d</a> <a href="mlip-30d.html">30d</a> <a href="mlip-90d.html">90d</a> <strong>360d</strong> <a href="mlip-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3500,17 +3500,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01329.html">Molecular simulation of methane hydrate growth confined into a silica pore</a></div><div class="paper-tags"><a href="crystal-structure-360d.html">crystal-structure</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
 <td>Ángel M. Fernández-Fernández et al.</td>
 <td><a href="http://arxiv.org/abs/2601.01329">2601.01329</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2508.17936.html">Graph atomic cluster expansion for foundational machine learning interatomic potentials</a></div></td>
-<td>Yury Lysogorskiy et al.</td>
-<td><a href="http://arxiv.org/abs/2508.17936">2508.17936</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01135.html">Ion Clustering Regulated by Extreme Nanoconfinement Enables Mechanosensitive Nanochannels</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
-<td>Ke Zhou</td>
-<td><a href="http://arxiv.org/abs/2601.01135">2601.01135</a></td>
 </tr>
 </tbody></table>

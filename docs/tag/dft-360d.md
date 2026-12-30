@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dft — 360d</h1>
-  <span class="paper-count">1955 papers</span>
+  <span class="paper-count">1953 papers</span>
   <nav class="window-nav"><a href="dft-7d.html">7d</a> <a href="dft-30d.html">30d</a> <a href="dft-90d.html">90d</a> <strong>360d</strong> <a href="dft-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.45395.html">Fermisurf: A Large-Scale First-Principles Database, Open-Source Tools, and Machine-Learning Models for Fermi Surfaces</a></div><div class="paper-tags"><a href="gnn-360d.html">gnn</a></div></td>
+<td>Seojun Kwon et al.</td>
+<td><a href="http://arxiv.org/abs/2612.45395">2612.45395</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-23</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38099.html">Proximity-induced superconductivity in the thin-film hybrid nickelate La$_7$Ni$_5$O$_{17}$</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="band-gap-360d.html">band-gap</a> · <a href="electronic-structure-360d.html">electronic-structure</a></div></td>
@@ -11726,23 +11732,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01650.html">Probing the dynamics and configurations of single molecule junctions via Seebeck coefficient spectroscopy</a></div></td>
 <td>Juan Hurtado-Gallego et al.</td>
 <td><a href="http://arxiv.org/abs/2601.01650">2601.01650</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.12242.html">Reduced Density Matrix Functional Theory And A Reduced Formulation Of Density Functional Theory</a></div></td>
-<td>Håkon R. Fredheim et al.</td>
-<td><a href="http://arxiv.org/abs/2510.12242">2510.12242</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01151.html">Microscopic Description of Rotational Nuclear Fission Elucidates Fragment Spin Generation and Scission Mechanism</a></div><div class="paper-tags"><a href="excited-states-360d.html">excited-states</a></div></td>
-<td>Yu Qiang et al.</td>
-<td><a href="http://arxiv.org/abs/2601.01151">2601.01151</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01261.html">Structural, Bonding, and Optical Properties of B$_{18}$Ca$_2$ Clusters: Double-Ring Forms</a></div></td>
-<td>P. L. Rodríguez-Kessler</td>
-<td><a href="http://arxiv.org/abs/2601.01261">2601.01261</a></td>
 </tr>
 </tbody></table>

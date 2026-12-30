@@ -16,9 +16,9 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
-<td>2026-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37228.html">World Before Pixels: Agentic Physical Simulation for Text-to-Video Synthesis</a></div></td>
-<td>Ziyi Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.37228">2612.37228</a></td>
+<td>2026-12-29</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.47067.html">How Training Labels and Physical Descriptors Shape Predictions of Superconducting Transition Temperatures</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="band-gap-7d.html">band-gap</a> · <a href="gnn-7d.html">gnn</a> · <a href="magnetic-properties-7d.html">magnetic-properties</a></div></td>
+<td>Akilan Ramasamy et al.</td>
+<td><a href="http://arxiv.org/abs/2612.47067">2612.47067</a></td>
 </tr>
 </tbody></table>

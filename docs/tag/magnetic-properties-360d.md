@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>magnetic-properties — 360d</h1>
-  <span class="paper-count">321 papers</span>
+  <span class="paper-count">320 papers</span>
   <nav class="window-nav"><a href="magnetic-properties-7d.html">7d</a> <a href="magnetic-properties-30d.html">30d</a> <a href="magnetic-properties-90d.html">90d</a> <strong>360d</strong> <a href="magnetic-properties-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1934,11 +1934,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.23514.html">DeFecT-FF: Accelerated Modeling of Defects in Cd-Zn--Te-Se-S Compounds Combining High-Throughput DFT and Machine Learning Force Fields</a></div><div class="paper-tags"><a href="active-learning-360d.html">active-learning</a> · <a href="band-gap-360d.html">band-gap</a> · <a href="dft-360d.html">dft</a> · <a href="mlip-360d.html">mlip</a></div></td>
 <td>Md Habibur Rahman et al.</td>
 <td><a href="http://arxiv.org/abs/2510.23514">2510.23514</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.12874.html">Sign-Problem-Free Nuclear Quantum Monte Carlo Simulation</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
-<td>Zhong-Wang Niu et al.</td>
-<td><a href="http://arxiv.org/abs/2506.12874">2506.12874</a></td>
 </tr>
 </tbody></table>

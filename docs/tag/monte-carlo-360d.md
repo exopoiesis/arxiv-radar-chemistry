@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>monte-carlo — 360d</h1>
-  <span class="paper-count">307 papers</span>
+  <span class="paper-count">305 papers</span>
   <nav class="window-nav"><a href="monte-carlo-7d.html">7d</a> <a href="monte-carlo-30d.html">30d</a> <a href="monte-carlo-90d.html">90d</a> <strong>360d</strong> <a href="monte-carlo-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1844,17 +1844,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02166.html">Accurate Helium-Benzene Potential: from CCSD(T) to Gaussian Process Regression</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="ab-initio-360d.html">ab-initio</a> · <a href="dft-360d.html">dft</a> · <a href="free-energy-360d.html">free-energy</a></div></td>
 <td>Shahzad Akram et al.</td>
 <td><a href="http://arxiv.org/abs/2601.02166">2601.02166</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2503.23840.html">Investigating nuclear beta decay using lattice quantum Monte Carlo approach</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
-<td>Teng Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2503.23840">2503.23840</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.12874.html">Sign-Problem-Free Nuclear Quantum Monte Carlo Simulation</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="magnetic-properties-360d.html">magnetic-properties</a></div></td>
-<td>Zhong-Wang Niu et al.</td>
-<td><a href="http://arxiv.org/abs/2506.12874">2506.12874</a></td>
 </tr>
 </tbody></table>

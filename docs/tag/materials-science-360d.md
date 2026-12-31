@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>materials-science — 360d</h1>
-  <span class="paper-count">306 papers</span>
+  <span class="paper-count">305 papers</span>
   <nav class="window-nav"><a href="materials-science-7d.html">7d</a> <a href="materials-science-30d.html">30d</a> <a href="materials-science-90d.html">90d</a> <strong>360d</strong> <a href="materials-science-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1844,11 +1844,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01959.html">Score-based diffusion models for accurate crystal-structure inpainting and reconstruction of hydrogen positions</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="diffusion-model-360d.html">diffusion-model</a></div></td>
 <td>Timo Reents et al.</td>
 <td><a href="http://arxiv.org/abs/2601.01959">2601.01959</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.24614.html">Semi-supervised and unsupervised learning for health indicator extraction from guided waves in aerospace composite structures</a></div></td>
-<td>James Josep Perry et al.</td>
-<td><a href="http://arxiv.org/abs/2510.24614">2510.24614</a></td>
 </tr>
 </tbody></table>

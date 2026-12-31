@@ -20,8 +20,8 @@
   total: 1089
   group: methods
 - name: catalysis
-  count: 34
-  total: 627
+  count: 35
+  total: 628
   group: domain
 - name: generative-model
   count: 34

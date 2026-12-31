@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-30</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.48980.html">Slender Diffusion Theory for Reactive Fibres I: Generalisation to Complex Reaction Kinetics</a></div></td>
+<td>Christos Marangos et al.</td>
+<td><a href="http://arxiv.org/abs/2612.48980">2612.48980</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-28</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.44689.html">Charge-Based Collective Variables for Enhanced Sampling of Reactive Processes</a></div><div class="paper-tags"><a href="enhanced-sampling-90d.html">enhanced-sampling</a></div></td>
 <td>Simone Perego et al.</td>
@@ -518,11 +524,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.04843.html">Multicatalyst reactions induce abrupt transition in a dense catalytic reaction network model</a></div></td>
 <td>Kota Mitsumoto et al.</td>
 <td><a href="http://arxiv.org/abs/2610.04843">2610.04843</a></td>
-</tr>
-<tr class="paper">
-<td>2026-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.02013.html">BranchIP: Learning Adaptive Equivariant Computation for Interatomic Potentials</a></div><div class="paper-tags"><a href="battery-materials-90d.html">battery-materials</a> · <a href="mlip-90d.html">mlip</a></div></td>
-<td>Laura Zichi et al.</td>
-<td><a href="http://arxiv.org/abs/2610.02013">2610.02013</a></td>
 </tr>
 </tbody></table>

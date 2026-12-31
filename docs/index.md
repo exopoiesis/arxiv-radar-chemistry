@@ -5,15 +5,27 @@ title: "Chemistry arxiv-radar"
 
 # Chemistry arxiv-radar
 
-_Updated 2026-12-30._
+_Updated 2026-12-31._
 
-**17051** chemistry-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**17053** chemistry-relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 ## Recent papers (top 30)
 
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-30</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.48086.html">OrganicBench: Can Large Language Models Reason Like Chemists?</a></div></td>
+<td>Jiachen Shen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.48086">2612.48086</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-30</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.48980.html">Slender Diffusion Theory for Reactive Fibres I: Generalisation to Complex Reaction Kinetics</a></div><div class="paper-tags"><a href="tag/catalysis-30d.html">catalysis</a></div></td>
+<td>Christos Marangos et al.</td>
+<td><a href="http://arxiv.org/abs/2612.48980">2612.48980</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-29</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.45780.html">SALF: A Similarity-Aware Association Learning Framework for Cold-Start Protein--Protein Interaction Prediction</a></div><div class="paper-tags"><a href="tag/gnn-30d.html">gnn</a></div></td>
@@ -181,17 +193,5 @@ _Updated 2026-12-30._
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.39951.html">When Does Gradient Descent Find the Fastest Algorithm? Energy, Dynamics, and Catalysis</a></div><div class="paper-tags"><a href="tag/catalysis-30d.html">catalysis</a></div></td>
 <td>Wenkai Han</td>
 <td><a href="http://arxiv.org/abs/2612.39951">2612.39951</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.39970.html">Dynamic catalysis is the opposite of kinetic proofreading</a></div><div class="paper-tags"><a href="tag/catalysis-30d.html">catalysis</a></div></td>
-<td>James B Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.39970">2612.39970</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.36133.html">NILES: A Circuit Language for Foundation Models in Generative Physical Design</a></div></td>
-<td>Arash Hassibi et al.</td>
-<td><a href="http://arxiv.org/abs/2612.36133">2612.36133</a></td>
 </tr>
 </tbody></table>

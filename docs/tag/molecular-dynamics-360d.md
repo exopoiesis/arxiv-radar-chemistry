@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 360d</h1>
-  <span class="paper-count">1520 papers</span>
+  <span class="paper-count">1516 papers</span>
   <nav class="window-nav"><a href="molecular-dynamics-7d.html">7d</a> <a href="molecular-dynamics-30d.html">30d</a> <a href="molecular-dynamics-90d.html">90d</a> <strong>360d</strong> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -9110,29 +9110,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02510.html">Ultrafast cation-dication dynamics in ammonia borane: H-migration to roaming H2 and reduced H3+ formation under strong-field ionization</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
 <td>Sung Kwon et al.</td>
 <td><a href="http://arxiv.org/abs/2601.02510">2601.02510</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01329.html">Molecular simulation of methane hydrate growth confined into a silica pore</a></div><div class="paper-tags"><a href="crystal-structure-360d.html">crystal-structure</a> · <a href="mlip-360d.html">mlip</a></div></td>
-<td>Ángel M. Fernández-Fernández et al.</td>
-<td><a href="http://arxiv.org/abs/2601.01329">2601.01329</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01469.html">Association and phase transitions in simple models for biological and soft matter condensates</a></div></td>
-<td>Cecilia Bores et al.</td>
-<td><a href="http://arxiv.org/abs/2601.01469">2601.01469</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01489.html">Importance sampling of unbounded random stopping times: computing committor functions and exit rates without reweighting</a></div><div class="paper-tags"><a href="protein-structure-360d.html">protein-structure</a></div></td>
-<td>Carsten Hartmann et al.</td>
-<td><a href="http://arxiv.org/abs/2601.01489">2601.01489</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01601.html">Effects of Edge Atoms and Channel Width on Charge Storage in Nanoporous Carbon Supercapacitors</a></div><div class="paper-tags"><a href="battery-materials-360d.html">battery-materials</a></div></td>
-<td>Koushik Sarkar et al.</td>
-<td><a href="http://arxiv.org/abs/2601.01601">2601.01601</a></td>
 </tr>
 </tbody></table>

@@ -16471,5 +16471,55 @@
    "Molecular Representation & Learning"
   ],
   "updated": "2026-12-29"
+ },
+ "2612.48086": {
+  "abstract": "Large language models have surpassed human experts in coding and mathematical theorem proving. However, they still struggle to tackle natural science problems in the real world, thereby limiting their potential for autonomous scientific discovery. We find that organic chemistry is a rich and challenging testbed grounded in real-world chemistry for evaluating AI chemists. To this end, we introduce OrganicBench, a multimodal benchmark comprising over 1,200 challenging organic chemistry problems grounded in published research literature. Given problem descriptions in images, SMILES strings, or molecular graphs, models are tasked with predicting reaction products, inferring key intermediates, and reasoning about reaction mechanisms. These tasks require models to understand realistic reaction conditions, apply correct knowledge, and perform complex reasoning in multistep synthetic routes, going beyond factual question answering based on memorization. Our evaluation demonstrates that frontier proprietary and open-source models fail to achieve competitive performance on these problems, and they exhibit consistent failure modes. Process-level analyses further reveal failures across multiple stages of problem-solving, exposing the gap between broad chemical knowledge and reliable complex reasoning. Overall, OrganicBench serves as an expert-level benchmark for measuring progress toward capable AI chemists.",
+  "authors": [
+   "Jiachen Shen",
+   "Borong Zhang",
+   "Jiahao Li",
+   "Yaodong Yang"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": "Accepted at ICLR 2027",
+  "first_author": "Jiachen Shen",
+  "pdf_url": "http://arxiv.org/pdf/2612.48086",
+  "primary_category": "cs.AI",
+  "published": "2026-12-30",
+  "tags": [],
+  "title": "OrganicBench: Can Large Language Models Reason Like Chemists?",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-30"
+ },
+ "2612.48980": {
+  "abstract": "Slender fibres are ubiquitous sites of diffusion-controlled transport, from catalysis and biological uptake to electrochemical devices, dissolving materials and environmental release. Their surface chemistry is rarely a prescribed source: local flux may depend on the concentration it generates and vary along and around a curved fibre. Models of these systems require solving an exterior Laplace problem with Robin boundary conditions around the slender filament. The feedback couples the local surface chemistry to the nonlocal 3D concentration field, making direct calculations costly for geometrically complex and chemically heterogeneous filaments. Here we generalise the slender asymptotic framework for chemically active filaments (Katsamba et al 2020) to include surface flux laws that depend on the unknown local concentration and may vary arbitrarily around the fibre circumference. A matched-asymptotic expansion of the boundary-integral formulation is used to determine the leading and first algebraic order behaviour in slenderness. We recover the prescribed surface activity model (Katsamba et al 2020) and specialise the framework to linear reaction kinetics, in which the concentration-dependent contribution to the surface flux is proportional to local concentration. At finite Damkohler number, the leading and first-order mean angular modes satisfy two implicit 1D linear integral equations, while the remaining angular modes follow algebraic equations. Thus, the theory reduces the 3D exterior problem to two regularised centreline integrals and an algebraic Fourier-mode reconstruction. Comparisons with prolate-spheroidal series and boundary-element solutions demonstrate close agreement. Examples show how bending, helical winding and reaction strength modify surface concentrations. The prescribed activity is recovered continuously as the concentration-dependent reaction contribution vanishes.",
+  "authors": [
+   "Christos Marangos",
+   "Lyndon Koens",
+   "Thomas Montenegro-Johnson",
+   "Panayiota Katsamba"
+  ],
+  "categories": [
+   "math.AP",
+   "cond-mat.mtrl-sci",
+   "cond-mat.soft"
+  ],
+  "comment": null,
+  "first_author": "Christos Marangos",
+  "pdf_url": "http://arxiv.org/pdf/2612.48980",
+  "primary_category": "math.AP",
+  "published": "2026-12-30",
+  "tags": [
+   "catalysis"
+  ],
+  "title": "Slender Diffusion Theory for Reactive Fibres I: Generalisation to Complex Reaction Kinetics",
+  "topics": [
+   "Reaction, Synthesis & Catalysis"
+  ],
+  "updated": "2026-12-30"
  }
 }

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dft — 360d</h1>
-  <span class="paper-count">1953 papers</span>
+  <span class="paper-count">1948 papers</span>
   <nav class="window-nav"><a href="dft-7d.html">7d</a> <a href="dft-30d.html">30d</a> <a href="dft-90d.html">90d</a> <strong>360d</strong> <a href="dft-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -11702,35 +11702,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02450.html">Strain effects on the binding and diffusion energies of Au adatoms and CeO2 admolcules on Au, CeO2, MgO and SrTiO3 surfaces</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
 <td>Ahmad Ahmad et al.</td>
 <td><a href="http://arxiv.org/abs/2601.02450">2601.02450</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.08194.html">Electronic structures and superconductivity in Nd-doped La$_3$Ni$_2$O$_7$</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a></div></td>
-<td>Cui-Qun Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2510.08194">2510.08194</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05841.html">Time-Temperature-Transformation (TTT) Diagrams to rationalize the nucleation and quenchability of metastable $α$-Li$_3$PS$_4$</a></div><div class="paper-tags"><a href="battery-materials-360d.html">battery-materials</a> · <a href="thermal-properties-360d.html">thermal-properties</a></div></td>
-<td>Akira Miura et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05841">2512.05841</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01326.html">Predicting Coherent B2 Stability in Ru-Containing Refractory Alloys Through Thermodynamic Elastic Design Maps</a></div><div class="paper-tags"><a href="thermodynamic-integration-360d.html">thermodynamic-integration</a></div></td>
-<td>Avik Mahata</td>
-<td><a href="http://arxiv.org/abs/2601.01326">2601.01326</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01428.html">Common sublattice-pure van Hove singularities in the kagome superconductors $\textit{A}$V$_{3}$Sb$_{5}$ ($\textit{A}$ = K, Rb, Cs)</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="electronic-structure-360d.html">electronic-structure</a></div></td>
-<td>Yujie Lan et al.</td>
-<td><a href="http://arxiv.org/abs/2601.01428">2601.01428</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01650.html">Probing the dynamics and configurations of single molecule junctions via Seebeck coefficient spectroscopy</a></div></td>
-<td>Juan Hurtado-Gallego et al.</td>
-<td><a href="http://arxiv.org/abs/2601.01650">2601.01650</a></td>
 </tr>
 </tbody></table>

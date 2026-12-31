@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>ab-initio — 360d</h1>
-  <span class="paper-count">1446 papers</span>
+  <span class="paper-count">1444 papers</span>
   <nav class="window-nav"><a href="ab-initio-7d.html">7d</a> <a href="ab-initio-30d.html">30d</a> <a href="ab-initio-90d.html">90d</a> <strong>360d</strong> <a href="ab-initio-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -8678,17 +8678,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02570.html">Tailoring phonon-driven responses in α-MoO3 through isotopic enrichment</a></div></td>
 <td>Thiago S. Arnaud et al.</td>
 <td><a href="http://arxiv.org/abs/2601.02570">2601.02570</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2503.23840.html">Investigating nuclear beta decay using lattice quantum Monte Carlo approach</a></div><div class="paper-tags"><a href="monte-carlo-360d.html">monte-carlo</a></div></td>
-<td>Teng Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2503.23840">2503.23840</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.12874.html">Sign-Problem-Free Nuclear Quantum Monte Carlo Simulation</a></div><div class="paper-tags"><a href="magnetic-properties-360d.html">magnetic-properties</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
-<td>Zhong-Wang Niu et al.</td>
-<td><a href="http://arxiv.org/abs/2506.12874">2506.12874</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>catalysis — all</h1>
-  <span class="paper-count">628 papers</span>
+  <span class="paper-count">619 papers</span>
   <nav class="window-nav"><a href="catalysis-7d.html">7d</a> <a href="catalysis-30d.html">30d</a> <a href="catalysis-90d.html">90d</a> <a href="catalysis-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3728,59 +3728,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.02157.html">Sublayers Editing of Covalent MAX Phase for Nanolaminated Early Transition Metal Compounds</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="vdw-correction-all.html">vdw-correction</a></div></td>
 <td>Ziqian Li et al.</td>
 <td><a href="http://arxiv.org/abs/2412.02157">2412.02157</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.19764.html">Chirality-Dependent Kinetics of Single-Walled Carbon Nanotubes from Machine-Learning Force Fields</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="mlip-all.html">mlip</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Sida Sun et al.</td>
-<td><a href="http://arxiv.org/abs/2411.19764">2411.19764</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.07785.html">Gold diamond Nanocomposites Efficiently Generate Hydrated Electrons upon Absorption of Visible Light</a></div><div class="paper-tags"><a href="photocatalysis-all.html">photocatalysis</a></div></td>
-<td>Silvia Orlanducci et al.</td>
-<td><a href="http://arxiv.org/abs/2412.07785">2412.07785</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.08164.html">EAPCR: A Universal Feature Extractor for Scientific Data without Explicit Feature Relation Patterns</a></div></td>
-<td>Zhuohang Yu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.08164">2411.08164</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.07067.html">Inverse spillover and dimensionality effects on interstitial hydrogen</a></div><div class="paper-tags"><a href="thermal-properties-all.html">thermal-properties</a></div></td>
-<td>Kristina Komander et al.</td>
-<td><a href="http://arxiv.org/abs/2411.07067">2411.07067</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.06536.html">Quantum Calculations of Hydrogen Absorption and Diffusivity in Bulk $\mathrm{CeO_2}$</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
-<td>Jared C. Stimac et al.</td>
-<td><a href="http://arxiv.org/abs/2411.06536">2411.06536</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.05421.html">Learning the rules of peptide self-assembly through data mining with large language models</a></div></td>
-<td>Zhenze Yang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.05421">2411.05421</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.02204.html">Defects in graphite engineered by ion implantation for the self-assembly of gold nanoparticles</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
-<td>Yumeng Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.02204">2411.02204</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.02676.html">One-step synthesis of graphene containing topological defects</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a></div></td>
-<td>Benedikt P. Klein et al.</td>
-<td><a href="http://arxiv.org/abs/2411.02676">2411.02676</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00720.html">Machine Learning Potentials for Heterogeneous Catalysis</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="mlip-all.html">mlip</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Amir Omranpour et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00720">2411.00720</a></td>
 </tr>
 </tbody></table>

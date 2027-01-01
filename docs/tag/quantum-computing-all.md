@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>quantum-computing — all</h1>
-  <span class="paper-count">233 papers</span>
+  <span class="paper-count">228 papers</span>
   <nav class="window-nav"><a href="quantum-computing-7d.html">7d</a> <a href="quantum-computing-30d.html">30d</a> <a href="quantum-computing-90d.html">90d</a> <a href="quantum-computing-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1382,35 +1382,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.06758.html">Robust Quantum Reservoir Computing for Molecular Property Prediction</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="molecular-representation-all.html">molecular-representation</a></div></td>
 <td>Daniel Beaulieu et al.</td>
 <td><a href="http://arxiv.org/abs/2412.06758">2412.06758</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.00504.html">Quantum Active Learning for Structural Determination of Doped Nanoparticles -- a Case Study of 4Al@Si$_{11}$</a></div><div class="paper-tags"><a href="active-learning-all.html">active-learning</a> · <a href="dft-all.html">dft</a> · <a href="materials-science-all.html">materials-science</a></div></td>
-<td>Maicon Pierre Lourenço et al.</td>
-<td><a href="http://arxiv.org/abs/2412.00504">2412.00504</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.11350.html">Quantum Algorithm for a Stochastic Multicloud Model</a></div><div class="paper-tags"><a href="monte-carlo-all.html">monte-carlo</a> · <a href="quantum-chemistry-all.html">quantum-chemistry</a></div></td>
-<td>Kazumasa Ueno et al.</td>
-<td><a href="http://arxiv.org/abs/2406.11350">2406.11350</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.17856.html">Integrating Machine Learning and Quantum Circuits for Proton Affinity Predictions</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="structure-prediction-all.html">structure-prediction</a></div></td>
-<td>Hongni Jin et al.</td>
-<td><a href="http://arxiv.org/abs/2411.17856">2411.17856</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.07144.html">Optical transition parameters of the silicon T centre</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
-<td>Chloe Clear et al.</td>
-<td><a href="http://arxiv.org/abs/2405.07144">2405.07144</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.03852.html">Self-consistent Quantum Linear Response with a Polarizable Embedding environment</a></div><div class="paper-tags"><a href="excited-states-all.html">excited-states</a> · <a href="quantum-chemistry-all.html">quantum-chemistry</a></div></td>
-<td>Peter Reinholdt et al.</td>
-<td><a href="http://arxiv.org/abs/2411.03852">2411.03852</a></td>
 </tr>
 </tbody></table>

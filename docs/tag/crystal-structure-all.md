@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>crystal-structure — all</h1>
-  <span class="paper-count">530 papers</span>
+  <span class="paper-count">519 papers</span>
   <nav class="window-nav"><a href="crystal-structure-7d.html">7d</a> <a href="crystal-structure-30d.html">30d</a> <a href="crystal-structure-90d.html">90d</a> <a href="crystal-structure-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3128,71 +3128,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.01396.html">Non-chiral 1T-TiSe2 creates circular dichroism in resonant X-ray diffraction via multipole scattering interference</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a></div></td>
 <td>Hiroki Ueda et al.</td>
 <td><a href="http://arxiv.org/abs/2412.01396">2412.01396</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.00602.html">Optical activity of chiral excitons</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
-<td>Peter C. Sercel et al.</td>
-<td><a href="http://arxiv.org/abs/2412.00602">2412.00602</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.19720.html">Lattice dynamics of the frustrated kagome compound Y-kapellasite</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a></div></td>
-<td>P. Doležal et al.</td>
-<td><a href="http://arxiv.org/abs/2411.19720">2411.19720</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.16190.html">ToMSGKpoint: A user-friendly package for computing symmetry transformation properties of electronic eigenstates of nonmagnetic and magnetic crystalline materials</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="magnetic-properties-all.html">magnetic-properties</a> · <a href="phase-transition-all.html">phase-transition</a> · <a href="quantum-chemistry-all.html">quantum-chemistry</a></div></td>
-<td>Liangliang Huang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.16190">2411.16190</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.15023.html">Unveiling the structural, chemical state, and optical band-gap evolution of Ta-doped epitaxial SrTiO3 thin films using first-principles calculations and spectroscopic ellipsometry</a></div><div class="paper-tags"><a href="band-gap-all.html">band-gap</a> · <a href="dft-all.html">dft</a></div></td>
-<td>Shammi Kumar et al.</td>
-<td><a href="http://arxiv.org/abs/2411.15023">2411.15023</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.12396.html">Nuclear Quantum Effects on Proton Diffusivity in Perovskite Oxides</a></div><div class="paper-tags"><a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Shunya Yamada et al.</td>
-<td><a href="http://arxiv.org/abs/2411.12396">2411.12396</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10790.html">Effect of Hubbard U corrections on the electronic and magnetic properties of 2D materials: A high-throughput study</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="dft-all.html">dft</a> · <a href="electronic-structure-all.html">electronic-structure</a></div></td>
-<td>Sahar Pakdel et al.</td>
-<td><a href="http://arxiv.org/abs/2411.10790">2411.10790</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.09966.html">Assessing the possible superconductivity in doped perovskite hydride KMgH$_3$: Effects of lattice anharmonicity and spin fluctuations</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="band-gap-all.html">band-gap</a> · <a href="dft-all.html">dft</a></div></td>
-<td>Shaocong Lu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.09966">2411.09966</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.05656.html">Magnetic structure and crystal field states of antiferromagnetic CeNiGe$_3$: Neutron scattering and $μ$SR investigations</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
-<td>A. Kataria et al.</td>
-<td><a href="http://arxiv.org/abs/2411.05656">2411.05656</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04323.html">Efficient Symmetry-Aware Materials Generation via Hierarchical Generative Flow Networks</a></div><div class="paper-tags"><a href="generative-model-all.html">generative-model</a> · <a href="materials-discovery-all.html">materials-discovery</a></div></td>
-<td>Tri Minh Nguyen et al.</td>
-<td><a href="http://arxiv.org/abs/2411.04323">2411.04323</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.03156.html">Unleashing the power of novel conditional generative approaches for new materials discovery</a></div><div class="paper-tags"><a href="diffusion-model-all.html">diffusion-model</a></div></td>
-<td>Lev Novitskiy et al.</td>
-<td><a href="http://arxiv.org/abs/2411.03156">2411.03156</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01197.html">Combining graph deep learning and London dispersion interatomic potentials: A case study on pnictogen chalcohalides</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="gnn-all.html">gnn</a> · <a href="vdw-correction-all.html">vdw-correction</a></div></td>
-<td>Çetin Kılıç et al.</td>
-<td><a href="http://arxiv.org/abs/2411.01197">2411.01197</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>active-learning — all</h1>
-  <span class="paper-count">247 papers</span>
+  <span class="paper-count">238 papers</span>
   <nav class="window-nav"><a href="active-learning-7d.html">7d</a> <a href="active-learning-30d.html">30d</a> <a href="active-learning-90d.html">90d</a> <a href="active-learning-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1442,59 +1442,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.05947.html">Materials-Discovery Workflows Guided by Symbolic Regression: Identifying Acid-Stable Oxides for Electrocatalysis</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
 <td>Akhil S. Nair et al.</td>
 <td><a href="http://arxiv.org/abs/2412.05947">2412.05947</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.00401.html">PAL -- Parallel active learning for machine-learned potentials</a></div></td>
-<td>Chen Zhou et al.</td>
-<td><a href="http://arxiv.org/abs/2412.00401">2412.00401</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.00504.html">Quantum Active Learning for Structural Determination of Doped Nanoparticles -- a Case Study of 4Al@Si$_{11}$</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="materials-science-all.html">materials-science</a> · <a href="quantum-computing-all.html">quantum-computing</a></div></td>
-<td>Maicon Pierre Lourenço et al.</td>
-<td><a href="http://arxiv.org/abs/2412.00504">2412.00504</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.18721.html">A Machine Learning Approach Capturing Hidden Parameters in Autonomous Thin-Film Deposition</a></div></td>
-<td>Yuanlong Zheng et al.</td>
-<td><a href="http://arxiv.org/abs/2411.18721">2411.18721</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.16330.html">A constant potential reactor framework for electrochemical reaction simulations</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="dft-all.html">dft</a> · <a href="enhanced-sampling-all.html">enhanced-sampling</a> · <a href="mlip-all.html">mlip</a></div></td>
-<td>Letian Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2411.16330">2411.16330</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.15763.html">Integrating Deep Metric Learning with Coreset for Active Learning in 3D Segmentation</a></div></td>
-<td>Arvind Murari Vepa et al.</td>
-<td><a href="http://arxiv.org/abs/2411.15763">2411.15763</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.13361.html">Integration of Active Learning and MCMC Sampling for Efficient Bayesian Calibration of Mechanical Properties</a></div><div class="paper-tags"><a href="monte-carlo-all.html">monte-carlo</a></div></td>
-<td>Leon Riccius et al.</td>
-<td><a href="http://arxiv.org/abs/2411.13361">2411.13361</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.13850.html">ALKPU: an active learning method for the DeePMD model with Kalman filter</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="dft-all.html">dft</a> · <a href="electronic-structure-all.html">electronic-structure</a> · <a href="mlip-all.html">mlip</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Haibo Li et al.</td>
-<td><a href="http://arxiv.org/abs/2411.13850">2411.13850</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.13689.html">Accelerating active learning materials discovery with FAIR data and workflows: a case study for alloy melting temperatures</a></div><div class="paper-tags"><a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Mohnish Harwani et al.</td>
-<td><a href="http://arxiv.org/abs/2411.13689">2411.13689</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10687.html">EDBooks: AI-Enhanced Interactive Narratives for Programming Education</a></div></td>
-<td>Steve Oney et al.</td>
-<td><a href="http://arxiv.org/abs/2411.10687">2411.10687</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>excited-states — all</h1>
-  <span class="paper-count">421 papers</span>
+  <span class="paper-count">412 papers</span>
   <nav class="window-nav"><a href="excited-states-7d.html">7d</a> <a href="excited-states-30d.html">30d</a> <a href="excited-states-90d.html">90d</a> <a href="excited-states-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2486,59 +2486,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.03602.html">Spectroscopy of $^{52}$K</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a></div></td>
 <td>M. Enciu et al.</td>
 <td><a href="http://arxiv.org/abs/2412.03602">2412.03602</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.05092.html">Accurate and convergent energetics of color centers by wavefunction theory</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="dft-all.html">dft</a> · <a href="quantum-chemistry-all.html">quantum-chemistry</a></div></td>
-<td>Zsolt Benedek et al.</td>
-<td><a href="http://arxiv.org/abs/2406.05092">2406.05092</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.01522.html">Implementation of time-dependent Hartree-Fock in real space</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
-<td>Uday Panta et al.</td>
-<td><a href="http://arxiv.org/abs/2405.01522">2405.01522</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.22043.html">Realistic ab initio predictions of excimer behavior under collective light-matter strong coupling</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="free-energy-all.html">free-energy</a></div></td>
-<td>Matteo Castagnola et al.</td>
-<td><a href="http://arxiv.org/abs/2410.22043">2410.22043</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10598.html">Large quadrupole deformation in $^{20}$Ne challenges rotor model and modern theory: urging for $α$ clusters in nuclei</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="dft-all.html">dft</a></div></td>
-<td>C. V. Mehl et al.</td>
-<td><a href="http://arxiv.org/abs/2411.10598">2411.10598</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04807.html">Diabatic states of charge transfer with constrained charge equilibration</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="materials-science-all.html">materials-science</a> · <a href="mlip-all.html">mlip</a></div></td>
-<td>Sohang Kundu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.04807">2411.04807</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.03852.html">Self-consistent Quantum Linear Response with a Polarizable Embedding environment</a></div><div class="paper-tags"><a href="quantum-chemistry-all.html">quantum-chemistry</a> · <a href="quantum-computing-all.html">quantum-computing</a></div></td>
-<td>Peter Reinholdt et al.</td>
-<td><a href="http://arxiv.org/abs/2411.03852">2411.03852</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.01380.html">The role of electronic excited states in the spin-lattice relaxation of spin-1/2 molecules</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a></div></td>
-<td>Lorenzo A. Mariano et al.</td>
-<td><a href="http://arxiv.org/abs/2407.01380">2407.01380</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2404.01807.html">Stacking of charge-density waves in 2H-NbSe$_2$ bilayers</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="ab-initio-all.html">ab-initio</a> · <a href="dft-all.html">dft</a> · <a href="electronic-structure-all.html">electronic-structure</a> · <a href="tmd-all.html">tmd</a></div></td>
-<td>Fabrizio Cossu et al.</td>
-<td><a href="http://arxiv.org/abs/2404.01807">2404.01807</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00996.html">One-dimensional Plasmons and Hybridized Coupled Polaritons in Carbon Nanotubes</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="dft-all.html">dft</a></div></td>
-<td>James Kestyn et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00996">2411.00996</a></td>
 </tr>
 </tbody></table>

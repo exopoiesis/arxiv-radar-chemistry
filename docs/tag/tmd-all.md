@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>tmd — all</h1>
-  <span class="paper-count">148 papers</span>
+  <span class="paper-count">145 papers</span>
   <nav class="window-nav"><a href="tmd-7d.html">7d</a> <a href="tmd-30d.html">30d</a> <a href="tmd-90d.html">90d</a> <a href="tmd-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -884,23 +884,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.01371.html">k-resolved ultrafast light-induced band renormalization in monolayer WS$_2$ on graphene</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="ab-initio-all.html">ab-initio</a> · <a href="band-gap-all.html">band-gap</a> · <a href="electronic-structure-all.html">electronic-structure</a></div></td>
 <td>Niklas Hofmann et al.</td>
 <td><a href="http://arxiv.org/abs/2405.01371">2405.01371</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.12001.html">Effect of Fe-doping on VS2 monolayer: A first-principles study</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="ab-initio-all.html">ab-initio</a> · <a href="band-gap-all.html">band-gap</a> · <a href="dft-all.html">dft</a> · <a href="magnetic-properties-all.html">magnetic-properties</a></div></td>
-<td>Mirali Jafari et al.</td>
-<td><a href="http://arxiv.org/abs/2411.12001">2411.12001</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.09741.html">2D Theoretically Twistable Material Database</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="band-gap-all.html">band-gap</a></div></td>
-<td>Yi Jiang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.09741">2411.09741</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2404.01807.html">Stacking of charge-density waves in 2H-NbSe$_2$ bilayers</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="ab-initio-all.html">ab-initio</a> · <a href="dft-all.html">dft</a> · <a href="electronic-structure-all.html">electronic-structure</a> · <a href="excited-states-all.html">excited-states</a></div></td>
-<td>Fabrizio Cossu et al.</td>
-<td><a href="http://arxiv.org/abs/2404.01807">2404.01807</a></td>
 </tr>
 </tbody></table>

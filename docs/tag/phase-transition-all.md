@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>phase-transition — all</h1>
-  <span class="paper-count">423 papers</span>
+  <span class="paper-count">408 papers</span>
   <nav class="window-nav"><a href="phase-transition-7d.html">7d</a> <a href="phase-transition-30d.html">30d</a> <a href="phase-transition-90d.html">90d</a> <a href="phase-transition-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2462,95 +2462,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.00819.html">Formation Energy Prediction of Material Crystal Structures using Deep Learning</a></div></td>
 <td>V. Torlao et al.</td>
 <td><a href="http://arxiv.org/abs/2412.00819">2412.00819</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.18119.html">Half-metallic to ferromagnetic phase transition in CrSH monolayer using DFT+U and BO-MD calculations</a></div><div class="paper-tags"><a href="band-gap-all.html">band-gap</a> · <a href="dft-all.html">dft</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Akkarach Sukserm et al.</td>
-<td><a href="http://arxiv.org/abs/2411.18119">2411.18119</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.16190.html">ToMSGKpoint: A user-friendly package for computing symmetry transformation properties of electronic eigenstates of nonmagnetic and magnetic crystalline materials</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="crystal-structure-all.html">crystal-structure</a> · <a href="magnetic-properties-all.html">magnetic-properties</a> · <a href="quantum-chemistry-all.html">quantum-chemistry</a></div></td>
-<td>Liangliang Huang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.16190">2411.16190</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14888.html">Interfacial Properties of Composites Based on h-BN and c-BN in Function of Temperature: a Molecular Dynamics Study</a></div><div class="paper-tags"><a href="free-energy-all.html">free-energy</a> · <a href="mlip-all.html">mlip</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Pedro A. Parra et al.</td>
-<td><a href="http://arxiv.org/abs/2411.14888">2411.14888</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.12891.html">Breaking the wire: the impact of critical length on melting pathways in silver nanowires</a></div><div class="paper-tags"><a href="diffusion-model-all.html">diffusion-model</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Kannan M Ridings et al.</td>
-<td><a href="http://arxiv.org/abs/2411.12891">2411.12891</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10973.html">Quantitative evaluation of nuclear quantum effects on the phase transitions in BaTiO3 using large-scale molecular dynamics simulations based on machine learning potentials</a></div><div class="paper-tags"><a href="mlip-all.html">mlip</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a> · <a href="thermal-properties-all.html">thermal-properties</a></div></td>
-<td>Kansei Kanayama et al.</td>
-<td><a href="http://arxiv.org/abs/2411.10973">2411.10973</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.11154.html">Magnetocaloric effect near room temperature in chromium telluride (Cr2Te3)</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="dft-all.html">dft</a> · <a href="magnetic-properties-all.html">magnetic-properties</a> · <a href="thermal-properties-all.html">thermal-properties</a></div></td>
-<td>Nishant Tiwari et al.</td>
-<td><a href="http://arxiv.org/abs/2411.11154">2411.11154</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10073.html">Numerical Investigation of the Kinetics of Non-Equilibrium Phase Transitions in Silicon Induced by an Ultra-Short Laser Pulse</a></div><div class="paper-tags"><a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Dmitry S Ivanov et al.</td>
-<td><a href="http://arxiv.org/abs/2411.10073">2411.10073</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04839.html">Magnetoelectric behavior of breathing kagomé monolayers of $\mathrm{Nb}_3\mathrm{(Cl, Br, I)}_8$ from first-principles calculations</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="magnetic-properties-all.html">magnetic-properties</a></div></td>
-<td>John Mangeri et al.</td>
-<td><a href="http://arxiv.org/abs/2411.04839">2411.04839</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.08021.html">Vacancy-induced pseudo-gap formation in antiferromagnetic Cr$_{0.86}$ZnSb</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="electronic-structure-all.html">electronic-structure</a> · <a href="thermal-properties-all.html">thermal-properties</a></div></td>
-<td>Michael Parzer et al.</td>
-<td><a href="http://arxiv.org/abs/2406.08021">2406.08021</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.07545.html">Terahertz control of surface topology probed with subatomic resolution</a></div><div class="paper-tags"><a href="band-gap-all.html">band-gap</a> · <a href="dft-all.html">dft</a></div></td>
-<td>Vedran Jelic et al.</td>
-<td><a href="http://arxiv.org/abs/2411.07545">2411.07545</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.07960.html">Predicting Ti-Al Binary Phase Diagram with an Artificial Neural Network Potential</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="materials-science-all.html">materials-science</a> · <a href="mlip-all.html">mlip</a> · <a href="monte-carlo-all.html">monte-carlo</a> · <a href="thermodynamic-integration-all.html">thermodynamic-integration</a></div></td>
-<td>Micah Nichols et al.</td>
-<td><a href="http://arxiv.org/abs/2411.07960">2411.07960</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.05430.html">Manifestations of the possible thermodynamic origin of water&#x27;s anomalies in non-classical vapor nucleation at negative pressures</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
-<td>Yuvraj Singh et al.</td>
-<td><a href="http://arxiv.org/abs/2411.05430">2411.05430</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.02965.html">Anisotropy of exchange interactions in honeycomb ladder compound ReCl5</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="magnetic-properties-all.html">magnetic-properties</a></div></td>
-<td>A. A. Vorobyova et al.</td>
-<td><a href="http://arxiv.org/abs/2411.02965">2411.02965</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01569.html">Phase transitions in KNbO3: symmetry analysis and first principles calculations</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="dft-all.html">dft</a></div></td>
-<td>R. A. Evarestov et al.</td>
-<td><a href="http://arxiv.org/abs/2411.01569">2411.01569</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00436.html">Modelling Silica using MACE-MP-0 Machine Learnt Interatomic Potentials</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="mlip-all.html">mlip</a></div></td>
-<td>Jamal Abdul Nasir et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00436">2411.00436</a></td>
 </tr>
 </tbody></table>

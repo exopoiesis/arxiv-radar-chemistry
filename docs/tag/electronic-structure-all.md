@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>electronic-structure — all</h1>
-  <span class="paper-count">911 papers</span>
+  <span class="paper-count">891 papers</span>
   <nav class="window-nav"><a href="electronic-structure-7d.html">7d</a> <a href="electronic-structure-30d.html">30d</a> <a href="electronic-structure-90d.html">90d</a> <a href="electronic-structure-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -5360,125 +5360,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.07628.html">Series Expansion of a Scalable Hermitian Excitonic Renormalization Method</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="quantum-chemistry-all.html">quantum-chemistry</a></div></td>
 <td>Marco Bauer et al.</td>
 <td><a href="http://arxiv.org/abs/2409.07628">2409.07628</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.19617.html">Materials Learning Algorithms (MALA): Scalable Machine Learning for Electronic Structure Calculations in Large-Scale Atomistic Simulations</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Attila Cangi et al.</td>
-<td><a href="http://arxiv.org/abs/2411.19617">2411.19617</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.19780.html">Machine learning force-field model for kinetic Monte Carlo simulations of itinerant Ising magnets</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="dft-all.html">dft</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a> · <a href="monte-carlo-all.html">monte-carlo</a></div></td>
-<td>Alexa Tyberg et al.</td>
-<td><a href="http://arxiv.org/abs/2411.19780">2411.19780</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.18024.html">SPARC-X-API: Versatile Python Interface for Real-space Density Functional Theory Calculations</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="materials-science-all.html">materials-science</a></div></td>
-<td>Tian Tian et al.</td>
-<td><a href="http://arxiv.org/abs/2411.18024">2411.18024</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.16137.html">Ro-vibrational quenching calculations of C$_2^-$ in collision with H$_2$</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="free-energy-all.html">free-energy</a></div></td>
-<td>Kousik Giri et al.</td>
-<td><a href="http://arxiv.org/abs/2411.16137">2411.16137</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.13879.html">A Phase-Space Electronic Hamiltonian for Molecules in a Static Magnetic Field II: Quantum Chemistry Calculations with Gauge Invariant Atomic Orbitals</a></div><div class="paper-tags"><a href="magnetic-properties-all.html">magnetic-properties</a></div></td>
-<td>Mansi Bhati et al.</td>
-<td><a href="http://arxiv.org/abs/2411.13879">2411.13879</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14732.html">Constant-Potential Machine Learning Molecular Dynamics Simulations Reveal Potential-Regulated Cu Cluster Formation on MoS$_{2}$</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="mlip-all.html">mlip</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Jingwen Zhou et al.</td>
-<td><a href="http://arxiv.org/abs/2411.14732">2411.14732</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.13850.html">ALKPU: an active learning method for the DeePMD model with Kalman filter</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="active-learning-all.html">active-learning</a> · <a href="dft-all.html">dft</a> · <a href="mlip-all.html">mlip</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Haibo Li et al.</td>
-<td><a href="http://arxiv.org/abs/2411.13850">2411.13850</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.10978.html">First-principles investigation of elastic, vibrational, and thermodynamic properties of kagome metals CsM$_3$Te$_5$ (M = Ti, Zr, Hf)</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="band-gap-all.html">band-gap</a> · <a href="dft-all.html">dft</a> · <a href="magnetic-properties-all.html">magnetic-properties</a> · <a href="thermodynamic-integration-all.html">thermodynamic-integration</a></div></td>
-<td>Yifan Wei et al.</td>
-<td><a href="http://arxiv.org/abs/2408.10978">2408.10978</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.12545.html">When Theory Meets Experiment: What Does it Take to Accurately Predict $^1$H NMR Dipolar Relaxation Rates in Neat Liquid Water from Theory?</a></div><div class="paper-tags"><a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Dietmar Paschek et al.</td>
-<td><a href="http://arxiv.org/abs/2411.12545">2411.12545</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.13301.html">Tunable surface electron gas and effect of phonons in Sr$_2$CuO$_3$: A first-principles study</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
-<td>Xin Du et al.</td>
-<td><a href="http://arxiv.org/abs/2411.13301">2411.13301</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10790.html">Effect of Hubbard U corrections on the electronic and magnetic properties of 2D materials: A high-throughput study</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="crystal-structure-all.html">crystal-structure</a> · <a href="dft-all.html">dft</a></div></td>
-<td>Sahar Pakdel et al.</td>
-<td><a href="http://arxiv.org/abs/2411.10790">2411.10790</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.12687.html">Large band-splitting in $g$-wave type altermagnet CrSb</a></div><div class="paper-tags"><a href="band-gap-all.html">band-gap</a> · <a href="dft-all.html">dft</a></div></td>
-<td>Jianyang Ding et al.</td>
-<td><a href="http://arxiv.org/abs/2405.12687">2405.12687</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10625.html">Electronic Structures of Atomic Silicon Dimer Wires as a Function of Length</a></div><div class="paper-tags"><a href="band-gap-all.html">band-gap</a> · <a href="dft-all.html">dft</a></div></td>
-<td>Furkan M. Altincicek et al.</td>
-<td><a href="http://arxiv.org/abs/2411.10625">2411.10625</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.08021.html">Vacancy-induced pseudo-gap formation in antiferromagnetic Cr$_{0.86}$ZnSb</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="phase-transition-all.html">phase-transition</a> · <a href="thermal-properties-all.html">thermal-properties</a></div></td>
-<td>Michael Parzer et al.</td>
-<td><a href="http://arxiv.org/abs/2406.08021">2406.08021</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.02576.html">Supercell Wannier functions and a faithful low-energy model for Bernal bilayer graphene</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="ab-initio-all.html">ab-initio</a></div></td>
-<td>Ammon Fischer et al.</td>
-<td><a href="http://arxiv.org/abs/2407.02576">2407.02576</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2404.14790.html">Pressure-dependent Electronic Superlattice in the Kagome-Superconductor CsV$_3$Sb$_5$</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a></div></td>
-<td>F. Stier et al.</td>
-<td><a href="http://arxiv.org/abs/2404.14790">2404.14790</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.03002.html">Adaptive-precision potentials for large-scale atomistic simulations</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="mlip-all.html">mlip</a></div></td>
-<td>David Immel et al.</td>
-<td><a href="http://arxiv.org/abs/2411.03002">2411.03002</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2404.01807.html">Stacking of charge-density waves in 2H-NbSe$_2$ bilayers</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="ab-initio-all.html">ab-initio</a> · <a href="dft-all.html">dft</a> · <a href="excited-states-all.html">excited-states</a> · <a href="tmd-all.html">tmd</a></div></td>
-<td>Fabrizio Cossu et al.</td>
-<td><a href="http://arxiv.org/abs/2404.01807">2404.01807</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01680.html">Molecular Transport</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="thermal-properties-all.html">thermal-properties</a></div></td>
-<td>María Camarasa-Gómez et al.</td>
-<td><a href="http://arxiv.org/abs/2411.01680">2411.01680</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01130.html">Electronic structure and minimal models for flat and corrugated CuO monolayers: an ab initio study</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="band-gap-all.html">band-gap</a> · <a href="dft-all.html">dft</a></div></td>
-<td>A. A. Slobodchikov et al.</td>
-<td><a href="http://arxiv.org/abs/2411.01130">2411.01130</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>protein-ligand — all</h1>
-  <span class="paper-count">318 papers</span>
+  <span class="paper-count">307 papers</span>
   <nav class="window-nav"><a href="protein-ligand-7d.html">7d</a> <a href="protein-ligand-30d.html">30d</a> <a href="protein-ligand-90d.html">90d</a> <a href="protein-ligand-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1856,71 +1856,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14946.html">DEL-Ranking: Ranking-Correction Denoising Framework for Elucidating Molecular Affinities in DNA-Encoded Libraries</a></div><div class="paper-tags"><a href="molecular-representation-all.html">molecular-representation</a></div></td>
 <td>Hanqun Cao et al.</td>
 <td><a href="http://arxiv.org/abs/2410.14946">2410.14946</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.20688.html">Reprogramming Pretrained Target-Specific Diffusion Models for Dual-Target Drug Design</a></div><div class="paper-tags"><a href="diffusion-model-all.html">diffusion-model</a> · <a href="drug-discovery-all.html">drug-discovery</a> · <a href="generative-model-all.html">generative-model</a></div></td>
-<td>Xiangxin Zhou et al.</td>
-<td><a href="http://arxiv.org/abs/2410.20688">2410.20688</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.17798.html">DapPep: Domain Adaptive Peptide-agnostic Learning for Universal T-cell Receptor-antigen Binding Affinity Prediction</a></div><div class="paper-tags"><a href="protein-llm-all.html">protein-llm</a></div></td>
-<td>Jiangbin Zheng et al.</td>
-<td><a href="http://arxiv.org/abs/2411.17798">2411.17798</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.15618.html">Accelerated Hydration Site Localization and Thermodynamic Profiling</a></div><div class="paper-tags"><a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Florian B. Hinz et al.</td>
-<td><a href="http://arxiv.org/abs/2411.15618">2411.15618</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14726.html">Enhancing Molecular Design through Graph-based Topological Reinforcement Learning</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="molecular-generation-all.html">molecular-generation</a> · <a href="molecular-representation-all.html">molecular-representation</a> · <a href="reinforcement-learning-all.html">reinforcement-learning</a></div></td>
-<td>Xiangyu Zhang</td>
-<td><a href="http://arxiv.org/abs/2411.14726">2411.14726</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.07462.html">S-MolSearch: 3D Semi-supervised Contrastive Learning for Bioactive Molecule Search</a></div><div class="paper-tags"><a href="chemical-space-all.html">chemical-space</a> · <a href="drug-discovery-all.html">drug-discovery</a></div></td>
-<td>Gengmo Zhou et al.</td>
-<td><a href="http://arxiv.org/abs/2409.07462">2409.07462</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14157.html">DrugGen: Advancing Drug Discovery with Large Language Models and Reinforcement Learning Feedback</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="generative-model-all.html">generative-model</a></div></td>
-<td>Mahsa Sheikholeslami et al.</td>
-<td><a href="http://arxiv.org/abs/2411.14157">2411.14157</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.12597.html">GNNAS-Dock: Budget Aware Algorithm Selection with Graph Neural Networks for Molecular Docking</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="gnn-all.html">gnn</a></div></td>
-<td>Yiliang Yuan et al.</td>
-<td><a href="http://arxiv.org/abs/2411.12597">2411.12597</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.02596.html">Persistent Directed Flag Laplacian (PDFL)-Based Machine Learning for Protein-Ligand Binding Affinity Prediction</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a></div></td>
-<td>Mushal Zia et al.</td>
-<td><a href="http://arxiv.org/abs/2411.02596">2411.02596</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2403.02943.html">Transcription factor clusters as information transfer agents</a></div></td>
-<td>Rahul Munshi et al.</td>
-<td><a href="http://arxiv.org/abs/2403.02943">2403.02943</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.00220.html">Persistent de Rham-Hodge Laplacians in Eulerian representation for manifold topological learning</a></div></td>
-<td>Zhe Su et al.</td>
-<td><a href="http://arxiv.org/abs/2408.00220">2408.00220</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04150.html">BAPULM: Binding Affinity Prediction using Language Models</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="molecular-representation-all.html">molecular-representation</a></div></td>
-<td>Radheesh Sharma Meda et al.</td>
-<td><a href="http://arxiv.org/abs/2411.04150">2411.04150</a></td>
 </tr>
 </tbody></table>

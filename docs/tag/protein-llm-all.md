@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>protein-llm — all</h1>
-  <span class="paper-count">195 papers</span>
+  <span class="paper-count">184 papers</span>
   <nav class="window-nav"><a href="protein-llm-7d.html">7d</a> <a href="protein-llm-30d.html">30d</a> <a href="protein-llm-90d.html">90d</a> <a href="protein-llm-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1118,71 +1118,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.01108.html">Multi-Scale Representation Learning for Protein Fitness Prediction</a></div><div class="paper-tags"><a href="protein-function-all.html">protein-function</a></div></td>
 <td>Zuobai Zhang et al.</td>
 <td><a href="http://arxiv.org/abs/2412.01108">2412.01108</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.17795.html">Pan-protein Design Learning Enables Task-adaptive Generalization for Low-resource Enzyme Design</a></div><div class="paper-tags"><a href="protein-structure-all.html">protein-structure</a></div></td>
-<td>Jiangbin Zheng et al.</td>
-<td><a href="http://arxiv.org/abs/2411.17795">2411.17795</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.17798.html">DapPep: Domain Adaptive Peptide-agnostic Learning for Universal T-cell Receptor-antigen Binding Affinity Prediction</a></div><div class="paper-tags"><a href="protein-ligand-all.html">protein-ligand</a></div></td>
-<td>Jiangbin Zheng et al.</td>
-<td><a href="http://arxiv.org/abs/2411.17798">2411.17798</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2403.19762.html">IDP-Bert: Predicting Properties of Intrinsically Disordered Proteins (IDP) Using Large Language Models</a></div></td>
-<td>Parisa Mollaei et al.</td>
-<td><a href="http://arxiv.org/abs/2403.19762">2403.19762</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.03154.html">Reinforcement Learning for Sequence Design Leveraging Protein Language Models</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="protein-structure-all.html">protein-structure</a> · <a href="reinforcement-learning-all.html">reinforcement-learning</a></div></td>
-<td>Jithendaraa Subramanian et al.</td>
-<td><a href="http://arxiv.org/abs/2407.03154">2407.03154</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.09054.html">High fitness paths can connect proteins with low sequence overlap</a></div></td>
-<td>Pranav Kantroo et al.</td>
-<td><a href="http://arxiv.org/abs/2411.09054">2411.09054</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.12101.html">InterPLM: Discovering Interpretable Features in Protein Language Models via Sparse Autoencoders</a></div></td>
-<td>Elana Simon et al.</td>
-<td><a href="http://arxiv.org/abs/2412.12101">2412.12101</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.05966.html">Energy Efficient Protein Language Models: Leveraging Small Language Models with LoRA for Controllable Protein Generation</a></div></td>
-<td>Aayush Shah et al.</td>
-<td><a href="http://arxiv.org/abs/2411.05966">2411.05966</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.18184.html">AsEP: Benchmarking Deep Learning Methods for Antibody-specific Epitope Prediction</a></div><div class="paper-tags"><a href="gnn-all.html">gnn</a></div></td>
-<td>Chunan Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2407.18184">2407.18184</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01737.html">LaGDif: Latent Graph Diffusion Model for Efficient Protein Inverse Folding with Self-Ensemble</a></div><div class="paper-tags"><a href="diffusion-model-all.html">diffusion-model</a> · <a href="drug-discovery-all.html">drug-discovery</a></div></td>
-<td>Taoyu Wu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.01737">2411.01737</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.02120.html">Bridge-IF: Learning Inverse Protein Folding with Markov Bridges</a></div><div class="paper-tags"><a href="protein-structure-all.html">protein-structure</a></div></td>
-<td>Yiheng Zhu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.02120">2411.02120</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.02142.html">Training Compute-Optimal Protein Language Models</a></div></td>
-<td>Xingyi Cheng et al.</td>
-<td><a href="http://arxiv.org/abs/2411.02142">2411.02142</a></td>
 </tr>
 </tbody></table>

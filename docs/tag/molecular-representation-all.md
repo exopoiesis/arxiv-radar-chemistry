@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>molecular-representation — all</h1>
-  <span class="paper-count">303 papers</span>
+  <span class="paper-count">290 papers</span>
   <nav class="window-nav"><a href="molecular-representation-7d.html">7d</a> <a href="molecular-representation-30d.html">30d</a> <a href="molecular-representation-90d.html">90d</a> <a href="molecular-representation-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1754,83 +1754,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.01564.html">Tokenizing 3D Molecule Structure with Quantized Spherical Coordinates</a></div><div class="paper-tags"><a href="molecular-generation-all.html">molecular-generation</a> · <a href="property-prediction-all.html">property-prediction</a></div></td>
 <td>Kaiyuan Gao et al.</td>
 <td><a href="http://arxiv.org/abs/2412.01564">2412.01564</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.08075.html">Balancing Molecular Information and Empirical Data in the Prediction of Physico-Chemical Properties</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="gnn-all.html">gnn</a></div></td>
-<td>Johannes Zenn et al.</td>
-<td><a href="http://arxiv.org/abs/2406.08075">2406.08075</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.19124.html">Deep Learning for GWP Prediction: A Framework Using PCA, Quantile Transformation, and Ensemble Modeling</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a></div></td>
-<td>Navin Rajapriya et al.</td>
-<td><a href="http://arxiv.org/abs/2411.19124">2411.19124</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.09989.html">A Gaussian Process Model for Ordinal Data with Applications to Chemoinformatics</a></div><div class="paper-tags"><a href="chemical-space-all.html">chemical-space</a></div></td>
-<td>Arron Gosnell et al.</td>
-<td><a href="http://arxiv.org/abs/2405.09989">2405.09989</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14726.html">Enhancing Molecular Design through Graph-based Topological Reinforcement Learning</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="molecular-generation-all.html">molecular-generation</a> · <a href="protein-ligand-all.html">protein-ligand</a> · <a href="reinforcement-learning-all.html">reinforcement-learning</a></div></td>
-<td>Xiangyu Zhang</td>
-<td><a href="http://arxiv.org/abs/2411.14726">2411.14726</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.15331.html">GeoScatt-GNN: A Geometric Scattering Transform-Based Graph Neural Network Model for Ames Mutagenicity Prediction</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="gnn-all.html">gnn</a></div></td>
-<td>Abdeljalil Zoubir et al.</td>
-<td><a href="http://arxiv.org/abs/2411.15331">2411.15331</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14079.html">Interpretable QSPR Modeling using Recursive Feature Machines and Multi-scale Fingerprints</a></div><div class="paper-tags"><a href="gnn-all.html">gnn</a></div></td>
-<td>Jiaxuan Shen et al.</td>
-<td><a href="http://arxiv.org/abs/2411.14079">2411.14079</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14293.html">Machine learning framework to predict the performance of lipid nanoparticles for nucleic acid delivery</a></div></td>
-<td>Gaurav Kumar et al.</td>
-<td><a href="http://arxiv.org/abs/2411.14293">2411.14293</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10821.html">GeomCLIP: Contrastive Geometry-Text Pre-training for Molecules</a></div><div class="paper-tags"><a href="property-prediction-all.html">property-prediction</a></div></td>
-<td>Teng Xiao et al.</td>
-<td><a href="http://arxiv.org/abs/2411.10821">2411.10821</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.06461.html">A fast transferable method for predicting the glass transition temperature of polymers from chemical structure</a></div></td>
-<td>Sebastian Brierley-Croft et al.</td>
-<td><a href="http://arxiv.org/abs/2411.06461">2411.06461</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.01018.html">GNN-SKAN: Harnessing the Power of SwallowKAN to Advance Molecular Representation Learning with GNNs</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="gnn-all.html">gnn</a> · <a href="property-prediction-all.html">property-prediction</a></div></td>
-<td>Ruifeng Li et al.</td>
-<td><a href="http://arxiv.org/abs/2408.01018">2408.01018</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04150.html">BAPULM: Binding Affinity Prediction using Language Models</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="protein-ligand-all.html">protein-ligand</a></div></td>
-<td>Radheesh Sharma Meda et al.</td>
-<td><a href="http://arxiv.org/abs/2411.04150">2411.04150</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01401.html">Pre-trained Molecular Language Models with Random Functional Group Masking</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="gnn-all.html">gnn</a> · <a href="materials-science-all.html">materials-science</a></div></td>
-<td>Tianhao Peng et al.</td>
-<td><a href="http://arxiv.org/abs/2411.01401">2411.01401</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00737.html">MolCap-Arena: A Comprehensive Captioning Benchmark on Language-Enhanced Molecular Property Prediction</a></div><div class="paper-tags"><a href="property-prediction-all.html">property-prediction</a></div></td>
-<td>Carl Edwards et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00737">2411.00737</a></td>
 </tr>
 </tbody></table>

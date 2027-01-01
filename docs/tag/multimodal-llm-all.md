@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>multimodal-llm — all</h1>
-  <span class="paper-count">146 papers</span>
+  <span class="paper-count">144 papers</span>
   <nav class="window-nav"><a href="multimodal-llm-7d.html">7d</a> <a href="multimodal-llm-30d.html">30d</a> <a href="multimodal-llm-90d.html">90d</a> <a href="multimodal-llm-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -878,17 +878,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.06322.html">LLaVA-SpaceSGG: Visual Instruct Tuning for Open-vocabulary Scene Graph Generation with Enhanced Spatial Relations</a></div></td>
 <td>Mingjie Xu et al.</td>
 <td><a href="http://arxiv.org/abs/2412.06322">2412.06322</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.11840.html">LLaNA: Large Language and NeRF Assistant</a></div></td>
-<td>Andrea Amaduzzi et al.</td>
-<td><a href="http://arxiv.org/abs/2406.11840">2406.11840</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.06024.html">TourSynbio-Search: A Large Language Model Driven Agent Framework for Unified Search Method for Protein Engineering</a></div><div class="paper-tags"><a href="protein-structure-all.html">protein-structure</a></div></td>
-<td>Yungeng Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.06024">2411.06024</a></td>
 </tr>
 </tbody></table>

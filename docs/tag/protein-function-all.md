@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>protein-function — all</h1>
-  <span class="paper-count">87 papers</span>
+  <span class="paper-count">84 papers</span>
   <nav class="window-nav"><a href="protein-function-7d.html">7d</a> <a href="protein-function-30d.html">30d</a> <a href="protein-function-90d.html">90d</a> <a href="protein-function-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -518,23 +518,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.01108.html">Multi-Scale Representation Learning for Protein Fitness Prediction</a></div><div class="paper-tags"><a href="protein-llm-all.html">protein-llm</a></div></td>
 <td>Zuobai Zhang et al.</td>
 <td><a href="http://arxiv.org/abs/2412.01108">2412.01108</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.11366.html">SCOP: A Sequence-Structure Contrast-Aware Framework for Protein Function Prediction</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a></div></td>
-<td>Runze Ma et al.</td>
-<td><a href="http://arxiv.org/abs/2411.11366">2411.11366</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.20354.html">FoldMark: Protecting Protein Generative Models with Watermarking</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="generative-model-all.html">generative-model</a> · <a href="protein-structure-all.html">protein-structure</a> · <a href="structure-prediction-all.html">structure-prediction</a></div></td>
-<td>Zaixi Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.20354">2410.20354</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01856.html">MeToken: Uniform Micro-environment Token Boosts Post-Translational Modification Prediction</a></div></td>
-<td>Cheng Tan et al.</td>
-<td><a href="http://arxiv.org/abs/2411.01856">2411.01856</a></td>
 </tr>
 </tbody></table>

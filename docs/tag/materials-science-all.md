@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>materials-science — all</h1>
-  <span class="paper-count">770 papers</span>
+  <span class="paper-count">750 papers</span>
   <nav class="window-nav"><a href="materials-science-7d.html">7d</a> <a href="materials-science-30d.html">30d</a> <a href="materials-science-90d.html">90d</a> <a href="materials-science-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -4514,125 +4514,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.00951.html">A Quantum Computing Approach to Simulating Corrosion Inhibition</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="mlip-all.html">mlip</a></div></td>
 <td>Karim Elgammal et al.</td>
 <td><a href="http://arxiv.org/abs/2412.00951">2412.00951</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00177.html">LLM4Mat-Bench: Benchmarking Large Language Models for Materials Property Prediction</a></div><div class="paper-tags"><a href="property-prediction-all.html">property-prediction</a></div></td>
-<td>Andre Niyongabo Rubungo et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00177">2411.00177</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.00504.html">Quantum Active Learning for Structural Determination of Doped Nanoparticles -- a Case Study of 4Al@Si$_{11}$</a></div><div class="paper-tags"><a href="active-learning-all.html">active-learning</a> · <a href="dft-all.html">dft</a> · <a href="quantum-computing-all.html">quantum-computing</a></div></td>
-<td>Maicon Pierre Lourenço et al.</td>
-<td><a href="http://arxiv.org/abs/2412.00504">2412.00504</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.19503.html">Hierarchical Framework for Retrosynthesis Prediction with Enhanced Reaction Center Localization</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="retrosynthesis-all.html">retrosynthesis</a></div></td>
-<td>Seongeun Yun et al.</td>
-<td><a href="http://arxiv.org/abs/2411.19503">2411.19503</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.18907.html">Autonomous materials search using machine learning and ab initio calculations for L10-FePt-based quaternary alloys</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="bayesian-optimization-all.html">bayesian-optimization</a> · <a href="magnetic-properties-all.html">magnetic-properties</a></div></td>
-<td>Yuma Iwasaki et al.</td>
-<td><a href="http://arxiv.org/abs/2411.18907">2411.18907</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.18024.html">SPARC-X-API: Versatile Python Interface for Real-space Density Functional Theory Calculations</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="electronic-structure-all.html">electronic-structure</a></div></td>
-<td>Tian Tian et al.</td>
-<td><a href="http://arxiv.org/abs/2411.18024">2411.18024</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.13670.html">Graph neural network framework for energy mapping of hybrid monte-carlo molecular dynamics simulations of Medium Entropy Alloys</a></div><div class="paper-tags"><a href="free-energy-all.html">free-energy</a> · <a href="gnn-all.html">gnn</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Mashaekh Tausif Ehsan et al.</td>
-<td><a href="http://arxiv.org/abs/2411.13670">2411.13670</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.08566.html">Grammarization-Based Grasping with Deep Multi-Autoencoder Latent Space Exploration by Reinforcement Learning Agent</a></div></td>
-<td>Leonidas Askianakis</td>
-<td><a href="http://arxiv.org/abs/2411.08566">2411.08566</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.12183.html">Action-Attentive Deep Reinforcement Learning for Autonomous Alignment of Beamlines</a></div><div class="paper-tags"><a href="bayesian-optimization-all.html">bayesian-optimization</a> · <a href="reinforcement-learning-all.html">reinforcement-learning</a></div></td>
-<td>Siyu Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.12183">2411.12183</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.12280.html">Large Language Models for Material Property Predictions: elastic constant tensor prediction and materials design</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="materials-discovery-all.html">materials-discovery</a></div></td>
-<td>Siyu Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.12280">2411.12280</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.08354.html">Developing a Foundation Model for Predicting Material Failure</a></div></td>
-<td>Agnese Marcato et al.</td>
-<td><a href="http://arxiv.org/abs/2411.08354">2411.08354</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.08728.html">Polymetis:Large Language Modeling for Multiple Material Domains</a></div></td>
-<td>Chao Huang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.08728">2411.08728</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.00011.html">Bayesian optimal design accelerates discovery of material properties from bubble dynamics</a></div></td>
-<td>Tianyi Chu et al.</td>
-<td><a href="http://arxiv.org/abs/2409.00011">2409.00011</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.07960.html">Predicting Ti-Al Binary Phase Diagram with an Artificial Neural Network Potential</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="mlip-all.html">mlip</a> · <a href="monte-carlo-all.html">monte-carlo</a> · <a href="phase-transition-all.html">phase-transition</a> · <a href="thermodynamic-integration-all.html">thermodynamic-integration</a></div></td>
-<td>Micah Nichols et al.</td>
-<td><a href="http://arxiv.org/abs/2411.07960">2411.07960</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.08063.html">MatPilot: an LLM-enabled AI Materials Scientist under the Framework of Human-Machine Collaboration</a></div></td>
-<td>Ziqi Ni et al.</td>
-<td><a href="http://arxiv.org/abs/2411.08063">2411.08063</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.05466.html">Composition-property extrapolation for compositionally complex solid solutions based on word embeddings</a></div><div class="paper-tags"><a href="materials-discovery-all.html">materials-discovery</a></div></td>
-<td>Lei Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.05466">2411.05466</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.05529.html">Bayesian exploration of the composition space of CuZrAl metallic glasses for mechanical properties</a></div><div class="paper-tags"><a href="bayesian-optimization-all.html">bayesian-optimization</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Tero Mäkinen et al.</td>
-<td><a href="http://arxiv.org/abs/2411.05529">2411.05529</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04807.html">Diabatic states of charge transfer with constrained charge equilibration</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="excited-states-all.html">excited-states</a> · <a href="mlip-all.html">mlip</a></div></td>
-<td>Sohang Kundu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.04807">2411.04807</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.02579.html">EOSnet: Embedded Overlap Structures for Graph Neural Networks in Predicting Material Properties</a></div><div class="paper-tags"><a href="band-gap-all.html">band-gap</a> · <a href="gnn-all.html">gnn</a> · <a href="materials-discovery-all.html">materials-discovery</a> · <a href="property-prediction-all.html">property-prediction</a></div></td>
-<td>Shuo Tao et al.</td>
-<td><a href="http://arxiv.org/abs/2411.02579">2411.02579</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01401.html">Pre-trained Molecular Language Models with Random Functional Group Masking</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="gnn-all.html">gnn</a> · <a href="molecular-representation-all.html">molecular-representation</a></div></td>
-<td>Tianhao Peng et al.</td>
-<td><a href="http://arxiv.org/abs/2411.01401">2411.01401</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00551.html">Conditional Synthesis of 3D Molecules with Time Correction Sampler</a></div><div class="paper-tags"><a href="diffusion-model-all.html">diffusion-model</a> · <a href="drug-discovery-all.html">drug-discovery</a> · <a href="molecular-generation-all.html">molecular-generation</a></div></td>
-<td>Hojung Jung et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00551">2411.00551</a></td>
 </tr>
 </tbody></table>

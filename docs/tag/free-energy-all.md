@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>free-energy — all</h1>
-  <span class="paper-count">651 papers</span>
+  <span class="paper-count">633 papers</span>
   <nav class="window-nav"><a href="free-energy-7d.html">7d</a> <a href="free-energy-30d.html">30d</a> <a href="free-energy-90d.html">90d</a> <a href="free-energy-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3812,113 +3812,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.01567.html">Diffusion in liquid metals is directed by competing collective modes</a></div><div class="paper-tags"><a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
 <td>Franz Demmel et al.</td>
 <td><a href="http://arxiv.org/abs/2412.01567">2412.01567</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2404.13173.html">Structure, short-range order, and phase stability of the Al$_x$CrFeCoNi high-entropy alloy: Insights from a perturbative, DFT-based analysis</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
-<td>Christopher D. Woodgate et al.</td>
-<td><a href="http://arxiv.org/abs/2404.13173">2404.13173</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.16137.html">Ro-vibrational quenching calculations of C$_2^-$ in collision with H$_2$</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="electronic-structure-all.html">electronic-structure</a></div></td>
-<td>Kousik Giri et al.</td>
-<td><a href="http://arxiv.org/abs/2411.16137">2411.16137</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14888.html">Interfacial Properties of Composites Based on h-BN and c-BN in Function of Temperature: a Molecular Dynamics Study</a></div><div class="paper-tags"><a href="mlip-all.html">mlip</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a> · <a href="phase-transition-all.html">phase-transition</a></div></td>
-<td>Pedro A. Parra et al.</td>
-<td><a href="http://arxiv.org/abs/2411.14888">2411.14888</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.13670.html">Graph neural network framework for energy mapping of hybrid monte-carlo molecular dynamics simulations of Medium Entropy Alloys</a></div><div class="paper-tags"><a href="gnn-all.html">gnn</a> · <a href="materials-science-all.html">materials-science</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Mashaekh Tausif Ehsan et al.</td>
-<td><a href="http://arxiv.org/abs/2411.13670">2411.13670</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.12370.html">Rapid response to fast viral evolution using AlphaFold 3-assisted topological deep learning</a></div><div class="paper-tags"><a href="protein-structure-all.html">protein-structure</a></div></td>
-<td>JunJie Wee et al.</td>
-<td><a href="http://arxiv.org/abs/2411.12370">2411.12370</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.15590.html">Bayesian optimization of atomic structures with prior probabilities from universal interatomic potentials</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="mlip-all.html">mlip</a></div></td>
-<td>Peder Lyngby et al.</td>
-<td><a href="http://arxiv.org/abs/2408.15590">2408.15590</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.22043.html">Realistic ab initio predictions of excimer behavior under collective light-matter strong coupling</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="excited-states-all.html">excited-states</a></div></td>
-<td>Matteo Castagnola et al.</td>
-<td><a href="http://arxiv.org/abs/2410.22043">2410.22043</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10238.html">First principles investigation of phase stability in the B-Pt alloy system</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a></div></td>
-<td>Michael Widom</td>
-<td><a href="http://arxiv.org/abs/2411.10238">2411.10238</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.08707.html">Inelastic Triatom-Atom Quantum Close-Coupling Dynamics in Full Dimensionality: all rovibrational mode quenching of water due to H impact on a six-dimensional potential energy surface</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a></div></td>
-<td>Benhui Yang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.08707">2411.08707</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2404.07027.html">Propensity of water self-ions at air(oil)-water interfaces revealed by deep potential molecular dynamics with enhanced sampling</a></div><div class="paper-tags"><a href="mlip-all.html">mlip</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Pengchao Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2404.07027">2404.07027</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.03410.html">Assessing many-body methods on the potential energy surface of the (H$_2$)$_2$ hydrogen dimer</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="monte-carlo-all.html">monte-carlo</a></div></td>
-<td>Damian Contant et al.</td>
-<td><a href="http://arxiv.org/abs/2410.03410">2410.03410</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.07352.html">Efficient Implementation of the Random Phase Approximation with Domain-based Local Pair Natural Orbitals</a></div><div class="paper-tags"><a href="monte-carlo-all.html">monte-carlo</a> · <a href="quantum-chemistry-all.html">quantum-chemistry</a></div></td>
-<td>Yu Hsuan Liang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.07352">2411.07352</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.17038.html">Molecular anatomy of the pressure anisotropy in the interface of one and two component fluids: local thermodynamic description of the interfacial tension</a></div><div class="paper-tags"><a href="molecular-dynamics-all.html">molecular-dynamics</a> · <a href="vdw-correction-all.html">vdw-correction</a></div></td>
-<td>Takeshi Omori et al.</td>
-<td><a href="http://arxiv.org/abs/2408.17038">2408.17038</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.05033.html">Diagonalization without Diagonalization: A Direct Optimization Approach for Solid-State Density Functional Theory</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
-<td>Tianbo Li et al.</td>
-<td><a href="http://arxiv.org/abs/2411.05033">2411.05033</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2403.11592.html">Surface hopping molecular dynamics simulation of ultrafast methyl iodide photodissociation mapped by Coulomb explosion imaging</a></div></td>
-<td>Yijue Ding et al.</td>
-<td><a href="http://arxiv.org/abs/2403.11592">2403.11592</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01578.html">Integrating Graph Neural Networks and Many-Body Expansion Theory for Potential Energy Surfaces</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="gnn-all.html">gnn</a></div></td>
-<td>Siqi Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2411.01578">2411.01578</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01702.html">Symmetry Adapted Residual Neural Network Diabatization: Conical Intersections in Aniline Photodissociation</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a></div></td>
-<td>Yifan Shen et al.</td>
-<td><a href="http://arxiv.org/abs/2411.01702">2411.01702</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00958.html">Computational investigation of formation enthalpies and phase stability for rare earth oxyphosphates</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="dft-all.html">dft</a></div></td>
-<td>Edric X. Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00958">2411.00958</a></td>
 </tr>
 </tbody></table>

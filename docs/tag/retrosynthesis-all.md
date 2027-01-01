@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>retrosynthesis — all</h1>
-  <span class="paper-count">165 papers</span>
+  <span class="paper-count">161 papers</span>
   <nav class="window-nav"><a href="retrosynthesis-7d.html">7d</a> <a href="retrosynthesis-30d.html">30d</a> <a href="retrosynthesis-90d.html">90d</a> <a href="retrosynthesis-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -980,29 +980,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.03424.html">Tango*: Constrained synthesis planning using chemically informed value functions</a></div></td>
 <td>Daniel Armstrong et al.</td>
 <td><a href="http://arxiv.org/abs/2412.03424">2412.03424</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.00498.html">Uni-Electrolyte: An Artificial Intelligence Platform for Designing Electrolyte Molecules for Rechargeable Batteries</a></div><div class="paper-tags"><a href="battery-materials-all.html">battery-materials</a></div></td>
-<td>Xiang Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2412.00498">2412.00498</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.19503.html">Hierarchical Framework for Retrosynthesis Prediction with Enhanced Reaction Center Localization</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="materials-science-all.html">materials-science</a></div></td>
-<td>Seongeun Yun et al.</td>
-<td><a href="http://arxiv.org/abs/2411.19503">2411.19503</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.01603.html">A Review of Large Language Models and Autonomous Agents in Chemistry</a></div><div class="paper-tags"><a href="property-prediction-all.html">property-prediction</a></div></td>
-<td>Mayk Caldas Ramos et al.</td>
-<td><a href="http://arxiv.org/abs/2407.01603">2407.01603</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.06334.html">Double-Ended Synthesis Planning with Goal-Constrained Bidirectional Search</a></div></td>
-<td>Kevin Yu et al.</td>
-<td><a href="http://arxiv.org/abs/2407.06334">2407.06334</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>property-prediction — all</h1>
-  <span class="paper-count">463 papers</span>
+  <span class="paper-count">452 papers</span>
   <nav class="window-nav"><a href="property-prediction-7d.html">7d</a> <a href="property-prediction-30d.html">30d</a> <a href="property-prediction-90d.html">90d</a> <a href="property-prediction-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2726,71 +2726,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.01564.html">Tokenizing 3D Molecule Structure with Quantized Spherical Coordinates</a></div><div class="paper-tags"><a href="molecular-generation-all.html">molecular-generation</a> · <a href="molecular-representation-all.html">molecular-representation</a></div></td>
 <td>Kaiyuan Gao et al.</td>
 <td><a href="http://arxiv.org/abs/2412.01564">2412.01564</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00177.html">LLM4Mat-Bench: Benchmarking Large Language Models for Materials Property Prediction</a></div><div class="paper-tags"><a href="materials-science-all.html">materials-science</a></div></td>
-<td>Andre Niyongabo Rubungo et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00177">2411.00177</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2404.16196.html">ApisTox: a new benchmark dataset for the classification of small molecules toxicity on honey bees</a></div></td>
-<td>Jakub Adamczyk et al.</td>
-<td><a href="http://arxiv.org/abs/2404.16196">2404.16196</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.15500.html">MolMetaLM: a Physicochemical Knowledge-Guided Molecular Meta Language Model</a></div><div class="paper-tags"><a href="molecular-generation-all.html">molecular-generation</a> · <a href="molecular-llm-all.html">molecular-llm</a></div></td>
-<td>Yifan Wu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.15500">2411.15500</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14034.html">Assessing data-driven predictions of band gap and electrical conductivity for transparent conducting materials</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
-<td>Federico Ottomano et al.</td>
-<td><a href="http://arxiv.org/abs/2411.14034">2411.14034</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.13688.html">Investigating Graph Neural Networks and Classical Feature-Extraction Techniques in Activity-Cliff and Molecular Property Prediction</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="gnn-all.html">gnn</a></div></td>
-<td>Markus Dablander</td>
-<td><a href="http://arxiv.org/abs/2411.13688">2411.13688</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10821.html">GeomCLIP: Contrastive Geometry-Text Pre-training for Molecules</a></div><div class="paper-tags"><a href="molecular-representation-all.html">molecular-representation</a></div></td>
-<td>Teng Xiao et al.</td>
-<td><a href="http://arxiv.org/abs/2411.10821">2411.10821</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.01603.html">A Review of Large Language Models and Autonomous Agents in Chemistry</a></div><div class="paper-tags"><a href="retrosynthesis-all.html">retrosynthesis</a></div></td>
-<td>Mayk Caldas Ramos et al.</td>
-<td><a href="http://arxiv.org/abs/2407.01603">2407.01603</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.01018.html">GNN-SKAN: Harnessing the Power of SwallowKAN to Advance Molecular Representation Learning with GNNs</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="gnn-all.html">gnn</a> · <a href="molecular-representation-all.html">molecular-representation</a></div></td>
-<td>Ruifeng Li et al.</td>
-<td><a href="http://arxiv.org/abs/2408.01018">2408.01018</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.02579.html">EOSnet: Embedded Overlap Structures for Graph Neural Networks in Predicting Material Properties</a></div><div class="paper-tags"><a href="band-gap-all.html">band-gap</a> · <a href="gnn-all.html">gnn</a> · <a href="materials-discovery-all.html">materials-discovery</a> · <a href="materials-science-all.html">materials-science</a></div></td>
-<td>Shuo Tao et al.</td>
-<td><a href="http://arxiv.org/abs/2411.02579">2411.02579</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01158.html">Pin-Tuning: Parameter-Efficient In-Context Tuning for Few-Shot Molecular Property Prediction</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a></div></td>
-<td>Liang Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.01158">2411.01158</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00737.html">MolCap-Arena: A Comprehensive Captioning Benchmark on Language-Enhanced Molecular Property Prediction</a></div><div class="paper-tags"><a href="molecular-representation-all.html">molecular-representation</a></div></td>
-<td>Carl Edwards et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00737">2411.00737</a></td>
 </tr>
 </tbody></table>

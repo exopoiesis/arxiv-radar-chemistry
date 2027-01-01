@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>bayesian-optimization — all</h1>
-  <span class="paper-count">239 papers</span>
+  <span class="paper-count">232 papers</span>
   <nav class="window-nav"><a href="bayesian-optimization-7d.html">7d</a> <a href="bayesian-optimization-30d.html">30d</a> <a href="bayesian-optimization-90d.html">90d</a> <a href="bayesian-optimization-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1406,47 +1406,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.04392.html">Asynchronous Batch Bayesian Optimization with Pipelining Evaluations for Experimental Resource$\unicode{x2013}$constrained Conditions</a></div></td>
 <td>Yujin Taguchi et al.</td>
 <td><a href="http://arxiv.org/abs/2412.04392">2412.04392</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.18907.html">Autonomous materials search using machine learning and ab initio calculations for L10-FePt-based quaternary alloys</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="magnetic-properties-all.html">magnetic-properties</a> · <a href="materials-science-all.html">materials-science</a></div></td>
-<td>Yuma Iwasaki et al.</td>
-<td><a href="http://arxiv.org/abs/2411.18907">2411.18907</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.12183.html">Action-Attentive Deep Reinforcement Learning for Autonomous Alignment of Beamlines</a></div><div class="paper-tags"><a href="materials-science-all.html">materials-science</a> · <a href="reinforcement-learning-all.html">reinforcement-learning</a></div></td>
-<td>Siyu Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.12183">2411.12183</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.06891.html">Autonomous robotic mechanical exfoliation of two-dimensional semiconductors combined with Bayesian optimization</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a></div></td>
-<td>Fan Yang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.06891">2411.06891</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.05330.html">Inversion-based Latent Bayesian Optimization</a></div></td>
-<td>Jaewon Chu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.05330">2411.05330</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.05529.html">Bayesian exploration of the composition space of CuZrAl metallic glasses for mechanical properties</a></div><div class="paper-tags"><a href="materials-science-all.html">materials-science</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Tero Mäkinen et al.</td>
-<td><a href="http://arxiv.org/abs/2411.05529">2411.05529</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04487.html">Accelerated Design of Microring Lasers with Multi-Objective Bayesian Optimization</a></div></td>
-<td>Mihir R. Athavale et al.</td>
-<td><a href="http://arxiv.org/abs/2411.04487">2411.04487</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.04739.html">A survey and benchmark of high-dimensional Bayesian optimization of discrete sequences</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a></div></td>
-<td>Miguel González-Duque et al.</td>
-<td><a href="http://arxiv.org/abs/2406.04739">2406.04739</a></td>
 </tr>
 </tbody></table>

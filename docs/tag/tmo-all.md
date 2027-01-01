@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>tmo — all</h1>
-  <span class="paper-count">25 papers</span>
+  <span class="paper-count">24 papers</span>
   <nav class="window-nav"><a href="tmo-7d.html">7d</a> <a href="tmo-30d.html">30d</a> <a href="tmo-90d.html">90d</a> <a href="tmo-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -158,11 +158,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.16520.html">Gigantic-oxidative atomic-layer-by-layer epitaxy for artificially designed complex oxides</a></div></td>
 <td>Guangdi Zhou et al.</td>
 <td><a href="http://arxiv.org/abs/2406.16520">2406.16520</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00454.html">Controlling electronic properties of hexagonal manganites through aliovalent doping and thermoatmospheric history</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="thermal-properties-all.html">thermal-properties</a></div></td>
-<td>Didrik R. Småbråten et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00454">2411.00454</a></td>
 </tr>
 </tbody></table>

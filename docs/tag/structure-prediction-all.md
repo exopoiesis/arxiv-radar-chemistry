@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>structure-prediction — all</h1>
-  <span class="paper-count">325 papers</span>
+  <span class="paper-count">322 papers</span>
   <nav class="window-nav"><a href="structure-prediction-7d.html">7d</a> <a href="structure-prediction-30d.html">30d</a> <a href="structure-prediction-90d.html">90d</a> <a href="structure-prediction-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1946,23 +1946,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.11229.html">Applications of Knot Theory for the Improvement of the AlphaFold Protein Database</a></div><div class="paper-tags"><a href="protein-structure-all.html">protein-structure</a></div></td>
 <td>Pranshu Jahagirdar</td>
 <td><a href="http://arxiv.org/abs/2412.11229">2412.11229</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.17856.html">Integrating Machine Learning and Quantum Circuits for Proton Affinity Predictions</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="quantum-computing-all.html">quantum-computing</a></div></td>
-<td>Hongni Jin et al.</td>
-<td><a href="http://arxiv.org/abs/2411.17856">2411.17856</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.20354.html">FoldMark: Protecting Protein Generative Models with Watermarking</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="generative-model-all.html">generative-model</a> · <a href="protein-function-all.html">protein-function</a> · <a href="protein-structure-all.html">protein-structure</a></div></td>
-<td>Zaixi Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.20354">2410.20354</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00913.html">Ratio law: mathematical descriptions for a universal relationship between AI performance and input samples</a></div><div class="paper-tags"><a href="protein-structure-all.html">protein-structure</a></div></td>
-<td>Boming Kang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00913">2411.00913</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>protein-structure — all</h1>
-  <span class="paper-count">510 papers</span>
+  <span class="paper-count">497 papers</span>
   <nav class="window-nav"><a href="protein-structure-7d.html">7d</a> <a href="protein-structure-30d.html">30d</a> <a href="protein-structure-90d.html">90d</a> <a href="protein-structure-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2996,83 +2996,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.14794.html">mdCATH: A Large-Scale MD Dataset for Data-Driven Computational Biophysics</a></div><div class="paper-tags"><a href="mlip-all.html">mlip</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a> · <a href="protein-function-all.html">protein-function</a></div></td>
 <td>Antonio Mirarchi et al.</td>
 <td><a href="http://arxiv.org/abs/2407.14794">2407.14794</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.16686.html">ProteinWeaver: A Divide-and-Assembly Approach for Protein Backbone Design</a></div><div class="paper-tags"><a href="diffusion-model-all.html">diffusion-model</a></div></td>
-<td>Yiming Ma et al.</td>
-<td><a href="http://arxiv.org/abs/2411.16686">2411.16686</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.18557.html">High-throughput antibody screening with high-quality factor nanophotonics and bioprinting</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a></div></td>
-<td>Sajjad Abdollahramezani et al.</td>
-<td><a href="http://arxiv.org/abs/2411.18557">2411.18557</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.17795.html">Pan-protein Design Learning Enables Task-adaptive Generalization for Low-resource Enzyme Design</a></div><div class="paper-tags"><a href="protein-llm-all.html">protein-llm</a></div></td>
-<td>Jiangbin Zheng et al.</td>
-<td><a href="http://arxiv.org/abs/2411.17795">2411.17795</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.12370.html">Rapid response to fast viral evolution using AlphaFold 3-assisted topological deep learning</a></div><div class="paper-tags"><a href="free-energy-all.html">free-energy</a></div></td>
-<td>JunJie Wee et al.</td>
-<td><a href="http://arxiv.org/abs/2411.12370">2411.12370</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.11811.html">Dynamics of Nonequilibrium Dimerization of Model Polymer Chains</a></div></td>
-<td>Sangita Mondal et al.</td>
-<td><a href="http://arxiv.org/abs/2411.11811">2411.11811</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.11061.html">Beyond Human-Like Processing: Large Language Models Perform Equivalently on Forward and Backward Scientific Text</a></div></td>
-<td>Xiaoliang Luo et al.</td>
-<td><a href="http://arxiv.org/abs/2411.11061">2411.11061</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.03154.html">Reinforcement Learning for Sequence Design Leveraging Protein Language Models</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="protein-llm-all.html">protein-llm</a> · <a href="reinforcement-learning-all.html">reinforcement-learning</a></div></td>
-<td>Jithendaraa Subramanian et al.</td>
-<td><a href="http://arxiv.org/abs/2407.03154">2407.03154</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.20354.html">FoldMark: Protecting Protein Generative Models with Watermarking</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="generative-model-all.html">generative-model</a> · <a href="protein-function-all.html">protein-function</a> · <a href="structure-prediction-all.html">structure-prediction</a></div></td>
-<td>Zaixi Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.20354">2410.20354</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.16694.html">Reaction-conditioned De Novo Enzyme Design with GENzyme</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a></div></td>
-<td>Chenqing Hua et al.</td>
-<td><a href="http://arxiv.org/abs/2411.16694">2411.16694</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.06024.html">TourSynbio-Search: A Large Language Model Driven Agent Framework for Unified Search Method for Protein Engineering</a></div><div class="paper-tags"><a href="multimodal-llm-all.html">multimodal-llm</a></div></td>
-<td>Yungeng Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.06024">2411.06024</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.06029.html">Validation of an LLM-based Multi-Agent Framework for Protein Engineering in Dry Lab and Wet Lab</a></div></td>
-<td>Zan Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2411.06029">2411.06029</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.02120.html">Bridge-IF: Learning Inverse Protein Folding with Markov Bridges</a></div><div class="paper-tags"><a href="protein-llm-all.html">protein-llm</a></div></td>
-<td>Yiheng Zhu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.02120">2411.02120</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00913.html">Ratio law: mathematical descriptions for a universal relationship between AI performance and input samples</a></div><div class="paper-tags"><a href="structure-prediction-all.html">structure-prediction</a></div></td>
-<td>Boming Kang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00913">2411.00913</a></td>
 </tr>
 </tbody></table>

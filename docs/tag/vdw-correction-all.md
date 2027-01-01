@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>vdw-correction — all</h1>
-  <span class="paper-count">310 papers</span>
+  <span class="paper-count">299 papers</span>
   <nav class="window-nav"><a href="vdw-correction-7d.html">7d</a> <a href="vdw-correction-30d.html">30d</a> <a href="vdw-correction-90d.html">90d</a> <a href="vdw-correction-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1808,71 +1808,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.02157.html">Sublayers Editing of Covalent MAX Phase for Nanolaminated Early Transition Metal Compounds</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="catalysis-all.html">catalysis</a></div></td>
 <td>Ziqian Li et al.</td>
 <td><a href="http://arxiv.org/abs/2412.02157">2412.02157</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.15517.html">Manipulating the Optical Response of TaIrTe4 Heterostructures through Band Alignment Strategy</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="dft-all.html">dft</a></div></td>
-<td>Longfei Guo et al.</td>
-<td><a href="http://arxiv.org/abs/2411.15517">2411.15517</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.10438.html">Giant Anisotropic Magnetoresistance in Magnetic Monolayers CrPX3 (X = S, Se, Te) due to symmetry breaking between the in-plane and out-of-plane crystallographic axes</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="magnetic-properties-all.html">magnetic-properties</a></div></td>
-<td>W. S. Hou et al.</td>
-<td><a href="http://arxiv.org/abs/2407.10438">2407.10438</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.13320.html">Shear-resistant topology in quasi one-dimensional van der Waals material Bi$_4$Br$_4$</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
-<td>Jonathan K. Hofmann et al.</td>
-<td><a href="http://arxiv.org/abs/2411.13320">2411.13320</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.08816.html">UOTe: Kondo-interacting topological antiferromagnet in a van der Waals lattice</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="band-gap-all.html">band-gap</a> · <a href="dft-all.html">dft</a> · <a href="magnetic-properties-all.html">magnetic-properties</a></div></td>
-<td>Christopher Broyles et al.</td>
-<td><a href="http://arxiv.org/abs/2411.08816">2411.08816</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.14362.html">Scattering of CO from Vacant-MoSe$_2$ with O Adsorbates: Is CO$_2$ Formed?</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="dft-all.html">dft</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Raúl Bombín et al.</td>
-<td><a href="http://arxiv.org/abs/2409.14362">2409.14362</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.07823.html">Interlayer charge transfer induced by electronic instabilities in the natural van der Waals hetrostructure 4H$_b$-TaS$_2$</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="dft-all.html">dft</a></div></td>
-<td>R. Mathew Roy et al.</td>
-<td><a href="http://arxiv.org/abs/2411.07823">2411.07823</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.11595.html">Systematic study of confinement induced effects on atomic electronic structure</a></div><div class="paper-tags"><a href="dft-all.html">dft</a></div></td>
-<td>Hugo Åström et al.</td>
-<td><a href="http://arxiv.org/abs/2408.11595">2408.11595</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.16056.html">Stability-superconductivity map for compressed Na-intercalated graphite</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="band-gap-all.html">band-gap</a> · <a href="dft-all.html">dft</a></div></td>
-<td>Shashi B. Mishra et al.</td>
-<td><a href="http://arxiv.org/abs/2407.16056">2407.16056</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.17038.html">Molecular anatomy of the pressure anisotropy in the interface of one and two component fluids: local thermodynamic description of the interfacial tension</a></div><div class="paper-tags"><a href="free-energy-all.html">free-energy</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Takeshi Omori et al.</td>
-<td><a href="http://arxiv.org/abs/2408.17038">2408.17038</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01197.html">Combining graph deep learning and London dispersion interatomic potentials: A case study on pnictogen chalcohalides</a></div><div class="paper-tags"><a href="crystal-structure-all.html">crystal-structure</a> · <a href="dft-all.html">dft</a> · <a href="gnn-all.html">gnn</a></div></td>
-<td>Çetin Kılıç et al.</td>
-<td><a href="http://arxiv.org/abs/2411.01197">2411.01197</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01365.html">Pyridyl-functionalized tripod molecules on Au(111): Interplay between H-bonding and metal coordination</a></div><div class="paper-tags"><a href="2d-materials-all.html">2d-materials</a> · <a href="dft-all.html">dft</a> · <a href="thermal-properties-all.html">thermal-properties</a></div></td>
-<td>Sajjan Mohammad et al.</td>
-<td><a href="http://arxiv.org/abs/2411.01365">2411.01365</a></td>
 </tr>
 </tbody></table>

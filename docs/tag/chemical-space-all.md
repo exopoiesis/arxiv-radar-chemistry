@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>chemical-space — all</h1>
-  <span class="paper-count">211 papers</span>
+  <span class="paper-count">208 papers</span>
   <nav class="window-nav"><a href="chemical-space-7d.html">7d</a> <a href="chemical-space-30d.html">30d</a> <a href="chemical-space-90d.html">90d</a> <a href="chemical-space-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1262,23 +1262,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.00807.html">Generative Model for Synthesizing Ionizable Lipids: A Monte Carlo Tree Search Approach</a></div><div class="paper-tags"><a href="generative-model-all.html">generative-model</a> · <a href="monte-carlo-all.html">monte-carlo</a></div></td>
 <td>Jingyi Zhao et al.</td>
 <td><a href="http://arxiv.org/abs/2412.00807">2412.00807</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.09989.html">A Gaussian Process Model for Ordinal Data with Applications to Chemoinformatics</a></div><div class="paper-tags"><a href="molecular-representation-all.html">molecular-representation</a></div></td>
-<td>Arron Gosnell et al.</td>
-<td><a href="http://arxiv.org/abs/2405.09989">2405.09989</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.07462.html">S-MolSearch: 3D Semi-supervised Contrastive Learning for Bioactive Molecule Search</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="protein-ligand-all.html">protein-ligand</a></div></td>
-<td>Gengmo Zhou et al.</td>
-<td><a href="http://arxiv.org/abs/2409.07462">2409.07462</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.03987.html">Navigating Chemical Space with Latent Flows</a></div><div class="paper-tags"><a href="drug-discovery-all.html">drug-discovery</a> · <a href="generative-model-all.html">generative-model</a> · <a href="materials-discovery-all.html">materials-discovery</a></div></td>
-<td>Guanghao Wei et al.</td>
-<td><a href="http://arxiv.org/abs/2405.03987">2405.03987</a></td>
 </tr>
 </tbody></table>

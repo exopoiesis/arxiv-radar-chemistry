@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>materials-discovery — all</h1>
-  <span class="paper-count">463 papers</span>
+  <span class="paper-count">454 papers</span>
   <nav class="window-nav"><a href="materials-discovery-7d.html">7d</a> <a href="materials-discovery-30d.html">30d</a> <a href="materials-discovery-90d.html">90d</a> <a href="materials-discovery-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2738,59 +2738,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.16770.html">Fundamental Microscopic Properties as Predictors of Large-Scale Quantities of Interest: Validation through Grain Boundary Energy Trends</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="dft-all.html">dft</a> · <a href="mlip-all.html">mlip</a></div></td>
 <td>Benjamin A. Jasperson et al.</td>
 <td><a href="http://arxiv.org/abs/2411.16770">2411.16770</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.12280.html">Large Language Models for Material Property Predictions: elastic constant tensor prediction and materials design</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="materials-science-all.html">materials-science</a></div></td>
-<td>Siyu Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.12280">2411.12280</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.12011.html">SynCoTrain: A Dual Classifier PU-learning Framework for Synthesizability Prediction</a></div></td>
-<td>Sasan Amariamir et al.</td>
-<td><a href="http://arxiv.org/abs/2411.12011">2411.12011</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10605.html">Effects of Four-Phonon Scattering and Wave-like Phonon Tunneling Effects on Thermoelectric Properties of Mg2GeSe4 using Machine Learning</a></div><div class="paper-tags"><a href="dft-all.html">dft</a> · <a href="thermal-properties-all.html">thermal-properties</a></div></td>
-<td>Hao-Jen You et al.</td>
-<td><a href="http://arxiv.org/abs/2411.10605">2411.10605</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.05466.html">Composition-property extrapolation for compositionally complex solid solutions based on word embeddings</a></div><div class="paper-tags"><a href="materials-science-all.html">materials-science</a></div></td>
-<td>Lei Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.05466">2411.05466</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04861.html">High Entropy Alloy property predictions using Transformer-based language model</a></div></td>
-<td>Spyros Kamnis et al.</td>
-<td><a href="http://arxiv.org/abs/2411.04861">2411.04861</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.03987.html">Navigating Chemical Space with Latent Flows</a></div><div class="paper-tags"><a href="chemical-space-all.html">chemical-space</a> · <a href="drug-discovery-all.html">drug-discovery</a> · <a href="generative-model-all.html">generative-model</a></div></td>
-<td>Guanghao Wei et al.</td>
-<td><a href="http://arxiv.org/abs/2405.03987">2405.03987</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04323.html">Efficient Symmetry-Aware Materials Generation via Hierarchical Generative Flow Networks</a></div><div class="paper-tags"><a href="crystal-structure-all.html">crystal-structure</a> · <a href="generative-model-all.html">generative-model</a></div></td>
-<td>Tri Minh Nguyen et al.</td>
-<td><a href="http://arxiv.org/abs/2411.04323">2411.04323</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.03484.html">Automated, LLM enabled extraction of synthesis details for reticular materials from scientific literature</a></div></td>
-<td>Viviane Torres da Silva et al.</td>
-<td><a href="http://arxiv.org/abs/2411.03484">2411.03484</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.02579.html">EOSnet: Embedded Overlap Structures for Graph Neural Networks in Predicting Material Properties</a></div><div class="paper-tags"><a href="band-gap-all.html">band-gap</a> · <a href="gnn-all.html">gnn</a> · <a href="materials-science-all.html">materials-science</a> · <a href="property-prediction-all.html">property-prediction</a></div></td>
-<td>Shuo Tao et al.</td>
-<td><a href="http://arxiv.org/abs/2411.02579">2411.02579</a></td>
 </tr>
 </tbody></table>

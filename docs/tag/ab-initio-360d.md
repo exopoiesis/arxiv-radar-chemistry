@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>ab-initio — 360d</h1>
-  <span class="paper-count">1444 papers</span>
+  <span class="paper-count">1434 papers</span>
   <nav class="window-nav"><a href="ab-initio-7d.html">7d</a> <a href="ab-initio-30d.html">30d</a> <a href="ab-initio-90d.html">90d</a> <strong>360d</strong> <a href="ab-initio-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -8618,65 +8618,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03151.html">Novel fast Li-ion conductors for solid-state electrolytes from first-principles</a></div><div class="paper-tags"><a href="battery-materials-360d.html">battery-materials</a> · <a href="crystal-structure-360d.html">crystal-structure</a> · <a href="dft-360d.html">dft</a> · <a href="free-energy-360d.html">free-energy</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="thermal-properties-360d.html">thermal-properties</a></div></td>
 <td>Tushar Singh Thakur et al.</td>
 <td><a href="http://arxiv.org/abs/2601.03151">2601.03151</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.14146.html">Resolving the Body-Order Paradox of Machine Learning Interatomic Potentials</a></div><div class="paper-tags"><a href="mlip-360d.html">mlip</a></div></td>
-<td>Sanggyu Chong et al.</td>
-<td><a href="http://arxiv.org/abs/2509.14146">2509.14146</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.26293.html">Preparations for Quantum Computing in Hadron Physics</a></div><div class="paper-tags"><a href="monte-carlo-360d.html">monte-carlo</a></div></td>
-<td>J. J. Gálvez-Viruet et al.</td>
-<td><a href="http://arxiv.org/abs/2510.26293">2510.26293</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01766.html">Anharmonic lattice dynamics study of phonon transport in layered and molecular-crystal indium iodides</a></div><div class="paper-tags"><a href="thermal-properties-360d.html">thermal-properties</a></div></td>
-<td>Takuma Shiga et al.</td>
-<td><a href="http://arxiv.org/abs/2601.01766">2601.01766</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01933.html">High-Resolution Spectroscopy of the X-A Transition of the Carbon Monoxide Dication CO$^{2+}$</a></div></td>
-<td>X. Huet et al.</td>
-<td><a href="http://arxiv.org/abs/2601.01933">2601.01933</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02166.html">Accurate Helium-Benzene Potential: from CCSD(T) to Gaussian Process Regression</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="dft-360d.html">dft</a> · <a href="free-energy-360d.html">free-energy</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
-<td>Shahzad Akram et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02166">2601.02166</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02312.html">Electronic correlations and topology in Kondo insulator PuB$_6$</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="dft-360d.html">dft</a></div></td>
-<td>K. Gofryk et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02312">2601.02312</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02434.html">Analysis of the Optical Properties and Electronic Structure of Semiconductors of the Cu2NiXS4 (X = Si, Ge, Sn) Family as New Promising Materials for Optoelectronic Devices</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="dft-360d.html">dft</a></div></td>
-<td>Dilshod Nematov</td>
-<td><a href="http://arxiv.org/abs/2601.02434">2601.02434</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02450.html">Strain effects on the binding and diffusion energies of Au adatoms and CeO2 admolcules on Au, CeO2, MgO and SrTiO3 surfaces</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
-<td>Ahmad Ahmad et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02450">2601.02450</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02510.html">Ultrafast cation-dication dynamics in ammonia borane: H-migration to roaming H2 and reduced H3+ formation under strong-field ionization</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Sung Kwon et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02510">2601.02510</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02570.html">Tailoring phonon-driven responses in α-MoO3 through isotopic enrichment</a></div></td>
-<td>Thiago S. Arnaud et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02570">2601.02570</a></td>
 </tr>
 </tbody></table>

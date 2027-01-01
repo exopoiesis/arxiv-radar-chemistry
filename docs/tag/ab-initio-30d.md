@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>ab-initio — 30d</h1>
-  <span class="paper-count">81 papers</span>
+  <span class="paper-count">74 papers</span>
   <nav class="window-nav"><a href="ab-initio-7d.html">7d</a> <strong>30d</strong> <a href="ab-initio-90d.html">90d</a> <a href="ab-initio-360d.html">360d</a> <a href="ab-initio-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -458,47 +458,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04710.html">Size and composition dependent structure of alloy nano-catalysts</a></div><div class="paper-tags"><a href="catalysis-30d.html">catalysis</a> · <a href="mlip-30d.html">mlip</a> · <a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
 <td>Lorenzo Russotto et al.</td>
 <td><a href="http://arxiv.org/abs/2612.04710">2612.04710</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01458.html">Off-Axis Circular Dichroism and Second-Harmonic Circular Dichroism in Molecular Solutions</a></div><div class="paper-tags"><a href="quantum-chemistry-30d.html">quantum-chemistry</a></div></td>
-<td>Mariia Poleva et al.</td>
-<td><a href="http://arxiv.org/abs/2612.01458">2612.01458</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01477.html">Origin of magnetoelectricity in a multiferroic oxide with spin liquid-like correlations</a></div><div class="paper-tags"><a href="dft-30d.html">dft</a></div></td>
-<td>David W. Tam et al.</td>
-<td><a href="http://arxiv.org/abs/2612.01477">2612.01477</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01867.html">Probing the $j$-Dependence of Angular Distributions and $N=20$ Shell Rigidity via the $^{36}$S($p,d$)$^{35}$S Reaction</a></div></td>
-<td>S. Jongile et al.</td>
-<td><a href="http://arxiv.org/abs/2612.01867">2612.01867</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02177.html">Interfacial water solvates electrons in narrow-band 2D materials</a></div><div class="paper-tags"><a href="2d-materials-30d.html">2d-materials</a> · <a href="molecular-dynamics-30d.html">molecular-dynamics</a> · <a href="thermal-properties-30d.html">thermal-properties</a></div></td>
-<td>Hao Lu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.02177">2612.02177</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02278.html">Hydrodynamic diffusive correlations in the integrable Non-Linear Schrödinger equation</a></div></td>
-<td>Maciej Łebek et al.</td>
-<td><a href="http://arxiv.org/abs/2612.02278">2612.02278</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02598.html">Quantum Paraelectricity in SrTiO3 from the Electron-Phonon Functional Renormalization Group</a></div><div class="paper-tags"><a href="band-gap-30d.html">band-gap</a></div></td>
-<td>Lennart Klebl</td>
-<td><a href="http://arxiv.org/abs/2612.02598">2612.02598</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02709.html">All-electron GW and BSE methods with numeric atom-centered orbitals: A review</a></div><div class="paper-tags"><a href="excited-states-30d.html">excited-states</a></div></td>
-<td>Ruiyi Zhou et al.</td>
-<td><a href="http://arxiv.org/abs/2612.02709">2612.02709</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 360d</h1>
-  <span class="paper-count">1516 papers</span>
+  <span class="paper-count">1512 papers</span>
   <nav class="window-nav"><a href="molecular-dynamics-7d.html">7d</a> <a href="molecular-dynamics-30d.html">30d</a> <a href="molecular-dynamics-90d.html">90d</a> <strong>360d</strong> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -9086,29 +9086,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03419.html">Polymorph Selection in Charged Colloids in the Second Nucleation Step</a></div></td>
 <td>C. Patrick Royall</td>
 <td><a href="http://arxiv.org/abs/2601.03419">2601.03419</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24133.html">Bridging Visual Intuition and Chemical Expertise: An Autonomous Analysis Framework for Nonadiabatic Dynamics Simulations via Mentor-Engineer-Student Collaboration</a></div></td>
-<td>Yifei Zhu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.24133">2512.24133</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24430.html">Insights Into Radiation Damage in YBa$_2$Cu$_3$O$_{7-δ}$ From Machine-Learned Interatomic Potentials</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="mlip-360d.html">mlip</a></div></td>
-<td>Ashley Dickson et al.</td>
-<td><a href="http://arxiv.org/abs/2512.24430">2512.24430</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02086.html">Liquid-vapor critical behavior of the TIP4P/2005 water model: effects of NaCl solutes and hydrophobic confinement</a></div><div class="paper-tags"><a href="vdw-correction-360d.html">vdw-correction</a></div></td>
-<td>Mayank Sharma et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02086">2601.02086</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02510.html">Ultrafast cation-dication dynamics in ammonia borane: H-migration to roaming H2 and reduced H3+ formation under strong-field ionization</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
-<td>Sung Kwon et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02510">2601.02510</a></td>
 </tr>
 </tbody></table>

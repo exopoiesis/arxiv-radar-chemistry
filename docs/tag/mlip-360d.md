@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>mlip — 360d</h1>
-  <span class="paper-count">580 papers</span>
+  <span class="paper-count">577 papers</span>
   <nav class="window-nav"><a href="mlip-7d.html">7d</a> <a href="mlip-30d.html">30d</a> <a href="mlip-90d.html">90d</a> <strong>360d</strong> <a href="mlip-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3476,23 +3476,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23010.html">Masgent: An AI-assisted Materials Simulation Agent</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
 <td>Guanghen Liu et al.</td>
 <td><a href="http://arxiv.org/abs/2512.23010">2512.23010</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.14146.html">Resolving the Body-Order Paradox of Machine Learning Interatomic Potentials</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
-<td>Sanggyu Chong et al.</td>
-<td><a href="http://arxiv.org/abs/2509.14146">2509.14146</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.23514.html">DeFecT-FF: Accelerated Modeling of Defects in Cd-Zn--Te-Se-S Compounds Combining High-Throughput DFT and Machine Learning Force Fields</a></div><div class="paper-tags"><a href="active-learning-360d.html">active-learning</a> · <a href="band-gap-360d.html">band-gap</a> · <a href="dft-360d.html">dft</a> · <a href="magnetic-properties-360d.html">magnetic-properties</a></div></td>
-<td>Md Habibur Rahman et al.</td>
-<td><a href="http://arxiv.org/abs/2510.23514">2510.23514</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24430.html">Insights Into Radiation Damage in YBa$_2$Cu$_3$O$_{7-δ}$ From Machine-Learned Interatomic Potentials</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Ashley Dickson et al.</td>
-<td><a href="http://arxiv.org/abs/2512.24430">2512.24430</a></td>
 </tr>
 </tbody></table>

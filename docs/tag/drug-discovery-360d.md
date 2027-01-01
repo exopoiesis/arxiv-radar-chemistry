@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>drug-discovery — 360d</h1>
-  <span class="paper-count">447 papers</span>
+  <span class="paper-count">446 papers</span>
   <nav class="window-nav"><a href="drug-discovery-7d.html">7d</a> <a href="drug-discovery-30d.html">30d</a> <a href="drug-discovery-90d.html">90d</a> <strong>360d</strong> <a href="drug-discovery-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2690,11 +2690,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.04186.html">A Comprehensive Computational Framework for Materials Design, Ab Initio Modeling, and Molecular Docking</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="electronic-structure-360d.html">electronic-structure</a> · <a href="materials-science-360d.html">materials-science</a> · <a href="monte-carlo-360d.html">monte-carlo</a> · <a href="protein-ligand-360d.html">protein-ligand</a> · <a href="quantum-chemistry-360d.html">quantum-chemistry</a></div></td>
 <td>Md Rakibul Karim Akanda et al.</td>
 <td><a href="http://arxiv.org/abs/2601.04186">2601.04186</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.08314.html">Improving the accuracy and generalizability of molecular property regression models with a substructure-substitution-rule-informed framework</a></div><div class="paper-tags"><a href="free-energy-360d.html">free-energy</a> · <a href="property-prediction-360d.html">property-prediction</a></div></td>
-<td>Xiaoyu Fan et al.</td>
-<td><a href="http://arxiv.org/abs/2511.08314">2511.08314</a></td>
 </tr>
 </tbody></table>

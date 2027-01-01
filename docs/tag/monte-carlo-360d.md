@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>monte-carlo — 360d</h1>
-  <span class="paper-count">305 papers</span>
+  <span class="paper-count">303 papers</span>
   <nav class="window-nav"><a href="monte-carlo-7d.html">7d</a> <a href="monte-carlo-30d.html">30d</a> <a href="monte-carlo-90d.html">90d</a> <strong>360d</strong> <a href="monte-carlo-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1832,17 +1832,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02915.html">ChemBART: A Pre-trained BART Model Assisting Organic Chemistry Analysis</a></div><div class="paper-tags"><a href="property-prediction-360d.html">property-prediction</a> · <a href="reinforcement-learning-360d.html">reinforcement-learning</a> · <a href="retrosynthesis-360d.html">retrosynthesis</a></div></td>
 <td>Kenan Li et al.</td>
 <td><a href="http://arxiv.org/abs/2601.02915">2601.02915</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.26293.html">Preparations for Quantum Computing in Hadron Physics</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
-<td>J. J. Gálvez-Viruet et al.</td>
-<td><a href="http://arxiv.org/abs/2510.26293">2510.26293</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02166.html">Accurate Helium-Benzene Potential: from CCSD(T) to Gaussian Process Regression</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="ab-initio-360d.html">ab-initio</a> · <a href="dft-360d.html">dft</a> · <a href="free-energy-360d.html">free-energy</a></div></td>
-<td>Shahzad Akram et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02166">2601.02166</a></td>
 </tr>
 </tbody></table>

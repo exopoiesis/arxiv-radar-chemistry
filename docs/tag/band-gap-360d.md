@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>band-gap — 360d</h1>
-  <span class="paper-count">396 papers</span>
+  <span class="paper-count">391 papers</span>
   <nav class="window-nav"><a href="band-gap-7d.html">7d</a> <a href="band-gap-30d.html">30d</a> <a href="band-gap-90d.html">90d</a> <strong>360d</strong> <a href="band-gap-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2360,35 +2360,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03022.html">Shubnikov-de Haas oscillations of two-dimensional electron gases in AlYN/GaN and AlScN/GaN heterostructures</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="thermal-properties-360d.html">thermal-properties</a></div></td>
 <td>Yu-Hsin Chen et al.</td>
 <td><a href="http://arxiv.org/abs/2601.03022">2601.03022</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.23514.html">DeFecT-FF: Accelerated Modeling of Defects in Cd-Zn--Te-Se-S Compounds Combining High-Throughput DFT and Machine Learning Force Fields</a></div><div class="paper-tags"><a href="active-learning-360d.html">active-learning</a> · <a href="dft-360d.html">dft</a> · <a href="magnetic-properties-360d.html">magnetic-properties</a> · <a href="mlip-360d.html">mlip</a></div></td>
-<td>Md Habibur Rahman et al.</td>
-<td><a href="http://arxiv.org/abs/2510.23514">2510.23514</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.25061.html">Melting curve of correlated iron at Earth&#x27;s core conditions from machine-learned DFT+DMFT</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="gnn-360d.html">gnn</a></div></td>
-<td>Rishi Rao et al.</td>
-<td><a href="http://arxiv.org/abs/2512.25061">2512.25061</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02312.html">Electronic correlations and topology in Kondo insulator PuB$_6$</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="dft-360d.html">dft</a></div></td>
-<td>K. Gofryk et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02312">2601.02312</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02431.html">Molecular Adsorption of H2O on TiO2 and TiO2:Y Surfaces</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
-<td>Dilshod Nematov et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02431">2601.02431</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02434.html">Analysis of the Optical Properties and Electronic Structure of Semiconductors of the Cu2NiXS4 (X = Si, Ge, Sn) Family as New Promising Materials for Optoelectronic Devices</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="dft-360d.html">dft</a></div></td>
-<td>Dilshod Nematov</td>
-<td><a href="http://arxiv.org/abs/2601.02434">2601.02434</a></td>
 </tr>
 </tbody></table>

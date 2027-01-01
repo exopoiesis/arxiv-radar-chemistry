@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dft — 360d</h1>
-  <span class="paper-count">1948 papers</span>
+  <span class="paper-count">1934 papers</span>
   <nav class="window-nav"><a href="dft-7d.html">7d</a> <a href="dft-30d.html">30d</a> <a href="dft-90d.html">90d</a> <strong>360d</strong> <a href="dft-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -11618,89 +11618,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03167.html">Interface-induced band bending and charge separation in all-organic ZnPc/F$_x$ZnPc heterostructures</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a></div></td>
 <td>Stephanie Amos et al.</td>
 <td><a href="http://arxiv.org/abs/2601.03167">2601.03167</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2504.16440.html">Spin-dependent Transport Studies of Fe/Mo$_x$Cr$_{1-x}$S$_2$/Fe Magnetic Tunnel Junction</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="electronic-structure-360d.html">electronic-structure</a></div></td>
-<td>Aloka Ranjan Sahoo et al.</td>
-<td><a href="http://arxiv.org/abs/2504.16440">2504.16440</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.23514.html">DeFecT-FF: Accelerated Modeling of Defects in Cd-Zn--Te-Se-S Compounds Combining High-Throughput DFT and Machine Learning Force Fields</a></div><div class="paper-tags"><a href="active-learning-360d.html">active-learning</a> · <a href="band-gap-360d.html">band-gap</a> · <a href="magnetic-properties-360d.html">magnetic-properties</a> · <a href="mlip-360d.html">mlip</a></div></td>
-<td>Md Habibur Rahman et al.</td>
-<td><a href="http://arxiv.org/abs/2510.23514">2510.23514</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.19892.html">Pseudopotentials for Orbital-Free DFT: Capturing Nonlocality and Correcting Functional Approximants</a></div></td>
-<td>Valeria Rios-Vargas et al.</td>
-<td><a href="http://arxiv.org/abs/2511.19892">2511.19892</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24430.html">Insights Into Radiation Damage in YBa$_2$Cu$_3$O$_{7-δ}$ From Machine-Learned Interatomic Potentials</a></div><div class="paper-tags"><a href="mlip-360d.html">mlip</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Ashley Dickson et al.</td>
-<td><a href="http://arxiv.org/abs/2512.24430">2512.24430</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.25061.html">Melting curve of correlated iron at Earth&#x27;s core conditions from machine-learned DFT+DMFT</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="gnn-360d.html">gnn</a></div></td>
-<td>Rishi Rao et al.</td>
-<td><a href="http://arxiv.org/abs/2512.25061">2512.25061</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01959.html">Score-based diffusion models for accurate crystal-structure inpainting and reconstruction of hydrogen positions</a></div><div class="paper-tags"><a href="diffusion-model-360d.html">diffusion-model</a> · <a href="materials-science-360d.html">materials-science</a></div></td>
-<td>Timo Reents et al.</td>
-<td><a href="http://arxiv.org/abs/2601.01959">2601.01959</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02068.html">Predictive Design of Defect States in Hexagonal Boron Nitride for Telecommunication-Band Quantum Emission</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a></div></td>
-<td>Kerem Anar et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02068">2601.02068</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02166.html">Accurate Helium-Benzene Potential: from CCSD(T) to Gaussian Process Regression</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a> · <a href="ab-initio-360d.html">ab-initio</a> · <a href="free-energy-360d.html">free-energy</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
-<td>Shahzad Akram et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02166">2601.02166</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02219.html">Beam-Brainstorm: A Generative Site-Specific Beamforming Approach</a></div><div class="paper-tags"><a href="diffusion-model-360d.html">diffusion-model</a></div></td>
-<td>Zihao Zhou et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02219">2601.02219</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02312.html">Electronic correlations and topology in Kondo insulator PuB$_6$</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="band-gap-360d.html">band-gap</a></div></td>
-<td>K. Gofryk et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02312">2601.02312</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02343.html">A Length-Gauge Origin-Invariant Approach to Vibrational Circular Dichroism Spectra without Gauge-Including Atomic Orbitals</a></div></td>
-<td>Brendan M. Shumberger et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02343">2601.02343</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02431.html">Molecular Adsorption of H2O on TiO2 and TiO2:Y Surfaces</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a></div></td>
-<td>Dilshod Nematov et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02431">2601.02431</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02434.html">Analysis of the Optical Properties and Electronic Structure of Semiconductors of the Cu2NiXS4 (X = Si, Ge, Sn) Family as New Promising Materials for Optoelectronic Devices</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="band-gap-360d.html">band-gap</a></div></td>
-<td>Dilshod Nematov</td>
-<td><a href="http://arxiv.org/abs/2601.02434">2601.02434</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02450.html">Strain effects on the binding and diffusion energies of Au adatoms and CeO2 admolcules on Au, CeO2, MgO and SrTiO3 surfaces</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
-<td>Ahmad Ahmad et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02450">2601.02450</a></td>
 </tr>
 </tbody></table>

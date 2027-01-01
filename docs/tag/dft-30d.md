@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>dft — 30d</h1>
-  <span class="paper-count">113 papers</span>
+  <span class="paper-count">106 papers</span>
   <nav class="window-nav"><a href="dft-7d.html">7d</a> <strong>30d</strong> <a href="dft-90d.html">90d</a> <a href="dft-360d.html">360d</a> <a href="dft-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -650,47 +650,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04618.html">Trial by Hund&#x27;s Rule: Appraisal of the Skala Neural Exchange--Correlation Functional in Inverted Singlet--Triplet Systems</a></div><div class="paper-tags"><a href="excited-states-30d.html">excited-states</a></div></td>
 <td>Atreyee Majumdar et al.</td>
 <td><a href="http://arxiv.org/abs/2612.04618">2612.04618</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01280.html">Accelerating Dynamical Systems Simulation via Modified-Equation-Aware Learning</a></div><div class="paper-tags"><a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
-<td>Haotian Jiang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.01280">2612.01280</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01325.html">Analytical diagnosis of $GW$ approximations: the asymmetric Hubbard dimer</a></div><div class="paper-tags"><a href="excited-states-30d.html">excited-states</a></div></td>
-<td>Jean Goossaert et al.</td>
-<td><a href="http://arxiv.org/abs/2612.01325">2612.01325</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01477.html">Origin of magnetoelectricity in a multiferroic oxide with spin liquid-like correlations</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a></div></td>
-<td>David W. Tam et al.</td>
-<td><a href="http://arxiv.org/abs/2612.01477">2612.01477</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01831.html">Probing Site-Dependent Hybridization in h-BN/Pt(110): Nanoscale Interplay between Corrugation, Electronic States, and Work Function</a></div><div class="paper-tags"><a href="2d-materials-30d.html">2d-materials</a> · <a href="band-gap-30d.html">band-gap</a></div></td>
-<td>Marco Thaler et al.</td>
-<td><a href="http://arxiv.org/abs/2612.01831">2612.01831</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02286.html">Real-Time TDDFT with the Skala Neural-Network Functional: Excitation Energies and Current-Density Correction</a></div><div class="paper-tags"><a href="excited-states-30d.html">excited-states</a></div></td>
-<td>Pulkit Joshi et al.</td>
-<td><a href="http://arxiv.org/abs/2612.02286">2612.02286</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02449.html">Towards a quantum ruby lattice antiferromagnet</a></div><div class="paper-tags"><a href="quantum-computing-30d.html">quantum-computing</a> · <a href="thermodynamic-integration-30d.html">thermodynamic-integration</a></div></td>
-<td>Pratyay Ghosh et al.</td>
-<td><a href="http://arxiv.org/abs/2612.02449">2612.02449</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02733.html">Charge-Tunable Optical and Vibrational Fingerprints of Odd [n]Cumulenes for Organic Electronics</a></div><div class="paper-tags"><a href="materials-science-30d.html">materials-science</a></div></td>
-<td>Marco Agozzino et al.</td>
-<td><a href="http://arxiv.org/abs/2612.02733">2612.02733</a></td>
 </tr>
 </tbody></table>

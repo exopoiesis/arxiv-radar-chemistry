@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>property-prediction — 360d</h1>
-  <span class="paper-count">232 papers</span>
+  <span class="paper-count">230 papers</span>
   <nav class="window-nav"><a href="property-prediction-7d.html">7d</a> <a href="property-prediction-30d.html">30d</a> <a href="property-prediction-90d.html">90d</a> <strong>360d</strong> <a href="property-prediction-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1394,17 +1394,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02915.html">ChemBART: A Pre-trained BART Model Assisting Organic Chemistry Analysis</a></div><div class="paper-tags"><a href="monte-carlo-360d.html">monte-carlo</a> · <a href="reinforcement-learning-360d.html">reinforcement-learning</a> · <a href="retrosynthesis-360d.html">retrosynthesis</a></div></td>
 <td>Kenan Li et al.</td>
 <td><a href="http://arxiv.org/abs/2601.02915">2601.02915</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2511.08314.html">Improving the accuracy and generalizability of molecular property regression models with a substructure-substitution-rule-informed framework</a></div><div class="paper-tags"><a href="drug-discovery-360d.html">drug-discovery</a> · <a href="free-energy-360d.html">free-energy</a></div></td>
-<td>Xiaoyu Fan et al.</td>
-<td><a href="http://arxiv.org/abs/2511.08314">2511.08314</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01943.html">SynRXN: An Open Benchmark and Curated Dataset for Computational Reaction Modeling</a></div><div class="paper-tags"><a href="retrosynthesis-360d.html">retrosynthesis</a></div></td>
-<td>Tieu-Long Phan et al.</td>
-<td><a href="http://arxiv.org/abs/2601.01943">2601.01943</a></td>
 </tr>
 </tbody></table>

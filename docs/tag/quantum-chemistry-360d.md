@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>quantum-chemistry — 360d</h1>
-  <span class="paper-count">318 papers</span>
+  <span class="paper-count">316 papers</span>
   <nav class="window-nav"><a href="quantum-chemistry-7d.html">7d</a> <a href="quantum-chemistry-30d.html">30d</a> <a href="quantum-chemistry-90d.html">90d</a> <strong>360d</strong> <a href="quantum-chemistry-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1910,17 +1910,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.04186.html">A Comprehensive Computational Framework for Materials Design, Ab Initio Modeling, and Molecular Docking</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="drug-discovery-360d.html">drug-discovery</a> · <a href="electronic-structure-360d.html">electronic-structure</a> · <a href="materials-science-360d.html">materials-science</a> · <a href="monte-carlo-360d.html">monte-carlo</a> · <a href="protein-ligand-360d.html">protein-ligand</a></div></td>
 <td>Md Rakibul Karim Akanda et al.</td>
 <td><a href="http://arxiv.org/abs/2601.04186">2601.04186</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2505.24366.html">Spin vs. position conjugation in quantum simulations with atoms: application to quantum chemistry</a></div></td>
-<td>N. A. Moroz et al.</td>
-<td><a href="http://arxiv.org/abs/2505.24366">2505.24366</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.13534.html">Quantum algorithm for solving generalized eigenvalue problems with application to the Schrödinger equation</a></div><div class="paper-tags"><a href="excited-states-360d.html">excited-states</a> · <a href="materials-science-360d.html">materials-science</a></div></td>
-<td>Grzegorz Rajchel-Mieldzioć et al.</td>
-<td><a href="http://arxiv.org/abs/2506.13534">2506.13534</a></td>
 </tr>
 </tbody></table>

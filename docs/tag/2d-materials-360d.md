@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>2d-materials — 360d</h1>
-  <span class="paper-count">489 papers</span>
+  <span class="paper-count">486 papers</span>
   <nav class="window-nav"><a href="2d-materials-7d.html">7d</a> <a href="2d-materials-30d.html">30d</a> <a href="2d-materials-90d.html">90d</a> <strong>360d</strong> <a href="2d-materials-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2930,23 +2930,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03167.html">Interface-induced band bending and charge separation in all-organic ZnPc/F$_x$ZnPc heterostructures</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
 <td>Stephanie Amos et al.</td>
 <td><a href="http://arxiv.org/abs/2601.03167">2601.03167</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2504.16440.html">Spin-dependent Transport Studies of Fe/Mo$_x$Cr$_{1-x}$S$_2$/Fe Magnetic Tunnel Junction</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="electronic-structure-360d.html">electronic-structure</a></div></td>
-<td>Aloka Ranjan Sahoo et al.</td>
-<td><a href="http://arxiv.org/abs/2504.16440">2504.16440</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02068.html">Predictive Design of Defect States in Hexagonal Boron Nitride for Telecommunication-Band Quantum Emission</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
-<td>Kerem Anar et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02068">2601.02068</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02166.html">Accurate Helium-Benzene Potential: from CCSD(T) to Gaussian Process Regression</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="dft-360d.html">dft</a> · <a href="free-energy-360d.html">free-energy</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
-<td>Shahzad Akram et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02166">2601.02166</a></td>
 </tr>
 </tbody></table>

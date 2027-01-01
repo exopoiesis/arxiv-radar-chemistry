@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 30d</h1>
-  <span class="paper-count">96 papers</span>
+  <span class="paper-count">88 papers</span>
   <nav class="window-nav"><a href="molecular-dynamics-7d.html">7d</a> <strong>30d</strong> <a href="molecular-dynamics-90d.html">90d</a> <a href="molecular-dynamics-360d.html">360d</a> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -542,53 +542,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04710.html">Size and composition dependent structure of alloy nano-catalysts</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="catalysis-30d.html">catalysis</a> · <a href="mlip-30d.html">mlip</a></div></td>
 <td>Lorenzo Russotto et al.</td>
 <td><a href="http://arxiv.org/abs/2612.04710">2612.04710</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.00813.html">Molecular Origins of the Intermolecular Vibrational Sum-Frequency Generation Spectrum at the Air-Water Interface Revealed by Instantaneous Normal Mode Analysis</a></div></td>
-<td>Masaki Kondo et al.</td>
-<td><a href="http://arxiv.org/abs/2612.00813">2612.00813</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.00998.html">MRes-PIFM: Physics-Informed Flow Matching for Multi-Resolution Molecular Backmapping</a></div></td>
-<td>Yuling Yang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.00998">2612.00998</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01232.html">Surface Roughness Effects on Gas-Surface Scattering in VLEO</a></div></td>
-<td>Woonghwi Park et al.</td>
-<td><a href="http://arxiv.org/abs/2612.01232">2612.01232</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01280.html">Accelerating Dynamical Systems Simulation via Modified-Equation-Aware Learning</a></div><div class="paper-tags"><a href="dft-30d.html">dft</a></div></td>
-<td>Haotian Jiang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.01280">2612.01280</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01911.html">Influence of Organic-Chain Engineering on Phase Transition Thermodynamics and Phonon Dynamics in Mixed-Ligand 2D Perovskites</a></div><div class="paper-tags"><a href="phase-transition-30d.html">phase-transition</a></div></td>
-<td>Ariel Nonato et al.</td>
-<td><a href="http://arxiv.org/abs/2612.01911">2612.01911</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02037.html">Impact of reverse coarse-graining on 1H-NMR relaxation rates: Insights from a united-atom model of propane</a></div></td>
-<td>Simon Gravelle et al.</td>
-<td><a href="http://arxiv.org/abs/2612.02037">2612.02037</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02177.html">Interfacial water solvates electrons in narrow-band 2D materials</a></div><div class="paper-tags"><a href="2d-materials-30d.html">2d-materials</a> · <a href="ab-initio-30d.html">ab-initio</a> · <a href="thermal-properties-30d.html">thermal-properties</a></div></td>
-<td>Hao Lu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.02177">2612.02177</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02244.html">Sampling the melting point with nested sampling: insights into the transition and finite-size effects</a></div></td>
-<td>Vincent G. Fletcher et al.</td>
-<td><a href="http://arxiv.org/abs/2612.02244">2612.02244</a></td>
 </tr>
 </tbody></table>

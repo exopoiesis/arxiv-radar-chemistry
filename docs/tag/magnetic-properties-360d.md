@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>magnetic-properties — 360d</h1>
-  <span class="paper-count">319 papers</span>
+  <span class="paper-count">318 papers</span>
   <nav class="window-nav"><a href="magnetic-properties-7d.html">7d</a> <a href="magnetic-properties-30d.html">30d</a> <a href="magnetic-properties-90d.html">90d</a> <strong>360d</strong> <a href="magnetic-properties-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1922,11 +1922,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.05413.html">Magnetic switching of exciton lifetime in CrSBr</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="phase-transition-360d.html">phase-transition</a></div></td>
 <td>Ina V. Kalitukha et al.</td>
 <td><a href="http://arxiv.org/abs/2601.05413">2601.05413</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2503.17223.html">Electronic structures and multi-orbital models of La$_3$Ni$_2$O$_7$ thin films at ambient pressure</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
-<td>Xunwu Hu et al.</td>
-<td><a href="http://arxiv.org/abs/2503.17223">2503.17223</a></td>
 </tr>
 </tbody></table>

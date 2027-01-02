@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>dft — 360d</h1>
-  <span class="paper-count">1934 papers</span>
+  <span class="paper-count">1926 papers</span>
   <nav class="window-nav"><a href="dft-7d.html">7d</a> <a href="dft-30d.html">30d</a> <a href="dft-90d.html">90d</a> <strong>360d</strong> <a href="dft-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -11570,53 +11570,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03951.html">Broadband spectroscopy of astrophysical ice analogues: IV. Optical constants of N$_2$ ice in the terahertz and mid-infrared ranges</a></div></td>
 <td>F. Kruczkiewicz et al.</td>
 <td><a href="http://arxiv.org/abs/2601.03951">2601.03951</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2503.17223.html">Electronic structures and multi-orbital models of La$_3$Ni$_2$O$_7$ thin films at ambient pressure</a></div><div class="paper-tags"><a href="magnetic-properties-360d.html">magnetic-properties</a></div></td>
-<td>Xunwu Hu et al.</td>
-<td><a href="http://arxiv.org/abs/2503.17223">2503.17223</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2504.13259.html">The $β$-decay spectrum of Tritiated graphene: combining nuclear quantum mechanics with Density Functional Theory</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a></div></td>
-<td>Andrea Casale et al.</td>
-<td><a href="http://arxiv.org/abs/2504.13259">2504.13259</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23010.html">Masgent: An AI-assisted Materials Simulation Agent</a></div><div class="paper-tags"><a href="mlip-360d.html">mlip</a></div></td>
-<td>Guanghen Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.23010">2512.23010</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02661.html">Efficient Screening of Organic Singlet Fission Molecules Using Graph Neural Networks</a></div><div class="paper-tags"><a href="excited-states-360d.html">excited-states</a> · <a href="gnn-360d.html">gnn</a></div></td>
-<td>Li Fu et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02661">2601.02661</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02794.html">Transformation Journey of Zr-based MOFs: Study on Mechanics and Hydrogen Storage under Doping Regulation</a></div><div class="paper-tags"><a href="catalysis-360d.html">catalysis</a> · <a href="mof-360d.html">mof</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
-<td>Yanhuai Ding et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02794">2601.02794</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02938.html">DeepH-pack: A general-purpose neural network package for deep-learning electronic structure calculations</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="electronic-structure-360d.html">electronic-structure</a> · <a href="materials-discovery-360d.html">materials-discovery</a> · <a href="materials-science-360d.html">materials-science</a> · <a href="structure-prediction-360d.html">structure-prediction</a></div></td>
-<td>Yang Li et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02938">2601.02938</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03151.html">Novel fast Li-ion conductors for solid-state electrolytes from first-principles</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="battery-materials-360d.html">battery-materials</a> · <a href="crystal-structure-360d.html">crystal-structure</a> · <a href="free-energy-360d.html">free-energy</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="thermal-properties-360d.html">thermal-properties</a></div></td>
-<td>Tushar Singh Thakur et al.</td>
-<td><a href="http://arxiv.org/abs/2601.03151">2601.03151</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03167.html">Interface-induced band bending and charge separation in all-organic ZnPc/F$_x$ZnPc heterostructures</a></div><div class="paper-tags"><a href="2d-materials-360d.html">2d-materials</a></div></td>
-<td>Stephanie Amos et al.</td>
-<td><a href="http://arxiv.org/abs/2601.03167">2601.03167</a></td>
 </tr>
 </tbody></table>

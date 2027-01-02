@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>2d-materials — 360d</h1>
-  <span class="paper-count">486 papers</span>
+  <span class="paper-count">483 papers</span>
   <nav class="window-nav"><a href="2d-materials-7d.html">7d</a> <a href="2d-materials-30d.html">30d</a> <a href="2d-materials-90d.html">90d</a> <strong>360d</strong> <a href="2d-materials-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2912,23 +2912,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.04445.html">SpectraFormer: an Attention-Based Raman Unmixing Tool for Accessing the Graphene Buffer-Layer Signature on SiC</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
 <td>Dmitriy Poteryayev et al.</td>
 <td><a href="http://arxiv.org/abs/2601.04445">2601.04445</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2504.13259.html">The $β$-decay spectrum of Tritiated graphene: combining nuclear quantum mechanics with Density Functional Theory</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
-<td>Andrea Casale et al.</td>
-<td><a href="http://arxiv.org/abs/2504.13259">2504.13259</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03022.html">Shubnikov-de Haas oscillations of two-dimensional electron gases in AlYN/GaN and AlScN/GaN heterostructures</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="thermal-properties-360d.html">thermal-properties</a></div></td>
-<td>Yu-Hsin Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2601.03022">2601.03022</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03167.html">Interface-induced band bending and charge separation in all-organic ZnPc/F$_x$ZnPc heterostructures</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a></div></td>
-<td>Stephanie Amos et al.</td>
-<td><a href="http://arxiv.org/abs/2601.03167">2601.03167</a></td>
 </tr>
 </tbody></table>

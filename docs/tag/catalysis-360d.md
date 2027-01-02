@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>catalysis — 360d</h1>
-  <span class="paper-count">317 papers</span>
+  <span class="paper-count">316 papers</span>
   <nav class="window-nav"><a href="catalysis-7d.html">7d</a> <a href="catalysis-30d.html">30d</a> <a href="catalysis-90d.html">90d</a> <strong>360d</strong> <a href="catalysis-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1910,11 +1910,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.06900.html">Catalytic channels are the only noise-robust catalytic processes</a></div></td>
 <td>Jeongrak Son et al.</td>
 <td><a href="http://arxiv.org/abs/2412.06900">2412.06900</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02794.html">Transformation Journey of Zr-based MOFs: Study on Mechanics and Hydrogen Storage under Doping Regulation</a></div><div class="paper-tags"><a href="dft-360d.html">dft</a> · <a href="mof-360d.html">mof</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
-<td>Yanhuai Ding et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02794">2601.02794</a></td>
 </tr>
 </tbody></table>

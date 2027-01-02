@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 360d</h1>
-  <span class="paper-count">1512 papers</span>
+  <span class="paper-count">1506 papers</span>
   <nav class="window-nav"><a href="molecular-dynamics-7d.html">7d</a> <a href="molecular-dynamics-30d.html">30d</a> <a href="molecular-dynamics-90d.html">90d</a> <strong>360d</strong> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -9050,41 +9050,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.04063.html">Solvent Effects on Triplet Yields in BODIPY-Based Photosensitizers</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="molecular-representation-360d.html">molecular-representation</a></div></td>
 <td>Leonardo Coello Escalante et al.</td>
 <td><a href="http://arxiv.org/abs/2601.04063">2601.04063</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02699.html">Protein-Water Energy Transfer via Anharmonic Low-Frequency Vibrations</a></div></td>
-<td>Brandon Neff et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02699">2601.02699</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02770.html">Anisotropic Kinetics of Ion-Irradiation-Induced Phase Transition in Gallium Oxide</a></div><div class="paper-tags"><a href="band-gap-360d.html">band-gap</a> · <a href="phase-transition-360d.html">phase-transition</a></div></td>
-<td>Taiqiao Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02770">2601.02770</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02794.html">Transformation Journey of Zr-based MOFs: Study on Mechanics and Hydrogen Storage under Doping Regulation</a></div><div class="paper-tags"><a href="catalysis-360d.html">catalysis</a> · <a href="dft-360d.html">dft</a> · <a href="mof-360d.html">mof</a> · <a href="monte-carlo-360d.html">monte-carlo</a></div></td>
-<td>Yanhuai Ding et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02794">2601.02794</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02869.html">Interplay of Structure and Dynamics in Solid Polymer Electrolytes: a Molecular Dynamics Study of LiPF6/polypropylene carbonate</a></div><div class="paper-tags"><a href="battery-materials-360d.html">battery-materials</a> · <a href="thermal-properties-360d.html">thermal-properties</a></div></td>
-<td>Amaury Coste et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02869">2601.02869</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03151.html">Novel fast Li-ion conductors for solid-state electrolytes from first-principles</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="battery-materials-360d.html">battery-materials</a> · <a href="crystal-structure-360d.html">crystal-structure</a> · <a href="dft-360d.html">dft</a> · <a href="free-energy-360d.html">free-energy</a> · <a href="thermal-properties-360d.html">thermal-properties</a></div></td>
-<td>Tushar Singh Thakur et al.</td>
-<td><a href="http://arxiv.org/abs/2601.03151">2601.03151</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03419.html">Polymorph Selection in Charged Colloids in the Second Nucleation Step</a></div></td>
-<td>C. Patrick Royall</td>
-<td><a href="http://arxiv.org/abs/2601.03419">2601.03419</a></td>
 </tr>
 </tbody></table>

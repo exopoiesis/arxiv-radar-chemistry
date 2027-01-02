@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>reinforcement-learning — 360d</h1>
-  <span class="paper-count">170 papers</span>
+  <span class="paper-count">169 papers</span>
   <nav class="window-nav"><a href="reinforcement-learning-7d.html">7d</a> <a href="reinforcement-learning-30d.html">30d</a> <a href="reinforcement-learning-90d.html">90d</a> <strong>360d</strong> <a href="reinforcement-learning-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1028,11 +1028,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03517.html">Semantic Belief-State World Model for 3D Human Motion Prediction</a></div></td>
 <td>Sarim Chaudhry</td>
 <td><a href="http://arxiv.org/abs/2601.03517">2601.03517</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02915.html">ChemBART: A Pre-trained BART Model Assisting Organic Chemistry Analysis</a></div><div class="paper-tags"><a href="monte-carlo-360d.html">monte-carlo</a> · <a href="property-prediction-360d.html">property-prediction</a> · <a href="retrosynthesis-360d.html">retrosynthesis</a></div></td>
-<td>Kenan Li et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02915">2601.02915</a></td>
 </tr>
 </tbody></table>
